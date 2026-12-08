@@ -278,3 +278,17 @@ Lo más reciente: el regreso del branding como prioridad y lo que cambia cuando 
 
 ---
 Versión visual: abre `index.html` (con GitHub Pages activado se ve como página).
+## Fuentes adicionales: diseño de marca y dirección de arte
+
+- [ ] **Lippincott · 12 tendencias de marca para 2026** · [Abrir](https://lippincott.com/ideas/12-trends-set-to-define-2026)
+- [ ] **Frontify · Rebranding Redefined: seis elementos del oficio de marca (2026)** · [Abrir](https://info.frontify.com/hubfs/Guides/Frontify-rebranding_redefined-en.pdf)
+- [ ] **Adobe · Creative Trends 2026** · [Abrir](https://business.adobe.com/blog/adobe-2026-creative-trends-forecast)
+- [ ] **Getty Images · Creative Trends 2026 (revisión de mitad de año)** · [Abrir](https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in)
+- [ ] **Stills · Photography in Design Trend Report 2026** · [Abrir](https://www.creativeboom.com/insight/stills-trends-report-demonstrates-how-bold-human-centred-design-is-defining-2026/)
+- [ ] **Fast Company · Tendencias de marca 2026 según Pentagram, Wolff Olins, Koto, JKR y Siegel+Gale** · [Abrir](https://www.fastcompany.com/91462141/the-biggest-brand-trends-coming-in-2026)
+- [ ] **Monotype · Type Trends (tipografía)** · [Abrir](https://monotype.com/type-trends)
+- [ ] **Figma · State of the Designer 2026** · [Abrir](https://www.figma.com/es-es/reports/state-of-the-designer-2026/)
+- [ ] **VML · The Future 100: 2026** · [Abrir](https://www.vml.com/ja/insight/the-future-100-2026)
+- [ ] **Kantar · Marketing Trends 2026** · [Abrir](https://www.kantar.com/campaigns/marketing-trends)
+
+Texto completo de los informes descargados: repositorio privado **Claude-Lecturas**, archivo `informes-marca/INDICE.md`.
