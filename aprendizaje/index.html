@@ -43,9 +43,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 .rbar{display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);padding:6px 8px;padding-top:max(6px,env(safe-area-inset-top))}
 .rbar b{flex:1;font-size:14px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rbar button{background:none;border:0;color:var(--bg);min-width:44px;min-height:44px;font-size:20px;font-weight:800}
-.rbar .pg{font-size:13px;opacity:.8;white-space:nowrap}
-#scroller{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:8px 0}
-.pg-box{position:relative;margin:0 auto 8px;background:#fff;width:100%}
+.rbar .pg{font-size:13px;opacity:.8;white-space:nowrap}.rbar button[data-zoom]{min-width:40px;font-size:22px}
+#scroller{flex:1;overflow:auto;position:relative;-webkit-overflow-scrolling:touch;padding:8px 0}
+.pg-box{position:relative;margin:0 auto 8px;background:#fff}
 .pg-box canvas{display:block;width:100%;height:100%}
 .pg-box .pn{position:absolute;right:6px;bottom:4px;font-size:11px;color:#888}
 .endpad{height:40vh;display:grid;place-items:center;color:#fff;font-weight:800}
@@ -99,7 +99,7 @@ input.tk{flex:1 1 200px;font:inherit;font-size:16px;padding:10px 12px;border-rad
 </section>
 
 <section id="vRead" class="hidden">
-<div class="rbar"><button data-go="home" aria-label="Volver al inicio">←</button><b id="rt"></b><span class="pg" id="rpg"></span></div>
+<div class="rbar"><button data-go="home" aria-label="Volver al inicio">←</button><b id="rt"></b><span class="pg" id="rpg"></span><button data-zoom="-1" aria-label="Alejar">−</button><button data-zoom="1" aria-label="Acercar">+</button></div>
 <div id="scroller"></div>
 <div class="strip" id="strip"></div>
 </section>
@@ -281,6 +281,7 @@ $("route").innerHTML=LS.map(l=>{const n=l.sec.filter(s=>S(s.k)).length;return `<
 $("lib").innerHTML=LIB.map(([f,t,a],i)=>{const r=st.r["lib"+i];return `<button class="rep" data-lib="${i}"><b>${esc(t)}</b><small>${esc(a)}${r?" · vas en la página "+r.p:""}</small></button>`}).join("")}
 
 /* ---------- Lector ---------- */
+let ZOOMS=[1,1.5,2,2.5,3],zi=0,baseW=0,ratio=1.4;try{zi=+localStorage.getItem("aula-zoom")||0}catch(e){}
 let cl=null,pdf=null,page=1,pdfCache={},boxes=[],busyR={},sheetOpen=false;
 async function getPdf(file){if(pdfCache[file])return pdfCache[file];if(!tok)throw new Error("token");
 const res=await api("pdf/"+encodeURIComponent(file),{},true);if(!res.ok)throw new Error("http"+res.status);
@@ -293,22 +294,24 @@ async function openReader(goPage){show("read");$("rt").textContent=cl.t;$("rpg")
 const r=st.r[cl.id];page=goPage||(r&&r.p)||1;
 $("scroller").innerHTML=`<p id="load" style="color:#fff;text-align:center;padding:60px 16px;font-weight:800">Cargando el informe…</p>`;strip();
 try{pdf=await getPdf(cl.file)}catch(e){$("scroller").innerHTML=`<div class="card" style="margin:20px">${e.message=="token"?"<b>Falta conectar GitHub</b><p class='muted'>Pega tu token en «Conexión con GitHub», al final del inicio.</p>":/http40[13]/.test(e.message)?"<b>Tu token ya no sirve</b><p class='muted'>GitHub lo rechaza: venció, fue revocado o quedó mal copiado. Crea uno nuevo y pégalo en «Conexión con GitHub», al final del inicio.</p>":"<b>No pude abrir el PDF</b><p class='muted'>Revisa tu conexión e intenta de nuevo.</p>"}<button class="btn p" data-go="home">Ir al inicio</button></div>`;return}
-const p1=await pdf.getPage(1),vp=p1.getViewport({scale:1}),W=$("scroller").clientWidth,ratio=vp.height/vp.width;
+baseW=$("scroller").clientWidth;const W=baseW*ZOOMS[zi];
 const sc=$("scroller");sc.innerHTML="";boxes=[];
-for(let i=1;i<=pdf.numPages;i++){const d=document.createElement("div");d.className="pg-box";d.style.height=Math.round(W*ratio)+"px";d.dataset.p=i;d.innerHTML=`<span class="pn">${i}</span>`;sc.appendChild(d);boxes.push(d)}
+for(let i=1;i<=pdf.numPages;i++){let v;try{v=(await pdf.getPage(i)).getViewport({scale:1})}catch(e){v={width:600,height:800}}
+const spread=v.width>v.height*1.15,parts=spread?[0,1]:[-1];
+for(const h of parts){const d=document.createElement("div");d.className="pg-box";d.dataset.p=i;d.dataset.h=h;d.dataset.r=(v.height/(spread?v.width/2:v.width)).toFixed(4);d.style.width=W+"px";d.style.height=Math.round(W*d.dataset.r)+"px";d.innerHTML=`<span class="pn">${i}${spread?(h?" · der.":" · izq."):""}</span>`;sc.appendChild(d);boxes.push(d)}}
 const end=document.createElement("div");end.className="endpad";end.id="endpad";end.textContent="Fin del informe";sc.appendChild(end);
-if(page>pdf.numPages)page=1;sc.scrollTop=boxes[page-1].offsetTop-8;onScroll()}
-async function renderPage(i){const d=boxes[i-1];if(!d||d.querySelector("canvas")||busyR[i])return;busyR[i]=1;
-try{const pg=await pdf.getPage(i),vp0=pg.getViewport({scale:1}),W=d.clientWidth,dpr=Math.min(window.devicePixelRatio||1,2),vp=pg.getViewport({scale:W/vp0.width*dpr});
-d.style.height=Math.round(W*vp0.height/vp0.width)+"px";
-const c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;await pg.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;d.prepend(c)}catch(e){}busyR[i]=0}
+if(page>pdf.numPages)page=1;sc.scrollTop=boxFor(page).offsetTop-8;onScroll()}
+const boxFor=p=>boxes.find(d=>+d.dataset.p==p)||boxes[0];
+async function renderBox(ix){const d=boxes[ix];if(!d||d.querySelector("canvas")||busyR[ix])return;busyR[ix]=1;
+try{const pg=await pdf.getPage(+d.dataset.p),vp0=pg.getViewport({scale:1}),h=+d.dataset.h,W=d.clientWidth,dpr=Math.min((window.devicePixelRatio||1)*1.25,3.5),fullW=h<0?W:W*2,s=fullW/vp0.width*dpr,vp=pg.getViewport({scale:s,offsetX:h==1?-vp0.width*s/2:0});
+const c=document.createElement("canvas");c.width=Math.floor(h<0?vp.width:vp.width/2);c.height=Math.floor(vp.height);await pg.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;if(Math.abs(d.clientWidth-W)<2){d.querySelectorAll("canvas").forEach(x=>x.remove());d.prepend(c)}}catch(e){}busyR[ix]=0}
 function onScroll(){if(view!="read"||!boxes.length)return;const sc=$("scroller"),y=sc.scrollTop+sc.clientHeight*.35;
-let p=1;for(const d of boxes){if(d.offsetTop<=y)p=+d.dataset.p;else break}
-for(let i=Math.max(1,p-1);i<=Math.min(boxes.length,p+2);i++)renderPage(i);
-boxes.forEach((d,ix)=>{const i=ix+1;if((i<p-3||i>p+4)){const c=d.querySelector("canvas");if(c)c.remove()}});
+let ci=0;for(let k=0;k<boxes.length;k++){if(boxes[k].offsetTop<=y)ci=k;else break}const p=+boxes[ci].dataset.p;
+for(let k=Math.max(0,ci-1);k<=Math.min(boxes.length-1,ci+2);k++)renderBox(k);
+boxes.forEach((d,k)=>{if(k<ci-3||k>ci+4){const c=d.querySelector("canvas");if(c)c.remove()}});
 const atEnd=sc.scrollTop+sc.clientHeight>=$("endpad").offsetTop+40;
 const prev=page;if(p!=page||atEnd){page=p;const r=st.r[cl.id]||(st.r[cl.id]={p:1,mx:1});r.p=page;r.mx=Math.max(r.mx||1,page);r.t=Date.now();saveSoon()}
-$("rpg").textContent="p. "+page+" / "+boxes.length;
+$("rpg").textContent="p. "+page+" / "+pdf.numPages;
 const ns=cl.sec.find(s=>!S(s.k));
 if(ns&&!sheetOpen&&((page>ns.b&&prev>=ns.a&&prev<=ns.b)||(atEnd&&ns==cl.sec[cl.sec.length-1]&&prev>=ns.a)))pill(ns);
 strip()}
@@ -321,6 +324,11 @@ const sub=S(s.k)?"✓ Sección cerrada · toca para ver lo clave":left>0?`Te fal
 el.innerHTML=`<button class="sb" data-pill="${s.k}"><span class="st"><small>Sección ${s.n+1} de ${cl.sec.length}</small><b>${esc(s.t)}</b><small>${sub}</small></span><span class="go">${done?"Ver cierre":"Lo clave ›"}</span></button>${segs(cl)}`}
 $("scroller").addEventListener("scroll",()=>{requestAnimationFrame(onScroll)},{passive:true});
 
+function setZoom(dz){if(!boxes.length)return;const nz=Math.max(0,Math.min(ZOOMS.length-1,zi+dz));if(nz==zi)return;
+const sc=$("scroller"),d0=boxFor(page),frac=(sc.scrollTop-d0.offsetTop)/d0.offsetHeight,fx=(sc.scrollLeft+sc.clientWidth/2)/sc.scrollWidth;
+zi=nz;try{localStorage.setItem("aula-zoom",zi)}catch(e){}const W=baseW*ZOOMS[zi];
+boxes.forEach(d=>{d.querySelectorAll("canvas").forEach(c=>c.remove());d.style.width=W+"px";d.style.height=Math.round(W*d.dataset.r)+"px"});busyR={};
+sc.scrollTop=d0.offsetTop+frac*d0.offsetHeight;sc.scrollLeft=fx*sc.scrollWidth-sc.clientWidth/2;onScroll()}
 /* ---------- Píldora ---------- */
 function closeSheet(){$("sheetRoot").innerHTML="";sheetOpen=false}
 function sheet(html){sheetOpen=true;$("sheetRoot").innerHTML=`<div class="sheet-bg" id="sbg"><div class="sheet" role="dialog" aria-modal="true"><div class="grab"></div>${html}</div></div>`}
@@ -373,12 +381,13 @@ if(d.open){openLesson(d.open);return}
 if(d.lib){openLib(+d.lib);return}
 if(d.close!==undefined){closeSheet();return}
 if(d.pill){const s=ALL.find(x=>x.k==d.pill);if(cl.sec.every(x=>S(x.k))&&!(s&&!S(s.k))){finish();return}pill(s,!S(s.k));return}
+if(d.zoom){setZoom(+d.zoom);return}
 if(d.q){quiz(d.q,false);return}
 if(d.ans){answer(+d.ans);return}
 if(d.next!==undefined){nextRev();return}
 if(d.finish!==undefined){finish();return}
 if(d.star){st.star[d.star]=!st.star[d.star];if(!st.star[d.star])delete st.star[d.star];t.classList.toggle("on");save();return}
-if(d.jump){const [id,p]=d.jump.split(":");closeSheet();if(view=="read"&&cl&&cl.id==id){$("scroller").scrollTop=boxes[+p-1].offsetTop-8}else openLesson(id,+p);return}
+if(d.jump){const [id,p]=d.jump.split(":");closeSheet();if(view=="read"&&cl&&cl.id==id){$("scroller").scrollTop=boxFor(+p).offsetTop-8}else openLesson(id,+p);return}
 if(t.id=="tkSave"){tok=$("tk").value.trim();try{tok?localStorage.setItem(TK,tok):localStorage.removeItem(TK)}catch(x){};$("tk").value="";pdfCache={};pull();return}
 if(t.id=="tkOff"){tok="";try{localStorage.removeItem(TK)}catch(x){};say("Desconectado de GitHub.");return}});
 home();pull();
