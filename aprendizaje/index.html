@@ -3,128 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atajos de marca</title>
-<meta name="claude:search" content="Herramienta de estudio con tarjetas de repaso espaciado sobre gestión, diseño de identidad y dirección de arte de marca, con los atajos y recomendaciones de consultoras y estudios como McKinsey, BCG, Bain, Deloitte, Accenture, Interbrand, Lippincott, Frontify, D&AD y Adobe. Muestra progreso por módulo, racha diaria y enlaza a cada informe original.">
+<title>Aula de marca</title>
+<meta name="claude:search" content="Aula de estudio sobre diseño y gestión de marca: lecciones con lector de PDF integrado, pausas con preguntas durante la lectura, resumen de lo mínimo que hay que saber, retos aplicados y repaso espaciado con tarjetas. Usa informes de McKinsey, BCG, Frontify, D&AD y Accenture; guarda el progreso en GitHub.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: entrenador de bolsillo, directo y alentador
-   IDEA: mazo de tarjetas de estudio con su caja de repaso (sistema Leitner)
-   PICTURE: la tarjeta de hoy, grande, que se voltea; arriba el avance por módulo
+/* VOICE: tutor cercano que siempre dice cuál es el siguiente paso
+   IDEA: un aula con ruta de lecciones; cada lección es un informe que se lee aquí, con pausas
+   PICTURE: la tarjeta "Tu siguiente paso" y, dentro, el lector con su barra de pausas
    COLOUR+TYPE: tierra #fbfbf2, mar #bfe3ee, tinta #13242e, magenta #d6127e; Overpass
-   LAYOUT: progreso arriba, tarjeta al centro, botones de respuesta abajo; pestaña de explorar */
-:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--sea:light-dark(#bfe3ee,#16323e);--mut:light-dark(#53646c,#93a7ae);--acc:#d6127e;--line:light-dark(#e3e2d3,#20363f);--card:light-dark(#fff,#112631);--ok:light-dark(#1f7a4d,#4fc48a)}
+   LAYOUT: una sola columna; inicio, lección (antes, lectura, cierre) y repaso */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--sea:light-dark(#bfe3ee,#16323e);--mut:light-dark(#53646c,#93a7ae);--acc:#d6127e;--line:light-dark(#e3e2d3,#20363f);--card:light-dark(#fff,#112631);--ok:light-dark(#1f7a4d,#4fc48a);--bad:light-dark(#b3261e,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
 h1{font-weight:800;font-size:clamp(30px,6vw,42px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+h2{font-weight:800;font-size:24px;line-height:1.15;margin:0 0 8px}
 button{font:inherit;cursor:pointer}
-button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hidden{display:none!important}
+.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:800;min-height:48px;background:var(--line);color:var(--ink)}
+.btn.p{background:var(--acc);color:#fff}.btn.g{background:var(--ok);color:#fff}.btn.w{width:100%}
+.muted{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.tag{font-size:13px;font-weight:700;color:var(--acc)}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);transition:width .4s}
+textarea{width:100%;min-height:90px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-header{background:var(--sea);padding:24px 0 18px}
-.sub{margin:0 0 16px;color:var(--ink);max-width:60ch}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.stat{background:var(--bg);border-radius:12px;padding:10px 12px}
-.stat b{display:block;font-size:26px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
-.stat span{font-size:13px;color:var(--mut)}
-.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
-.mod{background:var(--bg);border:0;border-radius:12px;padding:10px 12px;text-align:left;color:inherit;min-height:44px}
-.mod.on{outline:2px solid var(--acc)}
-.mod small{display:block;font-size:13px;color:var(--mut)}
-.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc);transition:width .4s}
-.tabs{display:flex;gap:8px;margin:18px 0 0}
-.tab{border:1.5px solid var(--line);background:var(--bg);color:inherit;border-radius:999px;padding:8px 16px;font-weight:600;min-height:44px}
-.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.top{background:var(--sea);padding:22px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.stat{background:var(--bg);border-radius:12px;padding:10px 12px}.stat b{display:block;font-size:22px;font-weight:800;line-height:1.1}.stat span{font-size:13px;color:var(--mut)}
+.next{margin-top:14px;background:var(--ink);color:var(--bg);border-radius:18px;padding:18px}
+.next .tag{color:#ff7cc0}.next h2{color:var(--bg);margin:4px 0}.next p{margin:0 0 12px;opacity:.85}
+.sec{padding:22px 0 6px}
+.les{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 8px;color:inherit;min-height:60px}
+.les .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--line)}
+.les.done .n{background:var(--ok);color:#fff}.les.cur .n{background:var(--acc);color:#fff}
+.les b{display:block;line-height:1.25}.les small{color:var(--mut);font-size:13px}
+.les .bar{margin-top:6px;height:5px}
 </style>
-<style>
-header{background:var(--sea);padding:24px 0 18px}
-.sub{margin:0 0 16px;max-width:60ch}
-.goal{background:var(--bg);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:14px;font-weight:600}
-.goal .bar{flex:1;height:12px;margin:0}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
-.stat{background:var(--bg);border-radius:12px;padding:10px 12px}
-.stat b{display:block;font-size:24px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
-.stat span{font-size:13px;color:var(--mut)}
-.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:10px}
-.mod{background:var(--bg);border:0;border-radius:12px;padding:10px 12px;text-align:left;color:inherit;min-height:44px;font-weight:600}
-.mod .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;margin-right:8px}
-.mod.on{outline:2px solid var(--acc)}.mod.lock{opacity:.5;cursor:not-allowed}
-.mod small{display:block;font-size:13px;color:var(--mut);font-weight:400}
-.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc);transition:width .4s}
-.tabs{display:flex;gap:8px;margin:18px 0 0}
-.tab{border:1.5px solid var(--line);background:var(--bg);color:inherit;border-radius:999px;padding:8px 16px;font-weight:600;min-height:44px}
-.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-</style>
-<header><div class="wrap">
-<h1>Atajos de marca</h1>
-<p class="sub">Una ruta de seis módulos con lo que recomiendan las consultoras y los estudios de marca. Cada módulo abre con tres ideas, sigue con práctica y casos, y cierra con un reto aplicado a tus proyectos. Diez tarjetas al día bastan.</p>
-<div class="goal"><span>Hoy</span><div class="bar"><i id="gbar"></i></div><span id="sToday">0/10</span></div>
-<div class="stats">
-<div class="stat"><b id="sMast">0</b><span>dominadas</span></div>
-<div class="stat"><b id="sStreak">0</b><span>días seguidos</span></div>
-<div class="stat"><b id="sReto">0/6</b><span>retos hechos</span></div>
-</div>
-<div class="mods" id="mods"></div>
-<div class="tabs"><button class="tab on" data-v="study">Practicar</button><button class="tab" data-v="browse">Ver todo</button></div>
+<section id="vHome">
+<header class="top"><div class="wrap">
+<h1>Aula de marca</h1>
+<p class="muted" style="margin:0;color:var(--ink)">Lecciones con los informes de las grandes consultoras y estudios de marca. Lees aquí mismo, respondes pausas cortas y cierras con lo mínimo que debes saber.</p>
+<div class="stats"><div class="stat"><b id="sLes">0/6</b><span>lecciones</span></div><div class="stat"><b id="sMast">0</b><span>ideas dominadas</span></div><div class="stat"><b id="sStreak">0</b><span>días seguidos</span></div></div>
+<div class="next" id="next"></div>
 </div></header>
-<style>
-main{padding:22px 0 40px}
-.flash{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:260px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
-.tag{font-size:13px;font-weight:600;color:var(--acc)}
-.q{font-weight:800;font-size:clamp(21px,4.5vw,26px);line-height:1.2;margin:0}
-.a{font-size:18px;line-height:1.45;margin:0;padding-left:12px;border-left:3px solid var(--acc)}
-.e{color:var(--mut);margin:0}
-.src{font-size:14px;color:var(--mut)}.src a{color:inherit;font-weight:600}
-.hidden{display:none}
-.acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
-.btn{border:0;border-radius:12px;padding:12px 8px;font-weight:800;min-height:48px;background:var(--line);color:var(--ink)}
-.btn small{display:block;font-weight:400;font-size:12px;color:inherit;opacity:.8}
-.btn.p{background:var(--acc);color:#fff}
-.btn.g{background:var(--ok);color:#fff}
-.show{grid-column:1/-1}
-.done{text-align:center;padding:40px 10px}
-.done h2{font-size:28px;margin:0 0 8px}
-.list{list-style:none;padding:0;margin:0}
-.li{border-bottom:1px solid var(--line);padding:14px 0}
-.li .q{font-size:17px}
-.li .a{font-size:16px;margin-top:6px}
-.lvl{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:1px 8px;margin-left:6px;background:var(--line)}
-.lvl.m{background:var(--ok);color:#fff}
-textarea{width:100%;min-height:84px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px}
-textarea:focus-visible{outline:3px solid var(--acc)}
-.mine{margin:0;padding:10px 12px;border-radius:10px;background:var(--sea)}
-.caso{border-color:var(--acc)}
-.ideas{margin:0;padding-left:22px;font-size:18px;line-height:1.45}.ideas li{margin:6px 0}
-.reto{margin-top:16px;background:var(--sea);border-radius:16px;padding:16px}
-.rq{font-weight:700;margin:6px 0 10px}
-.lh{font-size:20px;margin:26px 0 2px}
-.syncl{font-size:14px;color:var(--mut);margin:20px 0 6px}
-.gh{border:1px solid var(--line);border-radius:14px;padding:12px 14px}.gh summary{cursor:pointer;font-weight:700;min-height:28px}
-.gh ol{padding-left:20px}.gh a{color:var(--acc)}
-.tkrow{display:flex;gap:8px;flex-wrap:wrap}.tkrow input{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
-.note{font-size:13px;color:var(--mut);margin-top:24px}
-</style>
-<main><div class="wrap">
-<section id="study"></section>
-<section id="browse" class="hidden"><ul class="list" id="list"></ul></section>
-  <p id="sync" role="status" class="syncl"></p>
-<details class="gh"><summary>Guardar el progreso en GitHub</summary>
-<p>Tu progreso y tus retos se guardan en <b>Claude-Lecturas/progreso/atajos-marca.json</b> (privado) y se cargan en cualquier dispositivo.</p>
-<ol><li>En GitHub abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Settings → Fine-grained tokens → Generate new token</a>.</li>
-<li>En <b>Repository access</b> elige <b>Only select repositories</b> y marca solo <b>Claude-Lecturas</b>.</li>
-<li>En <b>Permissions → Contents</b> elige <b>Read and write</b>. Genera el token y cópialo.</li>
-<li>Pégalo aquí. Queda guardado solo en este navegador; repítelo una vez en cada dispositivo.</li></ol>
-<div class="tkrow"><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="Token de GitHub"><button class="btn p" id="tkSave">Conectar</button><button class="btn" id="tkOff">Desconectar</button></div>
-</details>
-<p class="note">Sin GitHub conectado, tu progreso y tus retos se guardan solo en este navegador. Las tarjetas resumen en otras palabras lo que recomienda cada fuente; las cifras son las que publica cada firma. Para leer el original, toca el enlace de la fuente.</p>
-</div></main>
+<main class="wrap">
+<div class="sec"><h2>Ruta</h2><p class="muted" style="margin:0 0 12px">Seis lecciones en orden: de por qué importa la marca a cómo diseñarla y cómo cambia con la IA.</p><div id="route"></div></div>
+<div class="sec"><h2>Biblioteca</h2><p class="muted" style="margin:0 0 12px">Informes para leer cuando quieras, sin pausas.</p><div id="lib"></div></div>
+<div class="sec"><details class="card" id="ghbox"><summary style="font-weight:800;cursor:pointer">Conexión con GitHub</summary>
+<p>Los PDF y tu progreso viven en tu repositorio privado <b>Claude-Lecturas</b>. Para leerlos aquí, esta página usa el token que creaste (solo con acceso a ese repositorio). Se guarda únicamente en este navegador.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="Token de GitHub" style="flex:1 1 220px;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px"><button class="btn p" id="tkSave">Conectar</button><button class="btn" id="tkOff">Desconectar</button></div>
+</details><p id="sync" class="muted" style="font-size:14px"></p></div>
+</main>
+</section>
 
+<style>
+.lbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.lbar .wrap{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px}
+.back{border:0;background:none;color:var(--ink);font-weight:800;min-height:44px;padding:0 6px}
+.lt{flex:1;font-weight:700;font-size:15px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{position:relative;height:10px;border-radius:9px;background:var(--line);margin:0 0 6px}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--acc);border-radius:9px;transition:width .3s}
+.track b{position:absolute;top:-3px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--ink);transform:translateX(-50%)}
+.track b.ok{border-color:var(--ok);background:var(--ok)}
+.stage{padding:18px 0 120px}
+.obj{font-size:19px;font-weight:700;line-height:1.35;margin:6px 0 14px}
+.pdfw{background:light-dark(#e9e8de,#081218);border-radius:14px;overflow:auto;min-height:60vh;display:grid;place-items:start center;padding:8px}
+.pdfw canvas{display:block;max-width:none;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.2)}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:10px max(4vw,16px) calc(10px + env(safe-area-inset-bottom))}
+.nav .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr auto auto auto 1fr;gap:8px;align-items:center}
+.nav .pg{font-weight:800;font-variant-numeric:tabular-nums;text-align:center;min-width:76px}
+.zm{min-width:44px;padding:0}
+.hint{font-size:14px;color:var(--mut);margin:8px 0 0}
+.pause{position:fixed;inset:0;z-index:20;background:rgba(10,20,26,.55);display:flex;align-items:flex-end;justify-content:center}
+.pause .card{width:min(760px,100%);border-radius:20px 20px 0 0;max-height:88vh;overflow:auto;padding:22px max(4vw,18px) calc(22px + env(safe-area-inset-bottom))}
+.pq{font-size:20px;font-weight:800;line-height:1.25;margin:6px 0 14px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px 14px;margin:0 0 8px;min-height:48px;font-weight:600}
+.opt.right{border-color:var(--ok);background:light-dark(#e3f4ea,#12382a)}.opt.wrong{border-color:var(--bad);background:light-dark(#fbe7e5,#3a1714)}
+.fb{border-radius:12px;padding:12px 14px;margin:10px 0;font-weight:600}
+.fb.ok{background:light-dark(#e3f4ea,#12382a)}.fb.no{background:light-dark(#fbe7e5,#3a1714)}
+.min li{margin:8px 0;font-size:17px}
+</style>
+<section id="vLes" class="hidden">
+<div class="lbar"><div class="wrap"><button class="back" data-go="home">← Aula</button><span class="lt" id="lt"></span></div><div class="wrap"><div class="track" id="track"></div></div></div>
+<main class="wrap stage" id="stage"></main>
+<div class="nav hidden" id="nav"><div class="in"><button class="btn w" id="prev">← Anterior</button><button class="btn zm" id="zo" aria-label="Alejar">−</button><span class="pg" id="pg"></span><button class="btn zm" id="zi" aria-label="Acercar">+</button><button class="btn p w" id="nextp">Siguiente →</button></div></div>
+<div class="pause hidden" id="pause"><div class="card" id="pcard"></div></div>
+</section>
+
+<style>
+.flash{min-height:240px;display:flex;flex-direction:column;gap:12px}
+.q{font-weight:800;font-size:clamp(20px,4.5vw,25px);line-height:1.2;margin:0}
+.a{font-size:18px;line-height:1.45;margin:0;padding-left:12px;border-left:3px solid var(--acc)}
+.mine{margin:0;padding:10px 12px;border-radius:10px;background:var(--sea)}
+.acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.acts .btn small{display:block;font-weight:400;font-size:12px}
+</style>
+<section id="vRev" class="hidden">
+<div class="lbar"><div class="wrap"><button class="back" data-go="home">← Aula</button><span class="lt">Repaso de hoy</span></div></div>
+<main class="wrap stage" id="rstage"></main>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 {
 const M={est:"Estrategia y valor",dis:"Identidad y sistemas",art:"Dirección de arte",con:"Confianza y propósito",med:"Medición",ia:"Marca e IA"};
@@ -254,84 +240,214 @@ C.push(
 ["ia","¿Qué es la 'Enterprise IQ' de BCG?","La capa propia que codifica cómo trabajan tus mejores profesionales en el contexto de tu marca: es tu ventaja.","Primera de las seis acciones para el marketing con agentes.","bcg26"],
 ["ia","¿Qué les pasa a las marcas que nadie elige por sí mismo cuando compran los agentes?","Quedan expuestas a ser reemplazadas: hay que ser elegida por la persona, no solo encontrada.","Tesis central de Best Global Brands 2025.","ib"]
 );
-const ORD=["est","dis","art","con","med","ia"];
-const L={
-est:{t:"La marca es un activo que se gestiona con números.",i:["Invertir de forma sostenida se acumula; recortar cuesta casi el doble recuperarlo.","El valor que percibe la gente es funcional y emocional, sobre una base de calidad.","La salud de una marca se mide: familiaridad, consideración, recomendación y precio."],r:"Toma uno de tus proyectos. ¿Qué tres elementos de valor entrega hoy, y qué beneficio emocional le sumarías?"},
-dis:{t:"Diseñar una marca es diseñar un sistema, no un logo.",i:["Decide qué es fijo, qué es flexible y qué es libre.","Evoluciona desde el ADN de la marca: reinterpreta, no borres.","Cuando la ejecución se abarata, el criterio es la ventaja."],r:"Para uno de tus proyectos, escribe qué elementos de su identidad serían fijos, cuáles flexibles y cuáles libres."},
-art:{t:"La dirección de arte decide cómo se siente una marca.",i:["Que se vea hecho, no generado: técnicas en cámara, textura, gesto.","Momentos humanos y locales antes que imagen de catálogo.","Imperfección y humor con intención, dentro de una guía que mantenga la marca reconocible."],r:"Describe en palabras tres decisiones de imagen para tu proyecto (luz, textura, personas) y por qué."},
-con:{t:"La confianza pesa en la compra casi tanto como el precio.",i:["El propósito vale si se demuestra con hechos.","Pedir datos es un intercambio: di qué gana la persona.","Habla de los valores de tu público, no de los tuyos."],r:"Escribe la promesa de tu proyecto en una frase, y una prueba verificable de que la cumples."},
-med:{t:"Lo que no se mide es lo primero que se recorta.",i:["Combina métodos: mix, incrementalidad y atribución.","Suma métricas rápidas y predictivas a las clásicas.","Mide la percepción en tiempo real, no solo cada trimestre."],r:"Elige un indicador que conecte tu trabajo de marca con un resultado de negocio, y explica cómo lo medirías."},
-ia:{t:"Ahora también diseñas para algoritmos.",i:["Haz verificables los datos de tu marca para los agentes de IA.","Usa IA en lo repetitivo y deja el juicio humano en lo clave.","Lo homogéneo es el mayor riesgo: protege lo que te hace distinto."],r:"¿Qué encontraría hoy un agente de IA sobre tu proyecto? Lista tres datos que deberías volver claros y verificables."}
-};
 
-const K="atajos-marca-v2";let st={c:{},days:[],open:{},reto:{},log:{}};try{const o=JSON.parse(localStorage.getItem(K)||localStorage.getItem("atajos-marca-v1"));if(o)st={...st,...o}}catch(e){}
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){};if(typeof push=="function")push()};
+const LS=[
+{id:"mkd",file:"01-McKinsey-Business-Value-of-Design.pdf",t:"El valor del diseño para el negocio",f:"McKinsey · 2018",
+obj:"Entender por qué el diseño mueve ingresos y qué hacen distinto las empresas que mejor lo usan.",
+guide:"Antes de leer: ¿cómo demostrarías a un gerente que el diseño aporta dinero y no solo estética?",
+ps:[
+{p:5,q:"¿Cuánto más crecieron en ingresos las empresas del cuartil superior del McKinsey Design Index frente a sus pares?",o:["32 puntos porcentuales más","Un 5 % más","Exactamente el doble","No hubo diferencia clara"],e:"Crecieron 32 puntos porcentuales más en ingresos y 56 más en retorno al accionista en cinco años."},
+{p:8,q:"¿Qué descubrió el estudio sobre cómo se evalúa el trabajo de diseño?",o:["Algo más de la mitad no tenía forma objetiva de evaluarlo","Todas usaban métricas de diseño","La mayoría ligaba los bonos al diseño","Solo las tecnológicas lo medían"],e:"Más del 50 % no tenía cómo medir ni fijar metas al diseño, y más del 40 % ni siquiera hablaba con sus usuarios finales."},
+{p:11,q:"¿Qué significa 'liderazgo analítico' en el índice?",o:["Medir y gestionar el diseño con el mismo rigor que ingresos y costos","Contratar más analistas de datos","Que el CEO apruebe cada logo","Usar IA para diseñar"],e:"Es tratar el diseño como asunto de alta dirección y medirlo con rigor, no como cuestión de gusto."},
+{p:14,q:"¿Qué propone McKinsey sobre la experiencia de usuario?",o:["Romper las barreras entre diseño físico, digital y de servicio","Priorizar lo digital sobre lo físico","Dejar la experiencia a marketing","Rediseñar solo el producto"],e:"El cliente no ve esas fronteras internas; la experiencia se diseña completa."},
+{p:15,q:"Según el informe, ¿por dónde conviene empezar?",o:["Con un piloto en un producto o servicio importante","Con una reorganización total","Contratando una agencia externa","Creando un departamento nuevo"],e:"Un piloto donde se apliquen las cuatro prácticas muestra resultados y crea tracción."}],
+min:["Las empresas que mejor usan el diseño crecen casi al doble que su industria (+32 pp en ingresos, +56 pp en retorno).","Cuatro prácticas: liderazgo que mide el diseño, experiencia integral, talento transversal e iteración continua.","El mercado premia destacar: entre el segundo y el cuarto cuartil casi no hay diferencia.","Empieza con un piloto, no con una reorganización."],
+ap:"Elige uno de tus proyectos: ¿cuál de las cuatro prácticas está más débil y qué harías esta semana para mejorarla?",cards:["c11","c12"]},
+{id:"bcg",file:"04-BCG-Building-Lasting-Brand-Equity-AI.pdf",t:"La marca como capital en la era de la IA",f:"BCG · 2025",
+obj:"Aprender a defender la inversión en marca con números y conocer los cinco impulsores de retornos superiores.",
+guide:"Antes de leer: si te piden recortar la pauta de marca, ¿qué argumento usarías hoy?",
+ps:[
+{p:2,q:"Según BCG, ¿cuánto cuesta recuperar cada dólar recortado de inversión en marca?",o:["1,92 dólares","0,50 dólares","1 dólar","10 dólares"],e:"Cortar 1 dólar exige 1,92 de reinversión futura para recuperar cuota (1,85 en 2022): la marca se comporta como capital."},
+{p:3,q:"¿Qué es First-Fast Response (FFR)?",o:["Una métrica de las asociaciones inmediatas entre la marca y una necesidad","El tiempo de respuesta del servicio al cliente","Un formato de anuncio","Una encuesta de satisfacción"],e:"Mide qué marca viene primero y más rápido a la mente ante una necesidad; BCG la reporta más predictiva de ventas que el recuerdo espontáneo."},
+{p:5,q:"¿Cuál de estas NO es uno de los cinco impulsores de retornos de marca?",o:["Bajar precios para ganar cuota","Entender qué influye en el consumidor","Generar confianza con autenticidad","Evaluar el impacto con rigor financiero"],e:"Los cinco son: entender la influencia, captar la atención con precisión, confianza auténtica, rigor financiero y canales de alto impacto con IA."},
+{p:6,q:"¿Cómo tratan la marca las empresas con retornos superiores al mercado?",o:["Como una inversión medible y estratégica","Como un gasto discrecional","Como tarea exclusiva de la agencia","Como algo imposible de medir"],e:"La gestionan con la misma disciplina que los canales de conversión y en alianza con finanzas."}],
+min:["Recortar marca sale caro: cada dólar cortado cuesta 1,92 recuperarlo.","Cinco impulsores: influencia, atención, confianza auténtica, rigor financiero y canales de alto impacto.","Mide con tres o más métodos y suma métricas predictivas como FFR.","Con la IA abaratando la creatividad, la distintividad es la ventaja que queda."],
+ap:"Escribe en tres frases cómo le explicarías a un director financiero por qué no recortar la inversión en marca de uno de tus proyectos.",cards:["c0","c49","c42"]},
+{id:"mkg",file:"06-McKinsey-Future-of-Brand-Strategy-Go-Electric.pdf",t:"Estrategia de marca: ciencia, arte y oficio",f:"McKinsey · 2020",
+obj:"Conocer el modelo de tres fuentes de fortaleza de marca y cómo aplicarlo.",
+guide:"Antes de leer: ¿qué parte de tu trabajo de marca es intuición y qué parte es dato?",
+ps:[
+{p:2,q:"¿Cuáles son las tres fuentes de fortaleza de marca que propone McKinsey?",o:["Ciencia, arte y oficio","Precio, plaza y promoción","Logo, color y tipografía","Datos, IA y automatización"],e:"Ciencia (datos y medición), arte (creatividad con propósito) y oficio (ejecución y gestión)."},
+{p:3,q:"En los 20 años hasta 2019, las 40 marcas más fuertes generaron…",o:["Casi el doble de retorno al accionista que el índice MSCI World","Lo mismo que el mercado","Menos que el mercado","Diez veces más"],e:"Las marcas poderosas superan al mercado de forma sostenida."},
+{p:4,q:"¿Qué lograron las marcas con propósito?",o:["Más del doble de crecimiento en valor de marca","Costos más bajos","Más seguidores pero menos ventas","Ninguna diferencia"],e:"El propósito auténtico, no fabricado, se asocia con más del doble de crecimiento de valor."},
+{p:5,q:"¿Cómo recomienda trabajar con las agencias?",o:["En ecosistemas colaborativos con objetivos compartidos","Con contratos rígidos por pieza","Con una sola agencia para todo","Llevando todo dentro de la empresa"],e:"Menos relación cliente-proveedor rígida y más ecosistemas fluidos y transparentes."}],
+min:["Ciencia: mide la marca en tiempo real, no solo cada trimestre.","Arte: la creatividad conectada con un propósito auténtico rinde más.","Oficio: alinea a toda la empresa con la promesa y cúmplela en cada punto de contacto.","En compras en línea, la marca sirve sobre todo para reducir el riesgo percibido."],
+ap:"Para uno de tus proyectos, escribe una acción de ciencia, una de arte y una de oficio que podrías hacer este mes.",cards:["c50","c84","c1"]},
+{id:"fro",file:"32-Frontify-Rebranding-Redefined-2026.pdf",t:"Los seis elementos del oficio de marca",f:"Frontify · 2026",
+obj:"Dominar las decisiones de identidad: tipografía, color, sonido, flexibilidad, movimiento y cultura.",
+guide:"Antes de leer: piensa en una marca que admiras. ¿Qué la hace reconocible además del logo?",
+ps:[
+{p:11,q:"¿Cuál es la primera regla para la tipografía de marca?",o:["Si la gente no puede leerla, no funciona","Usar siempre serifas","Una sola fuente para todo","Seguir la moda del año"],e:"Accesibilidad primero; luego que funcione en movimiento y se adapte a cada mercado."},
+{p:18,q:"¿Cómo deben elegirse los colores de una marca?",o:["Dando a cada color una función estratégica","Por gusto del director","Copiando a la competencia","Usando solo el color del año"],e:"Cada color cumple un propósito, refleja la cultura y conecta con la audiencia; romper lo esperado ayuda a destacar."},
+{p:25,q:"¿Cómo se construye una identidad sonora?",o:["En módulos que se adaptan a cada punto de contacto","Con un solo jingle para todo","Con la canción de moda","No hace falta"],e:"El sonido amplifica valores, no modas, y debe ser coherente con lo que la marca muestra."},
+{p:30,q:"¿Qué debe definir un sistema de marca flexible?",o:["Qué elementos son fijos, cuáles flexibles y cuáles libres","Que todo sea libre","Que nada cambie nunca","Solo el logo"],e:"Con guías claras para gobernarlo y espacio para experimentar."},
+{p:38,q:"¿Cuándo se diseña el motion de una marca?",o:["Desde el inicio, como comportamiento de la marca","Al final, como adorno","Solo para video","Lo decide el editor"],e:"Las guías pasan a ser planos de comportamiento, no solo de apariencia."},
+{p:45,q:"¿Cómo gana una marca relevancia cultural?",o:["Escuchando tensiones culturales y aportando una voz propia","Siguiendo cada tendencia viral","Callando sobre la cultura","Copiando a las marcas de moda"],e:"Aportar perspectivas nuevas y ser coherente en el tiempo."}],
+min:["Tipografía: legible, en movimiento y adaptable por mercado.","Color: cada tono con una función estratégica.","Sonido y motion: comportamiento de marca diseñado desde el inicio.","Flexibilidad: fijo, flexible y libre, con guías.","Cultura: escucha tensiones y aporta una voz propia."],
+ap:"Para uno de tus proyectos, define en una línea cada uno de los seis elementos (aunque hoy no existan).",cards:["c17","c18","c19","c20","c21","c63"]},
+{id:"dad",file:"09-DandAD-Trend-Report-2025.pdf",t:"Lo que premiaron los mejores creativos en 2025",f:"D&AD · 2025",
+obj:"Conocer las seis tendencias del trabajo premiado y qué implican para el diseño de identidad y la dirección de arte.",
+guide:"Antes de leer: ¿qué crees que distingue una pieza premiada de una simplemente bonita?",
+ps:[
+{p:9,q:"¿Cómo usaron la IA los trabajos premiados?",o:["Como herramienta, no como protagonista","Como protagonista de cada pieza","No la usaron","Solo para fotos"],e:"La idea humana siguió siendo el centro; la IA se usó con criterio."},
+{p:19,q:"¿Cómo se juzga el diseño en la tendencia 'Sea Change Design'?",o:["Por su efecto en el negocio y en el comportamiento","Solo por su estética","Por su presupuesto","Por la cantidad de piezas"],e:"Diseñar como un director ejecutivo: sistemas que resuelven problemas de negocio, como la identidad de París 2024."},
+{p:30,q:"¿Cómo deben entrar las marcas a los videojuegos?",o:["Integradas en la mecánica, sin interrumpir","Con anuncios que pausen el juego","No deben entrar","Solo con banners"],e:"Con propósito y como parte de la experiencia, como hizo Dove con Code My Crown."},
+{p:39,q:"¿Qué rol tienen hoy los creadores?",o:["Socios desde el brief hasta la producción","Solo publican lo que se les envía","Ninguno relevante","Solo sirven para Gen Z"],e:"Por eso los sistemas de marca deben prever la co-creación."},
+{p:50,q:"Frente al contenido genérico de IA, ¿qué ganó?",o:["Lo humano: emoción, lo hecho a mano e imperfección con intención","Más perfección técnica","Más volumen","Menos color"],e:"Trazos, textura y gesto real, como las portadas escritas a mano de Port Magazine."},
+{p:59,q:"¿Qué hizo Nike Run, según el informe?",o:["Recuperó un lockup de los 80 y reinterpretó su propio código","Cambió su logo por completo","Abandonó el swoosh","Usó solo IA"],e:"Las marcas fuertes juegan con su ADN en vez de seguir modas."},
+{p:67,q:"¿Qué hicieron los Price Packs?",o:["Poner el precio al frente del envase","Esconder el precio","Bajar los precios","Quitar el logo"],e:"Franqueza radical: mostrar la verdad del producto generó confianza y ventas."}],
+min:["La IA es herramienta; la idea humana gana.","El diseño se mide por su efecto en el negocio.","Sistemas abiertos para pantallas interactivas y creadores.","Lo humano e imperfecto con intención distingue.","Reinterpreta tu ADN y di la verdad del producto."],
+ap:"Escoge una de las seis tendencias y escribe cómo la aplicarías en uno de tus proyectos, con un ejemplo concreto.",cards:["c14","c15","c34","c35","c66","c67","c68"]},
+{id:"acc",file:"22-Accenture-Talk-to-my-AI-Agent-2026.pdf",t:"Cuando un agente de IA elige por el cliente",f:"Accenture · 2026",
+obj:"Entender cómo los agentes de IA cambian la forma de elegir marcas y qué hacer para seguir siendo elegido.",
+guide:"Antes de leer: si un asistente de IA comprara por ti, ¿qué tendría que saber de una marca para elegirla?",
+ps:[
+{p:10,q:"¿Qué porcentaje dejaría que un agente compre por su cuenta?",o:["9 %","74 %","50 %","90 %"],e:"El 74 % delegaría tareas y el 32 % la decisión, pero solo el 9 % la compra autónoma."},
+{p:13,q:"¿Qué hace que la gente confíe en un agente de compra?",o:["Reputación de la plataforma, neutralidad percibida y razonamiento claro","Que sea gratis","La publicidad","Que hable como humano"],e:"Y confían más en agentes de marcas o minoristas que en los de plataformas de IA."},
+{p:17,q:"El primer cambio, 'el valor queda expuesto', significa que…",o:["Los agentes hacen visibles las promesas incumplidas y los precios inflados","Las marcas ganan más margen","Se acaba la publicidad","Sube la lealtad automáticamente"],e:"La brecha entre lo que una marca promete y lo que entrega se vuelve evidente."},
+{p:30,q:"¿Qué recomienda hacer con los datos de producto?",o:["Estructurarlos y hacerlos verificables para máquinas","Ocultarlos","Usarlos solo para SEO","Nada en especial"],e:"Precio, disponibilidad y políticas legibles por agentes, además de medir si apareces en sus recomendaciones."}],
+min:["La gente colabora con agentes, pero pocos les dejan comprar solos.","El valor queda expuesto y se decide en la capa de decisión del agente.","Gana la marca que conquista a la persona y al algoritmo.","Datos verificables y medir si el agente te recomienda."],
+ap:"¿Qué encontraría hoy un agente de IA sobre uno de tus proyectos? Lista tres datos que deberías volver claros y verificables.",cards:["c43","c44","c85","c86"]}];
+const LIB=[["07-Accenture-Fjord-Trends-2020.pdf","Fjord Trends 2020","Accenture"],["11-PwC-Whom-Do-Consumers-Trust-2018.pdf","¿En quién confían los consumidores?","PwC 2018"],["12-Deloitte-Global-Marketing-Trends-2020.pdf","Global Marketing Trends 2020","Deloitte"],["13-Deloitte-Global-Marketing-Trends-2022.pdf","Global Marketing Trends 2022","Deloitte"],["18-Brand-Finance-Global-500-2026.pdf","Global 500 2026","Brand Finance"],["21-McKinsey-State-of-Marketing-Europe-2026.pdf","State of Marketing Europe 2026","McKinsey"],["23-BCG-Future-of-Marketing-Agentic-AI-2026.pdf","Marketing en la era de la IA agéntica","BCG 2026"],["26-Accenture-Life-Trends-2027.pdf","Life Trends 2027","Accenture"]];
+
+const K="atajos-marca-v2";let st={c:{},days:[],log:{},les:{},ap:{},open:{},reto:{}};try{const o=JSON.parse(localStorage.getItem(K));if(o)st={...st,...o}}catch(e){}
+st.les=st.les||{};st.ap=st.ap||{};
 const fmt=t=>t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");
 const today=()=>fmt(new Date());
 const addDays=(s,n)=>{const [y,m,d]=s.split("-").map(Number);return fmt(new Date(y,m-1,d+n))};
-const GAP=[0,1,3,7,16,35],GOAL=10,NEWMAX=6;
-const cards=C.map((c,i)=>({id:"c"+i,m:c[0],q:c[1],a:c[2],e:c[3],s:S[c[4]],caso:c[1].startsWith("Caso:")}));
+const GAP=[0,1,3,7,16,35];
+const cards=C.map((c,i)=>({id:"c"+i,m:c[0],q:c[1].replace(/^Caso:\s*/,"Caso · "),a:c[2],e:c[3],s:S[c[4]]}));
+const byId=Object.fromEntries(cards.map(c=>[c.id,c]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const box=id=>(st.c[id]||{}).b||0;
-const seen=id=>!!st.c[id];
-const due=id=>{const r=st.c[id];return !r||r.n<=today()};
-const of=m=>cards.filter(c=>c.m==m);
-const unlocked=m=>{const i=ORD.indexOf(m);if(i==0)return true;const p=of(ORD[i-1]);return p.filter(c=>seen(c.id)).length/p.length>=.6};
-const doneToday=()=>st.log[today()]||0;
-function streak(){const s=new Set(st.days);let n=0,d=today();if(!s.has(d))d=addDays(d,-1);while(s.has(d)){n++;d=addDays(d,-1)}return n}
-let mod="",q=[],cur=null,shown=false,mine="",view="study";
 const $=id=>document.getElementById(id);
-function stats(){const d=doneToday();$("sToday").textContent=Math.min(d,GOAL)+"/"+GOAL;$("gbar").style.width=Math.min(d/GOAL,1)*100+"%";$("sMast").textContent=cards.filter(c=>box(c.id)>=4).length+"/"+cards.length;$("sStreak").textContent=streak();$("sReto").textContent=ORD.filter(m=>(st.reto[m]||"").trim().length>20).length+"/6";
-$("mods").innerHTML=ORD.map((k,i)=>{const p=of(k),d=p.filter(c=>box(c.id)>=4).length,u=unlocked(k);return `<button class="mod${mod==k?" on":""}${u?"":" lock"}" data-m="${k}" ${u?"":"disabled"}><span class="n">${i+1}</span>${esc(M[k])}<small>${u?d+" de "+p.length+" dominadas":"Se abre al ver el 60 % del módulo "+i}</small><div class="bar"><i style="width:${d/p.length*100}%"></i></div></button>`}).join("")}
-function queue(){const open=ORD.filter(unlocked).filter(m=>!mod||m==mod);let rev=cards.filter(c=>open.includes(c.m)&&seen(c.id)&&due(c.id));let nw=cards.filter(c=>open.includes(c.m)&&!seen(c.id));nw=nw.sort((a,b)=>ORD.indexOf(a.m)-ORD.indexOf(b.m)).slice(0,NEWMAX);q=[...rev.sort(()=>Math.random()-.5),...nw].slice(0,12)}
-function lesson(m){const l=L[m];return `<div class="flash lesson"><span class="tag">Módulo ${ORD.indexOf(m)+1} · ${esc(M[m])}</span><p class="q">${esc(l.t)}</p><p class="e">Antes de practicar, tres ideas para colgar todo lo demás:</p><ol class="ideas">${l.i.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="e">Al final del módulo tendrás un reto para aplicarlo a tus proyectos.</p></div><div class="acts"><button class="btn p show" data-open="${m}">Empezar a practicar</button></div>`}
-function reto(m){const l=L[m];return `<div class="reto"><span class="tag">Reto del módulo ${ORD.indexOf(m)+1}</span><p class="rq">${esc(l.r)}</p><textarea data-reto="${m}" placeholder="Escribe aquí; se guarda solo.">${esc(st.reto[m]||"")}</textarea></div>`}
-function render(){const el=$("study");cur=q[0];
-if(cur&&!st.open[cur.m]){el.innerHTML=lesson(cur.m);return}
-if(!cur){const m=mod||ORD.filter(unlocked).pop();el.innerHTML=`<div class="flash done"><h2>${doneToday()>=GOAL?"Meta de hoy cumplida":"Nada pendiente por ahora"}</h2><p class="e">Las tarjetas vuelven justo antes de que las olvides. Mientras tanto, el paso que más afianza lo aprendido es aplicarlo.</p></div>${reto(m)}<div class="acts"><button class="btn show" id="more">Repasar algunas más</button></div>`;return}
-el.innerHTML=`<div class="flash${cur.caso?" caso":""}"><span class="tag">${cur.caso?"Caso · ":""}${esc(M[cur.m])} · quedan ${q.length}</span><p class="q">${esc(cur.caso?cur.q.replace(/^Caso:\s*/,""):cur.q)}</p>${shown?`${mine.trim()?`<p class="mine"><b>Tu respuesta:</b> ${esc(mine)}</p>`:""}<p class="a">${esc(cur.a)}</p><p class="e">${esc(cur.e)}</p><p class="src">Fuente: <a href="${esc(cur.s[1])}" target="_blank" rel="noopener">${esc(cur.s[0])} ↗</a></p>`:`<textarea id="mine" placeholder="Escribe tu respuesta antes de ver la del experto (opcional, pero te ayuda a recordar)">${esc(mine)}</textarea>`}</div><div class="acts">${shown?`<button class="btn" data-r="0">No la sabía<small>vuelve hoy</small></button><button class="btn p" data-r="1">Más o menos<small>en ${GAP[Math.min(box(cur.id)+1,5)]} día(s)</small></button><button class="btn g" data-r="2">La sabía<small>en ${GAP[Math.min(box(cur.id)+2,5)]} días</small></button>`:`<button class="btn p show" id="flip">Ver respuesta</button>`}</div>`}
-function rate(r){const t=today();let b=box(cur.id);b=r==0?0:Math.min(b+r,5);st.c[cur.id]={b,n:r==0?t:addDays(t,GAP[b]),t:Date.now()};if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-90);st.log[t]=(st.log[t]||0)+1;save();q.shift();if(r==0)q.push(cur);shown=false;mine="";const before=ORD.filter(unlocked).length;stats();if(ORD.filter(unlocked).length>before){queue()}render()}
-function list(){$("list").innerHTML=ORD.map(m=>`<h3 class="lh">${ORD.indexOf(m)+1}. ${esc(M[m])}${unlocked(m)?"":" · bloqueado"}</h3><p class="e">${esc(L[m].t)}</p>`+(unlocked(m)?of(m).map(c=>{const b=box(c.id);return `<li class="li">${seen(c.id)?`<span class="lvl${b>=4?" m":""}">${b>=4?"dominada":"nivel "+b}</span>`:`<span class="lvl">nueva</span>`}<p class="q">${esc(c.q)}</p><p class="a">${esc(c.a)}</p><p class="src">Fuente: <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])} ↗</a></p></li>`}).join("")+reto(m):"")).join("")}
-document.addEventListener("click",e=>{const t=e.target;
-if(t.closest("#flip")){shown=true;render();return}
-const o=t.closest("[data-open]");if(o){st.open[o.dataset.open]=1;save();render();return}
-const r=t.closest("[data-r]");if(r){rate(+r.dataset.r);return}
-if(t.closest("#more")){const open=ORD.filter(unlocked);q=cards.filter(c=>open.includes(c.m)&&(!mod||c.m==mod)).sort(()=>Math.random()-.5).slice(0,6);render();return}
-const b=t.closest(".mod");if(b&&!b.disabled){mod=mod==b.dataset.m?"":b.dataset.m;shown=false;mine="";stats();queue();render();if(view=="browse")list();return}
-const tb=t.closest(".tab");if(tb){view=tb.dataset.v;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x==tb));$("study").classList.toggle("hidden",view!="study");$("browse").classList.toggle("hidden",view!="browse");if(view=="browse")list()}});
-document.addEventListener("input",e=>{if(e.target.id=="mine")mine=e.target.value;const m=e.target.dataset&&e.target.dataset.reto;if(m){st.reto[m]=e.target.value;st.rt=st.rt||{};st.rt[m]=Date.now();save();stats()}});
-document.addEventListener("keydown",e=>{if(view!="study"||!cur||e.target.tagName=="TEXTAREA")return;if(!shown&&e.key=="Enter"){e.preventDefault();shown=true;render()}else if(shown&&["1","2","3"].includes(e.key))rate(+e.key-1)});
+const box=id=>(st.c[id]||{}).b||0;
+function markDay(){const t=today();if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-90)}
+function streak(){const s=new Set(st.days);let n=0,d=today();if(!s.has(d))d=addDays(d,-1);while(s.has(d)){n++;d=addDays(d,-1)}return n}
+const L=id=>st.les[id]||(st.les[id]={p:1,a:{},done:false,t:0});
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){};push()};
 
+/* ---------- GitHub ---------- */
 const REPO="juliangaitanful-pixel/Claude-Lecturas",PATH="progreso/atajos-marca.json",TK="atajos-gh-token";
 let tok="";try{tok=localStorage.getItem(TK)||""}catch(e){}
 let sha=null,timer=null,busy=false,again=false;
-const say=t=>{const el=$("sync");if(el)el.textContent=t};
+const say=t=>{$("sync").textContent=t};
 const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
-const api=(o={})=>fetch("https://api.github.com/repos/"+REPO+"/contents/"+PATH,{...o,headers:{Authorization:"Bearer "+tok,Accept:"application/vnd.github+json","Content-Type":"application/json"},cache:"no-store"});
+const api=(path,o={},raw)=>fetch("https://api.github.com/repos/"+REPO+"/contents/"+path,{...o,headers:{Authorization:"Bearer "+tok,Accept:raw?"application/vnd.github.raw":"application/vnd.github+json","Content-Type":"application/json"},cache:"no-store"});
 function merge(r){if(!r||typeof r!="object")return;
 for(const [id,v] of Object.entries(r.c||{})){const l=st.c[id];if(!l||(v.t||0)>(l.t||0))st.c[id]=v}
 st.days=[...new Set([...(st.days||[]),...(r.days||[])])].sort().slice(-90);
 for(const [d,n] of Object.entries(r.log||{}))st.log[d]=Math.max(st.log[d]||0,n);
-st.open={...(r.open||{}),...st.open};st.rt=st.rt||{};
-for(const [m,txt] of Object.entries(r.reto||{})){if(((r.rt||{})[m]||0)>(st.rt[m]||0)){st.reto[m]=txt;st.rt[m]=r.rt[m]}}}
-async function pull(){if(!tok){say("Progreso solo en este navegador. Conecta GitHub para guardarlo en tu repositorio.");return}
-say("Trayendo tu progreso de GitHub…");
-try{const res=await api();if(res.status==404){sha=null;say("Conectado. Aún no hay progreso en GitHub; se creará al practicar.");doPush();return}
-if(!res.ok){say(res.status==401||res.status==403?"El token no tiene acceso. Revísalo abajo.":"No se pudo leer GitHub ("+res.status+").");return}
+for(const [id,v] of Object.entries(r.les||{})){const l=st.les[id];if(!l){st.les[id]=v;continue}l.p=Math.max(l.p||1,v.p||1);l.a={...(v.a||{}),...(l.a||{})};l.done=l.done||v.done}
+for(const [id,v] of Object.entries(r.ap||{})){if(!st.ap[id]||(v.t||0)>(st.ap[id].t||0))st.ap[id]=v}
+st.reto={...(r.reto||{}),...st.reto};st.open={...(r.open||{}),...st.open}}
+async function pull(){if(!tok){say("Conecta GitHub abajo para leer los PDF aquí y guardar tu progreso.");$("ghbox").open=true;return}
+say("Trayendo tu progreso…");
+try{const res=await api(PATH);if(res.status==404){sha=null;say("Conectado ✓");doPush();return}
+if(!res.ok){say(res.status==401||res.status==403?"El token no tiene acceso. Revísalo abajo.":"No se pudo leer GitHub ("+res.status+").");$("ghbox").open=true;return}
 const j=await res.json();sha=j.sha;merge(JSON.parse(b64d(j.content)));try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}
-stats();queue();render();say("Sincronizado con GitHub ✓")}catch(e){say("Sin conexión con GitHub; se guarda aquí y se sube después.")}}
-function push(){if(!tok)return;clearTimeout(timer);say("Cambios pendientes de subir…");timer=setTimeout(doPush,2500)}
+say("Progreso sincronizado con GitHub ✓");if(view=="home")home()}catch(e){say("Sin conexión con GitHub; se guarda aquí y se sube después.")}}
+function push(){if(!tok)return;clearTimeout(timer);timer=setTimeout(doPush,2500)}
 async function doPush(){if(!tok)return;if(busy){again=true;return}busy=true;
 try{for(let i=0;i<2;i++){const body={message:"Progreso de estudio "+today(),content:b64e(JSON.stringify(st,null,1))};if(sha)body.sha=sha;
-const res=await api({method:"PUT",body:JSON.stringify(body)});
+const res=await api(PATH,{method:"PUT",body:JSON.stringify(body)});
 if(res.ok){sha=(await res.json()).content.sha;say("Guardado en GitHub ✓");break}
-if(res.status==409||res.status==422){const g=await api();if(g.ok){const j=await g.json();sha=j.sha;merge(JSON.parse(b64d(j.content)))}else sha=null;continue}
-say(res.status==401||res.status==403?"El token no tiene permiso de escritura. Revísalo abajo.":"No se pudo guardar en GitHub ("+res.status+").");break}}
-catch(e){say("Sin conexión; se subirá al volver.")}
+if(res.status==409||res.status==422){const g=await api(PATH);if(g.ok){const j=await g.json();sha=j.sha;merge(JSON.parse(b64d(j.content)))}else sha=null;continue}
+say("No se pudo guardar en GitHub ("+res.status+").");break}}catch(e){say("Sin conexión; se subirá al volver.")}
 busy=false;if(again){again=false;doPush()}}
-document.addEventListener("click",e=>{if(e.target.id=="tkSave"){tok=$("tk").value.trim();try{tok?localStorage.setItem(TK,tok):localStorage.removeItem(TK)}catch(x){};$("tk").value="";pull()}
-if(e.target.id=="tkOff"){tok="";try{localStorage.removeItem(TK)}catch(x){};say("Desconectado de GitHub.")}});
-stats();queue();render();pull();
+
+/* ---------- Inicio ---------- */
+let view="home";
+function show(v){view=v;["vHome","vLes","vRev"].forEach(x=>$(x).classList.toggle("hidden",x!="v"+v[0].toUpperCase()+v.slice(1)));$("nav").classList.add("hidden");window.scrollTo(0,0)}
+function dueCards(){const t=today();return cards.filter(c=>st.c[c.id]&&st.c[c.id].n<=t)}
+function home(){show("home");
+const done=LS.filter(l=>L(l.id).done).length;$("sLes").textContent=done+"/"+LS.length;$("sMast").textContent=cards.filter(c=>box(c.id)>=4).length;$("sStreak").textContent=streak();
+const cur=LS.find(l=>!L(l.id).done),due=dueCards().length;
+let h="";if(due>=5||(!cur&&due)){h=`<span class="tag">Tu siguiente paso</span><h2>Repaso de hoy</h2><p>${due} ideas para refrescar antes de seguir. Unos 5 minutos.</p><button class="btn p w" data-rev>Empezar repaso</button>`}
+else if(cur){const s=L(cur.id),n=LS.indexOf(cur)+1;h=`<span class="tag">Tu siguiente paso · Lección ${n} de ${LS.length}</span><h2>${esc(cur.t)}</h2><p>${esc(cur.f)} · ${s.p>1?"vas en la página "+s.p:cur.ps.length+" pausas en el camino"}</p><button class="btn p w" data-les="${cur.id}">${s.p>1?"Continuar leyendo":"Empezar lección"}</button>${due?`<p style="margin:10px 0 0;font-size:14px">Además tienes ${due} ideas para repasar. <button class="btn" data-rev style="min-height:36px;padding:4px 10px;margin-left:6px">Repasar</button></p>`:""}`}
+else h=`<span class="tag">Ruta completa</span><h2>¡Terminaste las seis lecciones!</h2><p>Sigue con el repaso y la biblioteca.</p><button class="btn p w" data-rev>Repasar</button>`;
+$("next").innerHTML=h;
+$("route").innerHTML=LS.map((l,i)=>{const s=L(l.id),ok=Object.values(s.a).filter(Boolean).length,isCur=l==cur;return `<button class="les${s.done?" done":isCur?" cur":""}" data-les="${l.id}"><span class="n">${s.done?"✓":i+1}</span><span style="flex:1"><b>${esc(l.t)}</b><small>${esc(l.f)} · ${s.done?"completa":ok+" de "+l.ps.length+" pausas"}</small><div class="bar"><i style="width:${s.done?100:ok/l.ps.length*100}%"></i></div></span></button>`}).join("");
+$("lib").innerHTML=LIB.map(([f,t,a],i)=>`<button class="les" data-lib="${i}"><span class="n">📄</span><span style="flex:1"><b>${esc(t)}</b><small>${esc(a)}</small></span></button>`).join("")}
+
+/* ---------- Lección ---------- */
+let cl=null,pdf=null,page=1,zoom=1,stage="",pdfCache={};
+function track(){if(!cl||!cl.ps){$("track").innerHTML="";return}const N=pdf?pdf.numPages:(cl.n||40),s=L(cl.id);
+$("track").innerHTML=`<i style="width:${page/N*100}%"></i>`+cl.ps.map((p,i)=>`<b class="${s.a[i]?"ok":""}" style="left:${p.p/N*100}%" title="Pausa"></b>`).join("")}
+function openLesson(id){cl=LS.find(l=>l.id==id);show("les");$("lt").textContent=cl.t;page=L(id).p||1;
+if(L(id).done||page>1){read()}else intro()}
+function openLib(i){const [f,t,a]=LIB[i];cl={id:"lib"+i,file:f,t:t,f:a,ps:[]};show("les");$("lt").textContent=t;page=1;read()}
+function intro(){stage="intro";$("nav").classList.add("hidden");track();
+$("stage").innerHTML=`<div class="card"><span class="tag">${esc(cl.f)} · ${cl.ps.length} pausas</span><p class="obj">${esc(cl.obj)}</p><p class="muted" style="margin:0 0 6px">${esc(cl.guide)}</p><textarea id="g1" placeholder="Escribe tu idea en una o dos frases. No hay respuesta correcta.">${esc((st.ap[cl.id+"_g"]||{}).v||"")}</textarea><p class="hint">Mientras lees, la lectura se detendrá en ${cl.ps.length} momentos para una pregunta corta. Si fallas, te explico y vuelves a esa página.</p><button class="btn p w" id="startRead" style="margin-top:10px">Empezar a leer</button></div>`}
+async function getPdf(file){if(pdfCache[file])return pdfCache[file];if(!tok)throw new Error("token");
+const res=await api("pdf/"+encodeURIComponent(file),{},true);if(!res.ok)throw new Error("http"+res.status);
+const total=+res.headers.get("content-length")||0;let buf;
+if(res.body&&res.body.getReader){const r=res.body.getReader(),parts=[];let got=0;for(;;){const {done,value}=await r.read();if(done)break;parts.push(value);got+=value.length;const el=$("load");if(el)el.textContent="Cargando el informe… "+(total?Math.round(got/total*100)+" %":(got/1e6).toFixed(1)+" MB")}buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}}else buf=new Uint8Array(await res.arrayBuffer());
+const doc=await pdfjsLib.getDocument({data:buf}).promise;pdfCache[file]=doc;return doc}
+async function read(){stage="read";$("stage").innerHTML=`<div class="pdfw" id="pdfw"><p id="load" class="muted" style="padding:40px 10px;text-align:center">Cargando el informe…</p></div><p class="hint" id="rhint"></p>`;
+try{pdf=await getPdf(cl.file)}catch(e){$("pdfw").innerHTML=`<div class="card" style="margin:20px;max-width:520px"><b>${e.message=="token"?"Falta conectar GitHub":"No pude abrir el PDF"}</b><p class="muted">${e.message=="token"?"Pega tu token en 'Conexión con GitHub', al final de la página de inicio, y vuelve a esta lección.":"Revisa tu conexión e intenta de nuevo."}</p><button class="btn p" data-go="home">Ir al inicio</button></div>`;return}
+if(page>pdf.numPages)page=1;$("nav").classList.remove("hidden");render()}
+let rendering=false;
+async function render(){if(!pdf||rendering)return;rendering=true;const pg=await pdf.getPage(page),w=$("pdfw");if(!w){rendering=false;return}
+const cw=w.clientWidth-16,vp0=pg.getViewport({scale:1}),scale=cw/vp0.width*zoom,dpr=Math.min(window.devicePixelRatio||1,2),vp=pg.getViewport({scale:scale*dpr});
+const c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;c.style.width=vp.width/dpr+"px";c.style.height=vp.height/dpr+"px";
+await pg.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;w.innerHTML="";w.appendChild(c);
+$("pg").textContent=page+" / "+pdf.numPages;$("prev").disabled=page<=1;
+const s=L(cl.id),nextP=cl.ps.findIndex((p,i)=>!s.a[i]);
+$("rhint").textContent=cl.ps.length?(nextP>=0?"Próxima pausa en la página "+cl.ps[nextP].p+".":"Ya respondiste todas las pausas."):"";
+$("nextp").textContent=page>=pdf.numPages?(cl.ps.length?"Terminar →":"Cerrar"):"Siguiente →";
+track();rendering=false}
+function go(n){if(!pdf)return;
+if(n>0&&cl.ps.length){const i=cl.ps.findIndex(p=>p.p==page);if(i>=0&&!L(cl.id).a[i]){askPause(i);return}}
+if(n>0&&page>=pdf.numPages){finish();return}
+page=Math.max(1,Math.min(pdf.numPages,page+n));if(cl.ps.length){const s=L(cl.id);if(page>s.p){s.p=page;s.t=Date.now();save()}}
+render();window.scrollTo(0,0)}
+function shuffle(a){return a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])}
+function askPause(i){const p=cl.ps[i],opts=shuffle(p.o.map((t,k)=>({t,k})));
+$("pause").classList.remove("hidden");
+$("pcard").innerHTML=`<span class="tag">Pausa ${i+1} de ${cl.ps.length}</span><p class="pq">${esc(p.q)}</p>${opts.map(o=>`<button class="opt" data-k="${o.k}" data-i="${i}">${esc(o.t)}</button>`).join("")}<div id="pfb"></div>`}
+function answer(i,k,el){const p=cl.ps[i],ok=k==0,s=L(cl.id);document.querySelectorAll(".opt").forEach(b=>{b.disabled=true;if(+b.dataset.k==0)b.classList.add("right")});if(!ok)el.classList.add("wrong");
+if(ok){s.a[i]=true;s.t=Date.now();markDay();save()}
+$("pfb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?"¡Bien! ":"Todavía no. "}${esc(p.e)}</div>${ok?`<button class="btn p w" id="pcont">Seguir leyendo</button>`:`<button class="btn p w" id="preread">Releer la página ${p.p} y volver a intentar</button>`}`}
+function finish(){stage="end";$("nav").classList.add("hidden");const s=L(cl.id);
+if(!cl.ps.length){home();return}
+const pend=cl.ps.findIndex((p,i)=>!s.a[i]);if(pend>=0){page=cl.ps[pend].p;render();askPause(pend);return}
+const first=!s.done;s.done=true;s.t=Date.now();const t=today();(cl.cards||[]).forEach(id=>{if(!st.c[id])st.c[id]={b:0,n:t,t:Date.now()}});markDay();save();
+$("stage").innerHTML=`<div class="card"><span class="tag">Lección completa${first?" 🎉":""}</span><h2>Lo mínimo que debes saber</h2><ul class="min">${cl.min.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>
+<div class="card" style="margin-top:12px;background:var(--sea)"><span class="tag">Aplícalo</span><p class="obj" style="font-size:17px">${esc(cl.ap)}</p><textarea id="apx" placeholder="Escribe aquí; se guarda solo.">${esc((st.ap[cl.id]||{}).v||"")}</textarea></div>
+<div class="card" style="margin-top:12px"><b>${(cl.cards||[]).length} ideas de esta lección pasaron a tu repaso.</b><p class="muted">Volverán en los próximos días justo antes de que las olvides.</p><div style="display:grid;gap:8px"><button class="btn p w" data-rev>Repasarlas ahora</button><button class="btn w" data-go="home">Volver al aula</button></div></div>`;track()}
+
+/* ---------- Repaso ---------- */
+let rq=[],rc=null,shown=false,mine="";
+function revStart(){show("rev");const t=today();let d=dueCards();
+if(d.length<5){const lesCards=LS.filter(l=>L(l.id).done).flatMap(l=>l.cards||[]);const extra=cards.filter(c=>!st.c[c.id]&&lesCards.includes(c.id));d=d.concat(extra.slice(0,5-d.length))}
+rq=d.sort(()=>Math.random()-.5).slice(0,12);shown=false;mine="";rev()}
+function rev(){rc=rq[0];const el=$("rstage");
+if(!rc){el.innerHTML=`<div class="card"><h2>Repaso listo</h2><p class="muted">No quedan ideas pendientes por hoy. Las que dominas volverán cada vez más espaciadas.</p><button class="btn p w" data-go="home">Volver al aula</button></div>`;return}
+el.innerHTML=`<div class="card flash"><span class="tag">Quedan ${rq.length}</span><p class="q">${esc(rc.q)}</p>${shown?`${mine.trim()?`<p class="mine"><b>Tu respuesta:</b> ${esc(mine)}</p>`:""}<p class="a">${esc(rc.a)}</p><p class="muted" style="margin:0">${esc(rc.e)}</p><p style="font-size:14px;margin:0" class="muted">Fuente: ${esc(rc.s[0])}</p>`:`<textarea id="mine" placeholder="Escribe tu respuesta antes de ver la del experto (opcional)">${esc(mine)}</textarea>`}</div>
+<div class="acts">${shown?`<button class="btn" data-r="0">No la sabía<small>vuelve hoy</small></button><button class="btn p" data-r="1">Más o menos<small>en ${GAP[Math.min(box(rc.id)+1,5)]} día(s)</small></button><button class="btn g" data-r="2">La sabía<small>en ${GAP[Math.min(box(rc.id)+2,5)]} días</small></button>`:`<button class="btn p" id="flip" style="grid-column:1/-1">Ver respuesta</button>`}</div>`}
+function rate(r){const t=today();let b=box(rc.id);b=r==0?0:Math.min(b+r,5);st.c[rc.id]={b,n:r==0?t:addDays(t,GAP[b]),t:Date.now()};st.log[t]=(st.log[t]||0)+1;markDay();save();rq.shift();if(r==0)rq.push(rc);shown=false;mine="";rev()}
+
+/* ---------- Eventos ---------- */
+document.addEventListener("click",e=>{const t=e.target,g=t.closest("[data-go]");if(g){if(g.dataset.go=="home")home();return}
+const ls=t.closest("[data-les]");if(ls){openLesson(ls.dataset.les);return}
+const lb=t.closest("[data-lib]");if(lb){openLib(+lb.dataset.lib);return}
+if(t.closest("[data-rev]")){revStart();return}
+if(t.id=="startRead"){const g1=$("g1");if(g1&&g1.value.trim()){st.ap[cl.id+"_g"]={v:g1.value,t:Date.now()};save()}read();return}
+if(t.id=="prev"){go(-1);return}if(t.id=="nextp"){go(1);return}
+if(t.id=="zi"){zoom=Math.min(zoom+.25,3);render();return}if(t.id=="zo"){zoom=Math.max(zoom-.25,1);render();return}
+const op=t.closest(".opt");if(op&&!op.disabled){answer(+op.dataset.i,+op.dataset.k,op);return}
+if(t.id=="pcont"){$("pause").classList.add("hidden");if(stage=="read"){page<pdf.numPages?go(1):finish()}return}
+if(t.id=="preread"){$("pause").classList.add("hidden");render();return}
+if(t.id=="flip"){shown=true;rev();return}const r=t.closest("[data-r]");if(r){rate(+r.dataset.r);return}
+if(t.id=="tkSave"){tok=$("tk").value.trim();try{tok?localStorage.setItem(TK,tok):localStorage.removeItem(TK)}catch(x){};$("tk").value="";pdfCache={};pull();return}
+if(t.id=="tkOff"){tok="";try{localStorage.removeItem(TK)}catch(x){};say("Desconectado de GitHub.");return}});
+document.addEventListener("input",e=>{if(e.target.id=="mine")mine=e.target.value;if(e.target.id=="apx"){st.ap[cl.id]={v:e.target.value,t:Date.now()};save()}});
+document.addEventListener("keydown",e=>{if(e.target.tagName=="TEXTAREA"||e.target.tagName=="INPUT")return;if(view=="les"&&stage=="read"&&$("pause").classList.contains("hidden")){if(e.key=="ArrowRight")go(1);if(e.key=="ArrowLeft")go(-1)}});
+let rz;window.addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(view=="les"&&stage=="read")render()},200)});
+let tx=null;document.addEventListener("touchstart",e=>{if(view=="les"&&stage=="read"&&e.target.closest("#pdfw")&&zoom==1)tx=e.touches[0].clientX},{passive:true});
+document.addEventListener("touchend",e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>70)go(dx<0?1:-1)},{passive:true});
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+home();pull();
 }
 </script>
 </body>
