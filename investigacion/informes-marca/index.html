@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informes de marca 2016–2026</title>
+<meta name="claude:search" content="Catálogo filtrable de informes sobre diseño, construcción y gestión de marca publicados por consultoras como McKinsey, EY, BCG, Deloitte, Accenture, PwC, KPMG y Bain, y por firmas especializadas en branding como Interbrand, Kantar o Brand Finance. Tiene una línea de tiempo por año y una lista con buscador y filtros, con enlaces a cada informe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: biblioteca de investigación, clara y sobria
+   IDEA: un mapa topográfico de una década de informes
+   PICTURE: línea de tiempo 2016–2026, un punto por informe, filas por firma
+   COLOUR+TYPE: tierra #fbfbf2, mar #bfe3ee, tinta #13242e, magenta #d6127e; Overpass
+   LAYOUT: banda del mapa arriba, leyenda y filtros, luego la lista */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--sea:light-dark(#bfe3ee,#16323e);--mut:light-dark(#5a6b73,#93a7ae);--acc:#d6127e;--line:light-dark(#e3e2d3,#20363f);--brn:light-dark(#a8551b,#d98b52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--sea)}
+.lede{max-width:68ch;margin:0 0 24px;font-size:17px}
+.map{display:grid;grid-template-columns:9.5em repeat(11,minmax(0,1fr));gap:0;background:var(--bg);border-radius:14px;padding:14px 12px;box-shadow:0 1px 0 var(--line)}
+.map div{border-bottom:1px dashed var(--line);min-height:30px;display:flex;align-items:center;justify-content:center;gap:3px;flex-wrap:wrap}
+.map .f{justify-content:flex-start;font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.map .y{font-size:13px;color:var(--mut);border:0}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--ink);border:0;padding:0;cursor:pointer}
+.dot.s{background:var(--acc)}
+.dot:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:12px;color:var(--mut)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+@media(max-width:600px){.map{grid-template-columns:6.5em repeat(11,minmax(0,1fr));padding:10px 6px}.map .y{font-size:11px;writing-mode:vertical-rl;transform:rotate(180deg)}.dot{width:8px;height:8px}.map .f{font-size:11px}}
+</style>
+<header class="band hero"><div class="wrap">
+<h1>Diez años de informes sobre marca</h1>
+<p class="lede">Informes públicos sobre construcción, diseño y gestión de marca, de 2016 a 2026. Vienen de las grandes consultoras y de las firmas especializadas en branding. Cada punto es un informe: tócalo para ir a su ficha en la lista.</p>
+<div class="map" id="map"></div>
+<div class="legend"><span><i style="background:var(--ink)"></i>Consultora general</span><span><i style="background:var(--acc)"></i>Especialista en branding</span><span>Año aproximado si no hay fecha exacta</span></div>
+</div></header>
+
+<style>
+.tools{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+.tools .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input{flex:1 1 220px}select{flex:0 1 auto}
+input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.count{font-size:14px;color:var(--mut);margin-left:auto}
+@media(min-width:901px){.tools{position:sticky}}@media(max-width:900px){.tools{position:static}}
+</style>
+<div class="tools"><div class="wrap">
+<input id="q" type="search" placeholder="Buscar: diseño, confianza, IA, valor de marca…" aria-label="Buscar informes">
+<select id="firm" aria-label="Firma"><option value="">Todas las firmas</option></select>
+<select id="kind" aria-label="Tipo de firma"><option value="">Todos los tipos</option><option value="g">Consultoras generales</option><option value="s">Especialistas en branding</option></select>
+<span class="count" id="count"></span>
+</div></div>
+
+<style>
+.list{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:4.5em 9em minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.item:target{background:var(--sea);border-radius:8px}
+.yr{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.fm{font-weight:600}.fm.s{color:var(--acc)}
+.tt{font-weight:600;font-size:17px;line-height:1.3}
+.ds{color:var(--mut);font-size:15px;margin-top:4px}
+.go{white-space:nowrap;font-weight:600;color:var(--brn);text-decoration:none;border:1.5px solid currentColor;border-radius:999px;padding:6px 12px;font-size:14px}
+.go:focus-visible{outline:3px solid var(--acc)}
+.empty{padding:40px 0;color:var(--mut)}
+@media(max-width:700px){.item{grid-template-columns:4em minmax(0,1fr);gap:4px 12px}.item .fm{grid-column:2}.item .bd{grid-column:1/-1}.item .go{grid-column:1/-1;justify-self:start;margin-top:6px}}
+.note{font-size:14px;color:var(--mut);max-width:70ch}
+</style>
+<main class="band"><div class="wrap">
+<ol class="list" id="list"></ol>
+<p class="note">Enlaces a las páginas oficiales o a los PDF publicados por cada firma. Algunos informes piden registrarse para descargarse. Cuando un informe no tenía fecha clara, el año es aproximado y lo indica la ficha.</p>
+</div></main>
+
+<script>
+{
+const R=[
+["McKinsey","g",2018,"The business value of design","Estudio de 300 empresas que mide cómo el diseño se traduce en crecimiento de ingresos y retorno al accionista. Crea el McKinsey Design Index.","Diseño","https://www.mckinsey.com/business-functions/mckinsey-design/our-insights/the-business-value-of-design"],
+["McKinsey","g",2020,"Discussions in Digital: Surveying the brand-building landscape","Conversación con líderes de marca de Ancestry, Uber y Beam Suntory sobre construir marca en la era digital (junio de 2020).","Construcción de marca","https://mckinsey.com/~/media/McKinsey/Business%20Functions/Marketing%20and%20Sales/Our%20Insights/Discussions%20in%20Digital%20Surveying%20the%20brand%20building%20landscape/discussion-in-digital-surveying-brand-building-landscape.pdf"],
+["McKinsey","g",2020,"The future of brand strategy: It's time to ‘go electric’","Marca como ciencia, arte y oficio: gestión del valor de marca con datos, creatividad y ecosistemas de agencias. Año aproximado.","Estrategia de marca","https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights/the-future-of-brand-strategy-its-time-to-go-electric"],
+["McKinsey","g",2022,"Redesigning the design department","Cómo organizar un equipo de diseño moderno; continúa el estudio de 2018. Año aproximado.","Diseño","https://mckinsey.com/capabilities/mckinsey-digital/our-insights/redesigning-the-design-department"],
+["McKinsey","g",2023,"Performance branding and how it is reinventing marketing ROI","Une la construcción de marca con la medición del retorno, para defender la inversión ante el área financiera. Año aproximado.","Medición","https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights/performance-branding-and-how-it-is-reinventing-marketing-roi"],
+["McKinsey","g",2024,"State of Marketing 2024: Zurück in die Zukunft","Diez tendencias de marketing para Alemania (en alemán).","Tendencias","https://www.mckinsey.de/~/media/mckinsey/locations/europe%20and%20middle%20east/deutschland/publikationen/2024-06-10%20state%20of%20marketing/state%20of%20marketing%202024%20report.pdf"],
+["McKinsey","g",2025,"State of Marketing Europe 2026: Past forward","Encuesta a 500 CMO europeos: el branding es su prioridad número uno para 2026, por encima de la IA.","Tendencias","https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/past-forward-the-modern-rethinking-of-marketings-core"],
+["EY","g",2018,"Global Alumni Survey: In today’s environment, is trust your most valuable asset?","Más de 9.000 profesionales sobre confianza, ética de datos y propósito como base de la reputación.","Confianza y propósito","https://www.ey.com/en_es/alumni/in-todays-environment-is-trust-your-most-valuable-asset"],
+["EY","g",2025,"EY Future Consumer Index: brands fall out of favor","20.000 consumidores en 26 países: la mayoría siente que los mensajes de marca no conectan con sus valores y prioriza el precio sobre la lealtad.","Consumidor y lealtad","https://www.ey.com/en_gl/newsroom/2025/03/ey-future-consumer-index-brands-fall-out-of-favor-as-pressure-mounts-to-win-back-faltering-customer-loyalty"],
+["BCG","g",2025,"Building Lasting Brand Equity in the Age of AI","Encuesta a 2.400 consumidores y 130 líderes de marketing: la inversión en marca se comporta como capital y la distintividad es la ventaja que queda.","Valor de marca","https://web-assets.bcg.com/pdf-src/prod-live/building-lasting-brand-equity-in-the-age-of-ai.pdf"],
+["BCG","g",2026,"The Future of Marketing in the Age of Agentic AI","Perspectiva ejecutiva (septiembre de 2026): seis acciones para el marketing con agentes de IA y cómo cambia la confianza en las marcas.","IA y marca","https://www.bcg.com/assets/2026/executive-perspectives-future-of-functions-marketing.pdf"],
+["Deloitte","g",2020,"2020 Global Marketing Trends: Bringing authenticity to our digital age","Primera edición del informe anual: propósito, confianza y autenticidad de marca.","Tendencias","https://www.deloitte.com/content/dam/assets-shared/legacy/docs/insights/2022/gx-2020-global-marketing-trends.pdf"],
+["Deloitte","g",2021,"2021 Global Marketing Trends: Find your focus","Siete tendencias (propósito, agilidad, experiencia humana, confianza, participación, fusión y talento), con encuesta a 2.447 consumidores.","Tendencias","https://www.deloitte.com/content/dam/assets-shared/legacy/docs/insights/2022/gx-2021-global-marketing-trends.pdf"],
+["Deloitte","g",2022,"2022 Global Marketing Trends: Thriving through customer centricity","1.099 ejecutivos y 11.500 consumidores: propósito, marketing inclusivo, confianza y motor creativo.","Tendencias","https://www.deloitte.com/content/dam/assets-shared/legacy/docs/insights/2022/gx-2022-global-marketing-trends.pdf"],
+["Deloitte","g",2023,"2023 Global Marketing Trends","Cómo las marcas responden a la inestabilidad económica invirtiendo en marketing; sostenibilidad y nuevas tecnologías.","Tendencias","https://www.deloitte.com/content/dam/insights/articles/2024/us175825_gmt2023/DI_GMT-2023.pdf"],
+["Deloitte","g",2024,"Marketing Trends 2025 (Deloitte Digital)","Ocho tendencias para CMO a partir de una encuesta a 1.000 ejecutivos de marketing.","Tendencias","https://www.deloittedigital.com/content/dam/digital/nl/pdfs/marketing-trends-2025-final.pdf"],
+["Deloitte","g",2026,"Deloitte Digital Marketing Trends 2026","Presupuestos bajo la lupa financiera, IA en marketing y descubrimiento de marcas vía redes y comunidades.","Tendencias","https://www.deloittedigital.com/content/dam/digital/nl/pdfs/2026/deloitte-nl-deloitte-digital-marketing-trends-2026.pdf"],
+["Accenture","g",2016,"Fjord Trends (serie anual 2016–2022)","Tendencias de diseño, negocio y tecnología del estudio de diseño Fjord, una edición por año.","Diseño","https://newsroom.accenture.com/news/2019/business-reconsidered-organizations-must-rethink-their-fundamentals-reveals-new-fjord-trends-report-from-accenture-interactive"],
+["Accenture","g",2025,"Accenture Life Trends 2026","Cinco tendencias de consumo; la estabilidad como nuevo valor que las marcas deben ofrecer.","Consumidor","https://www.accenture.com/us-en/insights/song/accenture-life-trends-2026"],
+["Accenture","g",2026,"Talk to my AI agent: The new rules of brand value","Consumer Pulse 2026: cómo los agentes de IA cambian la manera en que se elige una marca.","IA y marca","https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy26/q4/Accenture-Consumer-Pulse-2026.pdf"],
+["Accenture","g",2026,"Accenture Life Trends 2027","Vigésima edición, con 28.000 personas en 26 países: originalidad frente al contenido hecho con IA.","Consumidor","https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/LifeTrends-FY27-Report.pdf"],
+["PwC","g",2018,"Global Consumer Insights Survey 2018: Whom do consumers really trust?","Más de 22.000 consumidores: la confianza en la marca, entre las tres razones principales de compra después del precio.","Confianza","https://www.pwc.com/co/es/industrias/Retail/insights/trust_vf.pdf"],
+["PwC","g",2024,"PwC 2024 Trust Survey","Brecha entre la confianza que creen tener los ejecutivos y la que reportan consumidores y empleados.","Confianza","https://www.pwc.com/us/en/library/trust-in-business-survey.html"],
+["PwC","g",2024,"Voice of the Consumer Survey 2024","20.000 consumidores en 31 territorios; seis imperativos para reducir el déficit de confianza.","Confianza","https://www.pwc.com/gx/en/issues/c-suite-insights/voice-of-the-consumer-survey/2024.html"],
+["KPMG","g",2019,"Global Customer Experience Excellence 2019: Customer first. Customer obsessed","Ranking de experiencia de cliente por marca y los seis pilares de KPMG.","Experiencia de marca","https://assets.kpmg.com/content/dam/kpmg/gr/pdf/2019/10/global-customer-experience-excellence-report-2019.pdf"],
+["KPMG","g",2023,"Global Customer Experience Excellence 2023–24","81.725 clientes y 2.726 marcas en 21 países; experiencias orquestadas con IA.","Experiencia de marca","https://kpmg.com/sg/en/insights/strategy-and-growth/global-cee-2023.html"],
+["KPMG","g",2025,"Global Customer Experience Excellence 2025–2026","Total Experience en la era de la IA agéntica; casos de las marcas líderes.","Experiencia de marca","https://assets.kpmg.com/content/dam/kpmg/cn/pdf/en/2025/12/global-customer-experience-excellence-2025-2026.pdf"],
+["Bain","g",2018,"Delivering What Consumers Really Value (Elements of Value)","45.000 consumidores: cómo los 30 elementos de valor se relacionan con lealtad, cuota y disposición a pagar. Año aproximado.","Propuesta de valor","https://www.bain.com/es-cl/insights/delivering-what-consumers-really-value/"],
+["Interbrand","s",2025,"Best Global Brands 2025: Radical Realities","Ranking de las 100 marcas más valiosas; la IA y el comercio con agentes redefinen el branding.","Valor de marca","https://tools.prnewswire.com/en-us/live/20813/release/20251015EN97278"],
+["Kantar","s",2026,"Kantar BrandZ Most Valuable Global Brands 2026","Edición 21: las 100 marcas globales más valiosas suman 13,1 billones de dólares, con Google en primer lugar.","Valor de marca","https://www.kantar.com/Campaigns/BrandZ/Global"],
+["Kantar","s",2026,"The State of Marketing 2026","Más de 100 entrevistas con líderes de marca: el CMO como guardián del valor de marca.","Gestión de marca","https://www.kantar.com/nl/campaigns/the-state-of-marketing"],
+["Brand Finance","s",2026,"Brand Finance Global 500 2026","Las 500 marcas más valiosas y más fuertes (vista previa del informe).","Valor de marca","https://static.brandirectory.com/reports/brand-finance-global-500-2026-preview.pdf"],
+["Prophet","s",2019,"Prophet Brand Relevance Index 2019","Qué hace relevantes a las marcas: obsesión por el cliente, pragmatismo, innovación e inspiración.","Relevancia","https://prophet.com/2019/09/prophet-brand-relevance-index-2019/"],
+["Prophet","s",2022,"Prophet Brand Relevance Index 2022","13.500 consumidores y 293 marcas; marcas que apelan a la cabeza y al corazón.","Relevancia","https://prophet.com/2022/02/2022-prophet-brand-relevance-index/"],
+["Siegel+Gale","s",2023,"World’s Simplest Brands, décima edición","15.000 personas en nueve países: la simplicidad como motor de crecimiento.","Experiencia de marca","https://www.siegelgale.com/types/worlds-simplest-brands"],
+["Siegel+Gale","s",2026,"World’s Simplest Brands: The B2B Report 2026","Ventajas de la simplicidad en el branding B2B.","Marca B2B","https://www.siegelgale.com/focus/worlds-simplest-brands-2026-b2b/"],
+["FutureBrand","s",2022,"The FutureBrand Index 2022","Percepción de marca de las 100 empresas más grandes del mundo, con una mirada a una década de datos.","Percepción","https://www.futurebrand.com/uploads/Reports/FBI-2022/FutureBrand-Index-2022.pdf"],
+["FutureBrand","s",2024,"FutureBrand Consumer Index 2024","Primera edición de consumo: misión, innovación, consistencia y personalidad de 100 marcas.","Percepción","https://foodaffairs.it/wp-content/uploads/2024/06/FutureBrand-Consumer-Index-2024_compressed.pdf"],
+["Lippincott","s",2025,"Go-to Brands 2025","15.000 clientes en EE. UU.; añade la dimensión de impulso futuro de la marca.","Relevancia","https://www.lippincott.com/go-to-brands-2025/"],
+["McCann","s",2026,"The Truth About Global Brands 2026","20.713 personas en 20 mercados, con una perspectiva B2B de Economist Enterprise.","Gestión de marca","https://www.nasdaq.com/press-release/truth-about-global-brands-2026-06-11"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const data=R.map((r,i)=>({id:"i"+i,f:r[0],k:r[1],y:r[2],t:r[3],d:r[4],tag:r[5],u:r[6],pdf:/\.pdf($|\?)/i.test(r[6])})).sort((a,b)=>b.y-a.y||a.f.localeCompare(b.f));
+const firms=[...new Set(data.map(d=>d.f))];
+const order=firms.sort((a,b)=>{const ka=data.find(d=>d.f==a).k,kb=data.find(d=>d.f==b).k;return ka==kb?a.localeCompare(b):ka=="g"?-1:1});
+const years=[...Array(11)].map((_,i)=>2016+i);
+const map=document.getElementById("map");
+map.innerHTML='<div class="y"></div>'+years.map(y=>`<div class="y">${y}</div>`).join("")+order.map(f=>`<div class="f" title="${esc(f)}">${esc(f)}</div>`+years.map(y=>`<div>${data.filter(d=>d.f==f&&d.y==y).map(d=>`<button class="dot ${d.k}" data-id="${d.id}" aria-label="${esc(d.f+" "+d.y+": "+d.t)}" title="${esc(d.t)}"></button>`).join("")}</div>`).join("")).join("");
+const sel=document.getElementById("firm");sel.innerHTML+=order.map(f=>`<option>${esc(f)}</option>`).join("");
+const q=document.getElementById("q"),kind=document.getElementById("kind"),list=document.getElementById("list"),count=document.getElementById("count");
+function render(){
+const s=q.value.trim().toLowerCase(),f=sel.value,k=kind.value;
+const v=data.filter(d=>(!f||d.f==f)&&(!k||d.k==k)&&(!s||(d.t+" "+d.d+" "+d.tag+" "+d.f).toLowerCase().includes(s)));
+count.textContent=v.length+" de "+data.length+" informes";
+list.innerHTML=v.length?v.map(d=>`<li class="item" id="${d.id}"><span class="yr">${d.y}</span><span class="fm ${d.k}">${esc(d.f)}</span><div class="bd"><div class="tt">${esc(d.t)}</div><div class="ds">${esc(d.tag)} · ${esc(d.d)}</div></div><a class="go" href="${esc(d.u)}" target="_blank" rel="noopener">${d.pdf?"PDF":"Ver informe"} ↗</a></li>`).join(""):'<li class="empty">Ningún informe coincide con esos filtros.</li>';
+}
+[q,sel,kind].forEach(e=>e.addEventListener("input",render));
+map.addEventListener("click",e=>{const b=e.target.closest(".dot");if(!b)return;q.value="";sel.value="";kind.value="";render();location.hash=b.dataset.id;document.getElementById(b.dataset.id)?.scrollIntoView({behavior:"smooth",block:"center"})});
+render();
+}
+</script>
+</body>
+</html>
