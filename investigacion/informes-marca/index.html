@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Plan de lectura: marca</title>
-<meta name="claude:search" content="Plan de lectura por fases de informes sobre diseño y gestión de marca de consultoras como McKinsey, BCG, Deloitte, Accenture, PwC, KPMG, Bain y EY, y de firmas de branding como Interbrand, Kantar y Prophet. Cada informe trae la idea clave por interiorizar, una pregunta para aplicar, casilla de leído y espacio para notas, con barra de progreso.">
+<meta name="claude:search" content="Plan de lectura por fases de informes sobre diseño y gestión de marca de consultoras como McKinsey, BCG, Deloitte, Accenture, PwC, KPMG, Bain y EY, y de firmas de branding como Interbrand, Kantar y Prophet. Cada informe trae la idea clave por interiorizar, una pregunta para aplicar, casilla de leído y espacio para notas que se guardan en la cuenta, con barra de progreso.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -40,6 +40,7 @@ h2{font-weight:800;font-size:26px;line-height:1.15;margin:0 0 6px}
 <p class="lede">Treinta informes en cinco tramos, de los fundamentos a la marca en la era de la IA. A un ritmo de dos o tres por semana, son unas doce semanas. En cada ficha va la idea que vale la pena interiorizar y una pregunta para llevarla a tus propios proyectos.</p>
 <nav class="route" id="route" aria-label="Fases"></nav>
 <div class="total"><span id="tot">0 de 0 leídos</span><div class="bar"><i id="totbar"></i></div></div>
+<p id="sync" role="status" style="margin:10px 0 0;font-size:14px;color:var(--mut)"></p>
 </div></header>
 
 <style>
@@ -62,7 +63,7 @@ textarea{width:100%;min-height:90px;font:inherit;font-size:16px;color:var(--ink)
 .foot{font-size:14px;color:var(--mut);max-width:70ch}
 </style>
 <main id="plan"></main>
-<footer class="band"><div class="wrap"><p class="foot">Lo que marcas y anotas se guarda solo en este navegador. Los enlaces llevan a la página oficial o al PDF de cada firma, y algunos piden registro. Las ideas clave resumen el planteamiento central de cada informe; léelas como guía, no como sustituto de la lectura.</p></div></footer>
+<footer class="band"><div class="wrap"><p class="foot">Lo que marcas y anotas se guarda en tu cuenta de Claude, así que lo ves desde cualquier dispositivo; si no hay conexión, queda en este navegador y se sube al volver. Los enlaces llevan a la página oficial o al PDF de cada firma, y algunos piden registro. Las ideas clave resumen el planteamiento central de cada informe; léelas como guía, no como sustituto de la lectura.</p></div></footer>
 
 <script>
 {
@@ -108,9 +109,24 @@ const id=(p,i)=>"f"+p+"r"+i;
 document.getElementById("plan").innerHTML=P.map((f,p)=>`<section class="band phase" id="fase-${p+1}"><div class="wrap"><span class="wk">Tramo ${p+1} · ${f.w}</span><h2>${esc(f.n)}</h2><p class="ph-meta">${esc(f.d)}</p>${f.r.map((r,i)=>{const k=id(p,i),s=st[k]||{};return `<article class="card${s.d?" done":""}" data-k="${k}"><div class="top"><input type="checkbox" class="chk" aria-label="Marcar como leído" ${s.d?"checked":""}><div><div class="ti">${esc(r[0])}</div><div class="by"><span class="${r[3]}">${esc(r[1])}</span> · ${r[2]}</div></div></div><p class="key">${esc(r[5])}</p><p class="ask"><b>Para aplicar:</b> ${esc(r[6])}</p><div class="row"><a class="go" href="${esc(r[4])}" target="_blank" rel="noopener">${/\.pdf$/i.test(r[4])?"Abrir PDF":"Abrir informe"} ↗</a><details${s.n?" open":""}><summary>Mis notas</summary><textarea placeholder="Lo que me llevo de este informe…">${esc(s.n||"")}</textarea></details></div></article>`}).join("")}</div></section>`).join("");
 function prog(){let T=0,D=0;document.getElementById("route").innerHTML=P.map((f,p)=>{const t=f.r.length,d=f.r.filter((_,i)=>(st[id(p,i)]||{}).d).length;T+=t;D+=d;return `<a class="stop" href="#fase-${p+1}"><small>Tramo ${p+1}</small><b>${esc(f.n)}</b><div class="bar"><i style="width:${d/t*100}%"></i></div><small>${d} de ${t}</small></a>`}).join("");document.getElementById("tot").textContent=D+" de "+T+" leídos";document.getElementById("totbar").style.width=(D/T*100)+"%"}
 const plan=document.getElementById("plan");
-plan.addEventListener("change",e=>{if(!e.target.classList.contains("chk"))return;const c=e.target.closest(".card"),k=c.dataset.k;st[k]={...st[k],d:e.target.checked};c.classList.toggle("done",e.target.checked);save();prog()});
-plan.addEventListener("input",e=>{if(e.target.tagName!="TEXTAREA")return;const k=e.target.closest(".card").dataset.k;st[k]={...st[k],n:e.target.value};save()});
+const status=document.getElementById("sync");const say=t=>{status.textContent=t};
+let col=null;const timers={},busy={},again={};
+function push(k){if(!col)return;if(busy[k]){again[k]=1;return}busy[k]=1;say("Guardando…");const s=st[k]||{};col.doc(k).set({d:!!s.d,n:s.n||"",t:Date.now()}).then(()=>say("Guardado en tu cuenta")).catch(()=>say("No se pudo guardar en tu cuenta; queda en este navegador")).finally(()=>{busy[k]=0;if(again[k]){again[k]=0;push(k)}})}
+function later(k,ms){clearTimeout(timers[k]);timers[k]=setTimeout(()=>push(k),ms)}
+function paint(k){const c=plan.querySelector(`.card[data-k="${k}"]`);if(!c)return;const s=st[k]||{};c.querySelector(".chk").checked=!!s.d;c.classList.toggle("done",!!s.d);const ta=c.querySelector("textarea");if(document.activeElement!==ta&&ta.value!==(s.n||"")){ta.value=s.n||"";if(s.n)c.querySelector("details").open=true}}
+plan.addEventListener("change",e=>{if(!e.target.classList.contains("chk"))return;const c=e.target.closest(".card"),k=c.dataset.k;st[k]={...st[k],d:e.target.checked};c.classList.toggle("done",e.target.checked);save();prog();later(k,0)});
+plan.addEventListener("input",e=>{if(e.target.tagName!="TEXTAREA")return;const k=e.target.closest(".card").dataset.k;st[k]={...st[k],n:e.target.value};save();say("Escribiendo…");later(k,900)});
 prog();
+say("Conectando con tu cuenta…");
+const wait=setTimeout(()=>{if(!col)say("Sin conexión con tu cuenta: tus notas quedan en este navegador")},10000);
+claude.use("db").then(db=>{
+if(!db){clearTimeout(wait);say("Sin conexión con tu cuenta: tus notas quedan en este navegador");return}
+const c=db.collection("notas");let first=true;
+c.onSnapshot(snap=>{clearTimeout(wait);col=c;const seen=new Set();
+snap.docs.forEach(d=>{const v=d.data();seen.add(d.id);if(timers[d.id]&&document.activeElement&&document.activeElement.closest?.(`.card[data-k="${d.id}"]`))return;st[d.id]={d:!!v.d,n:typeof v.n=="string"?v.n:""};paint(d.id)});
+if(first&&!snap.metadata?.fromCache){first=false;Object.keys(st).forEach(k=>{if(!seen.has(k)&&(st[k].d||st[k].n))push(k)})}
+save();prog();if(!busy.x)say("Guardado en tu cuenta")},()=>{clearTimeout(wait);say("Sin conexión con tu cuenta: tus notas quedan en este navegador")});
+}).catch(()=>say("Sin conexión con tu cuenta: tus notas quedan en este navegador"));
 }
 </script>
 </body>
