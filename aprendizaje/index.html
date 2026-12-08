@@ -292,7 +292,7 @@ function openLib(i){const [f,t,a]=LIB[i];cl={id:"lib"+i,file:f,t:t,f:a,sec:[]};o
 async function openReader(goPage){show("read");$("rt").textContent=cl.t;$("rpg").textContent="";
 const r=st.r[cl.id];page=goPage||(r&&r.p)||1;
 $("scroller").innerHTML=`<p id="load" style="color:#fff;text-align:center;padding:60px 16px;font-weight:800">Cargando el informe…</p>`;strip();
-try{pdf=await getPdf(cl.file)}catch(e){$("scroller").innerHTML=`<div class="card" style="margin:20px">${e.message=="token"?"<b>Falta conectar GitHub</b><p class='muted'>Pega tu token en «Conexión con GitHub», al final del inicio.</p>":"<b>No pude abrir el PDF</b><p class='muted'>Revisa tu conexión e intenta de nuevo.</p>"}<button class="btn p" data-go="home">Ir al inicio</button></div>`;return}
+try{pdf=await getPdf(cl.file)}catch(e){$("scroller").innerHTML=`<div class="card" style="margin:20px">${e.message=="token"?"<b>Falta conectar GitHub</b><p class='muted'>Pega tu token en «Conexión con GitHub», al final del inicio.</p>":/http40[13]/.test(e.message)?"<b>Tu token ya no sirve</b><p class='muted'>GitHub lo rechaza: venció, fue revocado o quedó mal copiado. Crea uno nuevo y pégalo en «Conexión con GitHub», al final del inicio.</p>":"<b>No pude abrir el PDF</b><p class='muted'>Revisa tu conexión e intenta de nuevo.</p>"}<button class="btn p" data-go="home">Ir al inicio</button></div>`;return}
 const p1=await pdf.getPage(1),vp=p1.getViewport({scale:1}),W=$("scroller").clientWidth,ratio=vp.height/vp.width;
 const sc=$("scroller");sc.innerHTML="";boxes=[];
 for(let i=1;i<=pdf.numPages;i++){const d=document.createElement("div");d.className="pg-box";d.style.height=Math.round(W*ratio)+"px";d.dataset.p=i;d.innerHTML=`<span class="pn">${i}</span>`;sc.appendChild(d);boxes.push(d)}
