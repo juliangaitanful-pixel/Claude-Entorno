@@ -37,6 +37,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 .rep b{display:block;line-height:1.25}.rep small{color:var(--mut);font-size:13px}
 .segs{display:flex;gap:3px;margin-top:8px}.segs i{flex:1;height:7px;border-radius:4px;background:var(--line)}
 .segs i.r{background:var(--rd)}.segs i.c{background:var(--acc)}.segs i.d{background:var(--ok)}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 14px}.cat h3{margin:0;font-size:19px;line-height:1.2}.cat .cd{color:var(--mut);font-size:14px;margin:2px 0 10px}.cbar{height:12px;border-radius:7px;background:var(--line);overflow:hidden;display:flex}.cbar i{display:block;height:100%}.cnum{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin:6px 0 12px}.cnum b{color:var(--ink)}.cat .rep{margin:0 0 6px;background:var(--bg)}.pbar{height:7px;border-radius:4px;background:var(--line);margin-top:8px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--rd)}
 .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:0 0 10px}.legend i{display:inline-block;width:12px;height:7px;border-radius:3px;margin-right:4px;vertical-align:middle}
 /* lector */
 #vRead{position:fixed;inset:0;background:#55626a;display:flex;flex-direction:column;z-index:5}
@@ -86,11 +87,10 @@ input.tk{flex:1 1 200px;font:inherit;font-size:16px;padding:10px 12px;border-rad
 <div class="next" id="next"></div>
 </div></header>
 <main class="wrap">
-<div class="sec"><h2>Tus informes</h2>
-<div class="legend"><span><i style="background:var(--line)"></i>sin leer</span><span><i style="background:var(--rd)"></i>leída</span><span><i style="background:var(--acc)"></i>comprobada</span><span><i style="background:var(--ok)"></i>dominada</span></div>
+<div class="sec"><h2>Temas para dominar</h2>
+<div class="legend"><span><i style="background:var(--line)"></i>sin leer</span><span><i style="background:var(--rd)"></i>leído</span><span><i style="background:var(--acc)"></i>comprobado</span><span><i style="background:var(--ok)"></i>dominado</span></div>
 <div id="route"></div>
 <button class="btn w" data-go="notes" style="margin-top:4px">📒 Mis apuntes</button></div>
-<div class="sec"><h2>Biblioteca</h2><p class="muted" style="margin:0 0 10px">Otros informes para leer libremente (todavía sin píldoras).</p><div id="lib"></div></div>
 <div class="sec"><details class="card" id="ghbox"><summary style="font-weight:800;cursor:pointer;min-height:32px">Conexión con GitHub</summary>
 <p>Los PDF y tu progreso viven en tu repositorio privado <b>Claude-Lecturas</b>. Esta página usa tu token (solo con acceso a ese repositorio), guardado únicamente en este navegador.</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap"><input id="tk" class="tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="Token de GitHub"><button class="btn p" id="tkSave">Conectar</button><button class="btn" id="tkOff">Desconectar</button></div>
@@ -216,6 +216,12 @@ q:["¿En qué porcentaje de recomendaciones de chatbots aparecía Oreo?","10 %",
 {t:"Las nuevas reglas",b:35,i:[[28,"Regla 1: conoce al consumidor en el momento y construye algo que valga la pena elegir."],[30,"Regla 2: mide si apareces en las recomendaciones de los agentes y si llegas a la selección final."],[31,"Regla 3: reorganiza la empresa alrededor de cumplir la promesa."]],
 q:["¿Qué recomienda medir Accenture?","Si los agentes te recomiendan y te eligen","Solo los likes en redes","El número de anuncios publicados"],ap:"Lista tres datos de tu marca (precio, disponibilidad, políticas) que deberían quedar claros para una máquina."}]}];
 const LIB=[["07-Accenture-Fjord-Trends-2020.pdf","Fjord Trends 2020","Accenture"],["11-PwC-Whom-Do-Consumers-Trust-2018.pdf","¿En quién confían los consumidores?","PwC 2018"],["12-Deloitte-Global-Marketing-Trends-2020.pdf","Global Marketing Trends 2020","Deloitte"],["13-Deloitte-Global-Marketing-Trends-2022.pdf","Global Marketing Trends 2022","Deloitte"],["18-Brand-Finance-Global-500-2026.pdf","Global 500 2026","Brand Finance"],["21-McKinsey-State-of-Marketing-Europe-2026.pdf","State of Marketing Europe 2026","McKinsey"],["23-BCG-Future-of-Marketing-Agentic-AI-2026.pdf","Marketing en la era de la IA agéntica","BCG 2026"],["26-Accenture-Life-Trends-2027.pdf","Life Trends 2027","Accenture"]];
+const LIBN=[55,15,72,68,55,50,30,59];
+const CATS=[
+{t:"El valor de la marca y el diseño",d:"Cómo demostrar con números que la marca y el diseño generan crecimiento.",r:["mkd","bcg","mkg","lib4"]},
+{t:"Identidad y dirección de arte",d:"Las decisiones de oficio: tipografía, color, sonido, movimiento y lo que premian los mejores.",r:["fro","dad","lib0"]},
+{t:"Consumidor, confianza y cultura",d:"Qué hace que la gente confíe en una marca y hacia dónde va la cultura.",r:["lib1","lib7"]},
+{t:"Marketing y marca en la era de la IA",d:"Cómo cambian la marca y el marketing con agentes y datos.",r:["acc","lib6","lib5","lib2","lib3"]}];
 pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 const K="atajos-marca-v2";let st={r:{},s:{},star:{},days:[]};
 try{const o=JSON.parse(localStorage.getItem(K));if(o)st={...st,...o}}catch(e){}
@@ -268,17 +274,21 @@ let view="home";
 function show(v){view=v;["vHome","vRead","vNotes","vRev"].forEach(x=>$(x).classList.toggle("hidden",x!="v"+v[0].toUpperCase()+v.slice(1)));closeSheet();if(v!="read")window.scrollTo(0,0)}
 const due=()=>{const t=today();return ALL.filter(s=>{const x=S(s.k);return x&&x.n<=t&&(x.d||"")<t})};
 const segs=l=>`<div class="segs">${l.sec.map(s=>`<i class="${["","r","c","d"][level(s.k)]}"></i>`).join("")}</div>`;
+function repInfo(id){const l=LS.find(x=>x.id==id);
+if(l){const ns=l.sec.length,c=k=>l.sec.filter(s=>level(s.k)>=k).length/ns,n=l.sec.filter(s=>S(s.k)).length;return {r:c(1),c:c(2),d:c(3),html:`<button class="rep" data-open="${l.id}"><b>${esc(l.t)}</b><small>${esc(l.f)} · ${n==ns?"leído completo":n+" de "+ns+" secciones"}</small>${segs(l)}</button>`}}
+const i=+id.slice(3),[f,t,a]=LIB[i],N=LIBN[i],x=st.r[id],mx=x?Math.min(x.mx||x.p||1,N):0,fr=mx>=N-1?1:mx/N;
+return {r:fr,c:0,d:0,html:`<button class="rep" data-lib="${i}"><b>${esc(t)}</b><small>${esc(a)} · ${fr>=1?"leído completo":mx?"página "+mx+" de "+N:N+" páginas"} · lectura libre</small><div class="pbar"><i style="width:${fr*100}%"></i></div></button>`}}
 const curLesson=()=>LS.find(l=>l.sec.some(s=>!S(s.k)));
 function home(){show("home");
 $("s1").textContent=ALL.filter(s=>level(s.k)>=1).length+"/"+ALL.length;$("s2").textContent=ALL.filter(s=>level(s.k)>=2).length;$("s3").textContent=ALL.filter(s=>level(s.k)>=3).length;
 const d=due(),cur=curLesson();let h="";
-if(d.length){h=`<span class="tag">Primero · 1 minuto</span><h2>Repaso de lo que ya leíste</h2><p>${Math.min(d.length,3)} preguntas rápidas para que no se te olvide.</p><button class="btn p w" data-go="rev">Hacer el repaso</button>`;
+if(d.length){h=`<span class="tag">Primero · 1 minuto</span><h2>Repaso de lo que ya leíste</h2><p>${Math.min(d.length,3)==1?"Una pregunta rápida":Math.min(d.length,3)+" preguntas rápidas"} para que no se te olvide.</p><button class="btn p w" data-go="rev">Hacer el repaso</button>`;
 if(cur)h+=`<button class="btn w" data-open="${cur.id}" style="margin-top:8px;background:transparent;color:var(--bg);border:1.5px solid rgba(255,255,255,.3)">Saltar y seguir leyendo</button>`}
 else if(cur){const r=st.r[cur.id],ns=cur.sec.findIndex(s=>!S(s.k));h=`<span class="tag">Tu siguiente paso</span><h2>${esc(cur.t)}</h2><p>${esc(cur.f)} · Sección ${ns+1} de ${cur.sec.length}: ${esc(cur.sec[ns].t)}${r&&r.p>1?" · vas en la página "+r.p:""}</p><button class="btn p w" data-open="${cur.id}">${r&&r.p>1?"Seguir leyendo":"Empezar a leer"}</button>`}
 else h=`<span class="tag">¡Todo leído!</span><h2>Terminaste los seis informes</h2><p>Sigue con los repasos para dominarlo todo.</p><button class="btn p w" data-go="notes">Ver mis apuntes</button>`;
 $("next").innerHTML=h;
-$("route").innerHTML=LS.map(l=>{const n=l.sec.filter(s=>S(s.k)).length;return `<button class="rep" data-open="${l.id}"><b>${esc(l.t)}</b><small>${esc(l.f)} · ${n==l.sec.length?"leído completo":n+" de "+l.sec.length+" secciones"}</small>${segs(l)}</button>`}).join("");
-$("lib").innerHTML=LIB.map(([f,t,a],i)=>{const r=st.r["lib"+i];return `<button class="rep" data-lib="${i}"><b>${esc(t)}</b><small>${esc(a)}${r?" · vas en la página "+r.p:""}</small></button>`}).join("")}
+$("route").innerHTML=CATS.map(c=>{const rs=c.r.map(repInfo),n=rs.length,sum=k=>rs.reduce((a,r)=>a+r[k],0)/n,dom=sum("d"),chk=sum("c"),rd=sum("r"),pct=Math.round(dom*100),done=rs.filter(r=>r.r>=.999).length;
+return `<div class="cat"><h3>${esc(c.t)}</h3><p class="cd">${esc(c.d)}</p><div class="cbar"><i style="width:${dom*100}%;background:var(--ok)"></i><i style="width:${(chk-dom)*100}%;background:var(--acc)"></i><i style="width:${(rd-chk)*100}%;background:var(--rd)"></i></div><div class="cnum"><span><b>${pct==100?"¡Tema dominado!":pct+" % dominado"}</b></span><span>${done} de ${n} informes leídos</span></div>${rs.map(r=>r.html).join("")}</div>`}).join("")}
 
 /* ---------- Lector ---------- */
 let ZOOMS=[1,1.5,2,2.5,3],zi=0,baseW=0,ratio=1.4;try{zi=+localStorage.getItem("aula-zoom")||0}catch(e){}
