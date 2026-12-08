@@ -216,6 +216,7 @@ q:["¿En qué porcentaje de recomendaciones de chatbots aparecía Oreo?","10 %",
 {t:"Las nuevas reglas",b:35,i:[[28,"Regla 1: conoce al consumidor en el momento y construye algo que valga la pena elegir."],[30,"Regla 2: mide si apareces en las recomendaciones de los agentes y si llegas a la selección final."],[31,"Regla 3: reorganiza la empresa alrededor de cumplir la promesa."]],
 q:["¿Qué recomienda medir Accenture?","Si los agentes te recomiendan y te eligen","Solo los likes en redes","El número de anuncios publicados"],ap:"Lista tres datos de tu marca (precio, disponibilidad, políticas) que deberían quedar claros para una máquina."}]}];
 const LIB=[["07-Accenture-Fjord-Trends-2020.pdf","Fjord Trends 2020","Accenture"],["11-PwC-Whom-Do-Consumers-Trust-2018.pdf","¿En quién confían los consumidores?","PwC 2018"],["12-Deloitte-Global-Marketing-Trends-2020.pdf","Global Marketing Trends 2020","Deloitte"],["13-Deloitte-Global-Marketing-Trends-2022.pdf","Global Marketing Trends 2022","Deloitte"],["18-Brand-Finance-Global-500-2026.pdf","Global 500 2026","Brand Finance"],["21-McKinsey-State-of-Marketing-Europe-2026.pdf","State of Marketing Europe 2026","McKinsey"],["23-BCG-Future-of-Marketing-Agentic-AI-2026.pdf","Marketing en la era de la IA agéntica","BCG 2026"],["26-Accenture-Life-Trends-2027.pdf","Life Trends 2027","Accenture"]];
+const SPREAD=["01-McKinsey-Business-Value-of-Design.pdf"];
 const LIBN=[55,15,72,68,55,50,30,59];
 const CATS=[
 {t:"El valor de la marca y el diseño",d:"Cómo demostrar con números que la marca y el diseño generan crecimiento.",r:["mkd","bcg","mkg","lib4"]},
@@ -310,7 +311,7 @@ try{pdf=await getPdf(cl.file)}catch(e){$("scroller").innerHTML=`<div class="card
 baseW=$("scroller").clientWidth;const W=baseW*ZOOMS[zi];
 const sc=$("scroller");sc.innerHTML="";boxes=[];
 for(let i=1;i<=pdf.numPages;i++){let v;try{v=(await pdf.getPage(i)).getViewport({scale:1})}catch(e){v={width:600,height:800}}
-const spread=v.width>v.height*1.15,parts=spread?[0,1]:[-1];
+const spread=SPREAD.includes(cl.file)&&v.width>v.height*1.15,parts=spread?[0,1]:[-1];
 for(const h of parts){const d=document.createElement("div");d.className="pg-box";d.dataset.p=i;d.dataset.h=h;d.dataset.r=(v.height/(spread?v.width/2:v.width)).toFixed(4);d.style.width=W+"px";d.style.height=Math.round(W*d.dataset.r)+"px";d.innerHTML=`<span class="pn">${i}${spread?(h?" · der.":" · izq."):""}</span>`;sc.appendChild(d);boxes.push(d)}}
 const end=document.createElement("div");end.className="endpad";end.id="endpad";end.textContent="Fin del informe";sc.appendChild(end);
 if(page>pdf.numPages)page=1;sc.scrollTop=boxFor(page).offsetTop-8;onScroll()}
