@@ -42,19 +42,37 @@ header{background:var(--sea);padding:24px 0 18px}
 .tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 @media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style>
+header{background:var(--sea);padding:24px 0 18px}
+.sub{margin:0 0 16px;max-width:60ch}
+.goal{background:var(--bg);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:14px;font-weight:600}
+.goal .bar{flex:1;height:12px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.stat{background:var(--bg);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:24px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--mut)}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:10px}
+.mod{background:var(--bg);border:0;border-radius:12px;padding:10px 12px;text-align:left;color:inherit;min-height:44px;font-weight:600}
+.mod .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;margin-right:8px}
+.mod.on{outline:2px solid var(--acc)}.mod.lock{opacity:.5;cursor:not-allowed}
+.mod small{display:block;font-size:13px;color:var(--mut);font-weight:400}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc);transition:width .4s}
+.tabs{display:flex;gap:8px;margin:18px 0 0}
+.tab{border:1.5px solid var(--line);background:var(--bg);color:inherit;border-radius:999px;padding:8px 16px;font-weight:600;min-height:44px}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
 <header><div class="wrap">
 <h1>Atajos de marca</h1>
-<p class="sub">Las recomendaciones de las consultoras y los estudios de marca, en tarjetas. Diez minutos al día: lee la pregunta, piensa tu respuesta, voltea y califícate. Lo que sabes vuelve cada vez menos; lo que no, vuelve pronto.</p>
+<p class="sub">Una ruta de seis módulos con lo que recomiendan las consultoras y los estudios de marca. Cada módulo abre con tres ideas, sigue con práctica y casos, y cierra con un reto aplicado a tus proyectos. Diez tarjetas al día bastan.</p>
+<div class="goal"><span>Hoy</span><div class="bar"><i id="gbar"></i></div><span id="sToday">0/10</span></div>
 <div class="stats">
-<div class="stat"><b id="sDue">0</b><span>para hoy</span></div>
 <div class="stat"><b id="sMast">0</b><span>dominadas</span></div>
-<div class="stat"><b id="sSeen">0</b><span>vistas de <em id="sTot">0</em></span></div>
 <div class="stat"><b id="sStreak">0</b><span>días seguidos</span></div>
+<div class="stat"><b id="sReto">0/6</b><span>retos hechos</span></div>
 </div>
 <div class="mods" id="mods"></div>
-<div class="tabs"><button class="tab on" data-v="study">Repasar</button><button class="tab" data-v="browse">Explorar</button></div>
+<div class="tabs"><button class="tab on" data-v="study">Practicar</button><button class="tab" data-v="browse">Ver todo</button></div>
 </div></header>
-
 <style>
 main{padding:22px 0 40px}
 .flash{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:260px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
@@ -78,12 +96,20 @@ main{padding:22px 0 40px}
 .li .a{font-size:16px;margin-top:6px}
 .lvl{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:1px 8px;margin-left:6px;background:var(--line)}
 .lvl.m{background:var(--ok);color:#fff}
+textarea{width:100%;min-height:84px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px}
+textarea:focus-visible{outline:3px solid var(--acc)}
+.mine{margin:0;padding:10px 12px;border-radius:10px;background:var(--sea)}
+.caso{border-color:var(--acc)}
+.ideas{margin:0;padding-left:22px;font-size:18px;line-height:1.45}.ideas li{margin:6px 0}
+.reto{margin-top:16px;background:var(--sea);border-radius:16px;padding:16px}
+.rq{font-weight:700;margin:6px 0 10px}
+.lh{font-size:20px;margin:26px 0 2px}
 .note{font-size:13px;color:var(--mut);margin-top:24px}
 </style>
 <main><div class="wrap">
 <section id="study"></section>
 <section id="browse" class="hidden"><ul class="list" id="list"></ul></section>
-<p class="note">Tu progreso se guarda en este navegador. Las tarjetas resumen en otras palabras lo que recomienda cada fuente; las cifras son las que publica cada firma. Para leer el original, toca el enlace de la fuente.</p>
+<p class="note">Tu progreso y tus retos se guardan en este navegador. Las tarjetas resumen en otras palabras lo que recomienda cada fuente; las cifras son las que publica cada firma. Para leer el original, toca el enlace de la fuente.</p>
 </div></main>
 
 <script>
@@ -170,31 +196,63 @@ const C=[
 ["med","¿Qué métrica predice ventas futuras de marca?","Asociaciones rápidas entre marca y necesidad (First-Fast Response), sumadas a tres o más métodos de medición.","BCG la reporta más predictiva que el recuerdo espontáneo.","bcg25"],
 ["med","¿Cada cuánto medir la percepción de marca?","En tiempo real, con escucha social e investigación digital ágil, no solo trimestralmente.","McKinsey lo llama gestionar la marca como ciencia.","mkg"]
 ];
-const K="atajos-marca-v1";let st={c:{},days:[]};try{st=JSON.parse(localStorage.getItem(K))||st}catch(e){}
+
+C.push(
+["est","Caso: tu cliente quiere recortar a la mitad la pauta de marca este trimestre para cumplir ventas. ¿Qué le propones?","Proteger una base de inversión en marca (cerca de 60/40) y mostrarle el costo de recuperar la cuota con tres escenarios.","Recortar 1 cuesta 1,92 recuperarlo (BCG); los escenarios vienen de Brand Finance.","bcg25"],
+["dis","Caso: una marca de 40 años quiere un rebranding total porque 'se ve vieja'. ¿Por dónde empiezas?","Identifico sus elementos reconocibles y los reinterpreto: renovar sin borrar.","Cambiar identidades de golpe genera rechazo; las marcas fuertes juegan con su propio código.","lip"],
+["dis","Caso: el equipo de redes hace piezas que no parecen de la marca. ¿Qué haces?","Defino qué es fijo, qué es flexible y qué es libre, y lo gobierno con guías que dejen espacio para experimentar.","Así se gana flexibilidad sin perder reconocimiento.","fro"],
+["art","Caso: para la campaña te proponen fotos 100 % generadas con IA de gente sonriendo. ¿Qué ajustas?","Priorizo momentos humanos reales o técnicas en cámara, y uso la IA solo donde aporta sin verse genérica.","El público distingue lo real de lo sintético y premia lo real.","get"],
+["con","Caso: la marca quiere comunicar su propósito sostenible. ¿Qué exiges antes de publicar?","Pruebas verificables y coherencia con lo que la marca hace; si no las hay, primero actuar y después contar.","El propósito solo mueve el negocio cuando se demuestra con hechos.","del"],
+["med","Caso: el director financiero dice que la marca 'no se puede medir'. ¿Qué propones?","Un sistema con tres métodos (mix, incrementalidad y atribución) más una métrica predictiva de asociación de marca.","Medir con varios métodos y con indicadores rápidos es lo que hacen los equipos más maduros.","mke"],
+["ia","Caso: tu cliente quiere aparecer cuando la gente compra con asistentes de IA. ¿Qué le dices?","Estructurar y hacer verificables los datos de producto, precio y disponibilidad, cuidar las fuentes abiertas y medir si el agente lo recomienda.","Los agentes deciden la lista corta antes de que la persona vea la marca.","acc"]
+);
+const ORD=["est","dis","art","con","med","ia"];
+const L={
+est:{t:"La marca es un activo que se gestiona con números.",i:["Invertir de forma sostenida se acumula; recortar cuesta casi el doble recuperarlo.","El valor que percibe la gente es funcional y emocional, sobre una base de calidad.","La salud de una marca se mide: familiaridad, consideración, recomendación y precio."],r:"Toma uno de tus proyectos. ¿Qué tres elementos de valor entrega hoy, y qué beneficio emocional le sumarías?"},
+dis:{t:"Diseñar una marca es diseñar un sistema, no un logo.",i:["Decide qué es fijo, qué es flexible y qué es libre.","Evoluciona desde el ADN de la marca: reinterpreta, no borres.","Cuando la ejecución se abarata, el criterio es la ventaja."],r:"Para uno de tus proyectos, escribe qué elementos de su identidad serían fijos, cuáles flexibles y cuáles libres."},
+art:{t:"La dirección de arte decide cómo se siente una marca.",i:["Que se vea hecho, no generado: técnicas en cámara, textura, gesto.","Momentos humanos y locales antes que imagen de catálogo.","Imperfección y humor con intención, dentro de una guía que mantenga la marca reconocible."],r:"Describe en palabras tres decisiones de imagen para tu proyecto (luz, textura, personas) y por qué."},
+con:{t:"La confianza pesa en la compra casi tanto como el precio.",i:["El propósito vale si se demuestra con hechos.","Pedir datos es un intercambio: di qué gana la persona.","Habla de los valores de tu público, no de los tuyos."],r:"Escribe la promesa de tu proyecto en una frase, y una prueba verificable de que la cumples."},
+med:{t:"Lo que no se mide es lo primero que se recorta.",i:["Combina métodos: mix, incrementalidad y atribución.","Suma métricas rápidas y predictivas a las clásicas.","Mide la percepción en tiempo real, no solo cada trimestre."],r:"Elige un indicador que conecte tu trabajo de marca con un resultado de negocio, y explica cómo lo medirías."},
+ia:{t:"Ahora también diseñas para algoritmos.",i:["Haz verificables los datos de tu marca para los agentes de IA.","Usa IA en lo repetitivo y deja el juicio humano en lo clave.","Lo homogéneo es el mayor riesgo: protege lo que te hace distinto."],r:"¿Qué encontraría hoy un agente de IA sobre tu proyecto? Lista tres datos que deberías volver claros y verificables."}
+};
+
+const K="atajos-marca-v2";let st={c:{},days:[],open:{},reto:{},log:{}};try{const o=JSON.parse(localStorage.getItem(K)||localStorage.getItem("atajos-marca-v1"));if(o)st={...st,...o}}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
-const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
-const addDays=(s,n)=>{const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d+n);return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")};
-const GAP=[0,1,3,7,16,35];
-const cards=C.map((c,i)=>({id:"c"+i,m:c[0],q:c[1],a:c[2],e:c[3],s:S[c[4]]}));
-let mod="";
+const fmt=t=>t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");
+const today=()=>fmt(new Date());
+const addDays=(s,n)=>{const [y,m,d]=s.split("-").map(Number);return fmt(new Date(y,m-1,d+n))};
+const GAP=[0,1,3,7,16,35],GOAL=10,NEWMAX=6;
+const cards=C.map((c,i)=>({id:"c"+i,m:c[0],q:c[1],a:c[2],e:c[3],s:S[c[4]],caso:c[1].startsWith("Caso:")}));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const box=id=>(st.c[id]||{}).b||0;
+const seen=id=>!!st.c[id];
 const due=id=>{const r=st.c[id];return !r||r.n<=today()};
+const of=m=>cards.filter(c=>c.m==m);
+const unlocked=m=>{const i=ORD.indexOf(m);if(i==0)return true;const p=of(ORD[i-1]);return p.filter(c=>seen(c.id)).length/p.length>=.6};
+const doneToday=()=>st.log[today()]||0;
 function streak(){const s=new Set(st.days);let n=0,d=today();if(!s.has(d))d=addDays(d,-1);while(s.has(d)){n++;d=addDays(d,-1)}return n}
-function stats(){const pool=cards.filter(c=>!mod||c.m==mod);sDue.textContent=pool.filter(c=>due(c.id)).length;sMast.textContent=cards.filter(c=>box(c.id)>=4).length;sSeen.textContent=cards.filter(c=>st.c[c.id]).length;sTot.textContent=cards.length;sStreak.textContent=streak();
-mods.innerHTML=Object.entries(M).map(([k,n])=>{const p=cards.filter(c=>c.m==k),d=p.filter(c=>box(c.id)>=4).length;return `<button class="mod${mod==k?" on":""}" data-m="${k}">${esc(n)}<small>${d} de ${p.length} dominadas</small><div class="bar"><i style="width:${d/p.length*100}%"></i></div></button>`}).join("")}
-let q=[],cur=null,shown=false;
-function queue(){q=cards.filter(c=>(!mod||c.m==mod)&&due(c.id)).sort((a,b)=>box(a.id)-box(b.id)).slice(0,12)}
-function render(){const el=study;cur=q[0];if(!cur){el.innerHTML=`<div class="flash done"><h2>Listo por hoy</h2><p class="e">${mod?"No quedan tarjetas pendientes en este módulo.":"Repasaste todo lo pendiente."} Vuelve mañana: las tarjetas regresan justo antes de que las olvides.</p><button class="btn p" id="more">Repasar algunas más</button></div>`;return}
-el.innerHTML=`<div class="flash"><span class="tag">${esc(M[cur.m])} · quedan ${q.length}</span><p class="q">${esc(cur.q)}</p><div id="back" class="${shown?"":"hidden"}"><p class="a">${esc(cur.a)}</p><p class="e">${esc(cur.e)}</p><p class="src">Fuente: <a href="${esc(cur.s[1])}" target="_blank" rel="noopener">${esc(cur.s[0])} ↗</a></p></div></div><div class="acts">${shown?`<button class="btn" data-r="0">Otra vez<small>en un rato</small></button><button class="btn p" data-r="1">Lo sabía<small>${GAP[Math.min(box(cur.id)+1,5)]} día(s)</small></button><button class="btn g" data-r="2">Fácil<small>${GAP[Math.min(box(cur.id)+2,5)]} días</small></button>`:`<button class="btn p show" id="flip">Ver respuesta</button>`}</div>`}
-function rate(r){const t=today();let b=box(cur.id);b=r==0?0:Math.min(b+r,5);st.c[cur.id]={b,n:r==0?t:addDays(t,GAP[b])};if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-60);save();q.shift();if(r==0)q.push(cur);shown=false;stats();render()}
-function list(){listEl.innerHTML=cards.filter(c=>!mod||c.m==mod).map(c=>{const b=box(c.id);return `<li class="li"><span class="tag">${esc(M[c.m])}</span>${st.c[c.id]?`<span class="lvl${b>=4?" m":""}">${b>=4?"dominada":"nivel "+b}</span>`:""}<p class="q">${esc(c.q)}</p><p class="a">${esc(c.a)}</p><p class="e">${esc(c.e)}</p><p class="src">Fuente: <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])} ↗</a></p></li>`}).join("")}
-const study=document.getElementById("study"),listEl=document.getElementById("list"),mods=document.getElementById("mods");
-const sDue=document.getElementById("sDue"),sMast=document.getElementById("sMast"),sSeen=document.getElementById("sSeen"),sTot=document.getElementById("sTot"),sStreak=document.getElementById("sStreak");
-study.addEventListener("click",e=>{if(e.target.closest("#flip")){shown=true;render()}const r=e.target.closest("[data-r]");if(r)rate(+r.dataset.r);if(e.target.closest("#more")){q=cards.filter(c=>!mod||c.m==mod).sort(()=>Math.random()-.5).slice(0,6);render()}});
-mods.addEventListener("click",e=>{const b=e.target.closest(".mod");if(!b)return;mod=mod==b.dataset.m?"":b.dataset.m;shown=false;stats();queue();render();list()});
-document.querySelector(".tabs").addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x==t));study.parentElement.querySelector("#study").classList.toggle("hidden",t.dataset.v!="study");document.getElementById("browse").classList.toggle("hidden",t.dataset.v!="browse");if(t.dataset.v=="browse")list()});
-document.addEventListener("keydown",e=>{if(document.getElementById("study").classList.contains("hidden")||!cur)return;if(!shown&&(e.key==" "||e.key=="Enter")){e.preventDefault();shown=true;render()}else if(shown&&["1","2","3"].includes(e.key))rate(+e.key-1)});
+let mod="",q=[],cur=null,shown=false,mine="",view="study";
+const $=id=>document.getElementById(id);
+function stats(){const d=doneToday();$("sToday").textContent=Math.min(d,GOAL)+"/"+GOAL;$("gbar").style.width=Math.min(d/GOAL,1)*100+"%";$("sMast").textContent=cards.filter(c=>box(c.id)>=4).length+"/"+cards.length;$("sStreak").textContent=streak();$("sReto").textContent=ORD.filter(m=>(st.reto[m]||"").trim().length>20).length+"/6";
+$("mods").innerHTML=ORD.map((k,i)=>{const p=of(k),d=p.filter(c=>box(c.id)>=4).length,u=unlocked(k);return `<button class="mod${mod==k?" on":""}${u?"":" lock"}" data-m="${k}" ${u?"":"disabled"}><span class="n">${i+1}</span>${esc(M[k])}<small>${u?d+" de "+p.length+" dominadas":"Se abre al ver el 60 % del módulo "+i}</small><div class="bar"><i style="width:${d/p.length*100}%"></i></div></button>`}).join("")}
+function queue(){const open=ORD.filter(unlocked).filter(m=>!mod||m==mod);let rev=cards.filter(c=>open.includes(c.m)&&seen(c.id)&&due(c.id));let nw=cards.filter(c=>open.includes(c.m)&&!seen(c.id));nw=nw.sort((a,b)=>ORD.indexOf(a.m)-ORD.indexOf(b.m)).slice(0,NEWMAX);q=[...rev.sort(()=>Math.random()-.5),...nw].slice(0,12)}
+function lesson(m){const l=L[m];return `<div class="flash lesson"><span class="tag">Módulo ${ORD.indexOf(m)+1} · ${esc(M[m])}</span><p class="q">${esc(l.t)}</p><p class="e">Antes de practicar, tres ideas para colgar todo lo demás:</p><ol class="ideas">${l.i.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="e">Al final del módulo tendrás un reto para aplicarlo a tus proyectos.</p></div><div class="acts"><button class="btn p show" data-open="${m}">Empezar a practicar</button></div>`}
+function reto(m){const l=L[m];return `<div class="reto"><span class="tag">Reto del módulo ${ORD.indexOf(m)+1}</span><p class="rq">${esc(l.r)}</p><textarea data-reto="${m}" placeholder="Escribe aquí; se guarda solo.">${esc(st.reto[m]||"")}</textarea></div>`}
+function render(){const el=$("study");cur=q[0];
+if(cur&&!st.open[cur.m]){el.innerHTML=lesson(cur.m);return}
+if(!cur){const m=mod||ORD.filter(unlocked).pop();el.innerHTML=`<div class="flash done"><h2>${doneToday()>=GOAL?"Meta de hoy cumplida":"Nada pendiente por ahora"}</h2><p class="e">Las tarjetas vuelven justo antes de que las olvides. Mientras tanto, el paso que más afianza lo aprendido es aplicarlo.</p></div>${reto(m)}<div class="acts"><button class="btn show" id="more">Repasar algunas más</button></div>`;return}
+el.innerHTML=`<div class="flash${cur.caso?" caso":""}"><span class="tag">${cur.caso?"Caso · ":""}${esc(M[cur.m])} · quedan ${q.length}</span><p class="q">${esc(cur.caso?cur.q.replace(/^Caso:\s*/,""):cur.q)}</p>${shown?`${mine.trim()?`<p class="mine"><b>Tu respuesta:</b> ${esc(mine)}</p>`:""}<p class="a">${esc(cur.a)}</p><p class="e">${esc(cur.e)}</p><p class="src">Fuente: <a href="${esc(cur.s[1])}" target="_blank" rel="noopener">${esc(cur.s[0])} ↗</a></p>`:`<textarea id="mine" placeholder="Escribe tu respuesta antes de ver la del experto (opcional, pero te ayuda a recordar)">${esc(mine)}</textarea>`}</div><div class="acts">${shown?`<button class="btn" data-r="0">No la sabía<small>vuelve hoy</small></button><button class="btn p" data-r="1">Más o menos<small>en ${GAP[Math.min(box(cur.id)+1,5)]} día(s)</small></button><button class="btn g" data-r="2">La sabía<small>en ${GAP[Math.min(box(cur.id)+2,5)]} días</small></button>`:`<button class="btn p show" id="flip">Ver respuesta</button>`}</div>`}
+function rate(r){const t=today();let b=box(cur.id);b=r==0?0:Math.min(b+r,5);st.c[cur.id]={b,n:r==0?t:addDays(t,GAP[b])};if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-90);st.log[t]=(st.log[t]||0)+1;save();q.shift();if(r==0)q.push(cur);shown=false;mine="";const before=ORD.filter(unlocked).length;stats();if(ORD.filter(unlocked).length>before){queue()}render()}
+function list(){$("list").innerHTML=ORD.map(m=>`<h3 class="lh">${ORD.indexOf(m)+1}. ${esc(M[m])}${unlocked(m)?"":" · bloqueado"}</h3><p class="e">${esc(L[m].t)}</p>`+(unlocked(m)?of(m).map(c=>{const b=box(c.id);return `<li class="li">${seen(c.id)?`<span class="lvl${b>=4?" m":""}">${b>=4?"dominada":"nivel "+b}</span>`:`<span class="lvl">nueva</span>`}<p class="q">${esc(c.q)}</p><p class="a">${esc(c.a)}</p><p class="src">Fuente: <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])} ↗</a></p></li>`}).join("")+reto(m):"")).join("")}
+document.addEventListener("click",e=>{const t=e.target;
+if(t.closest("#flip")){shown=true;render();return}
+const o=t.closest("[data-open]");if(o){st.open[o.dataset.open]=1;save();render();return}
+const r=t.closest("[data-r]");if(r){rate(+r.dataset.r);return}
+if(t.closest("#more")){const open=ORD.filter(unlocked);q=cards.filter(c=>open.includes(c.m)&&(!mod||c.m==mod)).sort(()=>Math.random()-.5).slice(0,6);render();return}
+const b=t.closest(".mod");if(b&&!b.disabled){mod=mod==b.dataset.m?"":b.dataset.m;shown=false;mine="";stats();queue();render();if(view=="browse")list();return}
+const tb=t.closest(".tab");if(tb){view=tb.dataset.v;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x==tb));$("study").classList.toggle("hidden",view!="study");$("browse").classList.toggle("hidden",view!="browse");if(view=="browse")list()}});
+document.addEventListener("input",e=>{if(e.target.id=="mine")mine=e.target.value;const m=e.target.dataset&&e.target.dataset.reto;if(m){st.reto[m]=e.target.value;save();stats()}});
+document.addEventListener("keydown",e=>{if(view!="study"||!cur||e.target.tagName=="TEXTAREA")return;if(!shown&&e.key=="Enter"){e.preventDefault();shown=true;render()}else if(shown&&["1","2","3"].includes(e.key))rate(+e.key-1)});
 stats();queue();render();
 }
 </script>
