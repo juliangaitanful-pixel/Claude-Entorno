@@ -119,7 +119,7 @@ plan.addEventListener("input",e=>{if(e.target.tagName!="TEXTAREA")return;const k
 prog();
 say("Conectando con tu cuenta…");
 const wait=setTimeout(()=>{if(!col)say("Sin conexión con tu cuenta: tus notas quedan en este navegador")},10000);
-claude.use("db").then(db=>{
+(typeof claude!="undefined"&&claude.use?claude.use("db"):Promise.resolve(null)).then(db=>{
 if(!db){clearTimeout(wait);say("Sin conexión con tu cuenta: tus notas quedan en este navegador");return}
 const c=db.collection("notas");let first=true;
 c.onSnapshot(snap=>{clearTimeout(wait);col=c;const seen=new Set();
