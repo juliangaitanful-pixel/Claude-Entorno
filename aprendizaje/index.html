@@ -104,12 +104,25 @@ textarea:focus-visible{outline:3px solid var(--acc)}
 .reto{margin-top:16px;background:var(--sea);border-radius:16px;padding:16px}
 .rq{font-weight:700;margin:6px 0 10px}
 .lh{font-size:20px;margin:26px 0 2px}
+.syncl{font-size:14px;color:var(--mut);margin:20px 0 6px}
+.gh{border:1px solid var(--line);border-radius:14px;padding:12px 14px}.gh summary{cursor:pointer;font-weight:700;min-height:28px}
+.gh ol{padding-left:20px}.gh a{color:var(--acc)}
+.tkrow{display:flex;gap:8px;flex-wrap:wrap}.tkrow input{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
 .note{font-size:13px;color:var(--mut);margin-top:24px}
 </style>
 <main><div class="wrap">
 <section id="study"></section>
 <section id="browse" class="hidden"><ul class="list" id="list"></ul></section>
-<p class="note">Tu progreso y tus retos se guardan en este navegador. Las tarjetas resumen en otras palabras lo que recomienda cada fuente; las cifras son las que publica cada firma. Para leer el original, toca el enlace de la fuente.</p>
+  <p id="sync" role="status" class="syncl"></p>
+<details class="gh"><summary>Guardar el progreso en GitHub</summary>
+<p>Tu progreso y tus retos se guardan en <b>Claude-Lecturas/progreso/atajos-marca.json</b> (privado) y se cargan en cualquier dispositivo.</p>
+<ol><li>En GitHub abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Settings → Fine-grained tokens → Generate new token</a>.</li>
+<li>En <b>Repository access</b> elige <b>Only select repositories</b> y marca solo <b>Claude-Lecturas</b>.</li>
+<li>En <b>Permissions → Contents</b> elige <b>Read and write</b>. Genera el token y cópialo.</li>
+<li>Pégalo aquí. Queda guardado solo en este navegador; repítelo una vez en cada dispositivo.</li></ol>
+<div class="tkrow"><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="Token de GitHub"><button class="btn p" id="tkSave">Conectar</button><button class="btn" id="tkOff">Desconectar</button></div>
+</details>
+<p class="note">Sin GitHub conectado, tu progreso y tus retos se guardan solo en este navegador. Las tarjetas resumen en otras palabras lo que recomienda cada fuente; las cifras son las que publica cada firma. Para leer el original, toca el enlace de la fuente.</p>
 </div></main>
 
 <script>
@@ -217,7 +230,7 @@ ia:{t:"Ahora también diseñas para algoritmos.",i:["Haz verificables los datos 
 };
 
 const K="atajos-marca-v2";let st={c:{},days:[],open:{},reto:{},log:{}};try{const o=JSON.parse(localStorage.getItem(K)||localStorage.getItem("atajos-marca-v1"));if(o)st={...st,...o}}catch(e){}
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){};if(typeof push=="function")push()};
 const fmt=t=>t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");
 const today=()=>fmt(new Date());
 const addDays=(s,n)=>{const [y,m,d]=s.split("-").map(Number);return fmt(new Date(y,m-1,d+n))};
@@ -242,7 +255,7 @@ function render(){const el=$("study");cur=q[0];
 if(cur&&!st.open[cur.m]){el.innerHTML=lesson(cur.m);return}
 if(!cur){const m=mod||ORD.filter(unlocked).pop();el.innerHTML=`<div class="flash done"><h2>${doneToday()>=GOAL?"Meta de hoy cumplida":"Nada pendiente por ahora"}</h2><p class="e">Las tarjetas vuelven justo antes de que las olvides. Mientras tanto, el paso que más afianza lo aprendido es aplicarlo.</p></div>${reto(m)}<div class="acts"><button class="btn show" id="more">Repasar algunas más</button></div>`;return}
 el.innerHTML=`<div class="flash${cur.caso?" caso":""}"><span class="tag">${cur.caso?"Caso · ":""}${esc(M[cur.m])} · quedan ${q.length}</span><p class="q">${esc(cur.caso?cur.q.replace(/^Caso:\s*/,""):cur.q)}</p>${shown?`${mine.trim()?`<p class="mine"><b>Tu respuesta:</b> ${esc(mine)}</p>`:""}<p class="a">${esc(cur.a)}</p><p class="e">${esc(cur.e)}</p><p class="src">Fuente: <a href="${esc(cur.s[1])}" target="_blank" rel="noopener">${esc(cur.s[0])} ↗</a></p>`:`<textarea id="mine" placeholder="Escribe tu respuesta antes de ver la del experto (opcional, pero te ayuda a recordar)">${esc(mine)}</textarea>`}</div><div class="acts">${shown?`<button class="btn" data-r="0">No la sabía<small>vuelve hoy</small></button><button class="btn p" data-r="1">Más o menos<small>en ${GAP[Math.min(box(cur.id)+1,5)]} día(s)</small></button><button class="btn g" data-r="2">La sabía<small>en ${GAP[Math.min(box(cur.id)+2,5)]} días</small></button>`:`<button class="btn p show" id="flip">Ver respuesta</button>`}</div>`}
-function rate(r){const t=today();let b=box(cur.id);b=r==0?0:Math.min(b+r,5);st.c[cur.id]={b,n:r==0?t:addDays(t,GAP[b])};if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-90);st.log[t]=(st.log[t]||0)+1;save();q.shift();if(r==0)q.push(cur);shown=false;mine="";const before=ORD.filter(unlocked).length;stats();if(ORD.filter(unlocked).length>before){queue()}render()}
+function rate(r){const t=today();let b=box(cur.id);b=r==0?0:Math.min(b+r,5);st.c[cur.id]={b,n:r==0?t:addDays(t,GAP[b]),t:Date.now()};if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-90);st.log[t]=(st.log[t]||0)+1;save();q.shift();if(r==0)q.push(cur);shown=false;mine="";const before=ORD.filter(unlocked).length;stats();if(ORD.filter(unlocked).length>before){queue()}render()}
 function list(){$("list").innerHTML=ORD.map(m=>`<h3 class="lh">${ORD.indexOf(m)+1}. ${esc(M[m])}${unlocked(m)?"":" · bloqueado"}</h3><p class="e">${esc(L[m].t)}</p>`+(unlocked(m)?of(m).map(c=>{const b=box(c.id);return `<li class="li">${seen(c.id)?`<span class="lvl${b>=4?" m":""}">${b>=4?"dominada":"nivel "+b}</span>`:`<span class="lvl">nueva</span>`}<p class="q">${esc(c.q)}</p><p class="a">${esc(c.a)}</p><p class="src">Fuente: <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])} ↗</a></p></li>`}).join("")+reto(m):"")).join("")}
 document.addEventListener("click",e=>{const t=e.target;
 if(t.closest("#flip")){shown=true;render();return}
@@ -251,9 +264,39 @@ const r=t.closest("[data-r]");if(r){rate(+r.dataset.r);return}
 if(t.closest("#more")){const open=ORD.filter(unlocked);q=cards.filter(c=>open.includes(c.m)&&(!mod||c.m==mod)).sort(()=>Math.random()-.5).slice(0,6);render();return}
 const b=t.closest(".mod");if(b&&!b.disabled){mod=mod==b.dataset.m?"":b.dataset.m;shown=false;mine="";stats();queue();render();if(view=="browse")list();return}
 const tb=t.closest(".tab");if(tb){view=tb.dataset.v;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x==tb));$("study").classList.toggle("hidden",view!="study");$("browse").classList.toggle("hidden",view!="browse");if(view=="browse")list()}});
-document.addEventListener("input",e=>{if(e.target.id=="mine")mine=e.target.value;const m=e.target.dataset&&e.target.dataset.reto;if(m){st.reto[m]=e.target.value;save();stats()}});
+document.addEventListener("input",e=>{if(e.target.id=="mine")mine=e.target.value;const m=e.target.dataset&&e.target.dataset.reto;if(m){st.reto[m]=e.target.value;st.rt=st.rt||{};st.rt[m]=Date.now();save();stats()}});
 document.addEventListener("keydown",e=>{if(view!="study"||!cur||e.target.tagName=="TEXTAREA")return;if(!shown&&e.key=="Enter"){e.preventDefault();shown=true;render()}else if(shown&&["1","2","3"].includes(e.key))rate(+e.key-1)});
-stats();queue();render();
+
+const REPO="juliangaitanful-pixel/Claude-Lecturas",PATH="progreso/atajos-marca.json",TK="atajos-gh-token";
+let tok="";try{tok=localStorage.getItem(TK)||""}catch(e){}
+let sha=null,timer=null,busy=false,again=false;
+const say=t=>{const el=$("sync");if(el)el.textContent=t};
+const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
+const api=(o={})=>fetch("https://api.github.com/repos/"+REPO+"/contents/"+PATH,{...o,headers:{Authorization:"Bearer "+tok,Accept:"application/vnd.github+json","Content-Type":"application/json"},cache:"no-store"});
+function merge(r){if(!r||typeof r!="object")return;
+for(const [id,v] of Object.entries(r.c||{})){const l=st.c[id];if(!l||(v.t||0)>(l.t||0))st.c[id]=v}
+st.days=[...new Set([...(st.days||[]),...(r.days||[])])].sort().slice(-90);
+for(const [d,n] of Object.entries(r.log||{}))st.log[d]=Math.max(st.log[d]||0,n);
+st.open={...(r.open||{}),...st.open};st.rt=st.rt||{};
+for(const [m,txt] of Object.entries(r.reto||{})){if(((r.rt||{})[m]||0)>(st.rt[m]||0)){st.reto[m]=txt;st.rt[m]=r.rt[m]}}}
+async function pull(){if(!tok){say("Progreso solo en este navegador. Conecta GitHub para guardarlo en tu repositorio.");return}
+say("Trayendo tu progreso de GitHub…");
+try{const res=await api();if(res.status==404){sha=null;say("Conectado. Aún no hay progreso en GitHub; se creará al practicar.");doPush();return}
+if(!res.ok){say(res.status==401||res.status==403?"El token no tiene acceso. Revísalo abajo.":"No se pudo leer GitHub ("+res.status+").");return}
+const j=await res.json();sha=j.sha;merge(JSON.parse(b64d(j.content)));try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}
+stats();queue();render();say("Sincronizado con GitHub ✓")}catch(e){say("Sin conexión con GitHub; se guarda aquí y se sube después.")}}
+function push(){if(!tok)return;clearTimeout(timer);say("Cambios pendientes de subir…");timer=setTimeout(doPush,2500)}
+async function doPush(){if(!tok)return;if(busy){again=true;return}busy=true;
+try{for(let i=0;i<2;i++){const body={message:"Progreso de estudio "+today(),content:b64e(JSON.stringify(st,null,1))};if(sha)body.sha=sha;
+const res=await api({method:"PUT",body:JSON.stringify(body)});
+if(res.ok){sha=(await res.json()).content.sha;say("Guardado en GitHub ✓");break}
+if(res.status==409||res.status==422){const g=await api();if(g.ok){const j=await g.json();sha=j.sha;merge(JSON.parse(b64d(j.content)))}else sha=null;continue}
+say(res.status==401||res.status==403?"El token no tiene permiso de escritura. Revísalo abajo.":"No se pudo guardar en GitHub ("+res.status+").");break}}
+catch(e){say("Sin conexión; se subirá al volver.")}
+busy=false;if(again){again=false;doPush()}}
+document.addEventListener("click",e=>{if(e.target.id=="tkSave"){tok=$("tk").value.trim();try{tok?localStorage.setItem(TK,tok):localStorage.removeItem(TK)}catch(x){};$("tk").value="";pull()}
+if(e.target.id=="tkOff"){tok="";try{localStorage.removeItem(TK)}catch(x){};say("Desconectado de GitHub.")}});
+stats();queue();render();pull();
 }
 </script>
 </body>
