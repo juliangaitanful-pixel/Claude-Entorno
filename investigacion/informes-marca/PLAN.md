@@ -1,6 +1,6 @@
 # Plan de lectura: diseño y gestión de marca
 
-30 informes en cinco tramos, unas 12 semanas a dos o tres por semana.
+28 informes en cinco tramos, unas 12 semanas a dos o tres por semana.
 
 **Cómo usarlo en GitHub:** toca el lápiz (Edit) de este archivo, cambia `[ ]` por `[x]` cuando termines un informe y escribe tus notas debajo de cada uno, en la línea que empieza por `> Notas:`. Luego guarda con **Commit changes**. Todo queda en el historial del repositorio y yo lo puedo leer.
 
