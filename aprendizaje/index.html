@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atajos de marca</title>
+<meta name="claude:search" content="Herramienta de estudio con tarjetas de repaso espaciado sobre gestión, diseño de identidad y dirección de arte de marca, con los atajos y recomendaciones de consultoras y estudios como McKinsey, BCG, Bain, Deloitte, Accenture, Interbrand, Lippincott, Frontify, D&AD y Adobe. Muestra progreso por módulo, racha diaria y enlaza a cada informe original.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: entrenador de bolsillo, directo y alentador
+   IDEA: mazo de tarjetas de estudio con su caja de repaso (sistema Leitner)
+   PICTURE: la tarjeta de hoy, grande, que se voltea; arriba el avance por módulo
+   COLOUR+TYPE: tierra #fbfbf2, mar #bfe3ee, tinta #13242e, magenta #d6127e; Overpass
+   LAYOUT: progreso arriba, tarjeta al centro, botones de respuesta abajo; pestaña de explorar */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--sea:light-dark(#bfe3ee,#16323e);--mut:light-dark(#53646c,#93a7ae);--acc:#d6127e;--line:light-dark(#e3e2d3,#20363f);--card:light-dark(#fff,#112631);--ok:light-dark(#1f7a4d,#4fc48a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-weight:800;font-size:clamp(30px,6vw,42px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--sea);padding:24px 0 18px}
+.sub{margin:0 0 16px;color:var(--ink);max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.stat{background:var(--bg);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:26px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--mut)}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.mod{background:var(--bg);border:0;border-radius:12px;padding:10px 12px;text-align:left;color:inherit;min-height:44px}
+.mod.on{outline:2px solid var(--acc)}
+.mod small{display:block;font-size:13px;color:var(--mut)}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc);transition:width .4s}
+.tabs{display:flex;gap:8px;margin:18px 0 0}
+.tab{border:1.5px solid var(--line);background:var(--bg);color:inherit;border-radius:999px;padding:8px 16px;font-weight:600;min-height:44px}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header><div class="wrap">
+<h1>Atajos de marca</h1>
+<p class="sub">Las recomendaciones de las consultoras y los estudios de marca, en tarjetas. Diez minutos al día: lee la pregunta, piensa tu respuesta, voltea y califícate. Lo que sabes vuelve cada vez menos; lo que no, vuelve pronto.</p>
+<div class="stats">
+<div class="stat"><b id="sDue">0</b><span>para hoy</span></div>
+<div class="stat"><b id="sMast">0</b><span>dominadas</span></div>
+<div class="stat"><b id="sSeen">0</b><span>vistas de <em id="sTot">0</em></span></div>
+<div class="stat"><b id="sStreak">0</b><span>días seguidos</span></div>
+</div>
+<div class="mods" id="mods"></div>
+<div class="tabs"><button class="tab on" data-v="study">Repasar</button><button class="tab" data-v="browse">Explorar</button></div>
+</div></header>
+
+<style>
+main{padding:22px 0 40px}
+.flash{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:260px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.tag{font-size:13px;font-weight:600;color:var(--acc)}
+.q{font-weight:800;font-size:clamp(21px,4.5vw,26px);line-height:1.2;margin:0}
+.a{font-size:18px;line-height:1.45;margin:0;padding-left:12px;border-left:3px solid var(--acc)}
+.e{color:var(--mut);margin:0}
+.src{font-size:14px;color:var(--mut)}.src a{color:inherit;font-weight:600}
+.hidden{display:none}
+.acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.btn{border:0;border-radius:12px;padding:12px 8px;font-weight:800;min-height:48px;background:var(--line);color:var(--ink)}
+.btn small{display:block;font-weight:400;font-size:12px;color:inherit;opacity:.8}
+.btn.p{background:var(--acc);color:#fff}
+.btn.g{background:var(--ok);color:#fff}
+.show{grid-column:1/-1}
+.done{text-align:center;padding:40px 10px}
+.done h2{font-size:28px;margin:0 0 8px}
+.list{list-style:none;padding:0;margin:0}
+.li{border-bottom:1px solid var(--line);padding:14px 0}
+.li .q{font-size:17px}
+.li .a{font-size:16px;margin-top:6px}
+.lvl{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:1px 8px;margin-left:6px;background:var(--line)}
+.lvl.m{background:var(--ok);color:#fff}
+.note{font-size:13px;color:var(--mut);margin-top:24px}
+</style>
+<main><div class="wrap">
+<section id="study"></section>
+<section id="browse" class="hidden"><ul class="list" id="list"></ul></section>
+<p class="note">Tu progreso se guarda en este navegador. Las tarjetas resumen en otras palabras lo que recomienda cada fuente; las cifras son las que publica cada firma. Para leer el original, toca el enlace de la fuente.</p>
+</div></main>
+
+<script>
+{
+const M={est:"Estrategia y valor",dis:"Identidad y sistemas",art:"Dirección de arte",con:"Confianza y propósito",med:"Medición",ia:"Marca e IA"};
+const S={
+bcg25:["BCG 2025","https://www.bcg.com/publications/2025/building-lasting-brand-equity-in-the-age-of-ai"],
+bcg26:["BCG 2026","https://www.bcg.com/assets/2026/executive-perspectives-future-of-functions-marketing.pdf"],
+mke:["McKinsey 2025","https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/past-forward-the-modern-rethinking-of-marketings-core"],
+mkd:["McKinsey 2018","https://www.mckinsey.com/business-functions/mckinsey-design/our-insights/the-business-value-of-design"],
+mkr:["McKinsey 2022","https://mckinsey.com/capabilities/mckinsey-digital/our-insights/redesigning-the-design-department"],
+mkg:["McKinsey 2020","https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights/the-future-of-brand-strategy-its-time-to-go-electric"],
+bain:["Bain 2018","https://www.bain.com/es-cl/insights/delivering-what-consumers-really-value/"],
+pro:["Prophet","https://www.prophet.com/news-press/2021-prophet-brand-relevance-index-features-majority-new-brands"],
+bf:["Brand Finance 2026","https://static.brandirectory.com/reports/brand-finance-global-500-2026-preview.pdf"],
+ib:["Interbrand 2025","https://tools.prnewswire.com/en-us/live/20813/release/20251015EN97278"],
+kan:["Kantar BrandZ 2026","https://www.kantar.com/Campaigns/BrandZ/Global"],
+dad:["D&AD 2025","https://media.dandad.org/documents/d-ad-2025-trend-report-250929.pdf"],
+lip:["Lippincott 2026","https://lippincott.com/ideas/12-trends-set-to-define-2026"],
+fro:["Frontify 2026","https://info.frontify.com/hubfs/Guides/Frontify-rebranding_redefined-en.pdf"],
+ll:["LogoLounge 2026","https://www.logolounge.com/trend/2026-logo-trend-report"],
+fc:["Fast Company 2026","https://www.fastcompany.com/91462141/the-biggest-brand-trends-coming-in-2026"],
+sg:["Siegel+Gale","https://lbbonline.com/news/as-the-pandemic-makes-life-more-complex-people-crave-simpler-brands"],
+ado:["Adobe 2026","https://business.adobe.com/blog/adobe-2026-creative-trends-forecast"],
+get:["Getty Images 2026","https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in"],
+stl:["Stills 2026","https://www.creativeboom.com/insight/stills-trends-report-demonstrates-how-bold-human-centred-design-is-defining-2026/"],
+pwc:["PwC 2018","https://www.pwc.com/co/es/industrias/Retail/insights/trust_vf.pdf"],
+del:["Deloitte 2020","https://www.deloitte.com/content/dam/assets-shared/legacy/docs/insights/2022/gx-2020-global-marketing-trends.pdf"],
+ey:["EY 2025","https://www.ey.com/en_gl/newsroom/2025/03/ey-future-consumer-index-brands-fall-out-of-favor-as-pressure-mounts-to-win-back-faltering-customer-loyalty"],
+acc:["Accenture 2026","https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy26/q4/Accenture-Consumer-Pulse-2026.pdf"],
+lt:["Accenture 2026","https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/LifeTrends-FY27-Report.pdf"],
+fj:["Accenture Fjord 2020","https://accenture.com/id-en/insights/digital/fjord-trends-2020"]
+};
+const C=[
+["est","¿Qué pasa si recortas la inversión en marca?","Trátala como capital: sostenida se acumula; recortada se deprecia y recuperarla cuesta casi el doble.","Por cada dólar recortado hay que reinvertir 1,92 para recuperar la cuota perdida (1,85 en 2022).","bcg25"],
+["est","¿Qué proporción entre marca y activación de corto plazo funciona mejor?","Cerca de 60 % en construcción de marca y 40 % en activación de ventas.","Referencia de Binet y Field que cita McKinsey para explicar el regreso del branding.","mke"],
+["est","¿Qué priorizan hoy los CMO europeos?","El branding es la prioridad número uno, por delante de la IA generativa.","En la encuesta a 500 CMO, la marca quedó primera entre 20 temas y la IA generativa en el puesto 17.","mke"],
+["est","¿Qué añade más lealtad: un beneficio emocional o uno funcional?","Suma beneficios emocionales, pero sin calidad percibida nada compensa.","Añadir un elemento emocional aporta cerca de 1,5 veces más NPS que uno funcional; la calidad es el que más pesa en la recomendación.","bain"],
+["est","¿Cuántos elementos de valor conviene dominar?","Destaca en varios a la vez: cuatro o más.","Las empresas que destacan en cuatro o más elementos tienen más del doble de NPS que las que destacan en uno.","bain"],
+["est","¿Puede una marca vivir solo de lo emocional?","No: la conexión emocional necesita una base funcional sólida.","Vanguard sumó tranquilidad y esperanza, pero tuvo que reforzar también la simplicidad.","bain"],
+["est","¿Cuáles son los cuatro principios de una marca relevante según Prophet?","Obsesión por el cliente, pragmatismo implacable, innovación constante e inspiración distintiva.","Son la base de su índice anual de relevancia de marca.","pro"],
+["est","¿Qué debe medir un tablero de salud de marca?","Familiaridad, opinión, consideración, aceptación de precio y recomendación.","Son los componentes del Brand Strength Index de Brand Finance.","bf"],
+["est","¿Cómo presentar una inversión de marca a finanzas?","Con un caso de negocio de tres escenarios (mejor, esperado y peor), y con finanzas en la mesa desde el principio.","Recomendación del informe Global 500 2026.","bf"],
+["est","¿Cuáles son las cinco dimensiones con que Interbrand construye marca?","Identificación, ecosistema, desempeño, liderazgo y experiencia.","Las usa en Best Global Brands 2025 para explicar qué marcas crecen.","ib"],
+["est","¿Qué hace que una marca gane según Kantar?","Ser significativamente diferente en cada punto de contacto.","Kantar lo observa en las marcas más valiosas de su ranking 2026.","kan"],
+["dis","¿Cuáles son las cuatro prácticas de las empresas que más rinden con diseño?","Liderazgo que mide el diseño, experiencia integral, talento transversal e iteración continua.","El cuartil superior del McKinsey Design Index creció 32 puntos más en ingresos y 56 más en retorno al accionista.","mkd"],
+["dis","¿Por dónde empezar a mejorar el diseño en una organización?","Con un piloto en un producto o servicio importante, aplicando ahí las cuatro prácticas.","McKinsey desaconseja empezar con un cambio general en toda la empresa.","mkd"],
+["dis","¿Cómo organizar a los diseñadores?","Línea sólida al equipo de proyecto, línea punteada al área de diseño, e incentivos compartidos con las otras funciones.","El tamaño del equipo de diseño no se correlaciona con el desempeño financiero; la integración sí.","mkr"],
+["dis","¿Pieza o sistema?","Diseña un sistema que funcione en todo soporte, y que cada decisión responda a un problema de negocio.","Ejemplo: la identidad de París 2024, adaptable a todas las sedes y formatos.","dad"],
+["dis","¿Cómo evolucionar una marca sin perderla?","Reinterpreta su elemento icónico en vez de seguir modas; trata las guías como algo vivo.","Ejemplo: Nike Run recuperó un lockup de los ochenta.","dad"],
+["dis","¿Qué hacer ante el rechazo a los cambios de identidad?","Renueva sin perder los elementos reconocibles; combina herencia y novedad.","Lippincott lo llama 'ama a la que tienes'.","lip"],
+["dis","¿Cómo dar flexibilidad a un sistema de marca sin romperlo?","Define qué es fijo, qué es flexible y qué es libre; gobiérnalo con guías y deja espacio para experimentar.","Uno de los seis elementos del oficio de marca moderno.","fro"],
+["dis","¿Cuándo se diseña el motion de una marca?","Desde el inicio: define cómo se comporta la marca, no solo cómo se ve.","El movimiento es parte de la identidad, no un adorno final.","fro"],
+["dis","¿Qué reglas seguir con la tipografía de marca?","Primero accesibilidad; que funcione en movimiento y se adapte a cada mercado.","Si la gente no puede leerla, no funciona.","fro"],
+["dis","¿Cómo elegir la paleta de una marca?","Da a cada color una función estratégica y atrévete a romper lo esperado de tu categoría.","Recomendación del informe sobre el oficio de marca 2026.","fro"],
+["dis","¿Cómo construir una identidad sonora?","En módulos que se adapten a cada punto de contacto, coherente con lo que la marca muestra.","Amplifica los valores de la marca, no las modas.","fro"],
+["dis","¿Logo cerrado o identidad viva?","Un sistema con reglas claras que permita variaciones controladas; el fondo y el movimiento también son identidad.","Conclusión tras revisar más de 30.000 logos y sistemas.","ll"],
+["dis","¿Qué diferencia cuando el buen diseño ya es accesible a todos?","El criterio, las ideas y una posición estratégica clara.","Koto y Siegel+Gale coinciden: la ejecución se abarata, el criterio escasea.","fc"],
+["dis","¿Qué error repiten las marcas de IA en sus logos?","Parecerse entre sí para verse legítimas: círculos, gradientes y formas abstractas iguales.","Uncommon advierte que diferenciarse exige confianza para destacar.","fc"],
+["dis","¿La simplicidad vende?","Sí: la gente paga más por experiencias simples y claras.","Hallazgo constante del estudio World's Simplest Brands.","sg"],
+["dis","¿De centrado en el usuario a qué?","A diseño centrado en la vida: considera personas, economía y ambiente como sistema.","Tendencia de Fjord, el estudio de diseño de Accenture.","fj"],
+["art","¿Pulir hasta la perfección o dejar imperfección?","Imperfección intencional: lo 'casi bien' contrasta con el pulido genérico de la IA.","Emily Oberman, de Pentagram, para 2026.","fc"],
+["art","¿Render 3D o efectos prácticos?","Texturas ricas y efectos físicos antes que CGI estéril.","Lippincott anticipa el regreso del skeuomorfismo.","lip"],
+["art","¿Cómo se ve 'hecho, no generado' en fotografía?","Técnicas en cámara: larga exposición, movimiento, flash directo.","Getty observa que el público premia lo real y lo distingue de lo sintético.","get"],
+["art","¿Cómo hacer que una imagen se sienta y no solo se vea?","Sugiere textura, sabor y tono; piensa la identidad para varios sentidos.","Tendencia 'All the Feels' de Adobe para 2026.","ado"],
+["art","¿Imagen de catálogo o momento humano?","Momentos humanos reales y emociones compartidas.","Tendencia 'Connectioneering' de Adobe.","ado"],
+["art","¿Cómo mostrar lo local sin caer en postal?","Desde la mirada de su gente, con creadores locales, sin perder el tono central de la marca.","Tendencia 'Local Flavor' de Adobe.","ado"],
+["art","¿Cuándo usar humor absurdo?","En piezas puntuales para detener el scroll, con una guía que mantenga la marca reconocible.","Tendencia 'Surreal Silliness' de Adobe.","ado"],
+["art","¿Qué hace inequívocamente humano un sistema visual?","Trazos, textura y gesto real; imperfección con intención.","Tendencia 'Unmistakably Human' de D&AD 2025.","dad"],
+["art","¿Qué hacer con la ornamentación que oculta?","Quitarla: deja que producto y beneficio sean protagonistas.","Ejemplo: Price Packs puso el precio al frente del envase y agotó productos.","dad"],
+["art","¿Hacia dónde va la fotografía de diseño?","Más textura, detalle, color e intención; estética documental y flash directo.","Informe de fotografía en diseño de Stills 2026.","stl"],
+["art","¿El oficio artesanal sigue valiendo?","Sí: tipografías a medida y ornamento ganan valor, aunque los logos fuertes siguen siendo simples.","Talia Cotton anticipa un renacimiento del oficio.","fc"],
+["con","¿Cuánto pesa la confianza en la elección de compra?","Después del precio, es de las tres razones principales para elegir dónde comprar.","El 35 % la pone en su top 3 y el 14 % en primer lugar.","pwc"],
+["con","¿El propósito mueve el negocio?","Sí, si responde a valores reales de los clientes y se demuestra con hechos.","Deloitte reporta que las empresas con propósito crecen tres veces más rápido que sus competidores.","del"],
+["con","¿Cómo pedir datos sin perder confianza?","Como intercambio justo: explica qué gana la persona y cómo mejoran su experiencia.","El 86 % confiaría más en empresas que lo explican.","del"],
+["con","¿Por qué los mensajes de marca no conectan?","Porque hablan de la marca, no de los valores de la gente.","El 88 % siente que los mensajes de marca no conectan con sus valores.","ey"],
+["con","¿Qué factor de compra pesa más según BCG?","La autenticidad.","Es el principal factor de compra para el 68 % de los consumidores.","bcg25"],
+["ia","¿Cómo competir cuando un agente de IA elige por el cliente?","Gana a la persona y al algoritmo: datos de producto, precio y disponibilidad estructurados y verificables.","Accenture propone optimizar para agentes además de buscadores.","acc"],
+["ia","¿Qué medir en la era de los agentes de compra?","Si apareces en sus recomendaciones, si llegas a la selección final y si se te puede elegir sin fricción.","Recomendación del Consumer Pulse 2026.","acc"],
+["ia","¿Qué es un 'trust brief'?","Un brief que conecta todos los puntos de contacto con una narrativa coherente y verificable para que la IA confíe en la marca.","Lippincott también sugiere vigilar fuentes abiertas como Wikipedia y Reddit.","lip"],
+["ia","¿Por dónde empezar a usar IA en marketing?","Por flujos repetitivos y con plantilla; el juicio humano queda en los momentos clave.","BCG advierte que el contenido homogéneo de IA es el principal riesgo de diferenciación.","bcg26"],
+["ia","¿Cómo ve la gente joven el contenido de marca hecho con IA?","Con desconfianza: muchas lo leen como perezoso o barato.","El 60 % de 18 a 24 años lo percibe así.","lt"],
+["med","¿Cómo medir el marketing con rigor?","Combina modelos de mix, pruebas de incrementalidad y atribución, con un responsable central.","Solo el 3 % de los CMO europeos explica más de la mitad de su gasto con medición de retorno.","mke"],
+["med","¿Qué métrica predice ventas futuras de marca?","Asociaciones rápidas entre marca y necesidad (First-Fast Response), sumadas a tres o más métodos de medición.","BCG la reporta más predictiva que el recuerdo espontáneo.","bcg25"],
+["med","¿Cada cuánto medir la percepción de marca?","En tiempo real, con escucha social e investigación digital ágil, no solo trimestralmente.","McKinsey lo llama gestionar la marca como ciencia.","mkg"]
+];
+const K="atajos-marca-v1";let st={c:{},days:[]};try{st=JSON.parse(localStorage.getItem(K))||st}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const addDays=(s,n)=>{const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d+n);return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")};
+const GAP=[0,1,3,7,16,35];
+const cards=C.map((c,i)=>({id:"c"+i,m:c[0],q:c[1],a:c[2],e:c[3],s:S[c[4]]}));
+let mod="";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const box=id=>(st.c[id]||{}).b||0;
+const due=id=>{const r=st.c[id];return !r||r.n<=today()};
+function streak(){const s=new Set(st.days);let n=0,d=today();if(!s.has(d))d=addDays(d,-1);while(s.has(d)){n++;d=addDays(d,-1)}return n}
+function stats(){const pool=cards.filter(c=>!mod||c.m==mod);sDue.textContent=pool.filter(c=>due(c.id)).length;sMast.textContent=cards.filter(c=>box(c.id)>=4).length;sSeen.textContent=cards.filter(c=>st.c[c.id]).length;sTot.textContent=cards.length;sStreak.textContent=streak();
+mods.innerHTML=Object.entries(M).map(([k,n])=>{const p=cards.filter(c=>c.m==k),d=p.filter(c=>box(c.id)>=4).length;return `<button class="mod${mod==k?" on":""}" data-m="${k}">${esc(n)}<small>${d} de ${p.length} dominadas</small><div class="bar"><i style="width:${d/p.length*100}%"></i></div></button>`}).join("")}
+let q=[],cur=null,shown=false;
+function queue(){q=cards.filter(c=>(!mod||c.m==mod)&&due(c.id)).sort((a,b)=>box(a.id)-box(b.id)).slice(0,12)}
+function render(){const el=study;cur=q[0];if(!cur){el.innerHTML=`<div class="flash done"><h2>Listo por hoy</h2><p class="e">${mod?"No quedan tarjetas pendientes en este módulo.":"Repasaste todo lo pendiente."} Vuelve mañana: las tarjetas regresan justo antes de que las olvides.</p><button class="btn p" id="more">Repasar algunas más</button></div>`;return}
+el.innerHTML=`<div class="flash"><span class="tag">${esc(M[cur.m])} · quedan ${q.length}</span><p class="q">${esc(cur.q)}</p><div id="back" class="${shown?"":"hidden"}"><p class="a">${esc(cur.a)}</p><p class="e">${esc(cur.e)}</p><p class="src">Fuente: <a href="${esc(cur.s[1])}" target="_blank" rel="noopener">${esc(cur.s[0])} ↗</a></p></div></div><div class="acts">${shown?`<button class="btn" data-r="0">Otra vez<small>en un rato</small></button><button class="btn p" data-r="1">Lo sabía<small>${GAP[Math.min(box(cur.id)+1,5)]} día(s)</small></button><button class="btn g" data-r="2">Fácil<small>${GAP[Math.min(box(cur.id)+2,5)]} días</small></button>`:`<button class="btn p show" id="flip">Ver respuesta</button>`}</div>`}
+function rate(r){const t=today();let b=box(cur.id);b=r==0?0:Math.min(b+r,5);st.c[cur.id]={b,n:r==0?t:addDays(t,GAP[b])};if(!st.days.includes(t))st.days.push(t);st.days=st.days.slice(-60);save();q.shift();if(r==0)q.push(cur);shown=false;stats();render()}
+function list(){listEl.innerHTML=cards.filter(c=>!mod||c.m==mod).map(c=>{const b=box(c.id);return `<li class="li"><span class="tag">${esc(M[c.m])}</span>${st.c[c.id]?`<span class="lvl${b>=4?" m":""}">${b>=4?"dominada":"nivel "+b}</span>`:""}<p class="q">${esc(c.q)}</p><p class="a">${esc(c.a)}</p><p class="e">${esc(c.e)}</p><p class="src">Fuente: <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])} ↗</a></p></li>`}).join("")}
+const study=document.getElementById("study"),listEl=document.getElementById("list"),mods=document.getElementById("mods");
+const sDue=document.getElementById("sDue"),sMast=document.getElementById("sMast"),sSeen=document.getElementById("sSeen"),sTot=document.getElementById("sTot"),sStreak=document.getElementById("sStreak");
+study.addEventListener("click",e=>{if(e.target.closest("#flip")){shown=true;render()}const r=e.target.closest("[data-r]");if(r)rate(+r.dataset.r);if(e.target.closest("#more")){q=cards.filter(c=>!mod||c.m==mod).sort(()=>Math.random()-.5).slice(0,6);render()}});
+mods.addEventListener("click",e=>{const b=e.target.closest(".mod");if(!b)return;mod=mod==b.dataset.m?"":b.dataset.m;shown=false;stats();queue();render();list()});
+document.querySelector(".tabs").addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x==t));study.parentElement.querySelector("#study").classList.toggle("hidden",t.dataset.v!="study");document.getElementById("browse").classList.toggle("hidden",t.dataset.v!="browse");if(t.dataset.v=="browse")list()});
+document.addEventListener("keydown",e=>{if(document.getElementById("study").classList.contains("hidden")||!cur)return;if(!shown&&(e.key==" "||e.key=="Enter")){e.preventDefault();shown=true;render()}else if(shown&&["1","2","3"].includes(e.key))rate(+e.key-1)});
+stats();queue();render();
+}
+</script>
+</body>
+</html>
