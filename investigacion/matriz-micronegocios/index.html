@@ -464,7 +464,7 @@ function render(){
  $("close").innerHTML=closeH();
 }
 const ro=new ResizeObserver(()=>{const f=$("fig"),z=$("zfig");if(f)mapSvg(f);if(z)zoomSvg(z)});
-function setAcc(j){st.acc=j;st.sub=j>=0?j:null;zoomSvg($("zfig"));$("desc").innerHTML=accH(st.zoom);$("desc").scrollTop=0;if(innerWidth<=980)try{$("desc").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
+function setAcc(j){st.acc=j;st.sub=(j!==null&&j>=0)?j:null;zoomSvg($("zfig"));$("desc").innerHTML=accH(st.zoom);$("desc").scrollTop=0;if(innerWidth<=980)try{$("desc").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
 function go(k){st.zoom=k;st.sub=null;st.acc=-1;setHash();render();try{$("view").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
 
 // ---------- eventos ----------
@@ -474,7 +474,7 @@ document.addEventListener("click",e=>{const t=e.target;
  const a=t.closest("svg [data-a]");if(a){openSheet(archCard(a.dataset.a));return}
  const q=t.closest("svg [data-q]");if(q){go(+q.dataset.q);return}
  const sb=t.closest("svg [data-sub]");if(sb){const j=+sb.dataset.sub;setAcc(st.acc===j?-1:j);return}
- const ac=t.closest("[data-acc]");if(ac){const j=+ac.dataset.acc;setAcc(st.acc===j&&j!==-1?-1:j);return}
+ const ac=t.closest("[data-acc]");if(ac){const j=+ac.dataset.acc;setAcc(st.acc===j?null:j);return}
  const z=t.closest("[data-zoom]");if(z){if($("sheet").open)$("sheet").close();go(+z.dataset.zoom);return}
  if(t.closest("[data-home]")){st.zoom=null;st.sub=null;setHash();render();return}
  const sp=t.closest("[data-step]");if(sp){go((st.zoom+ +sp.dataset.step+4)%4);return}
