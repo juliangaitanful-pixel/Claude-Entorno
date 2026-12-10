@@ -1,0 +1,600 @@
+{
+ "0": {
+  "0": {
+   "criterio": "Ahorran en natilleras, es decir, con su grupo.",
+   "items": [
+    [
+     "ropa",
+     "natilleras e inversiones 7% cada una"
+    ],
+    [
+     "ferreteria",
+     "efectivo 25%, natilleras 8%"
+    ],
+    [
+     "pecuario",
+     "natilleras 4%"
+    ],
+    [
+     "domiciliario",
+     "8% natilleras"
+    ],
+    [
+     "mototaxi",
+     "Ahorro sobre todo informal: 56% en efectivo, 11% natilleras"
+    ],
+    [
+     "artesano",
+     "100% en efectivo y 20% en natilleras"
+    ]
+   ],
+   "cat": "Ahorro"
+  },
+  "1": {
+   "criterio": "El crédito formal casi no les ha llegado (17 % o menos lo tiene) y al menos dos de cada tres lo tomarían.",
+   "items": [
+    [
+     "tecno",
+     "9,1% tiene crédito con entidades financieras; de los que tienen préstamo, 50% con bancos y 50% con prestamistas informales. 73% aceptaría crédito para materia prima e insumos"
+    ],
+    [
+     "obra",
+     "16,7% tiene crédito con entidades financieras. 83,3% aceptaría crédito para materiales y para comprar o arrendar maquinaria y equipos"
+    ],
+    [
+     "mototaxi",
+     "Generalmente no tiene crédito financiero; 11% con entidades formales no financieras. 88,8% aceptaría crédito para comprar o alquilar equipos de trabajo"
+    ],
+    [
+     "platos",
+     "14,3% tiene crédito con bancos. Todos aceptarían crédito, para materia prima e insumos"
+    ],
+    [
+     "confeccion",
+     "Ninguno tiene crédito. 67% aceptaría crédito para remodelar y para gastos personales"
+    ],
+    [
+     "artesano",
+     "Ninguno tiene crédito. 80% aceptaría crédito para materia prima e insumos"
+    ],
+    [
+     "peluqueria",
+     "8,3% tiene crédito con bancos. 83,3% aceptaría crédito para remodelar o adecuar el local"
+    ],
+    [
+     "chance",
+     "8,3% tiene crédito financiero. "
+    ],
+    [
+     "bar",
+     "14,3% tiene crédito con bancos. 86% aceptaría crédito para inventario e insumos"
+    ],
+    [
+     "ambulante",
+     "Ninguno tiene crédito. 67% aceptaría crédito para remodelaciones o adecuaciones"
+    ]
+   ],
+   "cat": "Crédito"
+  },
+  "2": {
+   "criterio": "Para ahorrar piden, ante todo, seguridad y confianza en dónde guardan la plata.",
+   "items": [
+    [
+     "ropa",
+     "Valora en el ahorro: Beneficios y seguridad de ahorrar en entidades frente al efectivo."
+    ],
+    [
+     "pecuario",
+     "Valora en el ahorro: Seguridad y protección del dinero depositado."
+    ],
+    [
+     "cafe",
+     "Valora en el ahorro: Seguridad del dinero en entidades."
+    ],
+    [
+     "artesano",
+     "Valora en el ahorro: Capacitación y seguridad del dinero."
+    ],
+    [
+     "chance",
+     "Valora en el ahorro: Garantía de seguridad y confianza."
+    ],
+    [
+     "restaurante",
+     "Valora en el ahorro: Seguridad del dinero depositado."
+    ]
+   ],
+   "cat": "Ahorro"
+  },
+  "3": {
+   "criterio": "Ya tienen crédito con cooperativas o microfinancieras.",
+   "items": [
+    [
+     "pecuario",
+     "26,1% tiene crédito formal (bancos, luego microfinancieras y cooperativas)"
+    ],
+    [
+     "plaza",
+     "43,8% tiene crédito con entidades financieras (63% banco, 13% microfinanciera, 13% cooperativa)"
+    ],
+    [
+     "domiciliario",
+     "25% tiene crédito con entidades financieras (bancos, microfinancieras, cooperativas)"
+    ]
+   ],
+   "cat": "Crédito"
+  }
+ },
+ "1": {
+  "0": {
+   "criterio": "El estudio no preguntó si quieren aprender con otros empresarios: no hay dato.",
+   "items": [],
+   "cat": ""
+  },
+  "1": {
+   "criterio": "El estudio no preguntó si quieren aprender el oficio con pares: no hay dato.",
+   "items": [],
+   "cat": ""
+  },
+  "2": {
+   "criterio": "Para tomar crédito piden capacitación o educación financiera.",
+   "items": [
+    [
+     "taller",
+     "Valora en el crédito: Claridad en tasas, plazos y costos, más capacitación."
+    ],
+    [
+     "ropa",
+     "Valora en el crédito: Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."
+    ],
+    [
+     "ferreteria",
+     "Valora en el crédito: Tasas, plazos y costos, junto con capacitación."
+    ],
+    [
+     "plaza",
+     "Valora en el crédito: Capacitación para un uso responsable del crédito."
+    ],
+    [
+     "cafe",
+     "Valora en el crédito: Capacitación sobre uso responsable del crédito."
+    ],
+    [
+     "obra",
+     "Valora en el crédito: Claridad en tasas, plazos y costos, más capacitación."
+    ],
+    [
+     "domiciliario",
+     "Valora en el crédito: Capacitación sobre uso responsable del crédito y del endeudamiento."
+    ],
+    [
+     "mototaxi",
+     "Valora en el crédito: Capacitación sobre uso responsable del crédito y endeudamiento."
+    ],
+    [
+     "panaderia",
+     "Valora en el crédito: Educación financiera sobre uso responsable del crédito."
+    ],
+    [
+     "confeccion",
+     "Valora en el crédito: Capacitación sobre uso responsable del crédito."
+    ],
+    [
+     "artesano",
+     "Valora en el crédito: Tasas, plazos, costos y capacitación."
+    ],
+    [
+     "peluqueria",
+     "Valora en el crédito: Educación financiera sobre uso responsable del crédito."
+    ],
+    [
+     "bar",
+     "Valora en el crédito: Educación sobre uso responsable del crédito."
+    ],
+    [
+     "hospedaje",
+     "Valora en el crédito: Tasas, plazos y costos claros, con educación financiera."
+    ],
+    [
+     "ambulante",
+     "Valora en el crédito: Información clara de requisitos y trámites, con capacitación."
+    ]
+   ],
+   "cat": "Crédito"
+  },
+  "3": {
+   "criterio": "Son del clúster agrícola y rural, para el que el estudio recomienda asistencia técnica en el territorio.",
+   "items": [
+    [
+     "pecuario",
+     "Clúster de economías agrícolas y rurales."
+    ],
+    [
+     "acuicultor",
+     "Clúster de economías agrícolas y rurales."
+    ],
+    [
+     "plaza",
+     "Clúster de economías agrícolas y rurales."
+    ],
+    [
+     "cafe",
+     "Clúster de economías agrícolas y rurales."
+    ]
+   ],
+   "cat": "Recomendación del estudio"
+  }
+ },
+ "2": {
+  "0": {
+   "criterio": "Reciben transferencias: dos de cada tres o más.",
+   "items": [
+    [
+     "ropa",
+     "73,3% transferencias"
+    ],
+    [
+     "ferreteria",
+     "66,6% transferencias"
+    ],
+    [
+     "tecno",
+     "72,7% transferencias"
+    ],
+    [
+     "obra",
+     "66,7% transferencias"
+    ],
+    [
+     "bar",
+     "71,4% transferencias"
+    ]
+   ],
+   "cat": "Pagos"
+  },
+  "1": {
+   "criterio": "Quieren crédito para comprar equipos, mejorar la infraestructura o remodelar.",
+   "items": [
+    [
+     "taller",
+     "75% aceptaría crédito para materia prima e insumos y para comprar o arrendar maquinaria y equipos"
+    ],
+    [
+     "tendero",
+     "58% aceptaría crédito, sobre todo para remodelar o adecuar el negocio"
+    ],
+    [
+     "pecuario",
+     "73,9% solicitaría crédito para adecuar o mejorar la infraestructura productiva"
+    ],
+    [
+     "plaza",
+     "63% aceptaría crédito para insumos y remodelaciones"
+    ],
+    [
+     "obra",
+     "83,3% aceptaría crédito para materiales y para comprar o arrendar maquinaria y equipos"
+    ],
+    [
+     "domiciliario",
+     "67% aceptaría crédito para medios de trabajo y gastos personales"
+    ],
+    [
+     "mototaxi",
+     "88,8% aceptaría crédito para comprar o alquilar equipos de trabajo"
+    ],
+    [
+     "panaderia",
+     "57,1% aceptaría crédito para materia prima y remodelaciones"
+    ],
+    [
+     "confeccion",
+     "67% aceptaría crédito para remodelar y para gastos personales"
+    ],
+    [
+     "peluqueria",
+     "83,3% aceptaría crédito para remodelar o adecuar el local"
+    ],
+    [
+     "hospedaje",
+     "100% aceptaría crédito para remodelar y pagar deudas"
+    ],
+    [
+     "ambulante",
+     "67% aceptaría crédito para remodelaciones o adecuaciones"
+    ]
+   ],
+   "cat": "Crédito"
+  },
+  "2": {
+   "criterio": "Cobran por billetera digital: ocho de cada diez o más.",
+   "items": [
+    [
+     "taller",
+     "91% recibe pagos por billeteras digitales (desconfía de fraudes, impuestos y cobros)"
+    ],
+    [
+     "tendero",
+     "83,3% recibe billeteras digitales por demanda de los clientes"
+    ],
+    [
+     "ropa",
+     "100% recibe billeteras (preocupa el fraude)"
+    ],
+    [
+     "ferreteria",
+     "91,7% recibe billeteras (desconfía por estafas)"
+    ],
+    [
+     "tecno",
+     "90,9% recibe billeteras"
+    ],
+    [
+     "plaza",
+     "81,3% recibe billeteras para no perder clientes"
+    ],
+    [
+     "obra",
+     "83,3% recibe billeteras pero prefiere efectivo (fraude, costos, impuestos)"
+    ],
+    [
+     "confeccion",
+     "100% recibe billeteras: está en proceso de adopción, empieza a valorar la seguridad y la comodidad"
+    ],
+    [
+     "artesano",
+     "80% recibe billeteras (fáciles, teme fraudes)"
+    ],
+    [
+     "peluqueria",
+     "91,7% recibe billeteras (facilidad, ahorro de tiempo, menos efectivo)"
+    ],
+    [
+     "bar",
+     "85,7% recibe billeteras por preferencia de los clientes"
+    ],
+    [
+     "hospedaje",
+     "100% recibe billeteras y transferencias para modernizar el negocio"
+    ],
+    [
+     "restaurante",
+     "87,5% recibe billeteras por demanda de clientes (teme fraudes, fallas y costos)"
+    ]
+   ],
+   "cat": "Pagos"
+  },
+  "3": {
+   "criterio": "Quieren crédito para insumos, materia prima o inventario.",
+   "items": [
+    [
+     "taller",
+     "75% aceptaría crédito para materia prima e insumos y para comprar o arrendar maquinaria y equipos"
+    ],
+    [
+     "ropa",
+     "80% solicitaría crédito para inventario e insumos"
+    ],
+    [
+     "ferreteria",
+     "66,7% solicitaría crédito para inventario y mercancía"
+    ],
+    [
+     "tecno",
+     "73% aceptaría crédito para materia prima e insumos"
+    ],
+    [
+     "acuicultor",
+     "75% aceptaría más crédito para materia prima e insumos"
+    ],
+    [
+     "plaza",
+     "63% aceptaría crédito para insumos y remodelaciones"
+    ],
+    [
+     "panaderia",
+     "33% con vendedores de insumos"
+    ],
+    [
+     "platos",
+     "Todos aceptarían crédito, para materia prima e insumos"
+    ],
+    [
+     "carpinteria",
+     "50% aceptaría crédito para materia prima e insumos"
+    ],
+    [
+     "artesano",
+     "80% aceptaría crédito para materia prima e insumos"
+    ],
+    [
+     "bar",
+     "86% aceptaría crédito para inventario e insumos"
+    ]
+   ],
+   "cat": "Crédito"
+  }
+ },
+ "3": {
+  "0": {
+   "criterio": "Piden programas, incentivos o beneficios por usar pagos digitales.",
+   "items": [
+    [
+     "peluqueria",
+     "Valora en pagos: Programas de apoyo, incentivos o beneficios por usar pagos digitales."
+    ],
+    [
+     "hospedaje",
+     "Valora en pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."
+    ],
+    [
+     "ambulante",
+     "Valora en pagos: Programas de apoyo e incentivos por usar pagos digitales."
+    ]
+   ],
+   "cat": "Pagos"
+  },
+  "1": {
+   "criterio": "Para ahorrar piden capacitación o educación.",
+   "items": [
+    [
+     "tendero",
+     "Valora en el ahorro: Capacitación y orientación sobre ahorro formal."
+    ],
+    [
+     "ferreteria",
+     "Valora en el ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "acuicultor",
+     "Valora en el ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "mototaxi",
+     "Valora en el ahorro: Educación sobre ahorro formal; costos y rendimientos."
+    ],
+    [
+     "reciclaje",
+     "Valora en el ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "panaderia",
+     "Valora en el ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "platos",
+     "Valora en el ahorro: Capacitación sobre productos de ahorro."
+    ],
+    [
+     "confeccion",
+     "Valora en el ahorro: Educación sobre ahorro formal."
+    ],
+    [
+     "artesano",
+     "Valora en el ahorro: Capacitación y seguridad del dinero."
+    ],
+    [
+     "bar",
+     "Valora en el ahorro: Información y capacitación sobre ahorro formal."
+    ],
+    [
+     "ambulante",
+     "Valora en el ahorro: Capacitación sobre alternativas de ahorro formal."
+    ]
+   ],
+   "cat": "Ahorro"
+  },
+  "2": {
+   "criterio": "En pagos piden seguridad y orientación contra fraudes.",
+   "items": [
+    [
+     "taller",
+     "Valora en pagos: Seguridad y protección frente a fraudes."
+    ],
+    [
+     "ferreteria",
+     "Valora en pagos: Seguridad y cómo evitar fraudes."
+    ],
+    [
+     "tecno",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "pecuario",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "acuicultor",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "plaza",
+     "Valora en pagos: Seguridad y orientación contra fraudes."
+    ],
+    [
+     "obra",
+     "Valora en pagos: Seguridad y orientación contra fraudes."
+    ],
+    [
+     "reciclaje",
+     "Valora en pagos: Seguridad y orientación contra fraudes."
+    ],
+    [
+     "panaderia",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "platos",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "confeccion",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "carpinteria",
+     "Valora en pagos: Seguridad y cómo evitar fraudes."
+    ],
+    [
+     "artesano",
+     "Valora en pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "chance",
+     "Valora en pagos: Seguridad y orientación contra fraudes."
+    ],
+    [
+     "bar",
+     "Valora en pagos: Orientación sobre uso seguro."
+    ],
+    [
+     "hospedaje",
+     "Valora en pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."
+    ],
+    [
+     "restaurante",
+     "Valora en pagos: Seguridad y orientación contra fraudes."
+    ]
+   ],
+   "cat": "Pagos"
+  },
+  "3": {
+   "criterio": "Para ahorrar piden información para decidir solos: beneficios, productos, costos y rendimientos.",
+   "items": [
+    [
+     "taller",
+     "Valora en el ahorro: Bajos costos y comisiones, rendimientos atractivos."
+    ],
+    [
+     "ropa",
+     "Valora en el ahorro: Beneficios y seguridad de ahorrar en entidades frente al efectivo."
+    ],
+    [
+     "tecno",
+     "Valora en el ahorro: Beneficios de ahorrar en entidades frente al efectivo."
+    ],
+    [
+     "obra",
+     "Valora en el ahorro: Claridad en costos, comisiones y rendimientos."
+    ],
+    [
+     "domiciliario",
+     "Valora en el ahorro: Información sobre ahorro formal, costos y rendimientos."
+    ],
+    [
+     "carpinteria",
+     "Valora en el ahorro: Tipos de productos de ahorro disponibles."
+    ],
+    [
+     "peluqueria",
+     "Valora en el ahorro: Beneficios de ahorrar en entidades frente al efectivo."
+    ],
+    [
+     "hospedaje",
+     "Valora en el ahorro: Conocer los productos de ahorro disponibles."
+    ]
+   ],
+   "cat": "Ahorro"
+  }
+ }
+}
