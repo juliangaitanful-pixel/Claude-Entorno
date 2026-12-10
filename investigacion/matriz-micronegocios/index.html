@@ -7,164 +7,203 @@
 <meta name="claude:search" content="Matriz de cuatro cuadrantes sobre la filosofía de marca de 21 bancos y microfinancieras frente al micronegocio en Colombia (qué creen que le falta: plata o capacidades; si lo logra solo o con una comunidad), con zoom por cuadrante en ejes hijos, y vista de los 24 arquetipos de micronegocios de Banca de las Oportunidades ubicados según qué oferta les habla, coloreados por sector de EMICRON 2024.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: lámina de estrategia de marca para decidir territorio frente al micronegocio
-   IDEA el mapa perceptual de un comité de marca, con la evidencia (logos y banners) puesta encima
-   PICTURE plano de 4 cuadrantes con los logos como puntos; interruptor a miniaturas de campañas
-   COLOUR blanco y tinta; cuadrantes en dos tintes suaves; tipos: azul banca, naranja microcrédito, morado digital de banco
-   TYPE Schibsted Grotesk 800 + Schibsted Grotesk
-   LAYOUT laptop: matriz 2/3 + ficha 1/3; teléfono: matriz cuadrada, ficha debajo */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6470,#9aa4b1);--rule:light-dark(#d9dde2,#2c333d);--q1:light-dark(#f3f6fb,#131922);--q2:light-dark(#fbf6f1,#1a1612);--card:light-dark(#ffffff,#141920);--trad:light-dark(#1f5fd6,#6d9bff);--micro:light-dark(#e2650f,#ff9a4d);--dig:light-dark(#7a2fd0,#b98bff);--gap:light-dark(#d12d5a,#ff6f95)}
+/* VOICE lámina de estrategia de marca: mapa → cuadrante → detalle
+   PICTURE matriz de 4 cuadrantes; zoom = plano de 4 subcuadrantes + descripción del cuadrante
+   COLOUR blanco y tinta; tintes suaves por cuadrante; 8 colores de sector EMICRON; rayado = ausencia
+   TYPE Schibsted Grotesk, 5 tamaños: 40/24/18/15/13 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#4a4f57,#b3bcc8);--faint:light-dark(#8a929c,#6f7884);--rule:light-dark(#dfe3e8,#2c333d);--q1:light-dark(#f3f6fb,#141a23);--q2:light-dark(#fbf6f0,#1b1713);--card:light-dark(#ffffff,#141920);--soft:light-dark(#f6f7f9,#171c24);--trad:light-dark(#1f5fd6,#6d9bff);--micro:light-dark(#e2650f,#ff9a4d);--dig:light-dark(#7a2fd0,#b98bff);--acc:light-dark(#d12d5a,#ff6f95)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1360px;margin:0 auto}
-h1{font-weight:800;font-size:clamp(28px,3.6vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
-.lede{color:var(--mute);margin:0 0 16px;max-width:76ch}
-.bar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-bottom:12px}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.band{padding:clamp(20px,3vw,36px) max(4vw,16px,env(safe-area-inset-right,0px)) 64px max(4vw,16px,env(safe-area-inset-left,0px));max-width:1320px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 6px}
+.thesis{font-size:clamp(17px,1.6vw,20px);font-weight:600;margin:0 0 18px;max-width:70ch;color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:16px}
 .seg{display:grid;grid-auto-flow:column;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
 .seg button{font:inherit;font-size:15px;background:transparent;color:var(--ink);border:0;border-right:1px solid var(--rule);padding:10px 18px;cursor:pointer;min-height:44px}
 .seg button:last-child{border-right:0}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
-.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+details.how>summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;min-height:44px;display:flex;align-items:center;gap:6px}
+details.how>summary::-webkit-details-marker{display:none}
+details.how[open]>summary{background:var(--soft)}
+.howbox{margin-top:10px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px}
 .legend span{display:flex;align-items:center;gap:6px}
 .sw{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
 .t-trad{background:var(--trad)}.t-micro{background:var(--micro)}.t-dig{background:var(--dig)}
-.emobar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:14px;color:var(--mute)}
-.emobar button{display:flex;align-items:center;gap:6px;font:inherit;font-size:14px;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:20px;padding:6px 12px;cursor:pointer;min-height:36px}
+.emobar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.emobar button{display:flex;align-items:center;gap:6px;font:inherit;font-size:13px;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:20px;padding:5px 11px;cursor:pointer;min-height:34px}
 .emobar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.emo{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;color:#fff;background:var(--e);margin-right:4px}
-.find{font-size:18px;font-weight:600;margin:4px 0 14px;max-width:84ch}
-.main{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:28px;align-items:start}
-.fig{position:relative;aspect-ratio:1/1;max-height:840px;width:100%}
+/* barra de sectores */
+.secwrap{margin:0 0 16px}
+.sechd{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin-bottom:8px}
+.sechd b{font-size:15px}
+.sechd span{font-size:13px;color:var(--mute)}
+.bar100{display:flex;gap:3px;height:20px}
+.bar100 span{border-radius:999px;min-width:6px;cursor:pointer}
+.bar100 span.hatch,.hatchbg{background:repeating-linear-gradient(135deg,var(--faint) 0 3px,transparent 3px 7px)!important;border:1px solid var(--faint)}
+.leg8{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px 10px;margin-top:8px;font-size:13px}
+.leg8 button{font:inherit;font-size:13px;background:none;border:0;color:var(--ink);display:flex;gap:6px;align-items:flex-start;text-align:left;padding:2px;cursor:pointer;border-radius:6px;line-height:1.25}
+.leg8 button .sw{margin-top:3px}
+.leg8 button b{display:block;font-size:15px}.leg8 small{display:block;font-size:12px;color:var(--mute)}
+.leg8 button[aria-pressed=true]{outline:2px solid var(--ink)}
+/* mapa */
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start}
+.fig{position:relative;aspect-ratio:1/1;max-width:720px;width:100%}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
-.pt{cursor:pointer}
-.pt:focus{outline:none}
+svg text.ns{stroke:none}
+.pt,.qz{cursor:pointer}
+.pt:focus,.qz:focus{outline:none}
 .pt:hover .ring,.pt:focus .ring{stroke:var(--ink);stroke-width:3}
-.card{border:1px solid var(--rule);border-radius:14px;padding:18px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);background:var(--card)}
-.card .hd{display:flex;gap:12px;align-items:center}
-.card .hd img{width:52px;height:52px;border-radius:50%;border:1px solid var(--rule)}
-.card h2{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
-.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;color:#fff;display:inline-block;margin-top:4px}
-.quad{font-size:14px;color:var(--mute);margin:10px 0 0}
+.qz:hover>rect:first-child,.qz:focus>rect:first-child{stroke:var(--ink);stroke-width:2}
+.panel{border:1px solid var(--rule);border-radius:14px;padding:20px;background:var(--card);position:sticky;top:12px;max-height:min(760px,calc(100vh - 24px));overflow:auto}
+.panel h2{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
+.panel h3,.desc h3{font-size:13px;margin:18px 0 6px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.panel p{margin:0}
+.hint{color:var(--mute);font-size:15px}
+.mk{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;font-size:13px}
+.mk b{font-size:15px}
+.mkbar{height:12px;border-radius:999px;display:flex;gap:2px;overflow:hidden}
+.mkbar span{height:100%;border-radius:999px}
+/* ficha */
+.hd{display:flex;gap:12px;align-items:center}
+.hd img{width:52px;height:52px;border-radius:50%;border:1px solid var(--rule)}
+.tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;color:#fff;display:inline-block;margin-top:4px}
 .quote{font-size:17px;font-weight:600;margin:12px 0 0;line-height:1.35}
-.card h3{font-size:13px;margin:14px 0 3px;color:var(--mute);font-weight:600}
-.card p{margin:0;font-size:15px}
-.card .all{font-size:14px;color:var(--mute);line-height:1.45}
+.all{font-size:14px;color:var(--mute);line-height:1.5}
 .thumbs{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
 .thumbs button{padding:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden;cursor:pointer;background:none;width:calc(50% - 4px)}
 .thumbs img{display:block;width:100%;height:auto}
 .dots{display:flex;gap:4px;align-items:center;font-size:13px;color:var(--mute)}
 .dots i{width:9px;height:9px;border-radius:50%;background:var(--rule);display:inline-block}
 .dots i.on{background:var(--ink)}
-.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px;margin-top:34px}
-.q h3{font-size:21px;font-weight:800;letter-spacing:-.01em;margin:0}
-.q .def{margin:2px 0 8px;color:var(--mute)}
-.q .who{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-.q .who button{display:flex;align-items:center;gap:6px;font:inherit;font-size:14px;background:var(--q1);border:1px solid var(--rule);border-radius:20px;padding:3px 10px 3px 3px;cursor:pointer;color:var(--ink)}
-.q .who img{width:24px;height:24px;border-radius:50%}
-.q .ins{font-size:15px;margin:0}
-.q .mood{font-size:14px;color:var(--mute);margin-top:6px}
-.find2{border-top:1px solid var(--rule);margin-top:34px;padding-top:24px}
-.find2 h2{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
-.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 26px}
-.fl h3{font-size:17px;margin:0 0 4px}
-.fl p{margin:0;color:var(--mute);font-size:15px}
-.small{font-size:13px;color:var(--mute);margin-top:22px}
-dialog{border:0;border-radius:14px;padding:0;max-width:min(980px,94vw);background:var(--card);color:var(--ink)}
-dialog::backdrop{background:rgba(0,0,0,.6)}
-dialog img{display:block;width:100%;height:auto}
-dialog .cap{padding:12px 16px;font-size:14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
-dialog button{font:inherit;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:8px;padding:8px 14px;cursor:pointer}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.card{position:static}}
-@media(max-width:700px){.qs{grid-template-columns:minmax(0,1fr)}.fig{aspect-ratio:4/5}}
-.emi{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:8px max(5vw,16px) 8px;padding-top:calc(8px + env(safe-area-inset-top,0px))}
-.emiin{max-width:1360px;margin:0 auto;display:flex;gap:6px 14px;align-items:center;flex-wrap:wrap}
-.emit{font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap}
-.emiin .sb{flex:1 1 520px}
-.sb{display:flex;gap:3px;width:100%;min-height:16px}
-.sb span{border-radius:999px;font-size:11px;font-weight:800;line-height:16px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 4px;min-width:16px}
-.sb.big span{font-size:12px;line-height:22px;font-weight:600;padding:0 8px;text-align:left}
-.sb.big span b{font-weight:800}
-.back{font:inherit;font-size:15px;font-weight:600;background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer}
-.qz,.qt{cursor:zoom-in}
-.qz:hover{filter:brightness(.97)}
-.qz:focus{outline:none;stroke:var(--ink);stroke-width:2}
-svg text.ct{stroke:none}
-.ch:hover rect,.ch:focus rect{stroke:var(--ink);stroke-width:3}
+.emo{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;color:#fff;background:var(--e);margin-right:4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;border:1.6px solid var(--c);background:var(--c);color:var(--t);cursor:pointer;white-space:nowrap}
+.chip{font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;border:1.6px solid var(--c);background:var(--c);color:var(--t);cursor:pointer;white-space:nowrap;min-height:30px}
 .chip.s2{background:transparent;color:var(--ink);border-style:dashed}
-.chipk{display:inline-block;width:22px;height:12px;border-radius:999px;background:var(--ink)}
-.chipk.s2{background:transparent;border:1.6px dashed var(--ink)}
-.lnk{font:inherit;font-size:13px;font-weight:600;color:var(--mute);background:none;border:0;padding:0 2px;cursor:pointer;text-decoration:underline}
-.q h4{font-size:13px;color:var(--mute);margin:12px 0 4px;font-weight:600}
-.offer{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.offer li{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.4}
-.offer li .chip{flex:none;font-size:12px;padding:2px 9px}
-.card .big{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
+.lb{display:flex;flex-wrap:wrap;gap:6px}
+.lb button{display:flex;align-items:center;gap:6px;font:inherit;font-size:14px;background:var(--soft);border:1px solid var(--rule);border-radius:20px;padding:3px 10px 3px 3px;cursor:pointer;color:var(--ink);min-height:32px}
+.lb img{width:26px;height:26px;border-radius:50%}
+/* zoom */
+.zoom{animation:zin .25s ease-out}
+@keyframes zin{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.znav{position:sticky;top:0;z-index:4;background:var(--bg);display:flex;align-items:center;gap:12px;padding:8px 0 10px;border-bottom:1px solid var(--rule);margin-bottom:20px;flex-wrap:wrap}
+.home{font:inherit;font-size:15px;font-weight:700;background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.mini{display:grid;grid-template-columns:20px 20px;gap:3px}
+.mini button{width:20px;height:20px;border-radius:4px;border:1.5px solid var(--ink);background:transparent;cursor:pointer;padding:0}
+.mini button[aria-current=true]{background:var(--ink)}
+.pn{display:flex;align-items:center;gap:4px;margin-left:auto}
+.pn button{font:inherit;font-size:22px;line-height:1;background:transparent;border:1px solid var(--rule);color:var(--ink);border-radius:10px;width:44px;height:44px;cursor:pointer}
+.pn b{font-size:18px;padding:0 8px;text-align:center}
+.zgrid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:36px;align-items:start}
+.zfig{position:relative;aspect-ratio:1/1;width:100%}
+.zfig>svg{position:absolute;inset:0;width:100%;height:100%}
+.subbox{margin-top:14px;border:1px solid var(--rule);border-radius:12px;padding:14px 16px;background:var(--soft)}
+.subbox h4{margin:0 0 6px;font-size:18px}
+.subbox p{margin:4px 0 0;font-size:14px}
+.desc .qn{font-size:clamp(26px,3vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+.desc .ax{font-size:18px;font-weight:600;margin:6px 0 4px}
+.desc p{margin:0}
+.big{font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.bigrow{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.bigrow span{color:var(--mute)}
+.scale{position:relative;height:12px;border-radius:999px;background:var(--soft);margin:10px 0 6px;overflow:hidden}
+.scale>div{display:flex;gap:2px;height:100%}
+.scale>div span{height:100%;border-radius:999px}
+.slist{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}
+.slist span{display:flex;gap:5px;align-items:center}
+.who{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.who button{font:inherit;display:flex;gap:8px;align-items:center;background:none;border:0;padding:4px 0;color:var(--ink);cursor:pointer;text-align:left;font-size:15px}
+.who button em{font-style:normal;color:var(--mute);margin-left:auto;font-size:13px}
+.planb{font-size:14px;color:var(--mute);margin-top:8px}
+.cards{display:grid;gap:10px}
+.pc{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;background:var(--card)}
+.pc b{display:block;font-size:15px;line-height:1.3}
+.pc q{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.pc .chip{margin-top:8px;font-size:12px;padding:2px 9px;min-height:0}
+.gapbox{border-radius:12px;padding:14px 16px;border:1px solid var(--faint);background:repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,var(--faint) 14%,transparent) 9px 12px)}
+details.more{margin-top:22px;border-top:1px solid var(--rule);padding-top:14px}
+details.more>summary{cursor:pointer;font-weight:700;font-size:15px;min-height:44px;display:flex;align-items:center}
+.offer{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
+.offer li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4}
+.offer li .chip{flex:none;font-size:12px;padding:2px 9px;min-height:0}
+/* cierre */
+.close{margin-top:64px;border-top:1px solid var(--rule);padding-top:28px}
+.close h2{font-size:24px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.close>p{color:var(--mute);margin:0 0 18px;max-width:72ch}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px 24px}
+.g4 .n{font-size:32px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.g4 p{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.g3 .n{font-size:48px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.g3 h3{font-size:18px;margin:8px 0 4px}
+.g3 p{margin:0;color:var(--mute);font-size:14px}
+details.meth{margin-top:28px}
+details.meth>summary{cursor:pointer;font-weight:600;color:var(--mute);min-height:44px;display:flex;align-items:center}
+details.meth p{font-size:14px;color:var(--mute);max-width:80ch}
+dialog{border:0;border-radius:16px;padding:0;width:min(560px,94vw);max-height:88vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.sheet .in{padding:20px;overflow:auto;max-height:calc(88vh - 56px)}
+.sheet .x{position:sticky;top:0;display:flex;justify-content:flex-end;padding:8px 8px 0;background:var(--card)}
+.x button,dialog .cap button{font:inherit;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer;min-height:40px}
+#dlg{width:min(980px,94vw)}
+#dlg img{display:block;width:100%;height:auto}
+#dlg .cap{padding:12px 16px;font-size:14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
 .pl{border-left:3px solid var(--ink);padding:2px 0 4px 10px;margin:8px 0}
-.pl.s2{border-left-style:dashed;border-left-color:var(--mute)}
-.pl .quad{margin:0}
+.pl.s2{border-left-style:dashed;border-left-color:var(--faint)}
 .pl .quote{font-size:15px;margin:4px 0}
-.gapc{border-left-color:var(--gap)}
-.sinq{border-top:1px solid var(--rule);margin-top:34px;padding-top:24px}
-.sinq h2{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
-.sinq p{font-size:15px}
+.av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
 [hidden]{display:none!important}
-.sb i{font-style:normal}.sb .ps{display:none}
-@media(max-width:700px){.emit{display:none}.sb.big span b,.sb .pp{display:none}.sb .ps{display:inline}.sb.big span{text-align:center;padding:0 2px;font-weight:800}}
+@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.zgrid{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.leg8{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.leg8 small{display:none}.leg8 button b{font-size:13px}.pn b{font-size:15px;padding:0 4px}.znav{gap:8px}.home{padding:0 12px}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:80vh}}
+@media(prefers-reduced-motion:reduce){.zoom{animation:none}}
 </style>
 </head>
 <body>
-<div class="emi" id="emi" aria-label="Micronegocios por sector, EMICRON 2024"></div>
 <div class="band">
-  <h1>Cómo le hablan al micronegocio: banca, microcrédito y soluciones digitales</h1>
-  <p class="lede" id="lede"></p>
-  <div class="bar">
+  <h1>Cómo le hablan al micronegocio</h1>
+  <p class="thesis" id="thesis"></p>
+  <div class="ctl">
     <div class="seg" id="mode" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="true">Marcas</button><button data-m="arquetipos" aria-pressed="false">Arquetipos</button></div>
-    <button class="back" id="back" hidden>← Volver a los 4 cuadrantes</button>
-    <div class="legend" id="legend"></div>
+    <details class="how" id="how"><summary>Cómo leer ▾</summary><div class="howbox" id="howbox"></div></details>
   </div>
-  <div class="emobar" id="emobar" role="group" aria-label="Filtrar por emoción"></div>
-  <p class="find" id="find"></p>
-  <div class="main">
-    <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div>
-    <aside class="card" id="card" aria-live="polite"></aside>
-  </div>
-  <section class="qs" id="qs" aria-label="Los cuatro cuadrantes"></section>
-  <section class="sinq" id="sinq" aria-label="Arquetipos sin cuadrante"></section>
-  <section class="find2" id="find2"></section>
+  <div id="segtop"></div>
+  <div id="view"></div>
+  <section class="close" id="close"></section>
 </div>
+<dialog id="sheet" class="sheet"><div class="x"><button id="sheetx">Cerrar</button></div><div class="in" id="sheetin"></div></dialog>
 <dialog id="dlg"><img id="dlgimg" alt=""><div class="cap"><span id="dlgcap"></span><button id="dlgx">Cerrar</button></div></dialog>
 
 <script>
 {
 const T={trad:"Banca tradicional",micro:"Microcrédito",dig:"Digital de un banco"};
 const EM={tranq:["Tranquilidad","#2a9d8f"],ambi:["Ambición","#e9a23b"],pert:["Pertenencia","#d1495b"],faci:["Facilidad","#4a7bd0"],nada:["Sin emoción para el micro","#8a929c"]};
-const AX={x:["Le falta plata","Le faltan capacidades"],y:["Lo logra el emprendedor solo","Lo logra con una comunidad"],
+const AX={x:["Le falta plata","Le faltan capacidades"],y:["Lo logra solo","Lo logra con una comunidad"],
  q:["El banco de la comunidad","La red de empresarios","El financiador","La escuela del emprendedor"],
+ qa:["Le falta plata y la consigue con otros","Le falta capacidad y la consigue con otros","Le falta plata y se las arregla solo","Le falta capacidad y aprende por su cuenta"],
  qd:["Creen que al negocio le falta plata, y que llega mejor con una comunidad detrás: crédito grupal, cooperativa, fundación o banco 'amigo'.","Creen que el negocio crece con conocimiento y con otros: acompañamiento, formación y red de empresarios.","Creen que lo que falta es plata o una forma de cobrar; lo demás lo pone el emprendedor.","Creen que el emprendedor crece por su cuenta si tiene herramientas y aprende: cursos, diagnósticos, escuelas."],
  qi:["Lo aterrizan con producto el Agrario (Núcleos Solidarios, crédito en grupo) y Mundo Mujer (el analista que visita). En Caja Social y Bancoomeva la comunidad viene de su origen y se ve poco en la oferta.","Interactuar es la más completa: hasta presta plata para formarse. Bancamía tiene plataforma de formación propia; Occidente promete red, pero para empresas medianas.","Es el cuadrante más lleno: catálogos de crédito y cobro muy amplios (BBVA, Davivienda) sin formación ni comunidad visibles. Banco W habla de sueños pero aterriza en crédito con requisitos.","Forman, pero en clave individual: Elevate de Bancolombia, la Escuela de Nequi, MiAcademia del progreso de Mibanco y los programas de Fundación delamujer para la mujer independiente."]};
-// Ejes hijos: cada uno abre un eje madre del cuadrante. x:[izq,der], y:[abajo,arriba]
+// Ejes hijos: x:[izq,der], y:[abajo,arriba]; sub: nombres de subcuadrante [arriba-izq, arriba-der, abajo-izq, abajo-der]
 const CH=[
- {xt:"¿Qué plata? Abre «Le falta plata»",x:["Proteger y ahorrar","Prestar"],yt:"¿Qué comunidad? Abre «Lo logra con una comunidad»",y:["Comunidad de origen (cooperativa, fundación)","Comunidad en la operación (grupo, visita)"],
+ {xt:"¿Qué tipo de plata?",x:["Proteger y ahorrar","Prestar"],yt:"¿Qué comunidad?",y:["Comunidad de origen","Comunidad en la operación"],sub:["La red que protege","El crédito que visita","El ahorro de la casa","La cooperativa que presta"],
   b:{cajasocial:[-.8,-1],agrario:[1.1,.9],bancoomeva:[.4,-1.5],mundomujer:[1.3,1.5],crezcamos:[-1.4,.5]}},
- {xt:"¿Qué capacidad? Abre «Le faltan capacidades»",x:["Gestión y finanzas","Oficio y técnica productiva"],yt:"¿Quién acompaña? Abre «Lo logra con una comunidad»",y:["Un asesor de la entidad","Otros empresarios"],
+ {xt:"¿Qué capacidad?",x:["Gestión y finanzas","Oficio y técnica"],yt:"¿Quién acompaña?",y:["Un asesor de la entidad","Otros empresarios"],sub:["El club de empresarios","El gremio del oficio","El asesor de cuentas","El técnico en la finca"],
   b:{occidente:[-1.3,1.2],interactuar:[-.6,1.5],bancamia:[-.2,-.9],contactar:[1.4,-.6]}},
- {xt:"¿Qué plata? Abre «Le falta plata»",x:["Cobrar y mover la plata","Prestar"],yt:"¿Solo, con qué apoyo? Abre «Lo logra solo»",y:["La app, autoservicio","Un gerente u oficina"],
+ {xt:"¿Qué tipo de plata?",x:["Cobrar y mover","Prestar"],yt:"¿Con qué apoyo?",y:["La app, autoservicio","Un gerente u oficina"],sub:["La ventanilla","El gerente que presta","La billetera","El préstamo exprés"],
   b:{daviplata:[-1.6,-1.5],davivienda:[-.8,-.6],bbva:[-.2,.3],bogota:[-.5,1.4],popular:[1.2,1.3],avvillas:[.5,.8],serfinanza:[1.6,.6],bancow:[1.2,-.4]}},
- {xt:"¿Qué capacidad? Abre «Le faltan capacidades»",x:["Herramientas digitales para vender","Gestión y finanzas"],yt:"¿Cómo aprende solo? Abre «Lo logra solo»",y:["Contenido por su cuenta","Programa estructurado"],
+ {xt:"¿Qué capacidad?",x:["Herramientas para vender","Gestión y finanzas"],yt:"¿Cómo aprende?",y:["Contenido por su cuenta","Programa estructurado"],sub:["La aceleradora digital","La escuela de finanzas","El tutorial en la app","Las cuentas por mi cuenta"],
   b:{nequi:[-1.6,-1.3],bancolombia:[-.7,.7],mibanco:[1.2,.5],delamujer:[.2,1.3]}}];
 const QT=["var(--q1)","var(--q2)","var(--q2)","var(--q1)"];
-// EMICRON 2024 (DANE): % de micronegocios por actividad
-const SEC={comercio:["Comercio y reparación de vehículos",23.9,"#3a6fd8","#fff","Comercio"],agro:["Agricultura, ganadería y pesca",21.5,"#2f9a57","#fff","Agro"],transporte:["Transporte y almacenamiento",11.9,"#e3a21a","#111","Transporte"],manufactura:["Industria manufacturera",10.0,"#d4572a","#fff","Manufactura"],servicios:["Actividades artísticas y otros servicios",9.7,"#a84fc0","#fff","Servicios"],alojamiento:["Alojamiento y servicios de comida",8.3,"#159aa8","#fff","Alojamiento y comida"],construccion:["Construcción",5.7,"#8a6a4f","#fff","Construcción"],otros:["Otros 5 sectores: financieras, inmobiliarias y profesionales; salud; minería; educación; información",9.1,"#a3abb5","#111","Otros 5"]};
+// EMICRON 2024 (DANE), % de micronegocios por actividad, agrupados en los 3 grandes sectores
+const WSEC={comercio:23.9,agro:21.5,transporte:11.9,manufactura:10.0,servicios:9.7,alojamiento:8.3,construccion:5.7};
+const SEG={com:["Comercio",23.9,"#2a7fd4","#fff","Comercio y reparación de vehículos"],pro:["Manufactura y producción",38.3,"#d4572a","#fff","Industria manufacturera 10,0 · agro 21,5 · construcción 5,7 · minería 1,1"],ser:["Servicios",37.9,"#2f9a57","#fff","Transporte 11,9 · actividades artísticas y otros 9,7 · alojamiento y comida 8,3 · profesionales e inmobiliarias 5,2 · salud 1,3 · educación 0,9 · información 0,6"]};
+const S2G={comercio:"com",agro:"pro",manufactura:"pro",construccion:"pro",transporte:"ser",servicios:"ser",alojamiento:"ser"};
 const SHORT={taller:"Taller mecánico",tendero:"Tienda de barrio",ropa:"Tienda de ropa",ferreteria:"Ferretería",tecno:"Accesorios tecno",pecuario:"Pecuario",acuicultor:"Acuicultor",plaza:"Plaza de mercado",cafe:"Caficultor",obra:"Maestro de obra",domiciliario:"Domiciliario",mototaxi:"Mototaxista",reciclaje:"Bodega de reciclaje",panaderia:"Panadería",platos:"Platos preparados",confeccion:"Confección",carpinteria:"Carpintería",artesano:"Artesano",peluqueria:"Peluquería",chance:"Vendedor de chance",bar:"Bar o estadero",hospedaje:"Hospedaje",restaurante:"Restaurante",ambulante:"Ambulante de comidas"};
-// [id, nombre, tipo, x, y, centralidad, cita, en qué cree, cómo lo aterriza, emoción, emoción prueba, lo que vive el cliente, capturas, toda la oferta]
 const D=[
 ["bancolombia","Bancolombia Negocios","trad",.6,-.9,2,"Sabemos lo que cuesta construir un negocio","Cree que el negocio crece si tiene buenas herramientas y aprende a gestionarse.","Formación empresarial Elevate (ventas, mercadeo, contabilidad), autodiagnóstico de competitividad, Agrimanager para cultivos y contenido por sector, junto a un portafolio financiero completo.","faci","Practicidad: 'convierte tu celular en datáfono', con la tarifa a la vista.","El crédito y lo demás pasan por un comercial que el micronegocio no tiene.",["bancolombia-negocios_01"],"Cobrar: App Wompi (1,98%), Wompi para tienda y web, llaves Bre-B · Plata: cuentas, créditos, factoring, tarjetas, seguros, inversión virtual, inmobiliario · Aprender: Elevate, autodiagnóstico, Agrimanager, contenido sectorial · Segmento Independientes."],
 ["nequi","Nequi Negocios","dig",.4,-1.6,3,"Descubre soluciones para negocios que quieren crecer con tecnología simple y segura","Cree que el negocio crece si se digitaliza: cobra, vende en línea, accede a crédito y aprende tecnología.","Capital para tu negocio (crédito desde la app), cobra con crédito para tus clientes, Nequi Ads, tienda virtual y Escuela Nequi Negocios con AWS.","faci","Facilidad: 'tecnología simple y segura', 'pa' cobrar'.","Todo es autoservicio: no hay a quién preguntarle más allá del diagnóstico de la web.",["nequi-negocios_01"],"Cobrar: app, Botón Nequi, suscripciones, giros a un link, Bre-B, APIs · Plata: Capital para tu negocio, Cobra con crédito, dispersiones · Vender: Nequi Ads, Tienda Virtual · Aprender: Escuela Nequi Negocios con AWS."],
@@ -190,174 +229,227 @@ const D=[
 ];
 const AR=[{"id": "taller", "nombre": "Taller mecánico", "sector": "comercio", "cluster": "Oficios especializados, manufactura y talleres", "pag": 72, "desc": "Servitecas de barrio, talleres de latonería y pintura, mecánicos de motos.", "flujo": "Diario (constante)", "credito": "33% tiene crédito con entidades financieras (80% con banco); 8% informal con proveedores o familia. 75% aceptaría crédito para materia prima e insumos y para comprar o arrendar maquinaria y equipos.", "ahorro": "25% ahorra formalmente (percibe barreras por impuestos y cobros); 58% ahorra informalmente porque valora la liquidez y el control. Ahorro preventivo para meses malos.", "pagos": "91% recibe pagos por billeteras digitales (desconfía de fraudes, impuestos y cobros); 50% recibe transferencias. Barreras: falta de herramientas y desconocimiento.", "seguros": "33% tiene algún seguro; 25% distinto al SOAT. Valora seguros que protejan activos físicos, herramientas y patrimonio.", "atrib": {"credito": "Claridad en tasas, plazos y costos, más capacitación.", "ahorro": "Bajos costos y comisiones, rendimientos atractivos.", "pagos": "Seguridad y protección frente a fraudes.", "seguros": "Capacitación y educación financiera sobre seguros."}}, {"id": "tendero", "nombre": "Tienda de barrio", "sector": "comercio", "cluster": "Comercios urbanos", "pag": 77, "desc": "Tiendas de esquina, minimercados familiares, revuelterías y venta de abarrotes.", "flujo": "Diario (constante)", "credito": "25% tiene crédito (16,7% con entidades financieras, 8,3% con entidades formales no financieras). 58% aceptaría crédito, sobre todo para remodelar o adecuar el negocio.", "ahorro": "8,3% ahorra formalmente; 25% en efectivo. Prefiere lo informal y desconfía de cobros y comisiones; siente que en el banco 'la plata se queda quieta'. 83% de quienes no ahorran quisieran hacerlo.", "pagos": "83,3% recibe billeteras digitales por demanda de los clientes; 25% transferencias; 91,6% no acepta tarjeta (72,7% sin interés por falta de infraestructura).", "seguros": "8,3% tiene algún seguro. Lo más relevante: proteger a las personas clave del negocio.", "atrib": {"credito": "Tasas competitivas, plazos flexibles, costos claros y asequibles.", "ahorro": "Capacitación y orientación sobre ahorro formal.", "pagos": "Bajos costos; comisiones reducidas o nulas por transacción.", "seguros": "Capacitación sobre seguros."}}, {"id": "ropa", "nombre": "Tienda de ropa", "sector": "comercio", "cluster": "Comercios urbanos", "pag": 82, "desc": "Boutiques independientes y locales en galerías o barrios comerciales.", "flujo": "Sin flujo definido", "credito": "26,7% tiene crédito formal, sobre todo con bancos. 80% solicitaría crédito para inventario e insumos.", "ahorro": "6,7% ahorra en bancos; 53% en efectivo; natilleras e inversiones 7% cada una. Ahorra para inventario y emergencias. 75% de quienes no ahorran quisieran hacerlo en bancos.", "pagos": "100% recibe billeteras (preocupa el fraude); 73,3% transferencias; 60% no acepta tarjeta.", "seguros": "20% tiene algún seguro; 13,3% sin SOAT. Interés en continuidad del negocio, activos y patrimonio.", "atrib": {"credito": "Tasas competitivas, plazos flexibles, costos claros y capacitación financiera.", "ahorro": "Beneficios y seguridad de ahorrar en entidades frente al efectivo.", "pagos": "Bajos costos y comisiones.", "seguros": "Tipos de seguros y beneficios de estar asegurado."}}, {"id": "ferreteria", "nombre": "Ferretería", "sector": "comercio", "cluster": "Comercios urbanos", "pag": 87, "desc": "Ferreterías de barrio, vidrierías y pinturerías independientes.", "flujo": "Diario", "credito": "25% tiene crédito formal (bancos); 25% se financia con proveedores. 66,7% solicitaría crédito para inventario y mercancía.", "ahorro": "50% ahorra con mecanismos formales (con cierta desconfianza); efectivo 25%, natilleras 8%. Guarda dinero para pagar a proveedores.", "pagos": "91,7% recibe billeteras (desconfía por estafas); 66,6% transferencias; 83,3% no acepta tarjeta.", "seguros": "16,7% tiene seguro. Lo más relevante: proteger activos físicos y patrimonio.", "atrib": {"credito": "Tasas, plazos y costos, junto con capacitación.", "ahorro": "Capacitación sobre ahorro formal.", "pagos": "Seguridad y cómo evitar fraudes.", "seguros": "Educación financiera sobre seguros."}}, {"id": "tecno", "nombre": "Accesorios tecnológicos", "sector": "comercio", "cluster": "Comercios urbanos", "pag": 92, "desc": "Locales o islas de repuestos y servicio técnico de celulares y computadores.", "flujo": "Diario (no constante)", "credito": "9,1% tiene crédito con entidades financieras; de los que tienen préstamo, 50% con bancos y 50% con prestamistas informales. 73% aceptaría crédito para materia prima e insumos.", "ahorro": "45% ahorra formalmente (percibe baja rentabilidad); 36% en efectivo; 9% inversiones. Organizado y con ahorro constante.", "pagos": "90,9% recibe billeteras; 72,7% transferencias; 63,6% no recibe tarjeta (42,9% quisiera empezar).", "seguros": "9,1% tiene seguro. Interés en proteger activos, patrimonio y personas clave.", "atrib": {"credito": "Tasas competitivas, plazos flexibles y costos claros.", "ahorro": "Beneficios de ahorrar en entidades frente al efectivo.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Costos, coberturas y exclusiones."}}, {"id": "pecuario", "nombre": "Productor pecuario", "sector": "agro", "cluster": "Economías agrícolas y rurales", "pag": 98, "desc": "Cría y levante de animales: porcicultura, avicultura o ganadería combinadas.", "flujo": "Diario (huevos), cada 40-45 días (pollo), trimestral (cerdo), semestral (agrícola)", "credito": "26,1% tiene crédito formal (bancos, luego microfinancieras y cooperativas). 73,9% solicitaría crédito para adecuar o mejorar la infraestructura productiva.", "ahorro": "34,8% ahorra formalmente; 30% en efectivo; natilleras 4%. Prefiere lo informal y desconfía de las entidades.", "pagos": "73,9% recibe billeteras (prácticas para ventas a distancia); 69,5% no recibe transferencias; 86,9% no recibe tarjeta. Barrera: falta de herramientas.", "seguros": "30,4% tiene algún seguro; 17,4% sin SOAT. Lo más relevante: seguro agropecuario.", "atrib": {"credito": "Tasas competitivas, plazos adecuados, costos claros.", "ahorro": "Seguridad y protección del dinero depositado.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Capacitación para entender y usar los seguros."}}, {"id": "acuicultor", "nombre": "Acuicultor", "sector": "agro", "cluster": "Economías agrícolas y rurales", "pag": 103, "desc": "Piscicultura: tilapia, trucha o cachama.", "flujo": "Semanal o mensual", "credito": "100% tiene crédito con entidades financieras: es vital por los altos costos de la actividad. 75% aceptaría más crédito para materia prima e insumos.", "ahorro": "50% ahorra formalmente (percibe costos, impuestos y bajos rendimientos); prefiere reinvertir en la producción.", "pagos": "50% recibe billeteras (las ve prácticas y seguras, preocupan los impuestos); 69,5% no recibe transferencias; 86,9% no acepta tarjeta.", "seguros": "50% tiene algún seguro (sin contar SOAT). Lo más importante: proteger a las personas clave.", "atrib": {"credito": "Tasas competitivas, plazos adecuados, costos claros.", "ahorro": "Capacitación sobre ahorro formal.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Educación financiera sobre seguros."}}, {"id": "plaza", "nombre": "Productor de plaza de mercado", "sector": "agro", "cluster": "Economías agrícolas y rurales", "pag": 108, "desc": "Agricultores que venden su propia producción en plazas o en sus veredas.", "flujo": "Estacional (cosechas), con ventas complementarias", "credito": "43,8% tiene crédito con entidades financieras (63% banco, 13% microfinanciera, 13% cooperativa); también con casas comerciales y cajas de compensación. 63% aceptaría crédito para insumos y remodelaciones.", "ahorro": "37,5% ahorra formalmente; le cuesta por los ingresos por ciclos y ve baja rentabilidad. No separa la plata del negocio y la del hogar.", "pagos": "81,3% recibe billeteras para no perder clientes; 75% no recibe transferencias (no confía); 100% no recibe tarjeta ni le interesa.", "seguros": "Ninguno tiene seguro. Lo más relevante: seguro agropecuario y protección de personas clave.", "atrib": {"credito": "Capacitación para un uso responsable del crédito.", "ahorro": "Ventajas de ahorrar en entidades frente al efectivo.", "pagos": "Seguridad y orientación contra fraudes.", "seguros": "Beneficios de estar asegurado y capacitación."}}, {"id": "cafe", "nombre": "Agricultor especializado (café, flores, cacao)", "sector": "agro", "cluster": "Economías agrícolas y rurales", "pag": 113, "desc": "Cultivadores de productos con dinámicas propias de mercado, como el café.", "flujo": "Semestral (cosecha), con ingresos diarios o semanales secundarios", "credito": "0% tiene crédito con entidades financieras ni formales no financieras. Solo 33% aceptaría crédito, para nómina y gastos personales.", "ahorro": "33% ahorra formalmente; lo ve importante para emergencias pero difícil.", "pagos": "50% recibe billeteras (costos y mala conectividad rural); 50% no recibe transferencias; 83,3% no recibe tarjeta.", "seguros": "16,7% tiene seguro. Lo más relevante: seguro agropecuario y personas clave.", "atrib": {"credito": "Capacitación sobre uso responsable del crédito.", "ahorro": "Seguridad del dinero en entidades.", "pagos": "Información sobre requisitos y acceso a pagos digitales.", "seguros": "Capacitación sobre uso y beneficios de los seguros."}}, {"id": "obra", "nombre": "Maestro de obra", "sector": "construccion", "cluster": "Oficios especializados, manufactura y talleres", "pag": 119, "desc": "Construcción y remodelación: obra civil, acabados, mantenimiento de vivienda.", "flujo": "Quincenal o semanal según avance de obra, con anticipos", "credito": "16,7% tiene crédito con entidades financieras. 83,3% aceptaría crédito para materiales y para comprar o arrendar maquinaria y equipos.", "ahorro": "16,7% ahorra formalmente; no confía en el ahorro en bancos y prefiere lo informal; ahorra en temporada alta.", "pagos": "83,3% recibe billeteras pero prefiere efectivo (fraude, costos, impuestos); 66,7% transferencias; 83,3% no recibe tarjeta.", "seguros": "16,7% tiene seguro con SOAT; 0% sin SOAT. Lo más adecuado: daños a terceros y personas clave.", "atrib": {"credito": "Claridad en tasas, plazos y costos, más capacitación.", "ahorro": "Claridad en costos, comisiones y rendimientos.", "pagos": "Seguridad y orientación contra fraudes.", "seguros": "Claridad en costos, coberturas y exclusiones, más capacitación."}}, {"id": "domiciliario", "nombre": "Domiciliario", "sector": "transporte", "cluster": "Trabajadores itinerantes", "pag": 125, "desc": "Trabajan con plataformas o acuerdos con negocios locales, en moto.", "flujo": "Diario o semanal", "credito": "25% tiene crédito con entidades financieras (bancos, microfinancieras, cooperativas). 67% aceptaría crédito para medios de trabajo y gastos personales.", "ahorro": "25% ahorra formalmente; 25% en efectivo; 8% natilleras. Mezcla finanzas del negocio y del hogar.", "pagos": "75% recibe billeteras (seguras y fáciles); 91,6% no recibe tarjeta y 66,6% no recibe transferencias.", "seguros": "75% tiene seguro con SOAT; 8,3% sin SOAT. Lo más relevante: daños a terceros.", "atrib": {"credito": "Capacitación sobre uso responsable del crédito y del endeudamiento.", "ahorro": "Información sobre ahorro formal, costos y rendimientos.", "pagos": "Costos y comisiones de cada medio de pago.", "seguros": "Información clara de costos, coberturas y exclusiones."}}, {"id": "mototaxi", "nombre": "Mototaxista", "sector": "transporte", "cluster": "Trabajadores itinerantes", "pag": 130, "desc": "Transporte urbano de última milla desde paraderos improvisados.", "flujo": "Diario (constante)", "credito": "Generalmente no tiene crédito financiero; 11% con entidades formales no financieras. 88,8% aceptaría crédito para comprar o alquilar equipos de trabajo.", "ahorro": "Ahorro sobre todo informal: 56% en efectivo, 11% natilleras; usa la billetera también para ahorrar.", "pagos": "66% recibe billeteras (fáciles, también sirven para ahorrar); casi no usa tarjeta ni transferencias.", "seguros": "44% tiene seguro, solo SOAT. Lo más importante: proteger la continuidad de su actividad.", "atrib": {"credito": "Capacitación sobre uso responsable del crédito y endeudamiento.", "ahorro": "Educación sobre ahorro formal; costos y rendimientos.", "pagos": "Claridad en costos y comisiones.", "seguros": "Información clara de costos, coberturas y exclusiones."}}, {"id": "reciclaje", "nombre": "Bodega de reciclaje", "sector": "transporte", "cluster": "Oficios especializados, manufactura y talleres", "pag": 135, "desc": "Bodegas de almacenamiento y depósito, incluido el reciclaje.", "flujo": "Quincenal o mensual", "credito": "28,6% tiene crédito financiero. 71,4% NO aceptaría crédito, por temor al endeudamiento y a intereses y comisiones altos.", "ahorro": "43% ahorra formalmente, aunque prefiere lo informal por desconfianza; ahorra para materia prima y maquinaria.", "pagos": "57,1% recibe pagos digitales (los adoptó porque los usan sus clientes); 71,4% no recibe transferencias; 85,7% no recibe tarjeta.", "seguros": "71,4% tiene seguro con SOAT; 28,6% sin SOAT. Interés en daños a terceros, activos y personas clave.", "atrib": {"credito": "Claridad en tasas, plazos y costos.", "ahorro": "Capacitación sobre ahorro formal.", "pagos": "Seguridad y orientación contra fraudes.", "seguros": "Beneficios de estar asegurado."}}, {"id": "panaderia", "nombre": "Panadería", "sector": "manufactura", "cluster": "Comercios urbanos", "pag": 141, "desc": "Panaderías de barrio que hornean y venden su propio pan.", "flujo": "Diario", "credito": "42,9% tiene crédito con bancos; 33% con vendedores de insumos. 57,1% aceptaría crédito para materia prima y remodelaciones.", "ahorro": "Ninguno ahorra formalmente: prefiere invertir en el negocio; ahorra para remodelaciones e imprevistos. No separa finanzas del hogar y del negocio.", "pagos": "57,1% recibe billeteras (ágiles, pero teme el fraude); 57,1% no recibe transferencias y 71,4% no recibe tarjeta, por desconfianza.", "seguros": "14,3% tiene seguro (0% sin SOAT). Lo más importante: proteger a las personas clave.", "atrib": {"credito": "Educación financiera sobre uso responsable del crédito.", "ahorro": "Capacitación sobre ahorro formal.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Beneficios de tener un seguro."}}, {"id": "platos", "nombre": "Platos preparados (producción)", "sector": "manufactura", "cluster": "Comercios urbanos", "pag": 146, "desc": "Fabrican dulces tradicionales, empanadas, tamales o platos típicos.", "flujo": "Diario", "credito": "14,3% tiene crédito con bancos. Todos aceptarían crédito, para materia prima e insumos.", "ahorro": "28,6% ahorra en efectivo; 43% formalmente, pero desconfía de cobros 'injustos u ocultos' (cuota de manejo, seguros no pedidos, 4x1000). Prefiere guardar en casa.", "pagos": "71,4% recibe billeteras por necesidad; le preocupan comisiones, fallas y fraude; valora confirmar al instante que entró el dinero.", "seguros": "Ninguno tiene seguro. Interés en activos, patrimonio y personas clave.", "atrib": {"credito": "Información clara de tasas, plazos y costos.", "ahorro": "Capacitación sobre productos de ahorro.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Costos, coberturas, exclusiones y beneficios claros."}}, {"id": "confeccion", "nombre": "Taller de confección", "sector": "manufactura", "cluster": "Oficios especializados, manufactura y talleres", "pag": 151, "desc": "Maquilas y talleres satélite de costura y ensamble textil.", "flujo": "Por contratos de confección y arreglos", "credito": "Ninguno tiene crédito. 67% aceptaría crédito para remodelar y para gastos personales.", "ahorro": "33,3% ahorra formalmente; 17% en efectivo y 17% en inversiones. Quisiera ahorrar en billeteras digitales.", "pagos": "100% recibe billeteras: está en proceso de adopción, empieza a valorar la seguridad y la comodidad; 66,6% no recibe transferencias.", "seguros": "No tiene seguro. Lo más relevante: proteger activos físicos y patrimonio.", "atrib": {"credito": "Capacitación sobre uso responsable del crédito.", "ahorro": "Educación sobre ahorro formal.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Capacitación sobre tipos y beneficios de seguros."}}, {"id": "carpinteria", "nombre": "Carpintería", "sector": "manufactura", "cluster": "Oficios especializados, manufactura y talleres", "pag": 156, "desc": "Talleres de cocinas, puertas y muebles sobre pedido.", "flujo": "Variable, según proyectos", "credito": "16,7% tiene crédito con bancos. 50% aceptaría crédito para materia prima e insumos.", "ahorro": "16,7% ahorra formalmente; 50% en efectivo. Mala imagen del banco por cobros y cuotas de manejo, pero valora el CDT.", "pagos": "66,7% recibe billeteras por petición de clientes; 66,7% no recibe tarjeta; 50% no recibe transferencias.", "seguros": "16,7% con SOAT; ninguno con otro seguro. Lo más relevante: proteger a las personas clave.", "atrib": {"credito": "Tasas, plazos y costos.", "ahorro": "Tipos de productos de ahorro disponibles.", "pagos": "Seguridad y cómo evitar fraudes.", "seguros": "Beneficios de tener un seguro."}}, {"id": "artesano", "nombre": "Artesano", "sector": "manufactura", "cluster": "Oficios especializados, manufactura y talleres", "pag": 161, "desc": "Joyería, marroquinería, cerámica, instrumentos y tejidos.", "flujo": "Diario (constante)", "credito": "Ninguno tiene crédito. 80% aceptaría crédito para materia prima e insumos.", "ahorro": "40% ahorra formalmente; 100% en efectivo y 20% en natilleras. Teme impuestos y bajos rendimientos; prefiere invertir en el negocio.", "pagos": "80% recibe billeteras (fáciles, teme fraudes); 100% no recibe tarjeta; 60% no recibe transferencias.", "seguros": "No tiene seguro. Lo más relevante: activos físicos y patrimonio.", "atrib": {"credito": "Tasas, plazos, costos y capacitación.", "ahorro": "Capacitación y seguridad del dinero.", "pagos": "Seguridad y prevención de fraudes.", "seguros": "Beneficios, coberturas y procedimientos, con capacitación."}}, {"id": "peluqueria", "nombre": "Peluquería", "sector": "servicios", "cluster": "Oficios especializados, manufactura y talleres", "pag": 167, "desc": "Peluquerías unisex, barberías y salones de manicure de barrio.", "flujo": "Diario (constante)", "credito": "8,3% tiene crédito con bancos. 83,3% aceptaría crédito para remodelar o adecuar el local.", "ahorro": "33% ahorra formalmente; 42% en efectivo. Organiza la plata en bolsillos o alcancías y ahorra para imprevistos.", "pagos": "91,7% recibe billeteras (facilidad, ahorro de tiempo, menos efectivo); teme fraudes y cobros; 91,7% no recibe tarjeta.", "seguros": "16,7% tiene seguro. Interés en activos, patrimonio y personas clave.", "atrib": {"credito": "Educación financiera sobre uso responsable del crédito.", "ahorro": "Beneficios de ahorrar en entidades frente al efectivo.", "pagos": "Programas de apoyo, incentivos o beneficios por usar pagos digitales.", "seguros": "Beneficios y protección de estar asegurado."}}, {"id": "chance", "nombre": "Vendedor de chance", "sector": "servicios", "cluster": "Trabajadores itinerantes", "pag": 172, "desc": "Vendedores de lotería y chance en plazas y zonas de alto tránsito.", "flujo": "Diario, por comisiones", "credito": "8,3% tiene crédito financiero. 75% solicitaría crédito para pagar deudas, mejorar la vivienda, gastos personales o el negocio.", "ahorro": "8,3% ahorra formalmente; 25% en efectivo. Ahorra sobre todo para pagar deudas.", "pagos": "41,7% recibe pagos digitales: los ve necesarios para no perder ventas, con barreras de brecha tecnológica y desconfianza.", "seguros": "No tiene seguros. Interés en proteger continuidad, ingresos y capacidad de trabajar.", "atrib": {"credito": "Tasas, plazos y costos claros, acordes a su capacidad de pago.", "ahorro": "Garantía de seguridad y confianza.", "pagos": "Seguridad y orientación contra fraudes.", "seguros": "Costos, coberturas, exclusiones y beneficios claros."}}, {"id": "bar", "nombre": "Bar o estadero", "sector": "alojamiento", "cluster": "Comercios urbanos", "pag": 178, "desc": "Estaderos, cigarrerías y bares de barrio.", "flujo": "Semanal, concentrado en fines de semana", "credito": "14,3% tiene crédito con bancos. 86% aceptaría crédito para inventario e insumos.", "ahorro": "14,3% ahorra formalmente; prefiere guardar efectivo por desconfianza, fraude y costos de cuenta. Ahorra para pagar deudas.", "pagos": "85,7% recibe billeteras por preferencia de los clientes; 71,4% transferencias; no recibe tarjeta.", "seguros": "14,3% tiene seguro. Interés en continuidad, activos y patrimonio.", "atrib": {"credito": "Educación sobre uso responsable del crédito.", "ahorro": "Información y capacitación sobre ahorro formal.", "pagos": "Orientación sobre uso seguro.", "seguros": "Educación sobre coberturas y beneficios."}}, {"id": "hospedaje", "nombre": "Hospedaje", "sector": "alojamiento", "cluster": "Oficios especializados, manufactura y talleres", "pag": 183, "desc": "Hostales, pequeños hoteles de centro histórico y fincas.", "flujo": "Diario", "credito": "20% tiene crédito formal con bancos. 100% aceptaría crédito para remodelar y pagar deudas.", "ahorro": "40% ahorra formalmente (desconfía de la baja rentabilidad y de los topes de retiro); programa ahorros fijos de 10% a 25%. Separa estrictamente las finanzas.", "pagos": "100% recibe billeteras y transferencias para modernizar el negocio; bajo uso de tarjeta.", "seguros": "Ninguno tiene seguro. Interés en activos físicos y patrimonio.", "atrib": {"credito": "Tasas, plazos y costos claros, con educación financiera.", "ahorro": "Conocer los productos de ahorro disponibles.", "pagos": "Seguridad, prevención de fraudes y beneficios por usar pagos digitales.", "seguros": "Coberturas, riesgos, montos y tiempos de respuesta claros."}}, {"id": "restaurante", "nombre": "Restaurante o cafetería", "sector": "alojamiento", "cluster": "Comercios urbanos", "pag": 188, "desc": "Restaurantes fijos de menú del día, comida típica o asaderos.", "flujo": "Diario", "credito": "12,5% tiene crédito con bancos. Solo 25% aceptaría crédito, para mejoras o deudas.", "ahorro": "25% ahorra formalmente; 38% en efectivo. Siente que el banco da pocos beneficios al pequeño ahorrador.", "pagos": "87,5% recibe billeteras por demanda de clientes (teme fraudes, fallas y costos); 50% no recibe transferencias pero quisiera.", "seguros": "Ninguno tiene seguro. Lo más relevante: proteger la operación y continuidad.", "atrib": {"credito": "Información clara de tasas, plazos y costos.", "ahorro": "Seguridad del dinero depositado.", "pagos": "Seguridad y orientación contra fraudes.", "seguros": "Beneficios de estar asegurado y educación sobre su alcance."}}, {"id": "ambulante", "nombre": "Vendedor ambulante de comidas", "sector": "alojamiento", "cluster": "Trabajadores itinerantes", "pag": 193, "desc": "Venta móvil de comidas rápidas, fritos y tintos en el espacio público.", "flujo": "Diario", "credito": "Ninguno tiene crédito. 67% aceptaría crédito para remodelaciones o adecuaciones.", "ahorro": "33,3% ahorra formalmente; 38% en efectivo. Prefiere efectivo o billetera y le interesa el ahorro programado para crecer.", "pagos": "77,8% recibe billeteras: el efectivo domina en la calle, pero lo digital crece en quien produce desde casa; 50% no recibe transferencias.", "seguros": "22,2% tiene algún seguro voluntario. Interés en continuidad, activos y personas clave.", "atrib": {"credito": "Información clara de requisitos y trámites, con capacitación.", "ahorro": "Capacitación sobre alternativas de ahorro formal.", "pagos": "Programas de apoyo e incentivos por usar pagos digitales.", "seguros": "Información y capacitación sobre seguros."}}];
 const CR={"nota": "Cuadrantes: 0 El banco de la comunidad, 1 La red de empresarios, 2 El financiador, 3 La escuela del emprendedor. r=1 cuadrante principal, r=2 secundario. cx, cy = posición en los ejes hijos del cuadrante (-2 a 2).", "q": [{"por": "Les habla a quienes viven del territorio y del grupo: productores que necesitan seguro agropecuario y crédito cerca de su municipio, y a quienes ya ahorran en natillera o no tienen historial.", "vacio": "No hay pagos fuertes (ni QR barato ni antifraude) y los seguros atados al crédito chocan con el miedo a los cobros ocultos."}, {"por": "Les habla a quienes piden claridad y capacitación antes de endeudarse: talleres, famiempresas productoras y el campo que necesita asistencia técnica en la finca.", "vacio": "Casi no hay seguros de activos ni cobro digital (solo Bancamía), y la comunidad es más premio y vitrina que red de pares."}, {"por": "Les habla a quienes ya saben lo que quieren y solo necesitan plata o una forma de cobrar: el hospedaje organizado, el maestro de obra que necesita máquina. Para los demás es plan B.", "vacio": "Es el cuadrante con más marcas y el que menos arquetipos elige primero: no explica tasas ni seguros, y Bogotá, Popular, AV Villas y Serfinanza casi no le hablan al micro."}, {"por": "Les habla a los comercios urbanos que ya cobran por billetera: tiendas, peluquerías, comidas y restaurantes que quieren QR barato, confirmación inmediata, bolsillos y crédito pequeño en la app.", "vacio": "La formación es genérica y está fuera del momento de cobrar; no hay nada para el campo ni para quien no se maneja bien con el celular."}], "p": [["taller", 1, 1, "Pido crédito para maquinaria, pero con tasas claras y capacitación: aquí el crédito viene con curso de costos.", "Interactuar: Crédito para Fortalecer tu Negocio + cursos de costos gratis · Contactar: CrediNegocio con garantía FNG + Educación Financiera", ["interactuar", "contactar"], -0.6, -0.6], ["taller", 2, 2, "Me financian la máquina y me aseguran el equipo, aunque nadie me explica la tasa.", "Davivienda: crédito de maquinaria + seguro de equipo · BBVA: leasing · Banco W: microcrédito con asesoría · DaviPlata: QR que confirma el pago", ["davivienda", "bbva", "bancow", "daviplata"], 1.0, 0.5], ["tendero", 3, 1, "Cobro por billetera porque me lo piden y quiero comisión baja; además quiero remodelar y aprender a ahorrar.", "Nequi Negocios: QR Bre-B + Capital para tu negocio + Escuela Nequi · Mibanco: Mejoras Locativas + Depósito de Bajo Monto + MiAcademia", ["nequi", "mibanco"], -1.0, -0.4], ["tendero", 0, 2, "Me visitan en la tienda y protegen a las personas clave del negocio.", "Mundo Mujer: Crédito para Negocio con analista que visita · Caja Social: mejoras locativas + Vida Protegida · Crezcamos: Ruta del emprendimiento (+6.380 tenderos)", ["mundomujer", "cajasocial", "crezcamos"], 0.6, 0.9], ["tendero", 2, 2, "Me dejan comprobar que el pago es real y me prestan para remodelar.", "DaviPlata: QR y comprobación de pagos + nanocrédito · Banco W: Yo Construyo + seguro de vida con Colmena", ["daviplata", "bancow"], -1.2, -1.0], ["ropa", 3, 1, "Vendo por redes y casi todo me entra por billetera: aquí cobro con link y aprendo a vender.", "Nequi Negocios: links de pago, Tienda Virtual, Nequi Ads, Capital para tu negocio · Bancolombia: Wompi + Elevate · Mibanco: Pal Negocio para inventario", ["nequi", "bancolombia", "mibanco"], -1.5, 0.5], ["ropa", 2, 2, "Me prestan para inventario y me cubren el local contra daños y robo.", "Banco W: microcrédito + seguro hogar y negocio · BBVA: Cobro al Toque para recibir tarjeta", ["bancow", "bbva"], 0.3, -0.6], ["ferreteria", 1, 1, "Quiero tasas claras con capacitación y formalizar lo que ya ahorro para pagarles a mis proveedores.", "Contactar: CrediNegocio + Cuenta Mi Propósito + consejos contra fraude · Interactuar: crédito + curso de costos", ["contactar", "interactuar"], -1.2, -0.9], ["ferreteria", 2, 2, "Me dan capital de trabajo, pago a proveedores y aseguran el local.", "Davivienda: capital de trabajo + seguro de incendio · DaviPlata: pago a proveedores y QR verificable", ["davivienda", "daviplata"], -0.4, 0.2], ["tecno", 3, 1, "Quiero empezar a recibir tarjeta y que mi ahorro constante rinda.", "Nequi Negocios y Bancolombia: datáfono en el celular + QR · Mibanco: CDT Digital + Crediflash", ["nequi", "bancolombia", "mibanco"], -0.4, -1.3], ["tecno", 1, 2, "Me ayudan a salir del prestamista informal con acompañamiento.", "Interactuar: Consolidar tus Deudas + acompañamiento financiero · Contactar: CDT Online", ["interactuar", "contactar"], -1.5, -1.4], ["pecuario", 0, 1, "Lo que más me importa es el seguro agropecuario, y aquí me lo incentivan junto al crédito para infraestructura.", "Banco Agrario: crédito Finagro + IIGRA (incentivo al seguro) + oficina en el municipio · Mundo Mujer: Crédito Agropecuario y Biosostenible con analista en la finca", ["agrario", "mundomujer"], 0.5, 0.2], ["pecuario", 1, 2, "El crédito llega con asistencia técnica y alertas sanitarias.", "Contactar: AgroCrédito + asesoría técnica y boletines agroclimáticos · Bancamía: crédito agro + corresponsales", ["contactar", "bancamia"], 1.0, -0.4], ["acuicultor", 1, 1, "Vivo del crédito y necesito que alguien entienda mi ciclo productivo.", "Contactar: AgroCrédito + asesoría técnica, alertas climáticas y microseguro de vida · Interactuar: Crédito para el Agro", ["contactar", "interactuar"], 1.5, -0.2], ["acuicultor", 0, 2, "Crédito agro con plazos al ciclo, cerca de mi municipio.", "Banco Agrario: crédito Finagro · Crezcamos: seguro de vida para personas clave", ["agrario", "crezcamos"], 1.3, -0.6], ["plaza", 0, 1, "Nadie me ha asegurado la cosecha: aquí hay seguro de lluvias, crédito en grupo y ahorro con meta para separar la plata.", "Crezcamos: seguro paramétrico de lluvias + Paquete agricultor · Banco Agrario: Núcleos Solidarios · Mundo Mujer: Cuenta tu Meta", ["crezcamos", "agrario", "mundomujer"], -0.8, 1.0], ["plaza", 2, 2, "Llegan a la plaza con QR, primer nanocrédito y educación digital.", "DaviPlata: programa en más de 106 plazas de mercado (QR, links, nanocrédito, catálogo y educación)", ["daviplata"], -1.1, 0.3], ["plaza", 1, 2, "Me enseñan a usar el crédito y me protegen del clima.", "Contactar: AgroCrédito + educación en costos de producción · Bancamía: microseguro climático Mi Inversión Protegida", ["contactar", "bancamia"], 0.6, -1.3], ["cafe", 1, 1, "No tengo crédito y quiero aprender a usarlo: aquí vienen a la finca.", "Contactar: AgroCrédito + visitas de asistencia técnica (caso Nariño: 256 caficultores) · Bancamía: microseguro climático + corresponsales rurales", ["contactar", "bancamia"], 1.5, -1.2], ["cafe", 0, 2, "Me incentivan el seguro agropecuario.", "Banco Agrario: IIGRA + crédito Finagro · Crezcamos: seguro de lluvias", ["agrario", "crezcamos"], -1.2, -0.4], ["obra", 2, 1, "Necesito máquina, materiales y un seguro de daños a terceros; es lo único que encuentro, pensado para pyme.", "BBVA: leasing de maquinaria · Davivienda: crédito de maquinaria + responsabilidad civil · Banco W: microcrédito", ["bbva", "davivienda", "bancow"], 1.3, 0.9], ["panaderia", 1, 1, "Pido educación para usar bien el crédito y mezclo la plata de la casa y del negocio: la famiempresa es su cliente de siempre.", "Interactuar: crédito + cursos de costos y alistamiento financiero + premio Famiempresario · Contactar: microseguro de vida", ["interactuar", "contactar"], -0.3, 0.9], ["panaderia", 2, 2, "Me prestan para harina y horno y protegen a las personas clave.", "Banco W: microcrédito + Yo Construyo + seguro de vida (Colmena) · DaviPlata: QR verificable", ["bancow", "daviplata"], 1.1, 0.2], ["platos", 3, 1, "Quiero ver al instante que entró la plata, y sin cobros ocultos.", "Nequi Negocios: QR Bre-B con notificación + Capital para tu negocio · Mibanco: Crediflash + Depósito de Bajo Monto sin cuota de manejo", ["nequi", "mibanco"], -1.3, -1.4], ["platos", 2, 2, "El Bre-B me abona de inmediato.", "Davivienda: Bre-B en el datáfono con abono inmediato · DaviPlata: QR verificable + nanocrédito", ["davivienda", "daviplata"], -1.5, -1.2], ["confeccion", 3, 1, "Quiero ahorrar en la billetera y tomar mi primer crédito por canales digitales.", "Nequi: bolsillos con rentabilidad · Fundación delamujer: crédito con renovación digital, Fidebot y WhatsApp · Mibanco: Mujeres Pa'lante", ["nequi", "delamujer", "mibanco"], 0.7, 0.2], ["confeccion", 1, 2, "Me forman en costos para pasar de maquila a negocio.", "Interactuar: crédito + MBA Empresarial + talleres de costos · Contactar: CrediNegocio", ["interactuar", "contactar"], 0.3, 1.2], ["carpinteria", 1, 1, "Valoro el CDT, pero quiero asesoría para elegir y para financiar la madera.", "Contactar: CDT Productivo + CrediNegocio · Interactuar: crédito + asesoría", ["contactar", "interactuar"], 0.6, -0.3], ["carpinteria", 2, 2, "CDT, y crédito o leasing para las máquinas.", "Banco W: CDT + microcrédito · Davivienda: crédito de maquinaria · BBVA: leasing", ["bancow", "davivienda", "bbva"], 0.5, 1.3], ["artesano", 0, 1, "Ahorro en natillera: el crédito en grupo y el analista que me visita me resultan familiares.", "Banco Agrario: Núcleos Solidarios y Mujer Microempresaria · Mundo Mujer: Crédito para Negocio con analista", ["agrario", "mundomujer"], 1.2, 1.3], ["artesano", 1, 2, "Quiero claridad y capacitación para vender mejor.", "Interactuar: crédito + cursos de mercadeo y Sucursal del Empresario · Bancamía: cursos EMPROPAZ", ["interactuar", "bancamia"], -0.9, 1.4], ["peluqueria", 3, 1, "Ya organizo la plata en bolsillos y quiero beneficios por cobrar en digital.", "Nequi: bolsillos + QR con propinas y registro de empleados + cashback en Tienda Virtual · Mibanco: Mejoras Locativas", ["nequi", "mibanco"], 0.1, -1.5], ["peluqueria", 0, 2, "Me acompañan junto a otras peluquerías.", "Crezcamos: Ruta del emprendimiento (+1.380 peluquerías y barberías) · Caja Social: mejoras locativas", ["crezcamos", "cajasocial"], 0.8, 0.4], ["bar", 1, 1, "Quiero crédito para inventario y pido educación en crédito responsable.", "Interactuar: crédito + cursos · Contactar: Educación Financiera + consejos de seguridad", ["interactuar", "contactar"], -1.3, 0.5], ["bar", 3, 2, "Cobro por billetera y quiero orientación de uso seguro.", "Nequi Negocios: QR Bre-B + Capital para tu negocio + Escuela Nequi · Mibanco: Pal Negocio", ["nequi", "mibanco"], -0.6, 0.9], ["hospedaje", 2, 1, "Ya separo las finanzas y ahorro un porcentaje fijo: necesito plata para remodelar y cobrar en línea.", "Banco W: Yo Construyo + hipotecario para el negocio · BBVA: Ahorro Fijo + link de pago · Davivienda: CDT + seguro de incendio", ["bancow", "bbva", "davivienda"], 0.6, 0.4], ["hospedaje", 3, 2, "Cobro web y crédito para mejoras con seguro del inmueble.", "Bancolombia: Wompi + datáfono en el celular · Mibanco: Mejoras Locativas + Con Propósito + seguro de incendio y terremoto", ["bancolombia", "mibanco"], 1.2, -1.0], ["restaurante", 3, 1, "No quiero crédito: quiero recibir transferencias y ordenar la operación.", "Nequi Negocios: QR Bre-B + datáfono en el celular + registro de empleados · Bancolombia: Elevate + Plan Pyme Protegido", ["nequi", "bancolombia"], -1.6, -0.2], ["ambulante", 0, 1, "No tengo historial: el crédito en grupo y un analista que me explique requisitos me abren la puerta; además quiero ahorro programado.", "Banco Agrario: Núcleos Solidarios / Crédito a Pulso · Mundo Mujer: Cuenta tu Meta y Más x Más con analista", ["agrario", "mundomujer"], -0.3, 1.5], ["ambulante", 3, 2, "Ahorro por metas en el celular.", "Nequi: bolsillos y metas + QR · Fundación delamujer: crédito por WhatsApp · Mibanco: Depósito de Bajo Monto", ["nequi", "delamujer", "mibanco"], 0.9, 0.9]], "sin": [["domiciliario", "Necesita seguro de daños a terceros, ahorro automático en la plataforma de domicilios y crédito para la moto según su historial de pedidos. Lo más cercano: bolsillos de Nequi y crédito de vehículo de Banco W."], ["mototaxi", "Necesita crédito o alquiler de la moto sin RUT ni historial y un seguro por si se la dañan o se la roban. Lo más cercano: crédito de vehículo de Banco W y Crédito a Pulso del Agrario."], ["chance", "Necesita crédito acorde a ingresos por comisión, seguro de ingresos y canales sin brecha tecnológica. Lo más cercano: Consolidar tus Deudas de Interactuar y Compra de Cartera de Mibanco."], ["reciclaje", "El 71% no quiere crédito, que es lo que todos ofrecen. Necesita un ahorro formal que le dé confianza y seguro de daños a terceros. Lo más cercano: crédito verde BioClima de Contactar y ahorro Con Propósito de Mibanco."]]};
-const PL=CR.p.map(p=>({a:p[0],q:p[1],r:p[2],por:p[3],prod:p[4],b:p[5],cx:p[6],cy:p[7]}));
-const st={mode:"marcas",sel:"mundomujer",selA:"tendero",em:null,zoom:null};
-try{if(location.hash==="#arquetipos")st.mode="arquetipos"}catch(e){}
+const BUSCA={agrario:"crédito cerca de su municipio aunque no tengan historial, en grupo si hace falta, y un empujón para asegurar la cosecha",bancamia:"aprender a manejar el crédito y proteger la cosecha del clima, con un asesor y corresponsales en lo rural",bancolombia:"cobrar desde redes, la web o con el celular como datáfono, y aprender a vender mejor",bancow:"un microcrédito para la máquina, el inventario o la remodelación, con un asesor al lado y un seguro para el local o las personas clave",bbva:"financiar la máquina o el local y cobrar con tarjeta o link sin datáfono",cajasocial:"mejorar el local y proteger a las personas clave con un banco cercano",contactar:"un crédito explicado con calma y con capacitación; en el campo, asistencia técnica en la finca",crezcamos:"protegerse de un mal golpe, como la lluvia o un incendio, y caminar junto a otros negocios como el suyo",daviplata:"cobrar con QR y comprobar al instante que el pago es real, y dar el primer paso al crédito con un nanocrédito",davivienda:"maquinaria y capital de trabajo con seguros para el equipo, y cobros Bre-B que abonan de inmediato",delamujer:"su primer crédito por WhatsApp o en línea, sin trámites de oficina",interactuar:"entender costos y tasas antes de endeudarse: crédito con cursos y una comunidad de empresarios",mibanco:"crédito pequeño y rápido para inventario o mejoras, ahorro sin cuota de manejo y formación para manejar la plata",mundomujer:"un analista que los visite, crédito en grupo o para el agro, y ahorro con meta",nequi:"cobrar barato con QR, ver al instante que entró la plata, separar la plata en bolsillos y un crédito pequeño desde la app"};
+const NADIE={bogota:"la empresa que opera su tesorería con un gerente de relación",occidente:"la empresa mediana con junta directiva",popular:"la pyme que necesita financiación técnica",avvillas:"la empresa con tarjeta empresarial y comercio exterior",bancoomeva:"la empresa y el asociado de la cooperativa",serfinanza:"la empresa proveedora que necesita liquidez"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const byId=Object.fromEntries(D.map(d=>[d[0],d]));
 const AB=Object.fromEntries(AR.map(a=>[a.id,a]));
-const SIN=Object.fromEntries(CR.sin);
-const qOf=(x,y)=>(y>0?0:2)+(x>0?1:0);
 const nm=d=>d[1].replace(/ (Negocios|Empresas|Pyme|negocios)$/,"").replace(" / Mi Negocio","");
-const fig=$("fig"),svg=$("svg");
-const pct=v=>String(v).replace(".",",")+"%";
-function capPath(k){return "campanas/"+k+".jpg"}
-$("mode").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.mode=b.dataset.m;st.zoom=null;try{history.replaceState(null,"","#"+st.mode)}catch(err){}render()};
-$("back").onclick=()=>{st.zoom=null;render()};
-svg.addEventListener("click",e=>{const g=e.target.closest("[data-id],[data-a]");if(g){if(g.dataset.a)st.selA=g.dataset.a;else st.sel=g.dataset.id;render();return}const q=e.target.closest("[data-q]");if(q&&st.zoom===null){st.zoom=+q.dataset.q;render()}});
-svg.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const g=e.target.closest("[data-id],[data-a],[data-q]");if(!g)return;e.preventDefault();if(g.dataset.a)st.selA=g.dataset.a;else if(g.dataset.id)st.sel=g.dataset.id;else if(st.zoom===null)st.zoom=+g.dataset.q;render()});
-function openCap(k,b){$("dlgimg").src=capPath(k);$("dlgimg").alt="Captura de "+nm(byId[b]);$("dlgcap").textContent=`${byId[b][1]} · captura del 9 dic 2026`;try{$("dlg").showModal()}catch(e){}}
-$("dlgx").onclick=()=>$("dlg").close();
-$("emobar").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.em=b.dataset.em||null;if(st.em){const f=D.find(x=>x[9]===st.em);if(f&&byId[st.sel][9]!==st.em)st.sel=f[0]}render()};
-document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o)openCap(o.dataset.open,o.dataset.b);
- const s=e.target.closest("[data-sel]");if(s){st.sel=s.dataset.sel;if(st.mode!=="marcas"){st.mode="marcas";st.zoom=null}render();try{$("card").scrollIntoView({behavior:"smooth",block:"nearest"})}catch(err){}}
- const a=e.target.closest("[data-sela]");if(a){st.selA=a.dataset.sela;if(st.mode!=="arquetipos"){st.mode="arquetipos";st.zoom=null}render();try{$("card").scrollIntoView({behavior:"smooth",block:"nearest"})}catch(err){}}
- const z=e.target.closest("[data-zoom]");if(z){st.zoom=+z.dataset.zoom;render();try{fig.scrollIntoView({behavior:"smooth",block:"nearest"})}catch(err){}}});
+const f1=v=>v.toFixed(1).replace(".",",");
+const qOf=(x,y)=>(y>0?0:2)+(x>0?1:0);
+const subOf=(x,y)=>(y>0?0:2)+(x>0?1:0);
+// pesos: el % EMICRON de cada sector se reparte en partes iguales entre sus arquetipos
+const NS={};AR.forEach(a=>NS[a.sector]=(NS[a.sector]||0)+1);
+const W=Object.fromEntries(AR.map(a=>[a.id,WSEC[a.sector]/NS[a.sector]]));
+const G=a=>S2G[AB[a].sector];
+// ubicación en el zoom: junto a la marca que más lo atiende en ese cuadrante
+const PL=CR.p.map(p=>{const q=p[1],lead=p[5].find(b=>CH[q].b[b]);const pos=lead?CH[q].b[lead]:[p[6],p[7]];return {a:p[0],q,r:p[2],por:p[3],prod:p[4],b:p[5],lead,cx:pos[0],cy:pos[1]}});
+const SIN=CR.sin.map(s=>s[0]);
+const QW=[0,1,2,3].map(k=>PL.filter(p=>p.q===k&&p.r===1).reduce((s,p)=>s+W[p.a],0));
+const SINW=SIN.reduce((s,a)=>s+W[a],0);
+const segOf=L=>{const c={com:0,pro:0,ser:0};L.forEach(a=>c[G(a)]+=W[a]);return c};
+const M=v=>(v/100*5.297).toFixed(2).replace(".",",")+" M";
+const st={mode:"marcas",sel:null,zoom:null,sub:null,em:null,seg:null};
+try{const h=location.hash.slice(1).split("/");if(h[0]==="arquetipos")st.mode="arquetipos";if(h[1]!==undefined&&h[1]!=="")st.zoom=+h[1]}catch(e){}
 const ctx=document.createElement("canvas").getContext("2d");
 const tw=(t,f,w)=>{ctx.font=`${w||600} ${f}px "Schibsted Grotesk",system-ui,sans-serif`;return ctx.measureText(t).width};
+function setHash(){try{history.replaceState(null,"","#"+st.mode+(st.zoom!==null?"/"+st.zoom:""))}catch(e){}}
 
-// ---------- barras de sectores ----------
-function secBar(counts,opt={}){const ks=Object.keys(SEC).filter(k=>counts[k]>0);const tot=ks.reduce((s,k)=>s+counts[k],0);
- return `<div class="sb${opt.big?" big":""}" role="img" aria-label="${esc(ks.map(k=>SEC[k][4]+" "+(opt.pct?pct(counts[k]):counts[k])).join(", "))}">${ks.map(k=>`<span style="flex:${counts[k]} 1 0;background:${SEC[k][2]};color:${SEC[k][3]}" title="${esc(SEC[k][0])}: ${opt.pct?pct(counts[k]):counts[k]}">${opt.big?`<b>${SEC[k][4]}</b> <i class="pp">${pct(counts[k])}</i><i class="ps">${Math.round(counts[k])}%</i>`:counts[k]}</span>`).join("")}</div>`}
-function chipH(a,r,tag){const s=SEC[AB[a].sector];return `<button class="chip${r===2?" s2":""}" data-sela="${a}" style="--c:${s[2]};--t:${s[3]}" title="${esc(AB[a].nombre)} · ${esc(s[0])}${r===2?" · secundario":""}">${esc(SHORT[a])}${tag||""}</button>`}
-function emi(){const c={};Object.keys(SEC).forEach(k=>c[k]=SEC[k][1]);
- $("emi").innerHTML=`<div class="emiin"><span class="emit">Micronegocios por sector · EMICRON 2024 · 5,3 millones</span>${secBar(c,{big:1,pct:1})}</div>`}
+// ---------- piezas ----------
+function chipH(a,r){const s=SEG[G(a)];return `<button class="chip${r===2?" s2":""}" data-sela="${a}" style="--c:${s[2]};--t:${s[3]}">${esc(SHORT[a])}</button>`}
+function segTop(){const ks=Object.keys(SEG);
+ return `<div class="secwrap"><div class="sechd"><b>De cada 100 micronegocios en Colombia, cuántos son de cada sector</b><span>EMICRON 2024, DANE · 5,3 millones de micronegocios</span></div>
+ <div class="bar100">${ks.map(k=>`<span data-seg="${k}" title="${SEG[k][0]}: ${f1(SEG[k][1])}%" style="flex:${SEG[k][1]};background:${SEG[k][2]};opacity:${st.seg&&st.seg!==k?.25:1}"></span>`).join("")}</div>
+ <div class="leg8" style="grid-template-columns:repeat(3,minmax(0,1fr))">${ks.map(k=>`<button data-seg="${k}" aria-pressed="${st.seg===k}"><i class="sw" style="background:${SEG[k][2]}"></i><span><b>${f1(SEG[k][1])}% ${SEG[k][0]}</b><small>${esc(SEG[k][4])}</small></span></button>`).join("")}</div></div>`}
+function segScale(c){const ks=Object.keys(SEG).filter(k=>c[k]>0);return `<div class="scale"><div>${ks.map(k=>`<span style="width:${c[k]}%;background:${SEG[k][2]}"></span>`).join("")}</div></div><div class="slist">${ks.map(k=>`<span><i class="sw" style="background:${SEG[k][2]}"></i>${SEG[k][0]} ${f1(c[k])}%</span>`).join("")}</div>`}
+function marketPanel(){const rows=[[2,QW[2]],[0,QW[0]],[1,QW[1]],[3,QW[3]]].sort((a,b)=>b[1]-a[1]);
+ const L=k=>PL.filter(p=>p.q===k&&p.r===1).map(p=>p.a);
+ return `<h3 style="margin-top:0">A cuántos micronegocios les habla cada cuadrante</h3><p class="hint" style="font-size:13px">De cada 100 micronegocios. Aproximación: ver método al final.</p>
+ <div class="mk" style="margin-top:12px">${rows.map(([k,w])=>{const c=segOf(L(k));return `<button class="lnk" data-zoom="${k}" style="font:inherit;font-size:14px;font-weight:700;background:none;border:0;padding:0;color:var(--ink);text-align:left;cursor:pointer">${AX.q[k]}</button><div class="mkbar" style="background:var(--soft)">${Object.keys(SEG).filter(g=>c[g]).map(g=>`<span style="width:${c[g]/30*100}%;background:${SEG[g][2]}"></span>`).join("")}</div><b>${f1(w)}%</b>`}).join("")}
+ <span style="font-size:14px;font-weight:700">A nadie le hablan</span><div class="mkbar"><span class="hatchbg" style="width:${SINW/30*100}%"></span></div><b>${f1(SINW)}%</b>
+ <span style="font-size:14px;color:var(--mute)">Sectores sin arquetipo</span><div class="mkbar"><span style="width:${9.1/30*100}%;background:var(--rule)"></span></div><b style="color:var(--mute)">9,1%</b></div>
+ <p class="hint" style="margin-top:16px">Toca un cuadrante para ver de qué trata, a quién le habla y con qué productos.</p>`}
 
-// ---------- dibujo ----------
-function frame(W,H,sm){const qf=sm?13:16,fs=sm?12:13;const m={l:4,r:4,t:qf+fs+22,b:qf+2*fs+34};const pw=W-m.l-m.r,ph=H-m.t-m.b,cx=m.l+pw/2,cy=m.t+ph/2;return {qf,fs,m,pw,ph,cx,cy,X:v=>cx+v/2.4*(pw/2),Y:v=>cy-v/2.4*(ph/2)}}
-function draw(){
- const W=fig.clientWidth,H=fig.clientHeight,sm=W<520;
- const F=frame(W,H,sm),{qf,fs,m,pw,ph,cx,cy,X,Y}=F;
- let s="";
- if(st.zoom===null){
-  const rr=[[m.l,m.t],[cx,m.t],[m.l,cy],[cx,cy]];
-  s+=rr.map(([x,y],k)=>`<rect class="qz" data-q="${k}" tabindex="0" role="button" aria-label="Zoom en ${AX.q[k]}" x="${x}" y="${y}" width="${pw/2}" height="${ph/2}" fill="${QT[k]}"/>`).join("");
-  s+=`<g font-weight="800" font-size="${qf}" fill="var(--mute)"><text class="qt" data-q="0" x="${m.l}" y="${qf}">${AX.q[0]} ⤢</text><text class="qt" data-q="1" x="${m.l+pw}" y="${qf}" text-anchor="end">${AX.q[1]} ⤢</text><text class="qt" data-q="2" x="${m.l}" y="${H-4}">${AX.q[2]} ⤢</text><text class="qt" data-q="3" x="${m.l+pw}" y="${H-4}" text-anchor="end">${AX.q[3]} ⤢</text></g>`;
-  s+=`<g stroke="var(--ink)" stroke-width="1.5" pointer-events="none"><line x1="${m.l}" y1="${cy}" x2="${m.l+pw}" y2="${cy}"/><line x1="${cx}" y1="${m.t}" x2="${cx}" y2="${m.t+ph}"/></g>`;
-  s+=`<g font-size="${fs}" font-weight="600" fill="var(--ink)" pointer-events="none"><text x="${m.l}" y="${m.t+ph+fs+6}">← ${AX.x[0]}</text><text x="${m.l+pw}" y="${m.t+ph+fs+6}" text-anchor="end">${AX.x[1]} →</text><text x="${cx}" y="${m.t-8}" text-anchor="middle">↑ ${AX.y[1]}</text><text x="${cx}" y="${m.t+ph+2*fs+12}" text-anchor="middle">↓ ${AX.y[0]}</text></g>`;
-  s+= st.mode==="marcas"?brandsMain(F,sm):archMain(F,sm);
+// ---------- mapa madre ----------
+function frame(W0,H,sm){const f=sm?12:14;const m={l:2,r:2,t:f+14,b:2*f+22};const pw=W0-m.l-m.r,ph=H-m.t-m.b,cx=m.l+pw/2,cy=m.t+ph/2;return {f,m,pw,ph,cx,cy}}
+function axesSvg(F,x,y,W0,H){const {f,m,pw,ph,cx,cy}=F;return `<g stroke="var(--ink)" stroke-width="1.5" pointer-events="none"><line x1="${m.l}" y1="${cy}" x2="${m.l+pw}" y2="${cy}"/><line x1="${cx}" y1="${m.t}" x2="${cx}" y2="${m.t+ph}"/></g>
+ <g font-size="${f}" font-weight="700" fill="var(--ink)" pointer-events="none"><text x="${cx}" y="${m.t-6}" text-anchor="middle">↑ ${esc(y[1])}</text><text x="${cx}" y="${m.t+ph+f+4}" text-anchor="middle">↓ ${esc(y[0])}</text><text x="${m.l}" y="${m.t+ph+2*f+10}">← ${esc(x[0])}</text><text x="${m.l+pw}" y="${m.t+ph+2*f+10}" text-anchor="end">${esc(x[1])} →</text></g>`}
+function mapSvg(el){const W0=el.clientWidth,H=el.clientHeight,sm=W0<520,F=frame(W0,H,sm),{f,m,pw,ph,cx,cy}=F;const Q=pw/2,QH=ph/2;
+ const rr=[[m.l,m.t],[cx,m.t],[m.l,cy],[cx,cy]];let s="";
+ const cnt=[0,0,0,0];D.forEach(d=>cnt[qOf(d[3],d[4])]++);
+ const nf=sm?13:18,bf=sm?22:32;
+ const corner=(k)=>{const [x0,y0]=rr[k],L=k%2===0,T=k<2,tx=L?x0+12:x0+Q-12,an=L?"start":"end";return {tx,an,ty:T?y0+nf+8:y0+QH-10,T}};
+ s+=rr.map(([x,y],k)=>`<g class="qz" data-q="${k}" tabindex="0" role="button" aria-label="Abrir ${AX.q[k]}"><rect x="${x}" y="${y}" width="${Q}" height="${QH}" fill="${QT[k]}"/></g>`).join("");
+ s+=axesSvg(F,AX.x,AX.y,W0,H);
+ const obst=[];
+ if(st.mode==="marcas"){
+  s+=rr.map((_,k)=>{const c=corner(k);obst.push([c.an==="start"?c.tx-4:c.tx-tw(AX.q[k],nf,800)-6,c.T?c.ty-nf-bf:c.ty-nf-bf-6,c.an==="start"?c.tx+tw(AX.q[k],nf,800)+6:c.tx+4,c.T?c.ty+bf:c.ty+6,c.T?1:-1]);
+   return c.T?`<g pointer-events="none"><text x="${c.tx}" y="${c.ty}" text-anchor="${c.an}" font-size="${nf}" font-weight="800" fill="var(--ink)">${AX.q[k]}</text><text x="${c.tx}" y="${c.ty+bf}" text-anchor="${c.an}" font-size="${bf}" font-weight="800" fill="var(--faint)">${cnt[k]}<tspan font-size="${nf-4}" font-weight="600"> marcas</tspan></text></g>`
+   :`<g pointer-events="none"><text x="${c.tx}" y="${c.ty-nf-4}" text-anchor="${c.an}" font-size="${bf}" font-weight="800" fill="var(--faint)">${cnt[k]}<tspan font-size="${nf-4}" font-weight="600"> marcas</tspan></text><text x="${c.tx}" y="${c.ty}" text-anchor="${c.an}" font-size="${nf}" font-weight="800" fill="var(--ink)">${AX.q[k]}</text></g>`}).join("");
+  const X=v=>cx+v/2.3*(Q),Y=v=>cy-v/2.3*(QH);const R=c=>(sm?[0,10,12,14]:[0,13,17,21])[c];
+  const pts=D.map((d,j)=>({d,name:nm(d),r:R(d[5]),x:X(d[3])+Math.cos(j*2.4)*4,y:Y(d[4])+Math.sin(j*2.4)*4,sx:d[3]>0,sy:d[4]>0}));
+  relax(pts,(a,b)=>a.r+b.r+(sm?4:8),m,pw,ph,cx,cy,obst);
+  const lb=sm?null:labels(pts,f-1,m,pw,ph,obst);
+  s+=pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,(st.em&&p.d[9]!==st.em)?.12:(p.d[5]===1?.55:1),f-1,lb&&lb[i])).join("");
  }else{
-  const k=st.zoom,c=CH[k];
-  s+=`<rect x="${m.l}" y="${m.t}" width="${pw}" height="${ph}" fill="${QT[k]}" rx="6"/>`;
-  s+=`<g stroke="var(--mute)" stroke-width="1.2" stroke-dasharray="4 4" pointer-events="none"><line x1="${m.l}" y1="${cy}" x2="${m.l+pw}" y2="${cy}"/><line x1="${cx}" y1="${m.t}" x2="${cx}" y2="${m.t+ph}"/></g>`;
-  s+=`<g font-weight="800" font-size="${qf}" fill="var(--ink)"><text x="${m.l}" y="${qf}">Zoom: ${AX.q[k]}</text></g>`;
-  s+=`<g font-size="${fs-1}" fill="var(--mute)">${sm?"":`<text x="${m.l+pw}" y="${qf}" text-anchor="end">${esc(c.yt)}</text>`}<text x="${cx}" y="${H-4}" text-anchor="middle">${esc(c.xt)}</text></g>`;
-  const wrapT=(t,x,y,an)=>`<text x="${x}" y="${y}" text-anchor="${an}">${esc(t)}</text>`;
-  s+=`<g font-size="${fs}" font-weight="600" fill="var(--ink)">${wrapT("← "+c.x[0],m.l,m.t+ph+fs+6,"start")}${wrapT(c.x[1]+" →",m.l+pw,m.t+ph+fs+6,"end")}${wrapT("↑ "+c.y[1],cx,m.t-8,"middle")}${wrapT("↓ "+c.y[0],cx,m.t+ph+2*fs+12,"middle")}</g>`;
-  s+= st.mode==="marcas"?brandsZoom(F,sm,k):archZoom(F,sm,k);
+  const mx=Math.max(...QW),cap=sm?.6:.66;
+  s+=rr.map(([x0,y0],k)=>{const L=k%2===0,T=k<2,side=cap*Math.min(Q,QH)*Math.sqrt(QW[k]/mx);
+   const gp=4,bx=L?cx-side-gp:cx+gp,by=T?cy-side-gp:cy+gp;const c=segOf(PL.filter(p=>p.q===k&&p.r===1).map(p=>p.a));let o="",xx=bx;
+   Object.keys(SEG).forEach(g=>{if(!c[g])return;const w=side*c[g]/QW[k];o+=`<rect x="${xx}" y="${by}" width="${w}" height="${side}" fill="${SEG[g][2]}" opacity="${st.seg&&st.seg!==g?.2:1}"><title>${SEG[g][0]}: ${f1(c[g])}%</title></rect>`;xx+=w});o=`<clipPath id="cq${k}"><rect x="${bx}" y="${by}" width="${side}" height="${side}" rx="10"/></clipPath><g clip-path="url(#cq${k})">${o}</g>`;
+   const pr=PL.filter(p=>p.q===k&&p.r===1).length,sc=PL.filter(p=>p.q===k&&p.r===2).length;
+   const tx=L?x0+12:x0+Q-12,an=L?"start":"end";const lines=[[AX.q[k],nf,800,"var(--ink)"],[`${f1(QW[k])}%`,bf+4,800,"var(--ink)",` ≈${M(QW[k])}`],[`${pr} lo eligen primero · ${sc} de plan B`,sm?10:13,600,"var(--mute)"]];
+   let ty=T?y0+nf+8:y0+QH-10-(sm?10:13)-(bf+10)-6;
+   const txt=lines.map((l,i)=>{const y=T?ty+(i===1?bf+6:i===2?bf+nf+8:0):(i===0?ty:i===1?ty+bf+8:ty+bf+(sm?10:13)+14);return `<text x="${tx}" y="${y}" text-anchor="${an}" font-size="${l[1]}" font-weight="${l[2]}" fill="${l[3]}">${esc(l[0])}${l[4]?`<tspan font-size="${sm?11:14}" font-weight="600" fill="var(--mute)">${esc(l[4])}</tspan>`:""}</text>`}).join("");
+   return `<g pointer-events="none">${o}${txt}</g>`}).join("");
  }
- svg.innerHTML=s;
-}
-function brandNode(p,sel,op,fs,b){const d=p.d,r=p.r+(sel?3:0);const tx=b.an==="start"?b.b[0]:b.an==="end"?b.b[2]:(b.b[0]+b.b[2])/2;
- return `<g class="pt" tabindex="0" role="button" data-id="${d[0]}" aria-label="${esc(d[1])}" opacity="${op}"><circle cx="${p.x}" cy="${p.y}" r="${r+3}" fill="var(--${d[2]})"/><image href="logos/${d[0]}.png" x="${p.x-r}" y="${p.y-r}" width="${2*r}" height="${2*r}"/><circle class="ring" cx="${p.x}" cy="${p.y}" r="${r+3}" fill="none" stroke="${sel?"var(--ink)":"none"}" stroke-width="3"/><circle cx="${p.x+r*.78}" cy="${p.y+r*.78}" r="${p.r>10?5.5:4}" fill="${EM[d[9]][1]}" stroke="var(--bg)" stroke-width="1.5"/><text x="${tx}" y="${b.b[3]-3}" font-size="${fs-1}" font-weight="${sel?800:600}" fill="var(--ink)" text-anchor="${b.an}">${esc(nm(d))}</text></g>`}
-function brandsMain(F,sm){const {fs,m,pw,ph,cx,cy,X,Y}=F;const R=c=>(sm?[0,9,12,15]:[0,13,17,21])[c];
- const pts=D.map((d,j)=>({d,r:R(d[5]),x:X(d[3])+Math.cos(j*2.4)*4,y:Y(d[4])+Math.sin(j*2.4)*4,sx:d[3]>0,sy:d[4]>0}));
- relax(pts,(a,b)=>a.r+b.r+(sm?4:8),m,pw,ph,cx,cy);ctx.font=`600 ${fs-1}px "Schibsted Grotesk",system-ui,sans-serif`;const lb=labels(pts,fs-1,m,pw,ph);
- return pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,(st.em&&p.d[9]!==st.em)?.12:(p.d[5]===1?.5:1),fs,lb[i])).join("")}
-function brandsZoom(F,sm,k){const {fs,m,pw,ph,cx,cy,X,Y}=F;const R=c=>(sm?[0,14,17,20]:[0,20,24,28])[c];
- const pts=Object.entries(CH[k].b).map(([id,v],j)=>({d:byId[id],r:R(byId[id][5]),x:X(v[0])+Math.cos(j*2.4)*4,y:Y(v[1])+Math.sin(j*2.4)*4,free:1}));
- relax(pts,(a,b)=>a.r+b.r+14,m,pw,ph,cx,cy);ctx.font=`600 ${fs}px "Schibsted Grotesk",system-ui,sans-serif`;const lb=labels(pts,fs,m,pw,ph);
- return pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,(st.em&&p.d[9]!==st.em)?.15:1,fs+1,lb[i])).join("")}
-function chipS(a,r,x,y,w,h,f){const s=SEC[AB[a].sector],sel=a===st.selA;
- return `<g class="pt ch" tabindex="0" role="button" data-a="${a}" aria-label="${esc(AB[a].nombre)}${r===2?", secundario":""}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" fill="${r===2?"var(--bg)":s[2]}" stroke="${sel?"var(--ink)":s[2]}" stroke-width="${sel?3:1.6}" ${r===2?'stroke-dasharray="4 3"':""}/><text class="ct" x="${x+w/2}" y="${y+h/2+f*.36}" font-size="${f}" font-weight="${sel?800:600}" text-anchor="middle" fill="${r===2?"var(--ink)":s[3]}">${esc(SHORT[a])}</text></g>`}
-function qList(k){return PL.filter(p=>p.q===k).sort((a,b)=>a.r-b.r||Object.keys(SEC).indexOf(AB[a.a].sector)-Object.keys(SEC).indexOf(AB[b.a].sector))}
-function svgBar(k,x,y,w,h){const L=qList(k),c={};L.forEach(p=>{const s=AB[p.a].sector;c[s]=(c[s]||0)+1});const ks=Object.keys(SEC).filter(s=>c[s]);const g=3,tw0=w-g*(ks.length-1);let cx0=x,o="";
- ks.forEach(s=>{const ww=tw0*c[s]/L.length;o+=`<rect x="${cx0}" y="${y}" width="${Math.max(ww,h)}" height="${h}" rx="${h/2}" fill="${SEC[s][2]}"><title>${esc(SEC[s][0])}: ${c[s]}</title></rect>`;if(ww>h+4)o+=`<text class="ct" x="${cx0+ww/2}" y="${y+h*.74}" font-size="${h*.72}" font-weight="800" text-anchor="middle" fill="${SEC[s][3]}">${c[s]}</text>`;cx0+=ww+g});return `<g pointer-events="none">${o}</g>`}
-function archMain(F,sm){const {m,pw,ph,cx,cy}=F;let o="";const rr=[[m.l,m.t],[cx,m.t],[m.l,cy],[cx,cy]];
- rr.forEach(([x0,y0],k)=>{const pad=sm?7:12,iw=pw/2-2*pad,bh=sm?12:16;const L=qList(k);
-  o+=svgBar(k,x0+pad,y0+pad,iw,bh);
-  let f=sm?12:14,lay;for(;f>=8;f--){const h=f+(sm?8:12),gap=sm?4:6;let x=0,y=0;lay=[];for(const p of L){const w=tw(SHORT[p.a],f,700)+(sm?12:18);if(x>0&&x+w>iw){x=0;y+=h+gap}lay.push([p,x,y,w,h]);x+=w+gap}if(y+h<=ph/2-2*pad-bh-pad)break}
-  const top=y0+pad+bh+(sm?7:12);o+=lay.map(([p,x,y,w,h])=>chipS(p.a,p.r,x0+pad+x,top+y,w,h,f)).join("")});
- return o}
-function archZoom(F,sm,k){const {fs,m,pw,ph,cx,cy,X,Y}=F;const f=sm?12:14,h=f+(sm?9:13);let o="";
- Object.entries(CH[k].b).forEach(([id,v])=>{const r=sm?11:15;o+=`<g opacity=".5" pointer-events="none"><image href="logos/${id}.png" x="${X(v[0])-r}" y="${Y(v[1])-r}" width="${2*r}" height="${2*r}"/></g>`});
- const pts=PL.filter(p=>p.q===k).map((p,j)=>({p,x:X(p.cx)+Math.cos(j*2.4)*3,y:Y(p.cy)+Math.sin(j*2.4)*3,w:tw(SHORT[p.a],f,700)+(sm?12:18),h,free:1}));
- relaxRect(pts,m,pw,ph,cx,cy);
- o+=pts.map(q=>chipS(q.p.a,q.p.r,q.x-q.w/2,q.y-q.h/2,q.w,q.h,f)).join("");
- o+=svgBar(k,m.l+10,m.t+10,Math.min(pw*.4,240),sm?10:12);
- return o}
-function relax(pts,minD,m,pw,ph,cx,cy){for(let it=0;it<220;it++){for(let i=0;i<pts.length;i++)for(let k=i+1;k<pts.length;k++){const p=pts[i],q=pts[k];let dx=q.x-p.x,dy=q.y-p.y,dd=Math.hypot(dx,dy)||.01,md=minD(p,q);if(dd<md){const f=(md-dd)/2/dd;p.x-=dx*f;p.y-=dy*f;q.x+=dx*f;q.y+=dy*f}}
- pts.forEach(p=>{const r=p.r||0;p.x=Math.max(m.l+r+4,Math.min(m.l+pw-r-4,p.x));p.y=Math.max(m.t+r+4,Math.min(m.t+ph-r-4,p.y));if(p.free)return;p.x=p.sx?Math.max(cx+r+4,p.x):Math.min(cx-r-4,p.x);p.y=p.sy?Math.min(cy-r-4,p.y):Math.max(cy+r+4,p.y)})}}
-function relaxRect(pts,m,pw,ph,cx,cy){for(let it=0;it<900;it++){for(let i=0;i<pts.length;i++)for(let k=i+1;k<pts.length;k++){const p=pts[i],q=pts[k];const ox=(p.w+q.w)/2+8-Math.abs(q.x-p.x),oy=(p.h+q.h)/2+8-Math.abs(q.y-p.y);if(ox>0&&oy>0){const jx=(q.x===p.x?((i+k)%2?1:-1):(q.x>p.x?1:-1)),jy=(q.y===p.y?((i*k)%2?1:-1):(q.y>p.y?1:-1));if(ox<oy){const s=jx*ox*.5;p.x-=s;q.x+=s;const t=jy*oy*.08;p.y-=t;q.y+=t}else{const s=jy*oy*.5;p.y-=s;q.y+=s;const t=jx*ox*.08;p.x-=t;q.x+=t}}}
- pts.forEach(p=>{const hw=p.w/2+3,hh=p.h/2+3;p.x=Math.max(m.l+hw,Math.min(m.l+pw-hw,p.x));p.y=Math.max(m.t+hh+(p.free?30:0),Math.min(m.t+ph-hh,p.y));if(p.free)return;p.x=p.sx?Math.max(cx+hw,p.x):Math.min(cx-hw,p.x);p.y=p.sy?Math.min(cy-hh,p.y):Math.max(cy+hh,p.y)})}}
-function labels(pts,lf,m,pw,ph){const hit=(b,c)=>b[0]<c[2]&&b[2]>c[0]&&b[1]<c[3]&&b[3]>c[1];const boxes=pts.map(p=>[p.x-p.r-3,p.y-p.r-3,p.x+p.r+3,p.y+p.r+3]);
- const place=o=>{const placed=[],res=new Map();let tot=0;o.forEach(p=>{const n=nm(p.d),w=ctx.measureText(n).width+4,h=lf+2,cs=[];[p.r+6,p.r+16].forEach(g=>cs.push([p.x+g,p.y-h/2,"start"],[p.x-g-w,p.y-h/2,"end"],[p.x-w/2,p.y-g-h,"middle"],[p.x-w/2,p.y+g,"middle"],[p.x+g-4,p.y-g-h+6,"start"],[p.x+g-4,p.y+g-6,"start"],[p.x-g-w+4,p.y-g-h+6,"end"],[p.x-g-w+4,p.y+g-6,"end"]));
-  let best=null,bs=1e9;cs.forEach(([x0,y0,an],ci)=>{const b=[x0,y0,x0+w,y0+h];let sc=ci>=8?1:0;if(b[0]<m.l||b[2]>m.l+pw||b[1]<m.t||b[3]>m.t+ph)sc+=50;placed.forEach(c=>{if(hit(b,c))sc+=10});boxes.forEach(c=>{if(hit(b,c))sc+=10});if(sc<bs){bs=sc;best={b,an}}});tot+=bs;placed.push(best.b);res.set(p,best)});return{tot,res}};
- const os=[pts.slice(),pts.slice().reverse(),pts.slice().sort((a,b)=>a.y-b.y),pts.slice().sort((a,b)=>a.x-b.x)];for(let k=0;k<6;k++){const o=pts.slice();let z=k+3;o.sort(()=>((z=z*16807%2147483647)/2147483647)-.5);os.push(o)}
- let best=null;os.forEach(o=>{const r=place(o);if(!best||r.tot<best.tot)best=r});return pts.map(p=>best.res.get(p))}
+ el.querySelector("svg").innerHTML=s}
+function brandNode(p,sel,op,fs,b){const d=p.d,r=p.r+(sel?3:0);let t="";
+ if(b){const tx=b.an==="start"?b.b[0]:b.an==="end"?b.b[2]:(b.b[0]+b.b[2])/2;t=`<text x="${tx}" y="${b.b[3]-3}" font-size="${fs}" font-weight="${sel?800:600}" fill="var(--ink)" text-anchor="${b.an}">${esc(p.name)}</text>`}
+ return `<g class="pt" tabindex="0" role="button" data-id="${d[0]}" aria-label="${esc(d[1])}" opacity="${op}"><circle cx="${p.x}" cy="${p.y}" r="${r+3}" fill="var(--${d[2]})"/><image href="logos/${d[0]}.png" x="${p.x-r}" y="${p.y-r}" width="${2*r}" height="${2*r}"/><circle class="ring" cx="${p.x}" cy="${p.y}" r="${r+3}" fill="none" stroke="${sel?"var(--ink)":"none"}" stroke-width="3"/>${t}</g>`}
+
+// ---------- plano del zoom ----------
+function zoomSvg(el){const k=st.zoom,c=CH[k],W0=el.clientWidth,H=el.clientHeight,sm=W0<440,F=frame(W0,H,sm),{f,m,pw,ph,cx,cy}=F;const Q=pw/2,QH=ph/2;
+ const X=v=>cx+v/2.3*Q,Y=v=>cy-v/2.3*QH;const rr=[[m.l,m.t],[cx,m.t],[m.l,cy],[cx,cy]];let s="",obst=[];
+ const inSub=(x,y)=>subOf(x,y);
+ const brands=Object.entries(c.b),arch=PL.filter(p=>p.q===k);
+ const filled=[0,1,2,3].map(j=>st.mode==="marcas"?brands.some(([id,v])=>inSub(v[0],v[1])===j):arch.some(p=>p.r===1&&inSub(p.cx,p.cy)===j));
+ const nf=sm?12:15;
+ s+=`<defs><pattern id="hz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="${QT[k]}"/><line x1="0" y1="0" x2="0" y2="8" stroke="var(--faint)" stroke-width="2" opacity=".5"/></pattern></defs>`;
+ s+=rr.map(([x,y],j)=>`<g class="qz" data-sub="${j}" tabindex="0" role="button" aria-label="${esc(c.sub[j])}"><rect x="${x}" y="${y}" width="${Q}" height="${QH}" fill="${filled[j]?QT[k]:"url(#hz)"}" opacity="${st.sub!==null&&st.sub!==j?.45:1}" stroke="${st.sub===j?"var(--ink)":"none"}" stroke-width="2"/></g>`).join("");
+ s+=axesSvg(F,c.x,c.y,W0,H);
+ const wsub=[0,1,2,3].map(j=>arch.filter(p=>p.r===1&&inSub(p.cx,p.cy)===j).reduce((a,p)=>a+W[p.a],0));
+ const nb=[0,1,2,3].map(j=>brands.filter(([id,v])=>inSub(v[0],v[1])===j).length);
+ s+=rr.map(([x0,y0],j)=>{const L=j%2===0,T=j<2,tx=L?x0+10:x0+Q-10,an=L?"start":"end",ty=T?y0+nf+8:y0+QH-10;
+  const sub2=filled[j]?(st.mode==="marcas"?`${nb[j]} ${nb[j]===1?"marca":"marcas"}`:`≈${f1(wsub[j])}% del mercado`):(st.mode==="arquetipos"&&(brands.some(([id,v])=>inSub(v[0],v[1])===j)||arch.some(p=>inSub(p.cx,p.cy)===j))?"Nadie lo elige primero":"Nadie");
+  const w=Math.max(tw(c.sub[j],nf,800),tw(sub2,nf-2,600))+10;obst.push([L?tx-4:tx-w,T?y0:ty-2*nf-10,L?tx+w:tx+4,T?ty+nf+8:y0+QH,T?1:-1]);
+  return `<g pointer-events="none"><text x="${tx}" y="${T?ty:ty-nf-4}" text-anchor="${an}" font-size="${nf}" font-weight="800" fill="var(--ink)">${esc(c.sub[j])}</text><text x="${tx}" y="${T?ty+nf+4:ty}" text-anchor="${an}" font-size="${nf-2}" font-weight="${filled[j]?600:800}" fill="${filled[j]?"var(--mute)":"var(--acc)"}">${esc(sub2)}</text></g>`}).join("");
+ if(st.mode==="marcas"){
+  const R=sm?15:22;const pts=brands.map(([id,v],j)=>({d:byId[id],name:nm(byId[id]),r:R,x:X(v[0]),y:Y(v[1]),sx:v[0]>0,sy:v[1]>0}));
+  relax(pts,(a,b)=>a.r+b.r+12,m,pw,ph,cx,cy,obst);const lb=labels(pts,f,m,pw,ph,obst);
+  s+=pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,1,f,lb[i])).join("");
+ }else{
+  rr.forEach(([x0,y0],j)=>{const T=j<2,lh=2*nf+16,pad=sm?6:10;const bx=x0+pad,bw=Q-2*pad,by=T?y0+lh:y0+pad,bh=QH-lh-pad;
+   const items=brands.filter(([id,v])=>inSub(v[0],v[1])===j).map(([id])=>({t:"b",id,label:nm(byId[id])})).concat(arch.filter(p=>inSub(p.cx,p.cy)===j).sort((u,v)=>u.r-v.r||W[v.a]-W[u.a]).map(p=>({t:"a",p,label:SHORT[p.a]})));
+   if(!items.length)return;let ft=sm?12:14,lay;
+   for(;ft>=8;ft--){const h=ft+(sm?9:12),gap=sm?4:6;let x=0,y=0;lay=[];for(const it of items){const w=tw(it.label,ft,700)+(it.t==="b"?h+8:(sm?14:20));if(x>0&&x+w>bw){x=0;y+=h+gap}lay.push([it,x,y,Math.min(w,bw),h]);x+=w+gap}if(y+h<=bh)break}
+   if(ft<9){const na=items.filter(i=>i.t==="a").length,nb2=items.length-na;s+=`<text class="ns" x="${bx}" y="${by+14}" font-size="12" font-weight="700" fill="var(--ink)">${nb2?nb2+(nb2>1?" marcas · ":" marca · "):""}${na} arquetipos</text><text class="ns" x="${bx}" y="${by+30}" font-size="11" fill="var(--mute)">Toca para verlos</text>`;return}
+   s+=lay.map(([it,x,y,w,h])=>{const X0=bx+x,Y0=by+y;
+    if(it.t==="b")return `<g class="pt" tabindex="0" role="button" data-id="${it.id}" aria-label="${esc(byId[it.id][1])}"><rect x="${X0}" y="${Y0}" width="${w}" height="${h}" rx="${h/2}" fill="var(--bg)" stroke="var(--rule)"/><image href="logos/${it.id}.png" x="${X0+2}" y="${Y0+2}" width="${h-4}" height="${h-4}"/><text class="ns" x="${X0+h+2}" y="${Y0+h/2+ft*.36}" font-size="${ft}" font-weight="600" fill="var(--mute)">${esc(it.label)}</text></g>`;
+    const p=it.p,g=SEG[G(p.a)],pr=p.r===1;
+    return `<g class="pt" tabindex="0" role="button" data-a="${p.a}" aria-label="${esc(AB[p.a].nombre)}${pr?"":", plan B"}" opacity="${st.seg&&st.seg!==G(p.a)?.2:1}"><rect x="${X0}" y="${Y0}" width="${w}" height="${h}" rx="${h/2}" fill="${pr?g[2]:"var(--bg)"}" stroke="${g[2]}" stroke-width="1.6" ${pr?"":'stroke-dasharray="4 3"'}/><text class="ns" x="${X0+w/2}" y="${Y0+h/2+ft*.36}" font-size="${ft}" font-weight="700" text-anchor="middle" fill="${pr?g[3]:"var(--ink)"}">${esc(it.label)}</text></g>`}).join("")});
+ }
+ el.querySelector("svg").innerHTML=s}
+
+// ---------- descripción del cuadrante ----------
+function descH(k){const prim=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>W[b.a]-W[a.a]),sec=PL.filter(p=>p.q===k&&p.r===2);const c=segOf(prim.map(p=>p.a));
+ const bl=Object.keys(CH[k].b);
+ const b1=`<p class="qn">${AX.q[k]}</p><p class="ax">${AX.qa[k]}.</p><p class="all" style="font-size:15px">${esc(AX.qd[k])}</p>`;
+ const b2=`<h3>A quién le habla</h3><div class="bigrow"><span class="big">${f1(QW[k])}%</span><span>de los micronegocios · ≈${M(QW[k])}</span></div>${segScale(c)}
+  <div class="who">${prim.map(p=>`<button data-sela="${p.a}"><i class="sw" style="background:${SEG[G(p.a)][2]}"></i>${esc(AB[p.a].nombre)}<em>≈${f1(W[p.a])}%</em></button>`).join("")}</div>
+  ${sec.length?`<p class="planb">Plan B para: ${sec.map(p=>esc(SHORT[p.a])).join(", ")}.</p>`:""}<p style="margin-top:10px">${esc(CR.q[k].por)}</p>`;
+ const b3=`<h3>Con qué les habla y por qué</h3><div class="cards">${prim.slice(0,3).map(p=>`<div class="pc"><b>${esc(p.prod.split(" · ")[0])}</b><q>${esc(p.por)}</q>${chipH(p.a,1)}</div>`).join("")}</div>`;
+ const bm=`<h3>Las marcas</h3><div class="lb">${bl.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div><p class="all" style="margin-top:8px">${esc(AX.qi[k])}</p>`;
+ const b4=`<h3>Lo que le falta</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`;
+ return st.mode==="marcas"?b1+bm+b3+b2+b4:b1+b2+b3+bm+b4}
+function moreH(k){const L=PL.filter(p=>p.q===k).sort((a,b)=>a.r-b.r);return `<details class="more"><summary>Ver las ${L.length} ofertas, una por arquetipo ▾</summary><ul class="offer">${L.map(p=>`<li>${chipH(p.a,p.r)}<span>${esc(p.prod)}</span></li>`).join("")}</ul></details>`}
+function subH(k){if(st.sub===null)return `<p class="hint" style="margin-top:12px;font-size:13px">Toca un subcuadrante para ver quién está ahí.</p>`;const j=st.sub,c=CH[k];
+ const bs=Object.entries(c.b).filter(([id,v])=>subOf(v[0],v[1])===j).map(([id])=>id),as=PL.filter(p=>p.q===k&&subOf(p.cx,p.cy)===j).sort((a,b)=>a.r-b.r);
+ return `<div class="subbox"><h4>${esc(c.sub[j])}</h4><p class="all">${esc(c.x[j%2])} · ${esc(c.y[j<2?1:0])}</p>${bs.length?`<div class="lb" style="margin-top:8px">${bs.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div>`:`<p><b style="color:var(--acc)">Ninguna marca está aquí.</b></p>`}
+ ${st.mode==="arquetipos"?(as.length?`<div class="chips" style="margin-top:8px">${as.map(p=>chipH(p.a,p.r)).join("")}</div>`:`<p>Ningún arquetipo.</p>`):""}</div>`}
 
 // ---------- fichas ----------
-function brandCard(){const d=byId[st.sel]||D[0],qi=qOf(d[3],d[4]);
+function brandCard(id){const d=byId[id],qi=qOf(d[3],d[4]);
  const cen=["","Casi no le habla al micronegocio","El micronegocio es un segmento dentro de un portafolio amplio","El micronegocio es su razón de ser"][d[5]];
- const ha=[...new Set(PL.filter(p=>p.b.includes(d[0])).sort((a,b)=>a.r-b.r).map(p=>p.a))];
+ const ha=[];PL.filter(p=>p.b.includes(d[0])).sort((a,b)=>a.r-b.r).forEach(p=>{if(!ha.some(h=>h[0]===p.a))ha.push([p.a,p.r])});
  return `<div class="hd"><img src="logos/${d[0]}.png" alt=""><div><h2>${esc(d[1])}</h2><span class="tag t-${d[2]}">${T[d[2]]}</span></div></div>
-  <p class="quad">Cuadrante: <b>${AX.q[qi]}</b> · <button class="lnk" data-zoom="${qi}">ver zoom ⤢</button></p>
+  <p class="all" style="margin-top:10px">Cuadrante: <b style="color:var(--ink)">${AX.q[qi]}</b></p>
   <p class="quote">“${esc(d[6])}”</p>
   <h3>En qué cree</h3><p>${esc(d[7])}</p>
   <h3>Cómo lo aterriza</h3><p>${esc(d[8])}</p>
-  <h3>Arquetipos a los que les habla</h3><div class="chips">${ha.length?ha.map(a=>chipH(a,1)).join(""):'<p class="all">Ninguno de los 24 lo eligió.</p>'}</div>
-  <h3>Toda su oferta</h3><p class="all">${esc(d[13]).split(" · ").join("<br>")}</p>
-  <h3>Emoción que busca mover</h3><p><span class="emo" style="--e:${EM[d[9]][1]}">${EM[d[9]][0]}</span> ${esc(d[10])}</p>
+  <h3>A quién le habla</h3>${BUSCA[d[0]]?`<p>Le habla a los micronegocios que buscan ${esc(BUSCA[d[0]])}:</p><div class="chips" style="margin-top:8px">${ha.map(([a,r])=>chipH(a,r)).join("")}</div><p class="all" style="margin-top:6px">Chip lleno: lo elige primero. Punteado: plan B.</p>`:`<p>Ninguno de los 24 arquetipos la eligió. Su oferta le habla a ${esc(NADIE[d[0]])}.</p>`}
   <h3>Lo que vive el cliente</h3><p>${esc(d[11])}</p>
+  <h3>Emoción que busca mover</h3><p><span class="emo" style="--e:${EM[d[9]][1]}">${EM[d[9]][0]}</span> ${esc(d[10])}</p>
   <h3>Centralidad del micronegocio</h3><div class="dots">${[1,2,3].map(i=>`<i class="${i<=d[5]?"on":""}"></i>`).join("")}<span>${cen}</span></div>
-  <h3>Evidencia (toca para ampliar)</h3><div class="thumbs">${d[12].map(k=>`<button data-open="${k}" data-b="${d[0]}" aria-label="Ver captura"><img src="${capPath(k)}" alt="Captura de ${esc(d[1])}" loading="lazy"></button>`).join("")}</div>`}
-function archCard(){const a=AB[st.selA],s=SEC[a.sector],L=PL.filter(p=>p.a===a.id).sort((x,y)=>x.r-y.r);
- const pl=L.length?L.map(p=>`<div class="pl${p.r===2?" s2":""}"><p class="quad"><b>${AX.q[p.q]}</b> · ${p.r===1?"principal":"secundario"} · <button class="lnk" data-zoom="${p.q}">zoom ⤢</button></p><p class="quote">“${esc(p.por)}”</p><p class="all">${esc(p.prod).split(" · ").join("<br>")}</p></div>`).join(""):`<div class="pl gapc"><p class="quad"><b>Ningún cuadrante le habla</b></p><p>${esc(SIN[a.id])}</p></div>`;
- const at=a.atrib;
- return `<div class="hd"><span class="big" style="background:${s[2]};color:${s[3]}">${esc(SHORT[a.id][0])}</span><div><h2>${esc(a.nombre)}</h2><span class="tag" style="background:${s[2]};color:${s[3]}">${esc(s[0])}</span></div></div>
-  <p class="quad">${esc(a.desc)} Clúster: ${esc(a.cluster)}. Ingresos: ${esc(a.flujo.toLowerCase())}.</p>
+  <h3>Toda su oferta</h3><p class="all">${esc(d[13]).split(" · ").join("<br>")}</p>
+  <h3>Evidencia</h3><div class="thumbs">${d[12].map(k=>`<button data-open="${k}" data-b="${d[0]}" aria-label="Ver captura"><img src="campanas/${k}.jpg" alt="Captura de ${esc(d[1])}" loading="lazy"></button>`).join("")}</div>`}
+function archCard(id){const a=AB[id],s=SEG[G(id)],L=PL.filter(p=>p.a===id).sort((x,y)=>x.r-y.r),sin=CR.sin.find(x=>x[0]===id);
+ const pl=L.length?L.map(p=>`<div class="pl${p.r===2?" s2":""}"><p class="all"><b style="color:var(--ink)">${AX.q[p.q]}</b> · ${p.r===1?"principal":"plan B"}</p><p class="quote">“${esc(p.por)}”</p><p class="all">${esc(p.prod).split(" · ").join("<br>")}</p></div>`).join(""):`<div class="pl" style="border-left-color:var(--acc)"><p><b>Ningún cuadrante le habla.</b> ${esc(sin[1])}</p></div>`;
+ return `<div class="hd"><span class="av" style="background:${s[2]};color:${s[3]}">${esc(SHORT[id][0])}</span><div><h2>${esc(a.nombre)}</h2><span class="tag" style="background:${s[2]};color:${s[3]}">${s[0]} · ≈${f1(W[id])}% de los micronegocios</span></div></div>
+  <p class="all" style="margin-top:10px">${esc(a.desc)} Ingresos: ${esc(a.flujo.toLowerCase())}.</p>
   <h3>Dónde lo ubicamos y por qué</h3>${pl}
-  <h3>Crédito</h3><p>${esc(a.credito)}</p>
-  <h3>Ahorro</h3><p>${esc(a.ahorro)}</p>
-  <h3>Pagos digitales</h3><p>${esc(a.pagos)}</p>
-  <h3>Seguros</h3><p>${esc(a.seguros)}</p>
-  <h3>Lo que valora de los productos</h3><p class="all">Crédito: ${esc(at.credito)}<br>Ahorro: ${esc(at.ahorro)}<br>Pagos: ${esc(at.pagos)}<br>Seguros: ${esc(at.seguros)}</p>
-  <p class="all" style="margin-top:12px">Fuente: Banca de las Oportunidades, 24 arquetipos de micronegocios (2026), p. ${a.pag}. Muestra pequeña, no representativa.</p>`}
+  <h3>Crédito</h3><p>${esc(a.credito)}</p><h3>Ahorro</h3><p>${esc(a.ahorro)}</p><h3>Pagos digitales</h3><p>${esc(a.pagos)}</p><h3>Seguros</h3><p>${esc(a.seguros)}</p>
+  <h3>Lo que valora</h3><p class="all">Crédito: ${esc(a.atrib.credito)}<br>Ahorro: ${esc(a.atrib.ahorro)}<br>Pagos: ${esc(a.atrib.pagos)}<br>Seguros: ${esc(a.atrib.seguros)}</p>
+  <p class="all" style="margin-top:14px">Fuente: Banca de las Oportunidades (2026), p. ${a.pag}. Muestra pequeña, no representativa.</p>`}
+function openSheet(h){$("sheetin").innerHTML=h;try{$("sheet").showModal();$("sheetin").scrollTop=0}catch(e){}}
 
-// ---------- secciones de abajo ----------
-function qsMarcas(){const cell=[[],[],[],[]];D.forEach(x=>cell[qOf(x[3],x[4])].push(x));
- return AX.q.map((n,k)=>`<div class="q"><h3>${n} <button class="lnk" data-zoom="${k}">zoom ⤢</button></h3><p class="def">${AX.qd[k]}</p><div class="who">${cell[k].map(x=>`<button data-sel="${x[0]}"><img src="logos/${x[0]}.png" alt="">${esc(nm(x))}</button>`).join("")}</div><p class="ins">${AX.qi[k]}</p><p class="mood">Ejes del zoom: ${esc(CH[k].x[0])} ↔ ${esc(CH[k].x[1])} · ${esc(CH[k].y[0])} ↔ ${esc(CH[k].y[1])}</p><p class="mood">Emociones: ${Object.keys(EM).map(e=>[e,cell[k].filter(x=>x[9]===e).length]).filter(z=>z[1]).map(z=>`${EM[z[0]][0]} ${z[1]}`).join(" · ")}</p></div>`).join("")}
-function qsArq(){return AX.q.map((n,k)=>{const L=qList(k),c={};L.forEach(p=>{const s=AB[p.a].sector;c[s]=(c[s]||0)+1});const brands=Object.keys(CH[k].b);
- return `<div class="q"><h3>${n} <button class="lnk" data-zoom="${k}">zoom ⤢</button></h3><p class="def">${AX.qd[k]}</p>${secBar(c)}<div class="chips" style="margin-top:8px">${L.map(p=>chipH(p.a,p.r)).join("")}</div>
- <h4>Por qué les habla</h4><p class="ins">${esc(CR.q[k].por)}</p>
- <h4>Qué de la oferta les habla</h4><ul class="offer">${L.map(p=>`<li>${chipH(p.a,p.r)}<span>${esc(p.prod)}</span></li>`).join("")}</ul>
- <h4>Lo que falta</h4><p class="ins">${esc(CR.q[k].vacio)}</p>
- <div class="who" style="margin-top:8px">${brands.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div></div>`}).join("")}
-function sinArq(){return `<h2>A nadie le hablan</h2><p class="lede">Cuatro arquetipos no encontraron un cuadrante con un producto que responda a su necesidad principal. Tres son de transporte y almacenamiento, el 11,9% de los micronegocios.</p><div class="fl">${CR.sin.map(([a,t])=>`<div>${chipH(a,1)}<p style="margin-top:6px">${esc(t)}</p></div>`).join("")}</div>`}
-const F2M=`<h2>Lo que deja ver la matriz</h2><div class="fl">
- <div><h3>La banca cree que al micro le falta plata</h3><p>Ocho de las 21 entidades están en "El financiador". BBVA y Davivienda tienen los catálogos más grandes (más de veinte líneas de crédito y cobro), pero ni formación ni comunidad visibles.</p></div>
- <div><h3>Casi todos forman, pero de complemento</h3><p>Elevate de Bancolombia, la Escuela de Nequi, MiAcademia del progreso de Mibanco, Creciendo Juntos de Bancamía, el MBA de Interactuar. Solo Interactuar convierte la formación en marca: hasta presta plata para formarse ("Crédito para fortalecer tu conocimiento empresarial").</p></div>
- <div><h3>La comunidad que se prueba con producto es rara</h3><p>Solo dos la aterrizan: el Agrario, con Núcleos Solidarios (crédito en grupo), y Mundo Mujer, con el analista que visita el negocio. Caja Social y Bancoomeva creen en la comunidad por su origen, pero casi no la muestran.</p></div>
- <div><h3>La línea para mujeres ya no diferencia</h3><p>Mibanco (Mujeres Pa'lante), Mundo Mujer (Crédito para la Mujer), Contactar (MujerEs), Interactuar (Avanza Mujer), el Agrario (Mujer Microempresaria) y Fundación delamujer la tienen. Es estándar del microcrédito, no una filosofía propia.</p></div>
- <div><h3>Protegerse es la otra filosofía</h3><p>Crezcamos tiene la línea de seguros más amplia, con seis, incluido uno para lluvias. Caja Social ofrece "Microempresario Protegido" y "Tu Ingreso Protegido", y Contactar, cuatro microseguros. Creen que el negocio cae por un mal golpe y no solo por falta de crédito.</p></div>
- <div><h3>Corrección: el crédito desde la app sí existe</h3><p>Nequi Negocios ofrece "Capital para tu negocio" y "Cobra con crédito" desde la app. Lo que nadie hace es acompañar ese crédito con formación o con una persona.</p></div></div>
- <p class="small">Método: se leyeron 23 capturas y los textos de las páginas para negocios de cada entidad. Un auditor de marca, un gerente de marca y un analista de CX discutieron la lectura, y se eligieron los ejes que miran la filosofía de la marca (en qué cree) y no su producto. Cada posición se justifica con toda la oferta de la entidad (menús y páginas de productos, no solo el home). Los ejes hijos del zoom abren cada eje madre dentro del cuadrante. Las posiciones son una lectura experta de la evidencia, no una medición. Fuera del mapa: dale! Comercios, porque su página da error 404.</p>`;
-const F2A=`<h2>Lo que dejan ver los arquetipos</h2><div class="fl">
- <div><h3>El cuadrante más lleno es el menos elegido</h3><p>El financiador tiene 8 de las 21 marcas, pero solo 2 arquetipos lo eligen primero (hospedaje y maestro de obra). Para el resto es plan B: les presta o les cobra, pero no les explica tasas ni seguros.</p></div>
- <div><h3>Lo que más piden es que les expliquen</h3><p>En casi todos los arquetipos el atributo número uno es claridad de tasas y costos con capacitación. Por eso la red de empresarios y la escuela del emprendedor se llevan 14 de los 24 como cuadrante principal.</p></div>
- <div><h3>Comercio urbano a la escuela, campo a la red y a la comunidad</h3><p>Los comercios que ya cobran por billetera eligen QR barato, confirmación al instante y bolsillos. El campo elige asistencia técnica en la finca, seguro agropecuario y crédito en grupo.</p></div>
- <div><h3>El seguro es el gran ausente</h3><p>Seguro agropecuario, de daños a terceros, de la moto o de lucro cesante: casi nadie lo ofrece a escala micro, y cuando aparece va atado al crédito, justo lo que se percibe como cobro oculto.</p></div>
- <div><h3>Los que se mueven, sin casa</h3><p>Domiciliarios, mototaxistas y vendedores de chance necesitan crédito por historial de actividad y seguros embebidos. Ninguna marca del set lo ofrece.</p></div></div>
- <p class="small">Método: cuatro agentes, uno por cuadrante, le hicieron una propuesta a cada uno de los 24 arquetipos con productos, marcas y acompañamiento concretos, verificados en la web el 9 de diciembre de 2026, y calificaron el encaje de 0 a 3. Luego se tomó la voz de cada arquetipo (su relación con crédito, ahorro, pagos y seguros y los atributos que valora) para decidir qué cuadrante le habla de verdad: uno principal (chip lleno) y, si aplica, secundarios (chip punteado). Las barras cuentan chips por sector; los colores son los sectores de EMICRON 2024 (DANE). Fuente de los arquetipos: Banca de las Oportunidades, 2026; la muestra es pequeña y no representativa.</p>`;
+// ---------- cierre ----------
+function closeH(){const meth=`<details class="meth"><summary>Método y fuentes ▾</summary><p>Marcas: se leyeron 23 capturas y las páginas para negocios de 21 entidades (9 de diciembre de 2026). Un auditor de marca, un gerente de marca y un analista de CX eligieron ejes que miran la filosofía de la marca (en qué cree) y no su producto. Los ejes hijos del zoom abren cada eje madre dentro del cuadrante. Las posiciones son una lectura experta, no una medición.</p><p>Arquetipos: los 24 de Banca de las Oportunidades (2026). Cuatro agentes, uno por cuadrante, le propusieron a cada arquetipo productos, marcas y acompañamiento verificados en la web; luego, desde la voz de cada arquetipo, se decidió qué cuadrante le habla de verdad (principal) y cuál es su plan B. En el zoom cada arquetipo va en el subcuadrante de la marca que más lo atiende.</p><p>Peso de mercado (aproximación): EMICRON 2024 (DANE) da el % de micronegocios por actividad; no existe un dato por arquetipo. El % de cada actividad se reparte en partes iguales entre sus arquetipos (por ejemplo, comercio 23,9% entre 5 arquetipos = 4,8% cada uno) y cada arquetipo suma solo a su cuadrante principal. Los grandes sectores agrupan actividades: Comercio (comercio y reparación de vehículos); Manufactura y producción (industria, agro, construcción y minería); Servicios (transporte, alojamiento y comida, actividades artísticas y demás servicios). El 9,1% de actividades sin arquetipo (financieras, profesionales, salud, educación, información, minería) queda por fuera.</p></details>`;
+ if(st.mode==="marcas")return `<h2>Lo que deja ver la matriz</h2><div class="g3">
+  <div><div class="n">8 de 21</div><h3>La banca cree que al micro le falta plata</h3><p>Ocho entidades están en "El financiador". BBVA y Davivienda tienen los catálogos más grandes, sin formación ni comunidad visibles.</p></div>
+  <div><div class="n">1</div><h3>Solo Interactuar hace de la formación su filosofía</h3><p>Casi todos forman (Elevate, Escuela Nequi, MiAcademia, Creciendo Juntos), pero de complemento. Interactuar hasta presta plata para formarse.</p></div>
+  <div><div class="n">2</div><h3>La comunidad con producto es rara</h3><p>El Agrario (Núcleos Solidarios, crédito en grupo) y Mundo Mujer (el analista que visita) son los únicos que la aterrizan.</p></div></div>${meth}`;
+ return `<h2>A nadie le hablan</h2><p>Cuatro arquetipos no encontraron un cuadrante con un producto que responda a su necesidad principal: ≈${f1(SINW)}% de los micronegocios.</p><div class="g4">${CR.sin.map(([a,t])=>`<div><div class="n">≈${f1(W[a])}%</div><p style="margin-top:6px">${chipH(a,1)}</p><p>${esc(t)}</p></div>`).join("")}</div>
+ <h2 style="margin-top:48px">Lo que dejan ver los arquetipos</h2><div class="g3">
+  <div><div class="n">${f1(QW[2])}%</div><h3>El cuadrante más lleno es el menos elegido</h3><p>El financiador tiene 8 de las 21 marcas, pero solo le habla de verdad al hospedaje y al maestro de obra. Para el resto es plan B: presta o cobra, pero no explica tasas ni seguros.</p></div>
+  <div><div class="n">${f1(QW[1]+QW[3])}%</div><h3>Lo que piden es que les expliquen</h3><p>La red de empresarios y la escuela del emprendedor, los dos cuadrantes de capacidades, se llevan la mitad del mercado. Claridad de costos y capacitación es lo que más piden.</p></div>
+  <div><div class="n">≈${f1(SINW)}%</div><h3>Los que se mueven, sin casa</h3><p>Domiciliarios, mototaxistas, vendedores de chance y bodegas de reciclaje necesitan crédito por historial y seguros incluidos. Nadie se los ofrece.</p></div></div>${meth}`}
 
+// ---------- render ----------
 function render(){
- const M=st.mode==="marcas",Z=st.zoom!==null;
+ const MK=st.mode==="marcas",Z=st.zoom!==null;
  document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
- $("back").hidden=!Z;
- $("lede").textContent=M?"21 entidades ubicadas por su filosofía frente al micronegocio: qué creen que le falta para salir adelante y si creen que lo logra solo o con otros. Toca un logo para ver su ficha y un cuadrante para hacer zoom con sus ejes hijos.":"Los 24 arquetipos de micronegocios de Banca de las Oportunidades, ubicados en el cuadrante cuya oferta responde a lo que necesitan en crédito, ahorro, pagos y seguros. Chip lleno: cuadrante principal; punteado: secundario. El color es el sector. Toca un cuadrante para hacer zoom.";
- $("legend").innerHTML=M?`<span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño: qué tan central es el micronegocio</span>`:`<span><i class="chipk"></i>Principal</span><span><i class="chipk s2"></i>Secundario</span>`+Object.values(SEC).map(v=>`<span><i class="sw" style="background:${v[2]}"></i>${v[4]}</span>`).join("");
- $("emobar").hidden=!M;
- if(M)$("emobar").innerHTML=`<span>Emoción que buscan mover:</span>`+[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("");
- $("find").textContent=Z?(M?`Dentro de ${AX.q[st.zoom]}: ${CH[st.zoom].xt.split(" Abre")[0]} y ${CH[st.zoom].yt.split(" Abre")[0].toLowerCase()}`:`${AX.q[st.zoom]}: ${CR.q[st.zoom].por}`):(M?"Casi toda la banca cree que al micronegocio le falta plata; la formación aparece en muchos, pero solo Interactuar la vuelve filosofía. La comunidad que se prueba con producto la tienen el Agrario y Mundo Mujer.":"El financiador tiene 8 marcas y solo 2 arquetipos lo eligen primero. Lo que piden es que les expliquen: la red y la escuela se llevan 14 de 24. Domiciliarios, mototaxistas, chance y reciclaje no tienen quién les hable.");
- draw();
- $("card").innerHTML=M?brandCard():archCard();
- $("qs").innerHTML=M?qsMarcas():qsArq();
- $("sinq").innerHTML=M?"":sinArq();$("sinq").hidden=M;
- $("find2").innerHTML=M?F2M:F2A;
+ $("thesis").textContent=MK?"La banca cree que al micronegocio le falta plata; casi nadie le apuesta a que aprenda con otros.":`El mercado está en otro lado: los cuadrantes de capacidades le hablan a la mitad de los micronegocios, y el financiador, con 8 marcas, a menos del ${Math.ceil(QW[2])}%.`;
+ $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Bloque de cada cuadrante: su área es su peso en el mercado; los colores, los tres grandes sectores.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
+ $("segtop").innerHTML=MK?"":segTop();
+ if(!Z){
+  $("view").innerHTML=`<div class="main"><div class="fig" id="fig"><svg role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div><aside class="panel" id="panel"></aside></div>`;
+  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>Cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):marketPanel();
+  const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
+ }else{
+  const k=st.zoom;
+  $("view").innerHTML=`<div class="zoom"><nav class="znav" aria-label="Navegación entre cuadrantes"><button class="home" data-home>⊞ Los 4 cuadrantes</button><div class="mini" role="group" aria-label="Ir a cuadrante">${[0,1,2,3].map(j=>`<button data-zoom="${j}" aria-label="${AX.q[j]}" aria-current="${j===k}"></button>`).join("")}</div><div class="pn"><button data-step="-1" aria-label="Cuadrante anterior">‹</button><b>${AX.q[k]}</b><button data-step="1" aria-label="Cuadrante siguiente">›</button></div></nav>
+   <div class="zgrid"><div><p class="all" style="margin:0 0 6px"><b style="color:var(--ink)">${CH[k].xt}</b> ${esc(CH[k].x[0])} ↔ ${esc(CH[k].x[1])} · <b style="color:var(--ink)">${CH[k].yt}</b> ${esc(CH[k].y[0])} ↔ ${esc(CH[k].y[1])}</p><div class="zfig" id="zfig"><svg role="img" aria-label="Subcuadrantes de ${AX.q[k]}"></svg></div><div id="subh">${subH(k)}</div></div><div class="desc">${descH(k)}</div></div>${moreH(k)}</div>`;
+  const zf=$("zfig");zoomSvg(zf);ro.disconnect();ro.observe(zf);
+ }
+ $("close").innerHTML=closeH();
 }
-emi();
-const ro=new ResizeObserver(draw);ro.observe(fig);
+const ro=new ResizeObserver(()=>{const f=$("fig"),z=$("zfig");if(f)mapSvg(f);if(z)zoomSvg(z)});
+function go(k){st.zoom=k;st.sub=null;setHash();render();try{$("view").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
+
+// ---------- eventos ----------
+$("mode").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.mode=b.dataset.m;st.sub=null;setHash();render()};
+document.addEventListener("click",e=>{const t=e.target;
+ const id=t.closest("svg [data-id]");if(id){st.sel=id.dataset.id;if(st.zoom===null&&innerWidth>980)render();else{render();openSheet(brandCard(st.sel))}return}
+ const a=t.closest("svg [data-a]");if(a){openSheet(archCard(a.dataset.a));return}
+ const q=t.closest("svg [data-q]");if(q){go(+q.dataset.q);return}
+ const sb=t.closest("svg [data-sub]");if(sb){const j=+sb.dataset.sub;st.sub=st.sub===j?null:j;zoomSvg($("zfig"));$("subh").innerHTML=subH(st.zoom);return}
+ const z=t.closest("[data-zoom]");if(z){if($("sheet").open)$("sheet").close();go(+z.dataset.zoom);return}
+ if(t.closest("[data-home]")){st.zoom=null;st.sub=null;setHash();render();return}
+ const sp=t.closest("[data-step]");if(sp){go((st.zoom+ +sp.dataset.step+4)%4);return}
+ const sl=t.closest("[data-sel]");if(sl){st.sel=sl.dataset.sel;openSheet(brandCard(st.sel));return}
+ const sa=t.closest("[data-sela]");if(sa){openSheet(archCard(sa.dataset.sela));return}
+ const sg=t.closest("[data-seg]");if(sg){st.seg=st.seg===sg.dataset.seg?null:sg.dataset.seg;render();return}
+ const em=t.closest("[data-em]");if(em){st.em=em.dataset.em||null;render();$("how").open=true;return}
+ const o=t.closest("[data-open]");if(o){$("dlgimg").src="campanas/"+o.dataset.open+".jpg";$("dlgcap").textContent=byId[o.dataset.b][1]+" · captura del 9 dic 2026";try{$("dlg").showModal()}catch(err){}}
+});
+document.addEventListener("keydown",e=>{if($("sheet").open||$("dlg").open)return;
+ if(e.key==="Enter"||e.key===" "){const g=e.target.closest&&e.target.closest("svg [data-id],svg [data-a],svg [data-q],svg [data-sub]");if(g){e.preventDefault();g.dispatchEvent(new MouseEvent("click",{bubbles:true}))}return}
+ if(st.zoom===null)return;if(e.key==="Escape"){st.zoom=null;setHash();render()}else if(e.key==="ArrowRight")go((st.zoom+1)%4);else if(e.key==="ArrowLeft")go((st.zoom+3)%4)});
+let tx0=null,ty0=null;document.addEventListener("touchstart",e=>{if(st.zoom===null||!e.target.closest("#zfig"))return;tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+document.addEventListener("touchend",e=>{if(tx0===null)return;const dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;tx0=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))go((st.zoom+(dx<0?1:3))%4)},{passive:true});
+$("sheetx").onclick=()=>$("sheet").close();$("dlgx").onclick=()=>$("dlg").close();
+$("sheet").addEventListener("click",e=>{if(e.target===$("sheet"))$("sheet").close()});
+
+// ---------- acomodo ----------
+function relax(pts,minD,m,pw,ph,cx,cy,obst){obst=obst||[];for(let it=0;it<240;it++){for(let i=0;i<pts.length;i++)for(let k=i+1;k<pts.length;k++){const p=pts[i],q=pts[k];let dx=q.x-p.x,dy=q.y-p.y,dd=Math.hypot(dx,dy)||.01,md=minD(p,q);if(dd<md){const f=(md-dd)/2/dd;p.x-=dx*f;p.y-=dy*f;q.x+=dx*f;q.y+=dy*f}}
+ pts.forEach(p=>{const r=p.r||0;obst.forEach(o=>{if(p.x+r>o[0]&&p.x-r<o[2]&&p.y+r>o[1]&&p.y-r<o[3]){if(o[4]){p.y=o[4]>0?o[3]+r:o[1]-r;return}const dl=p.x+r-o[0],dr=o[2]-(p.x-r),du=p.y+r-o[1],dd2=o[3]-(p.y-r),mn=Math.min(dl,dr,du,dd2);if(mn===dl)p.x-=dl;else if(mn===dr)p.x+=dr;else if(mn===du)p.y-=du;else p.y+=dd2}});
+  p.x=Math.max(m.l+r+4,Math.min(m.l+pw-r-4,p.x));p.y=Math.max(m.t+r+4,Math.min(m.t+ph-r-4,p.y));p.x=p.sx?Math.max(cx+r+4,p.x):Math.min(cx-r-4,p.x);p.y=p.sy?Math.min(cy-r-4,p.y):Math.max(cy+r+4,p.y)})}}
+function labels(pts,lf,m,pw,ph,obst){ctx.font=`600 ${lf}px "Schibsted Grotesk",system-ui,sans-serif`;const hit=(b,c)=>b[0]<c[2]&&b[2]>c[0]&&b[1]<c[3]&&b[3]>c[1];const boxes=pts.map(p=>[p.x-p.r-3,p.y-p.r-3,p.x+p.r+3,p.y+p.r+3]).concat(obst||[]);
+ const place=o=>{const placed=[],res=new Map();let tot=0;o.forEach(p=>{const w=ctx.measureText(p.name).width+4,h=lf+2,cs=[];[p.r+5,p.r+14].forEach(g=>cs.push([p.x+g,p.y-h/2,"start"],[p.x-g-w,p.y-h/2,"end"],[p.x-w/2,p.y-g-h,"middle"],[p.x-w/2,p.y+g,"middle"],[p.x+g-4,p.y-g-h+6,"start"],[p.x+g-4,p.y+g-6,"start"],[p.x-g-w+4,p.y-g-h+6,"end"],[p.x-g-w+4,p.y+g-6,"end"]));
+  let best=null,bs=1e9;cs.forEach(([x0,y0,an],ci)=>{const b=[x0,y0,x0+w,y0+h];let sc=ci>=8?1:0;if(b[0]<m.l||b[2]>m.l+pw||b[1]<m.t||b[3]>m.t+ph)sc+=50;placed.forEach(c=>{if(hit(b,c))sc+=10});boxes.forEach(c=>{if(hit(b,c))sc+=10});if(sc<bs){bs=sc;best={b,an}}});tot+=bs;placed.push(best.b);res.set(p,best)});return{tot,res}};
+ const os=[pts.slice(),pts.slice().reverse(),pts.slice().sort((a,b)=>a.y-b.y),pts.slice().sort((a,b)=>a.x-b.x)];for(let k=0;k<6;k++){const o=pts.slice();let z=k+3;o.sort(()=>((z=z*16807%2147483647)/2147483647)-.5);os.push(o)}
+ let best=null;os.forEach(o=>{const r=place(o);if(!best||r.tot<best.tot)best=r});return pts.map(p=>best.res.get(p))}
 render();
 }
 </script>
