@@ -168,10 +168,20 @@ body.zoomon .thesis{display:none}
 .ai.on{border-color:var(--ink)}
 .ah{font:inherit;width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;color:var(--ink);text-align:left;padding:12px 16px;cursor:pointer;min-height:56px}
 .ah b{display:block;font-size:17px;font-weight:800}
-.ai:first-child .ah b{font-size:22px}
+
 .ah small{display:block;font-size:13px;color:var(--mute)}
 .ah i{font-style:normal;font-size:22px;font-weight:600;color:var(--mute)}
 .ab{padding:0 16px 16px}
+.ah{justify-content:flex-start}.ah>span{flex:1;text-align:left}.ah>span.pg{flex:none}
+.ah em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.qitem{background:var(--qt);border:2px solid var(--ink)}
+.qitem .ah b{font-size:24px}
+.subhd{margin:14px 0 2px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.subs{display:flex;flex-direction:column;gap:8px;border-left:3px solid var(--rule);padding-left:12px}
+.pg{display:grid;grid-template-columns:10px 10px;gap:2px;flex:none}
+.pg i{width:10px;height:10px;border-radius:2px;border:1.5px solid var(--ink);display:block}
+.pg i.on{background:var(--ink)}
+.qitem .pg{grid-template-columns:13px 13px}.qitem .pg i{width:13px;height:13px}
 .ab .lead{font-size:16px;margin:0 0 4px}
 .blist{display:grid;gap:8px}
 .ctag{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--ink);border-radius:6px;padding:0 6px;margin-right:4px}
@@ -387,7 +397,8 @@ const SUBD=[
  ["Cobrar y mover la plata con un gerente u oficina: recaudo, tesorería y cuentas.","Crédito y leasing que se tramitan con un gerente u oficina.","Cobrar y mover la plata desde la app: QR, llaves y Bre-B.","Crédito rápido que se pide sin pasar por un gerente."],
  ["Programas estructurados para vender en línea y digitalizar el negocio.","Programas estructurados para aprender a manejar la plata y el crédito.","Herramientas para cobrar y vender, con contenidos que cada quien consume por su cuenta.","Contenido de finanzas para aprender solo: calculadoras, consejos y videos."]];
 function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
- const item=(id,title,sub,body)=>`<section class="ai${open===id?" on":""}"><button class="ah" data-acc="${id}" aria-expanded="${open===id}"><span><b>${title}</b><small>${sub}</small></span><i>${open===id?"−":"+"}</i></button>${open===id?`<div class="ab">${body}</div>`:""}</section>`;
+ const glyph=j=>`<span class="pg" aria-hidden="true">${[0,1,2,3].map(x=>`<i${x===j?' class="on"':""}></i>`).join("")}</span>`;
+ const item=(id,title,sub,body)=>`<section class="ai${id===-1?" qitem":" sitem"}${open===id?" on":""}"${id===-1?` style="--qt:${QT[k]}"`:""}><button class="ah" data-acc="${id}" aria-expanded="${open===id}">${id===-1?glyph(k):glyph(id)}<span><em>${id===-1?"Cuadrante":"Subcuadrante"}</em><b>${title}</b><small>${sub}</small></span><i>${open===id?"−":"+"}</i></button>${open===id?`<div class="ab">${body}</div>`:""}</section>`;
  const prim=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>W[b.a]-W[a.a]),sec=PL.filter(p=>p.q===k&&p.r===2),bl=Object.keys(c.b);
  let qb;
  if(MK){qb=`<p class="lead">${esc(AX.qd[k])}</p>
@@ -400,6 +411,7 @@ function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
   ${sec.length?`<h3>Lo buscan como plan B</h3><div class="chips">${sec.map(p=>chipH(p.a,2)).join("")}</div>`:""}
   <h3>Lo que no encuentran</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`}
  let h=item(-1,AX.q[k],AX.qa[k],qb);
+ h+=`<p class="subhd">Sus cuatro subcuadrantes</p><div class="subs">`;
  c.sub.forEach((n,j)=>{const bs=bl.filter(id=>subOf(...c.b[id])===j),as=PL.filter(p=>p.q===k&&subOf(p.cx,p.cy)===j).sort((a,b)=>a.r-b.r||W[b.a]-W[a.a]);
   const w=as.filter(p=>p.r===1).reduce((t,p)=>t+W[p.a],0);
   const nd=DEM[k][j].items.length;const meta=MK?(bs.length?`${bs.length} ${bs.length>1?"marcas":"marca"}`:"Ninguna marca"):(nd?`${nd} arquetipos lo buscan`:"Sin dato en el estudio");
@@ -408,7 +420,7 @@ function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
   else{const dd=DEM[k][j],L=dem(k,j);body+=`<p style="margin-top:10px"><span class="ctag">${esc(dd.cat||"Sin dato")}</span> ${esc(dd.criterio)}</p>`;
    body+=L.length?`<p class="all" style="margin-top:6px">Chip lleno: este cuadrante es su primera opción. Punteado: lo busca, pero su primera opción es otro cuadrante.</p><ul class="offer">${L.map(d=>`<li>${chipH(d.a,d.r)}<span>${esc(d.ev)}</span></li>`).join("")}</ul>`:`<div class="gapbox" style="margin-top:10px">El estudio de arquetipos no tiene un dato que permita decir quién busca esto.</div>`}
   h+=item(j,n,meta,body)});
- return `<div class="acc">${h}</div>`}
+ return `<div class="acc">${h}</div></div>`}
 
 // ---------- fichas ----------
 function brandCard(id){const d=byId[id],qi=qOf(d[3],d[4]);
