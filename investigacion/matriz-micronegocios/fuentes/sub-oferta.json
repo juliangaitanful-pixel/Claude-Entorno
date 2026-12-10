@@ -1,0 +1,832 @@
+{
+ "0": {
+  "0": {
+   "titular": "Cuidar primero lo que el negocio ya tiene, y caminar junto a otros negocios como el suyo.",
+   "propuesta": "Mientras el mercado llega al micronegocio con un préstamo, este espacio llega con protección: seguros para el local, la mercancía, la vida y hasta la lluvia, organizados según quién es el cliente (comerciante, agricultor, ahorrador). Le promete a quien vive de un negocio pequeño, en la ciudad y en el campo, que un mal golpe no le borre lo construido y que no está solo para salir adelante.",
+   "por_que": [
+    {
+     "marca": "Crezcamos",
+     "razon": "Tiene la línea de protección más amplia de las 21 marcas (seis seguros, incluido uno de lluvias) y cree que el microempresario sale adelante si está protegido y si otros creen en él."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Crezcamos",
+     "tipo": "Seguros",
+     "producto": "Seguro agrícola paramétrico de lluvias",
+     "para_que": "Proteger la cosecha cuando la lluvia se sale de lo normal."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Seguros",
+     "producto": "Seguro de negocio y seguro de contenidos del negocio",
+     "para_que": "Cubrir el local, la mercancía y los equipos."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Seguros",
+     "producto": "Seguro de vida",
+     "para_que": "Proteger a las personas clave del negocio y a su familia."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Otro",
+     "producto": "Paquetes de progreso (comerciante o empresario, agricultor, quiero protección, ahorrador)",
+     "para_que": "Ordenar la oferta según el perfil de quien llega."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Ahorro",
+     "producto": "Cuenta de ahorros, depósito de bajo monto y CDT",
+     "para_que": "Guardar plata desde montos pequeños."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Crédito",
+     "producto": "Crédito para negocio y crédito agropecuario",
+     "para_que": "Financiar el negocio o la producción."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Acompañamiento",
+     "producto": "Emprendamos / Ruta del emprendimiento",
+     "para_que": "Progresar junto a otros emprendedores: más de 72.600 negocios, entre ellos 6.380 tenderos y comerciantes y 1.380 peluquerías y barberías."
+    }
+   ],
+   "como_lo_dice": "Habla desde la historia de la persona, no desde la tasa: \"Tu historia es nuestro propósito\". Lo prueba con testimonios de clientes que se recuperaron de un incendio o una mala cosecha y con cifras de negocios acompañados, en su sitio y su app.",
+   "le_falta": "Explicar los seguros con claridad (coberturas, exclusiones, tiempos) y separarlos del crédito, porque atados a la deuda chocan con el miedo a los cobros ocultos."
+  },
+  "1": {
+   "titular": "El crédito que llega hasta el negocio, la finca o el municipio, y le presta en grupo a quien no tiene historial.",
+   "propuesta": "Frente a la banca que exige ir a la oficina y mostrar historial, este espacio pone a alguien en el territorio: el analista que visita la casa o el negocio, la oficina en el municipio, el grupo que se respalda entre sí. Le promete crédito, con ahorro y seguro al lado, a quien el sistema suele dejar por fuera: el productor rural, la mujer microempresaria, quien nunca ha tenido un préstamo.",
+   "por_que": [
+    {
+     "marca": "Banco Agrario",
+     "razon": "Banco público con oficinas en los municipios que cree que el crédito tiene que llegar a todos, también en grupo y sobre todo al campo, y lo cumple con Núcleos Solidarios y crédito agropecuario con Finagro."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "razon": "Cree que la comunidad unida saca adelante a sus negocios y lo cumple con un analista que visita la casa o el negocio: es la marca más coherente entre lo que dice y lo que ofrece."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco Agrario",
+     "tipo": "Crédito",
+     "producto": "Núcleos Solidarios",
+     "para_que": "Préstamo en grupo: los integrantes se respaldan entre sí, sin necesidad de historial."
+    },
+    {
+     "marca": "Banco Agrario",
+     "tipo": "Crédito",
+     "producto": "Crédito a Pulso y Microcrédito Popular",
+     "para_que": "Préstamos pequeños para el microempresario del municipio."
+    },
+    {
+     "marca": "Banco Agrario",
+     "tipo": "Seguros",
+     "producto": "IIGRA (incentivo para gestionar riesgos agropecuarios)",
+     "para_que": "Empujar al productor a asegurar su cosecha, junto al crédito agropecuario con Finagro."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Crédito",
+     "producto": "Crédito para Negocio y Crédito para la Mujer",
+     "para_que": "Capital de trabajo con un analista que visita la casa o el negocio."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Crédito",
+     "producto": "Cupo de Crédito Rotativo",
+     "para_que": "Tener plata disponible para las temporadas de inventario."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Ahorro",
+     "producto": "Cuenta tu Meta y CDT Progrese",
+     "para_que": "Ahorrar con una meta definida e invertir lo guardado."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Pagos",
+     "producto": "Transferencias, Bre-B, convenios de recaudo y remesas",
+     "para_que": "Recibir y enviar plata, también desde el exterior."
+    }
+   ],
+   "como_lo_dice": "Hablan de cercanía física y de comunidad. Banco Mundo Mujer se llama \"El Banco de la Comunidad\" y dice \"Le damos la mano a Colombia\", con la asesora que abraza a la clienta; Banco Agrario guía por intención (\"Soy microempresario\", \"Quiero crecer mi negocio\") y promete \"atención especializada y permanente con servicio postventa\" desde sus oficinas municipales.",
+   "le_falta": "Que la comunidad sea más que el canal para colocar crédito: formalizar el ahorro en grupo que la gente ya practica (natilleras) y ofrecer un cobro digital barato y confiable."
+  },
+  "2": {
+   "titular": "El banco amigo que ayuda a la familia empresaria a guardar, protegerse y mejorar el negocio.",
+   "propuesta": "Frente a los bancos que le hablan al micronegocio solo para prestarle, este espacio empieza por cuidar: una cuenta para manejar la plata del negocio, ahorro e inversión, y seguros para el ingreso y las personas clave, con crédito para mejoras cuando llegue el momento. Le promete al microempresario de barrio un banco de origen social (Fundación Grupo Social) que se siente de la casa más que del sistema.",
+   "por_que": [
+    {
+     "marca": "Caja Social",
+     "razon": "Su origen en la Fundación Grupo Social y su lema \"Su banco amigo\" se traducen en un segmento propio para microempresarios con seis seguros, cuentas, inversión, crédito, un curso de finanzas y un premio."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Caja Social",
+     "tipo": "Ahorro",
+     "producto": "Cuentamiga",
+     "para_que": "Manejar la plata del día a día del negocio."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Ahorro",
+     "producto": "Rentafácil, DíaDía y CDT tasa fija",
+     "para_que": "Poner a rendir lo que el negocio ahorra."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Seguros",
+     "producto": "Microempresario Protegido y Tu Ingreso Protegido",
+     "para_que": "Proteger el negocio y el ingreso del dueño si algo falla."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Seguros",
+     "producto": "Vida Protegida y Accidentes Personales Plus",
+     "para_que": "Cubrir a las personas clave del negocio."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Crédito",
+     "producto": "Crédito Microempresa",
+     "para_que": "Capital de trabajo, maquinaria, mejoras locativas, muebles y compra de cartera."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Pagos",
+     "producto": "Recaudo, adquirencia y pagos a terceros",
+     "para_que": "Recibir pagos de clientes y pagarles a proveedores y empleados."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Formación",
+     "producto": "Curso \"Amigos de las Finanzas\" y Premio a la Excelencia",
+     "para_que": "Educación financiera y un reconocimiento a microempresarios que va en su 23.ª edición."
+    }
+   ],
+   "como_lo_dice": "Tono de amistad y confianza: \"Su banco amigo\" y \"¡Cuentamiga está del lado de tu negocio!\", con un segmento propio llamado \"Empresarios\", asesor en oficina y WhatsApp. Su banner principal, sin embargo, es una tarjeta débito, más frío que su filosofía.",
+   "le_falta": "Un cobro digital de bajo costo para el mostrador y una educación que explique los seguros con claridad, más allá de un curso genérico."
+  },
+  "3": {
+   "titular": "Crédito cooperativo para el asociado: la comunidad existe, pero el micronegocio todavía no tiene puerta.",
+   "propuesta": "Este espacio promete lo que un banco comercial no puede: financiar dentro de un modelo solidario, donde el empresario es asociado y \"nunca está solo\". Hoy esa promesa le habla a la pyme y al asociado de la cooperativa; para el micronegocio es más una oportunidad abierta que una oferta.",
+   "por_que": [
+    {
+     "marca": "Bancoomeva",
+     "razon": "Cree en la banca cooperativa (el asociado no está solo) y su oferta es crédito empresarial de fomento, rotativo y de tesorería, por eso queda en el préstamo respaldado por la institución de origen."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Crédito",
+     "producto": "Crédito de fomento (Bancóldex, Findeter)",
+     "para_que": "Financiar inversiones de la empresa con recursos de Bancóldex y Findeter."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Crédito",
+     "producto": "Crédito rotativo y de tesorería",
+     "para_que": "Cubrir la caja del día a día."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Crédito",
+     "producto": "Crédito cartera ordinaria",
+     "para_que": "Préstamo comercial estándar para la empresa."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Pagos",
+     "producto": "Recaudos, pagos, cuentas y tarjetas",
+     "para_que": "Manejar los cobros, los pagos y la plata de la empresa."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Otro",
+     "producto": "Banca Cooperativa",
+     "para_que": "Entrar al modelo cooperativo como asociado."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Formación",
+     "producto": "Iniciativas de educación financiera (en construcción)",
+     "para_que": "Invita a las empresas a contar lo que necesitan para diseñarlas."
+    }
+   ],
+   "como_lo_dice": "Promete compañía: \"¡Aquí nunca estás solo!\" y \"¡Tu empresa tiene mucho por contarnos!\", pero el canal es autoservicio: el portal de empresas y \"descarga ya tu app\" Bancoomeva Móvil.",
+   "le_falta": "Una línea visible para el micronegocio: hoy lo cooperativo es para la pyme y el asociado."
+  }
+ },
+ "1": {
+  "0": {
+   "titular": "Crecer entre pares: crédito con formación, mentores, premios y una comunidad de empresarios.",
+   "propuesta": "Frente al banco que solo presta, este espacio promete que el negocio crece cuando su dueño aprende y se rodea de otros empresarios: un MBA, cursos y talleres gratuitos, premios y una comunidad a la que pertenecer, con el crédito como parte del camino. Le habla al microempresario que ya produce (la famiempresa, el taller) y quiere dar el salto, y lo trata de \"empresario\" aunque sea pequeño.",
+   "por_que": [
+    {
+     "marca": "Interactuar",
+     "razon": "Cree que al empresario le puede faltar plata, saber o guía, y lo acompaña como una hinchada: hasta presta plata para formarse, con el Crédito para Fortalecer tu Conocimiento Empresarial."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "razon": "Cree que la empresa crece conectada con otros empresarios y formándose, y lo ofrece con Tu Comunidad Empresarial y Maestros del hacer; pero su catálogo es pyme y no tiene línea para el micronegocio."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Interactuar",
+     "tipo": "Crédito",
+     "producto": "Crédito para Fortalecer tu Negocio",
+     "para_que": "Capital para el negocio, acompañado de cursos."
+    },
+    {
+     "marca": "Interactuar",
+     "tipo": "Crédito",
+     "producto": "Crédito para Fortalecer tu Conocimiento Empresarial",
+     "para_que": "Financiar la formación del propio empresario."
+    },
+    {
+     "marca": "Interactuar",
+     "tipo": "Formación",
+     "producto": "MBA Empresarial Interactuar, programa Alístate y cursos y talleres sin costo",
+     "para_que": "Aprender a gestionar el negocio: costos, mercadeo y ventas."
+    },
+    {
+     "marca": "Interactuar",
+     "tipo": "Acompañamiento",
+     "producto": "Sucursal del Empresario y premio Famiempresario Interactuar",
+     "para_que": "Pertenecer a una comunidad y ser reconocido entre empresarios."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "tipo": "Acompañamiento",
+     "producto": "Tu Comunidad Empresarial",
+     "para_que": "Conectar con empresarios, formación y nuevas oportunidades."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "tipo": "Formación",
+     "producto": "Maestros del hacer",
+     "para_que": "Plataforma de formación empresarial."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "tipo": "Seguros",
+     "producto": "Cuota protegida para independientes y transportadores",
+     "para_que": "Cubrir la cuota del crédito si el ingreso falla."
+    }
+   ],
+   "como_lo_dice": "Interactuar habla como hincha del negocio: \"Más que dar créditos, somos los fans #1 de tu negocio\" y pregunta \"¿Plata, conocimiento o que alguien te guíe?\". Banco de Occidente invita: \"Únete a Tu Comunidad Empresarial\", con una imagen de directivos en un vestuario que le habla a la empresa mediana.",
+   "le_falta": "Que la comunidad sea una red operativa de pares (compras conjuntas, proveedores) y no solo vitrina y premio, y que Banco de Occidente baje su oferta al micronegocio."
+  },
+  "1": {
+   "titular": "Espacio libre: nadie enseña el oficio entre colegas del mismo gremio.",
+   "propuesta": "Aquí podría estar la marca que reúne a quienes hacen lo mismo (panaderos, mecánicos, peluqueros, confeccionistas) para que mejoren la técnica de su oficio aprendiendo unos de otros, y que financie lo que esa red necesita, como equipos o compras conjuntas. Ninguna de las 21 marcas lo ocupa: la formación técnica que existe llega de un asesor del banco (la asistencia en finca de Contactar) o en cursos generales de gestión, no de pares del oficio.",
+   "por_que": [],
+   "productos": [],
+   "como_lo_dice": "Ninguna marca comunica desde aquí; la comunidad aparece como premio o vitrina (Sucursal del Empresario, Tu Comunidad Empresarial), no como gremio que comparte el saber del oficio.",
+   "le_falta": "Una marca que convoque redes por oficio, con talleres técnicos entre pares y productos financieros ligados a esa red (compras conjuntas, crédito para equipos del oficio)."
+  },
+  "2": {
+   "titular": "Un asesor que lleva hasta el microempresario el crédito, la cuenta, el cobro digital y la formación.",
+   "propuesta": "Frente a la app que deja solo al usuario y al banco que solo presta, este espacio pone a una persona al lado: un asesor que explica, coloca el crédito y lo rodea de ahorro, cobro digital, seguros y cursos para ordenar la plata del negocio. Le promete al microempresario, sobre todo a las mujeres y a quien vive en lo rural, que progresar es sencillo si alguien lo guía.",
+   "por_que": [
+    {
+     "marca": "Bancamía",
+     "razon": "Nace de la Fundación BBVA Microfinanzas, cree que el microempresario progresa con crédito, formación y una red de apoyo, y tiene plataforma de formación propia (Creciendo Juntos) junto a crédito, ahorro, seguros y QR."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Bancamía",
+     "tipo": "Crédito",
+     "producto": "Créditos para el negocio y crédito agropecuario",
+     "para_que": "Financiar el negocio o la producción con el acompañamiento del asesor."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Ahorro",
+     "producto": "Cuentas de ahorro y CDT",
+     "para_que": "Guardar e invertir la plata del negocio."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Pagos",
+     "producto": "QR Bancamía, Bre-B y Transfiya",
+     "para_que": "Cobrar y mover plata en digital."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Seguros",
+     "producto": "Cuota Protegida y Mi Transacción Protegida",
+     "para_que": "Cubrir la cuota del crédito y proteger los pagos frente al fraude."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Seguros",
+     "producto": "Mi Inversión Protegida",
+     "para_que": "Microseguro que cubre los cultivos frente al clima."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Formación",
+     "producto": "Creciendo Juntos y Bancapedia",
+     "para_que": "Plataforma de formación y salud financiera."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Formación",
+     "producto": "EMPROPAZ",
+     "para_que": "Programa con cursos en línea e historias por regiones."
+    }
+   ],
+   "como_lo_dice": "Promete facilitar más que dar: \"Facilitamos su progreso\" y \"crecer es sencillo\", con trato de usted, informes de desempeño social y muchos canales (oficinas, corresponsales, Puntos Express, WhatsApp, Lineamía). Su banner, sin embargo, vende la app para recibir plata y no la formación que la distingue.",
+   "le_falta": "Seguros para los activos y la continuidad del negocio, más allá de los atados a la cuota, la transacción y el cultivo."
+  },
+  "3": {
+   "titular": "Crédito con asistencia técnica en la finca: el banco que también enseña a producir.",
+   "propuesta": "Frente al crédito agropecuario que solo desembolsa, este espacio promete que la inversión rinde porque llega con un técnico que visita la finca, talleres y alertas del clima. Le habla al pequeño productor y al negocio urbano y rural que necesita plata y saber hacer al mismo tiempo, con casos probados en el café de Nariño.",
+   "por_que": [
+    {
+     "marca": "Banco Contactar",
+     "razon": "Cree que el negocio urbano y rural progresa con financiación y fortalecimiento empresarial, y es la marca que acompaña su crédito con programas de asesoría técnica en finca."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Crédito",
+     "producto": "AgroCrédito",
+     "para_que": "Financiar la producción agropecuaria."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Crédito",
+     "producto": "BioClima (crédito verde)",
+     "para_que": "Financiar inversiones con enfoque climático."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Crédito",
+     "producto": "CrediNegocio con garantías del FNG",
+     "para_que": "Crédito para el negocio, respaldado con garantía."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Acompañamiento",
+     "producto": "Programas de fortalecimiento empresarial con asesoría técnica",
+     "para_que": "Visitas a finca, talleres, boletines agroclimáticos y alertas sanitarias."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Formación",
+     "producto": "Educación Financiera para todos",
+     "para_que": "Aprender presupuesto, costos de producción y uso del crédito."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Ahorro",
+     "producto": "Cuenta de Ahorro Mi Propósito y CDT Productivo",
+     "para_que": "Ahorrar con una meta y poner a rendir lo guardado."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Seguros",
+     "producto": "Microseguros de vida, accidentes personales y deuda",
+     "para_que": "Proteger a las personas clave y la deuda."
+    }
+   ],
+   "como_lo_dice": "Se presenta como un puente: \"Somos conexión para el progreso de Colombia\", y lo prueba con casos de campo, como el de 256 caficultores de Nariño con 3.175 visitas a finca y 26 talleres. En su sitio, los íconos flotantes tapan el titular.",
+   "le_falta": "Un seguro agropecuario o pecuario propio y un medio de cobro digital, que hoy no tiene."
+  }
+ },
+ "2": {
+  "0": {
+   "titular": "Cobrar y mover la plata con las herramientas del banco de empresas.",
+   "propuesta": "Este espacio promete que el negocio no pierda ventas ni tiempo: el celular como datáfono, link y QR para cobrar, adelanto de lo vendido y un portal para recaudar y pagar, con un gerente o la oficina como respaldo. Se lo promete a la pyme formal que ya es cliente del banco; el micronegocio sin RUT ni historial se queda en la puerta.",
+   "por_que": [
+    {
+     "marca": "BBVA",
+     "razon": "Cree que el negocio crece con herramientas de cobro y crédito a la medida, y tiene siete soluciones de cobro; pero primero hay que ser cliente BBVA para pedir el QR."
+    },
+    {
+     "marca": "Banco de Bogotá",
+     "razon": "Cree que la empresa necesita operar su tesorería con seguridad: su oferta es portal, recaudo, Bre-B Empresas y Gerente de Relación, sin línea para el micronegocio."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "BBVA",
+     "tipo": "Pagos",
+     "producto": "Cobro al Toque",
+     "para_que": "Convertir el celular en datáfono."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Pagos",
+     "producto": "Link de pago, pagos QR y botón de pagos",
+     "para_que": "Cobrar a distancia, por internet y en el punto de venta."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Crédito",
+     "producto": "Adelanto de ventas",
+     "para_que": "Recibir antes la plata de las ventas con tarjeta."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Ahorro",
+     "producto": "Cuentas Ahorradiario y El Libretón",
+     "para_que": "Ahorrar la plata del negocio."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Acompañamiento",
+     "producto": "BBVA Spark",
+     "para_que": "Impulsar a escalar a los negocios que ya están creciendo."
+    },
+    {
+     "marca": "Banco de Bogotá",
+     "tipo": "Pagos",
+     "producto": "Portal Conexión en Línea, Bre-B Empresas y PSE",
+     "para_que": "Recaudar, pagar y mover el dinero de la empresa."
+    },
+    {
+     "marca": "Banco de Bogotá",
+     "tipo": "Seguros",
+     "producto": "Seguros Pyme",
+     "para_que": "Proteger la empresa."
+    }
+   ],
+   "como_lo_dice": "Lenguaje práctico y de banca de empresas: BBVA dice \"tu celular ahora es el datáfono de tu negocio\" y \"Cada vez tienes más motivos para usar tu QR Bre-B\"; Banco de Bogotá habla de código seguro, ACH y Gerente de Relación, con WhatsApp 24/7.",
+   "le_falta": "Una puerta de entrada para el micronegocio sin RUT ni historial, con costos explicados en lenguaje claro."
+  },
+  "1": {
+   "titular": "Financiar la máquina, el local o la caja de la empresa, de la mano de un gerente de relación.",
+   "propuesta": "La promesa de este espacio es financiación completa para crecer: capital de trabajo, leasing para tener local o maquinaria sin pagarlos de contado y factoring para no esperar a que paguen las facturas, con un gerente que atiende la cuenta. Le habla a la pyme formal y a la empresa proveedora; al micronegocio casi no le llega, ni en producto ni en mensaje.",
+   "por_que": [
+    {
+     "marca": "Banco Popular",
+     "razon": "Cree que el negocio necesita financiación ordenada en un portafolio y lo ofrece como catálogo técnico de crédito y leasing; su foco real es gobierno, pensionados y libranza."
+    },
+    {
+     "marca": "AV Villas",
+     "razon": "Cree que la empresa crece con respaldo financiero a la mano: tarjeta empresarial, Agro-Renting y factoring, atendidos por Gerente de Relación."
+    },
+    {
+     "marca": "Serfinanza",
+     "razon": "Cree que la empresa proveedora necesita liquidez para operar con la cadena: factoring, confirming, leasing y tesorería, sin nada para el micronegocio en su web."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco Popular",
+     "tipo": "Crédito",
+     "producto": "Capital de trabajo y crédito sobre cheque",
+     "para_que": "Financiar la operación de la empresa."
+    },
+    {
+     "marca": "Banco Popular",
+     "tipo": "Crédito",
+     "producto": "Leasing inmobiliario y de maquinaria",
+     "para_que": "Usar el local o los equipos pagándolos por cuotas, sin comprarlos de contado."
+    },
+    {
+     "marca": "Banco Popular",
+     "tipo": "Pagos",
+     "producto": "Recaudo con código de barras, pagos ACH y Bre-B Empresas",
+     "para_que": "Recibir y hacer los pagos de la empresa."
+    },
+    {
+     "marca": "AV Villas",
+     "tipo": "Crédito",
+     "producto": "Tarjeta de Crédito Empresarial \"La Co-equipera\"",
+     "para_que": "Cupo para los gastos del negocio."
+    },
+    {
+     "marca": "AV Villas",
+     "tipo": "Otro",
+     "producto": "Agro-Renting con Rentek",
+     "para_que": "Alquilar maquinaria agrícola en vez de comprarla."
+    },
+    {
+     "marca": "AV Villas",
+     "tipo": "Pagos",
+     "producto": "Botón Bre-B en AvalPay Center",
+     "para_que": "Recibir pagos inmediatos."
+    },
+    {
+     "marca": "Serfinanza",
+     "tipo": "Crédito",
+     "producto": "Factoring, confirming y crédito de tesorería a proveedores",
+     "para_que": "Convertir en plata las facturas por cobrar y tener liquidez para atender la cadena."
+    }
+   ],
+   "como_lo_dice": "Catálogos técnicos sin promesa para el micronegocio. AV Villas pone el único guiño de tono (\"Impulsa tu empresa haciendo equipo con ella\", \"La Co-equipera\") y atiende por Gerente de Relación; Banco Popular dice \"Soluciones para tu negocio\" desde un portal empresarial, y Serfinanza no le habla al micronegocio.",
+   "le_falta": "Un producto y un mensaje para el micronegocio: estas tres marcas casi no le hablan, aunque Serfinanza opera con corresponsales en unas 800 tiendas."
+  },
+  "2": {
+   "titular": "La billetera que convierte el celular en caja registradora y en la puerta al primer crédito.",
+   "propuesta": "Frente al banco que pide ir a la oficina, este espacio pone todo en el celular: cobrar con QR y llaves, comprobar al instante que el pago es real, pagarle al proveedor y pedir un primer crédito pequeño, sin hablar con nadie. Le promete al tendero y al comerciante urbano que no va a frenar sus ventas por no tener cómo cobrar.",
+   "por_que": [
+    {
+     "marca": "DaviPlata",
+     "razon": "Cree que el negocio necesita cobrar seguro y mover plata: su oferta es la billetera con QR que se puede comprobar y el nanocrédito, aunque no tiene página propia de negocios."
+    },
+    {
+     "marca": "Davivienda",
+     "razon": "Cree que al negocio lo frenan los medios de pago y la liquidez, y baja su portafolio pyme al micronegocio con Mi Negocio en la app personal, que pide RUT."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "DaviPlata",
+     "tipo": "Pagos",
+     "producto": "Cobro con QR y llaves, y QR para comprobar el pago",
+     "para_que": "Recibir pagos y verificar al instante que son reales."
+    },
+    {
+     "marca": "DaviPlata",
+     "tipo": "Pagos",
+     "producto": "Pagar facturas a proveedores",
+     "para_que": "Pagarle al proveedor desde la misma billetera."
+    },
+    {
+     "marca": "DaviPlata",
+     "tipo": "Crédito",
+     "producto": "Nanocrédito",
+     "para_que": "Primer crédito pequeño desde la billetera (está en la sección de personas)."
+    },
+    {
+     "marca": "DaviPlata",
+     "tipo": "Acompañamiento",
+     "producto": "Programa en plazas de mercado con alcaldías",
+     "para_que": "Llevar QR, links de pago, nanocrédito, catálogo gratis y educación en herramientas digitales a unos 20.000 comerciantes de más de 106 plazas."
+    },
+    {
+     "marca": "Davivienda",
+     "tipo": "Pagos",
+     "producto": "Mi Negocio en la app (datáfono, QR y llaves)",
+     "para_que": "Cobrar como negocio desde la app personal, con abono inmediato."
+    },
+    {
+     "marca": "Davivienda",
+     "tipo": "Crédito",
+     "producto": "Crédito de capital de trabajo y de maquinaria y equipos",
+     "para_que": "Financiar el inventario y las máquinas del negocio."
+    },
+    {
+     "marca": "Davivienda",
+     "tipo": "Seguros",
+     "producto": "Seguros de equipo electrónico, maquinaria e incendio",
+     "para_que": "Proteger los equipos y el local."
+    }
+   ],
+   "como_lo_dice": "Mensajes cortos de velocidad y ventas: \"Reciba pagos por cualquier medio y en minutos\", \"Cobrar bien, CAE BIEN\", \"Deje de frenar sus ventas\". DaviPlata suma seguridad (\"Aquí pensamos en tu seguridad\") y va en persona a las plazas de mercado con las alcaldías.",
+   "le_falta": "Claridad de costos y comisiones y educación sobre crédito y seguros dentro de la app; además, DaviPlata no tiene página de negocios y Davivienda pide RUT sin ayudar a sacarlo."
+  },
+  "3": {
+   "titular": "Un \"Sí\" a tiempo: microcrédito para impulsar el negocio, con un asesor al lado.",
+   "propuesta": "Este espacio promete plata rápida y a la medida del microempresario (para inventario, remodelar el local o comprar el taxi que da el sustento), con asesoría personalizada en vez de un trámite frío. Le habla a quien ya tiene un negocio andando y sueña con hacerlo crecer; los requisitos (un año de negocio, facturas, cero reportes) dejan afuera a quien empieza.",
+   "por_que": [
+    {
+     "marca": "Banco W",
+     "razon": "Cree que el sueño del emprendedor se cumple con crédito a tiempo y asesoría: sus seis líneas de crédito, todas \"con asesoría personalizada\", lo ponen en el préstamo, y su apoyo es el del asesor, no el de una comunidad."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Microcrédito",
+     "para_que": "Fortalecer y hacer crecer el negocio."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Yo Construyo",
+     "para_que": "Remodelar o restaurar el negocio."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Crédito para taxi y crédito de vehículo",
+     "para_que": "Comprar el vehículo que genera ingresos propios."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Gotahorro",
+     "para_que": "Acceder fácilmente a préstamos para impulsar el negocio."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Seguros",
+     "producto": "Seguro hogar y negocio, y seguros de vida con Colmena",
+     "para_que": "Cubrir daños y hurto en el local y proteger a las personas clave."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Ahorro",
+     "producto": "CDT desmaterializado y crediahorro",
+     "para_que": "Ahorrar e invertir."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Pagos",
+     "producto": "Giros internacionales y pago de servicios e impuestos",
+     "para_que": "Recibir giros y pagar cuentas."
+    }
+   ],
+   "como_lo_dice": "Tono de ilusión y cercanía: \"Créditos para personas como tú que buscan impulsar su negocio\", \"juntos hacemos realidad grandes sueños\", \"un Sí en tu bolsillo\", siempre \"con asesoría personalizada\".",
+   "le_falta": "Explicar tasas y seguros antes de endeudar, y un crédito al ritmo del ingreso (cosecha, contrato, fin de semana)."
+  }
+ },
+ "3": {
+  "0": {
+   "titular": "Herramientas para vender en digital y un programa para aprender a crecer.",
+   "propuesta": "Frente a la billetera que solo cobra, este espacio junta dos cosas: tecnología para vender en todos lados (el celular como datáfono, cobros por redes y web, llaves Bre-B) y un programa de formación en ventas, mercadeo y contabilidad. Le promete al negocio que ya cobra en digital que puede dar el salto si tiene buenas herramientas y aprende a gestionarse.",
+   "por_que": [
+    {
+     "marca": "Bancolombia",
+     "razon": "Cree que el negocio crece si tiene buenas herramientas y aprende a gestionarse: une Wompi para cobrar con Elevate, el autodiagnóstico y Agrimanager, sobre un portafolio financiero completo."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Bancolombia",
+     "tipo": "Pagos",
+     "producto": "App Wompi y Wompi",
+     "para_que": "Usar el celular como datáfono (1,98 %) y cobrar en web, redes y presencial."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Pagos",
+     "producto": "Llaves para tu negocio (Bre-B)",
+     "para_que": "Recibir transferencias inmediatas."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Formación",
+     "producto": "Elevate",
+     "para_que": "Formación empresarial en ventas, mercadeo, contabilidad y más."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Otro",
+     "producto": "Autodiagnóstico de competitividad empresarial",
+     "para_que": "Medir en qué punto está el negocio."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Otro",
+     "producto": "Agrimanager",
+     "para_que": "App para gestionar cultivos."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Seguros",
+     "producto": "Plan Pyme Protegido",
+     "para_que": "Proteger el negocio."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Crédito",
+     "producto": "Créditos, factoring y tarjetas de crédito empresariales",
+     "para_que": "Financiar el negocio."
+    }
+   ],
+   "como_lo_dice": "Empática y práctica: \"Sabemos lo que cuesta construir un negocio\" y \"convierte tu celular en datáfono\", con la tarifa a la vista; Elevate invita a \"haz crecer tu negocio con formación empresarial\" e inspira con historias de pymes.",
+   "le_falta": "Educación breve dentro del flujo de cobro (costos, fraude, seguros) y oferta para el campo y para quien no se maneja bien con el celular; el crédito pasa por un comercial que el micronegocio no tiene."
+  },
+  "1": {
+   "titular": "La escuela que enseña a manejar la plata del negocio mientras presta.",
+   "propuesta": "Frente al crédito que solo se entrega y se cobra, este espacio promete que el microempresario aprenda a endeudarse bien, ahorrar y administrar, con academias, asesores virtuales y programas de fortalecimiento junto al préstamo. Le habla sobre todo a la mujer que emprende y quiere progresar por su propio empuje y ser independiente.",
+   "por_que": [
+    {
+     "marca": "Mibanco",
+     "razon": "Cree que el microempresario progresa por su propio empuje si tiene crédito a la medida y aprende a manejar su plata: nueve líneas de crédito junto a MiAcademia del progreso y el Doctor Financiero."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "razon": "Cree que la mujer que emprende puede ser independiente si tiene crédito y herramientas para desarrollarse, y acompaña el crédito con programas de fortalecimiento, Club de Talentos y La Plaza."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Mibanco",
+     "tipo": "Formación",
+     "producto": "MiAcademia del progreso",
+     "para_que": "Cursos de endeudamiento responsable, conciencia financiera y marketing digital."
+    },
+    {
+     "marca": "Mibanco",
+     "tipo": "Acompañamiento",
+     "producto": "Consultorio del Doctor Financiero y Franco Mibanco",
+     "para_que": "Resolver dudas financieras, con un asistente disponible 24 horas."
+    },
+    {
+     "marca": "Mibanco",
+     "tipo": "Crédito",
+     "producto": "Pal Negocio, Mejoras Locativas y Mujeres Pa'lante",
+     "para_que": "Crédito para inventario y mejoras, con una línea para mujeres."
+    },
+    {
+     "marca": "Mibanco",
+     "tipo": "Ahorro",
+     "producto": "Mi Cuenta Ahorro Para Crecer, Con Propósito y Depósito de Bajo Monto",
+     "para_que": "Ahorrar con un propósito, desde montos pequeños."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "tipo": "Crédito",
+     "producto": "Créditos productivos (\"¡Inviértele a tu negocio!\") y créditos para negocio rural",
+     "para_que": "Capital de trabajo, modernización y activos."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "tipo": "Seguros",
+     "producto": "Microseguros (\"Protege lo que más importa\")",
+     "para_que": "Vida grupo, cuota amparada y accidentes personales, con Colmena."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "tipo": "Acompañamiento",
+     "producto": "Programas de fortalecimiento, Club de Talentos y La Plaza",
+     "para_que": "Herramientas para desarrollar el negocio y un espacio para vender."
+    }
+   ],
+   "como_lo_dice": "Mibanco promete progreso (\"Un crédito para seguir creciendo\", \"Tu progreso comienza con Mibanco\") y atiende con Franco por WhatsApp; Fundación delamujer habla con la voz de sus clientas, \"Quise ser independiente y pude hacerlo\", bajo el lema \"Apoyamos tu negocio\", con Fidebot, WhatsApp y línea gratuita.",
+   "le_falta": "Mostrar la formación en la comunicación (la campaña de Mibanco muestra héroes solos) y decir cuánto se presta, qué se pide y en cuánto tiempo (Fundación delamujer no lo dice)."
+  },
+  "2": {
+   "titular": "Aprender sobre la marcha dentro de la app con la que ya se cobra.",
+   "propuesta": "Frente al banco que exige asesor y oficina, este espacio promete todo en autoservicio: cobrar barato desde cualquier banco, ver al instante lo vendido, vender en línea, pedir crédito y tomar cursos cortos en la misma app. Le habla al comercio urbano que ya vive en el celular (tiendas, peluquerías, comidas) y quiere crecer con tecnología simple.",
+   "por_que": [
+    {
+     "marca": "Nequi",
+     "razon": "Cree que el negocio crece si se digitaliza: cobra, vende en línea, accede a crédito y aprende tecnología; todo es autoservicio, sin a quién preguntarle más allá del diagnóstico de la web."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Nequi",
+     "tipo": "Pagos",
+     "producto": "App Nequi Negocios y QR Bre-B con control de ventas",
+     "para_que": "Cobrar desde cualquier banco y llevar el registro de ventas."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Pagos",
+     "producto": "Botón Nequi, giros a un link y suscripciones",
+     "para_que": "Cobrar en línea y recibir pagos automáticos."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Crédito",
+     "producto": "Capital para tu negocio y Cobra con crédito",
+     "para_que": "Crédito al negocio desde la app y la opción de que los clientes paguen con crédito Nequi."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Ahorro",
+     "producto": "Bolsillos y Colchón",
+     "para_que": "Separar la plata dentro de la app."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Otro",
+     "producto": "Tienda Virtual con cashback y Nequi Ads",
+     "para_que": "Vender en línea y anunciar la marca."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Formación",
+     "producto": "Escuela Nequi Negocios con AWS",
+     "para_que": "Cursos gratis de IA, nube y herramientas."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Acompañamiento",
+     "producto": "Diagnóstico guiado \"¿Qué buscas solucionar con Nequi?\"",
+     "para_que": "Recomendar la mejor opción según la necesidad."
+    }
+   ],
+   "como_lo_dice": "Directo y masivo: \"cobra fácil a más de 25 millones de colombianos\" y \"tecnología simple y segura\", con una pregunta que guía al usuario en la web.",
+   "le_falta": "Contenidos sobre costos, fraude y seguros en el momento del cobro, y seguros para el negocio."
+  },
+  "3": {
+   "titular": "Espacio libre: nadie le enseña al micronegocio a llevar sus cuentas por su cuenta.",
+   "propuesta": "Aquí podría estar la marca que le enseña al micronegocio a manejar su plata solo, en el día a día: separar la del hogar y la del negocio, calcular costos y entender tasas, comisiones y seguros, con herramientas que se usan mientras se cobra. Ninguna de las 21 marcas lo ocupa como apuesta propia (hay piezas sueltas, como las calculadoras de Mibanco o los bolsillos de Nequi), y es justo el pedido número uno del estudio: claridad de tasas y costos, cómo evitar fraudes y para qué sirve un seguro.",
+   "por_que": [],
+   "productos": [],
+   "como_lo_dice": "Ninguna marca comunica desde aquí; la educación financiera aparece como sección genérica del sitio, no como servicio que se usa a diario.",
+   "le_falta": "Una marca que ofrezca contenidos breves y herramientas prácticas (presupuesto, costos, separar hogar y negocio, entender tasas y seguros) dentro del flujo diario de cobro."
+  }
+ }
+}

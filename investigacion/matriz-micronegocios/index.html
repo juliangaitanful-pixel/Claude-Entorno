@@ -84,7 +84,7 @@ svg text.ns{stroke:none}
 .dots i.on{background:var(--ink)}
 .emo{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;color:#fff;background:var(--e);margin-right:4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;border:1.6px solid var(--c);background:var(--c);color:var(--t);cursor:pointer;white-space:nowrap;min-height:30px}
+.chip{font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;border:1.6px solid var(--c);background:var(--c);color:var(--t);cursor:pointer;white-space:normal;text-align:left;line-height:1.25;max-width:100%;overflow-wrap:anywhere;min-height:30px}
 .chip.s2{background:transparent;color:var(--ink);border-style:dashed}
 .lb{display:flex;flex-wrap:wrap;gap:6px}
 .lb button{display:flex;align-items:center;gap:6px;font:inherit;font-size:14px;background:var(--soft);border:1px solid var(--rule);border-radius:20px;padding:3px 10px 3px 3px;cursor:pointer;color:var(--ink);min-height:32px}
@@ -131,7 +131,7 @@ details.more{margin-top:22px;border-top:1px solid var(--rule);padding-top:14px}
 details.more>summary{cursor:pointer;font-weight:700;font-size:15px;min-height:44px;display:flex;align-items:center}
 .offer{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
 .offer li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4}
-.offer li .chip{flex:none;font-size:12px;padding:2px 9px;min-height:0}
+.offer li .chip{flex:0 1 auto;max-width:45%;font-size:12px;padding:2px 9px;min-height:0}
 /* cierre */
 .close{margin-top:64px;border-top:1px solid var(--rule);padding-top:28px}
 .close h2{font-size:24px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
@@ -159,6 +159,16 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .pl .quote{font-size:15px;margin:4px 0}
 .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
 [hidden]{display:none!important}
+.prods{display:grid;gap:8px}
+.prod{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+.prod img{width:32px;height:32px;border-radius:50%;flex:none}
+.prod small{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.prod b{display:block;font-size:15px}
+.prod span{display:block;font-size:14px;color:var(--mute)}
+.bul{margin:0;padding-left:18px;display:grid;gap:4px}
+.voz{margin:8px 0;padding:8px 12px;border-left:3px solid var(--ink);font-size:15px;font-weight:600}
+.voz span{display:block;margin-top:6px;font-weight:400}
+.voz .chip{font-size:12px;padding:2px 9px;min-height:0}
 body.zoomon #mode{display:none}
 .zseg button{padding:8px 16px}
 @media(max-width:600px){.znav .zseg{order:3;width:100%}.znav .zseg button{flex:1}.zseg{display:flex}}
@@ -191,7 +201,7 @@ body.zoomon .thesis{display:none}
 .blist button{font:inherit;display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--soft);border:1px solid var(--rule);border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--ink)}
 .blist img{width:34px;height:34px;border-radius:50%;flex:none}
 .blist b{display:block;font-size:15px}
-.blist q{display:block;font-size:13px;color:var(--mute)}
+.blist q,.blist .pq{display:block;font-size:13px;color:var(--mute)}
 .pc .chip{margin-top:0}
 @media(min-width:981px){
  body.zoomon #segtop{display:none}
@@ -215,8 +225,7 @@ body.zoomon .thesis{display:none}
   <h1>Cómo le hablan al micronegocio</h1>
   <p class="thesis" id="thesis"></p>
   <div class="ctl">
-    <div class="seg" id="mode" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="true">Oferta · marcas</button><button data-m="arquetipos" aria-pressed="false">Demanda · arquetipos</button></div>
-    <details class="how" id="how"><summary>Cómo leer ▾</summary><div class="howbox" id="howbox"></div></details>
+    <div class="seg" id="mode" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="true">Oferta</button><button data-m="arquetipos" aria-pressed="false">Demanda</button></div>
   </div>
   <div id="segtop"></div>
   <div id="view"></div>
@@ -687,7 +696,1403 @@ const PZ={
   ],
   "sub": 1
  }
-};// puntaje por eje madre (x: -2 plata · +2 capacidades; y: -2 solo · +2 comunidad) e hijo; ver textos/puntajes-ejes.md// fuerza 0-3 con que cada cuadrante le habla a cada arquetipo [comunidad, red, financiador, escuela]
+};
+const SO={
+ "0": {
+  "0": {
+   "titular": "Cuidar primero lo que el negocio ya tiene, y caminar junto a otros negocios como el suyo.",
+   "propuesta": "Mientras el mercado llega al micronegocio con un préstamo, este espacio llega con protección: seguros para el local, la mercancía, la vida y hasta la lluvia, organizados según quién es el cliente (comerciante, agricultor, ahorrador). Le promete a quien vive de un negocio pequeño, en la ciudad y en el campo, que un mal golpe no le borre lo construido y que no está solo para salir adelante.",
+   "por_que": [
+    {
+     "marca": "Crezcamos",
+     "razon": "Tiene la línea de protección más amplia de las 21 marcas (seis seguros, incluido uno de lluvias) y cree que el microempresario sale adelante si está protegido y si otros creen en él."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Crezcamos",
+     "tipo": "Seguros",
+     "producto": "Seguro agrícola paramétrico de lluvias",
+     "para_que": "Proteger la cosecha cuando la lluvia se sale de lo normal."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Seguros",
+     "producto": "Seguro de negocio y seguro de contenidos del negocio",
+     "para_que": "Cubrir el local, la mercancía y los equipos."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Seguros",
+     "producto": "Seguro de vida",
+     "para_que": "Proteger a las personas clave del negocio y a su familia."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Otro",
+     "producto": "Paquetes de progreso (comerciante o empresario, agricultor, quiero protección, ahorrador)",
+     "para_que": "Ordenar la oferta según el perfil de quien llega."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Ahorro",
+     "producto": "Cuenta de ahorros, depósito de bajo monto y CDT",
+     "para_que": "Guardar plata desde montos pequeños."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Crédito",
+     "producto": "Crédito para negocio y crédito agropecuario",
+     "para_que": "Financiar el negocio o la producción."
+    },
+    {
+     "marca": "Crezcamos",
+     "tipo": "Acompañamiento",
+     "producto": "Emprendamos / Ruta del emprendimiento",
+     "para_que": "Progresar junto a otros emprendedores: más de 72.600 negocios, entre ellos 6.380 tenderos y comerciantes y 1.380 peluquerías y barberías."
+    }
+   ],
+   "como_lo_dice": "Habla desde la historia de la persona, no desde la tasa: \"Tu historia es nuestro propósito\". Lo prueba con testimonios de clientes que se recuperaron de un incendio o una mala cosecha y con cifras de negocios acompañados, en su sitio y su app.",
+   "le_falta": "Explicar los seguros con claridad (coberturas, exclusiones, tiempos) y separarlos del crédito, porque atados a la deuda chocan con el miedo a los cobros ocultos."
+  },
+  "1": {
+   "titular": "El crédito que llega hasta el negocio, la finca o el municipio, y le presta en grupo a quien no tiene historial.",
+   "propuesta": "Frente a la banca que exige ir a la oficina y mostrar historial, este espacio pone a alguien en el territorio: el analista que visita la casa o el negocio, la oficina en el municipio, el grupo que se respalda entre sí. Le promete crédito, con ahorro y seguro al lado, a quien el sistema suele dejar por fuera: el productor rural, la mujer microempresaria, quien nunca ha tenido un préstamo.",
+   "por_que": [
+    {
+     "marca": "Banco Agrario",
+     "razon": "Banco público con oficinas en los municipios que cree que el crédito tiene que llegar a todos, también en grupo y sobre todo al campo, y lo cumple con Núcleos Solidarios y crédito agropecuario con Finagro."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "razon": "Cree que la comunidad unida saca adelante a sus negocios y lo cumple con un analista que visita la casa o el negocio: es la marca más coherente entre lo que dice y lo que ofrece."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco Agrario",
+     "tipo": "Crédito",
+     "producto": "Núcleos Solidarios",
+     "para_que": "Préstamo en grupo: los integrantes se respaldan entre sí, sin necesidad de historial."
+    },
+    {
+     "marca": "Banco Agrario",
+     "tipo": "Crédito",
+     "producto": "Crédito a Pulso y Microcrédito Popular",
+     "para_que": "Préstamos pequeños para el microempresario del municipio."
+    },
+    {
+     "marca": "Banco Agrario",
+     "tipo": "Seguros",
+     "producto": "IIGRA (incentivo para gestionar riesgos agropecuarios)",
+     "para_que": "Empujar al productor a asegurar su cosecha, junto al crédito agropecuario con Finagro."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Crédito",
+     "producto": "Crédito para Negocio y Crédito para la Mujer",
+     "para_que": "Capital de trabajo con un analista que visita la casa o el negocio."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Crédito",
+     "producto": "Cupo de Crédito Rotativo",
+     "para_que": "Tener plata disponible para las temporadas de inventario."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Ahorro",
+     "producto": "Cuenta tu Meta y CDT Progrese",
+     "para_que": "Ahorrar con una meta definida e invertir lo guardado."
+    },
+    {
+     "marca": "Banco Mundo Mujer",
+     "tipo": "Pagos",
+     "producto": "Transferencias, Bre-B, convenios de recaudo y remesas",
+     "para_que": "Recibir y enviar plata, también desde el exterior."
+    }
+   ],
+   "como_lo_dice": "Hablan de cercanía física y de comunidad. Banco Mundo Mujer se llama \"El Banco de la Comunidad\" y dice \"Le damos la mano a Colombia\", con la asesora que abraza a la clienta; Banco Agrario guía por intención (\"Soy microempresario\", \"Quiero crecer mi negocio\") y promete \"atención especializada y permanente con servicio postventa\" desde sus oficinas municipales.",
+   "le_falta": "Que la comunidad sea más que el canal para colocar crédito: formalizar el ahorro en grupo que la gente ya practica (natilleras) y ofrecer un cobro digital barato y confiable."
+  },
+  "2": {
+   "titular": "El banco amigo que ayuda a la familia empresaria a guardar, protegerse y mejorar el negocio.",
+   "propuesta": "Frente a los bancos que le hablan al micronegocio solo para prestarle, este espacio empieza por cuidar: una cuenta para manejar la plata del negocio, ahorro e inversión, y seguros para el ingreso y las personas clave, con crédito para mejoras cuando llegue el momento. Le promete al microempresario de barrio un banco de origen social (Fundación Grupo Social) que se siente de la casa más que del sistema.",
+   "por_que": [
+    {
+     "marca": "Caja Social",
+     "razon": "Su origen en la Fundación Grupo Social y su lema \"Su banco amigo\" se traducen en un segmento propio para microempresarios con seis seguros, cuentas, inversión, crédito, un curso de finanzas y un premio."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Caja Social",
+     "tipo": "Ahorro",
+     "producto": "Cuentamiga",
+     "para_que": "Manejar la plata del día a día del negocio."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Ahorro",
+     "producto": "Rentafácil, DíaDía y CDT tasa fija",
+     "para_que": "Poner a rendir lo que el negocio ahorra."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Seguros",
+     "producto": "Microempresario Protegido y Tu Ingreso Protegido",
+     "para_que": "Proteger el negocio y el ingreso del dueño si algo falla."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Seguros",
+     "producto": "Vida Protegida y Accidentes Personales Plus",
+     "para_que": "Cubrir a las personas clave del negocio."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Crédito",
+     "producto": "Crédito Microempresa",
+     "para_que": "Capital de trabajo, maquinaria, mejoras locativas, muebles y compra de cartera."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Pagos",
+     "producto": "Recaudo, adquirencia y pagos a terceros",
+     "para_que": "Recibir pagos de clientes y pagarles a proveedores y empleados."
+    },
+    {
+     "marca": "Caja Social",
+     "tipo": "Formación",
+     "producto": "Curso \"Amigos de las Finanzas\" y Premio a la Excelencia",
+     "para_que": "Educación financiera y un reconocimiento a microempresarios que va en su 23.ª edición."
+    }
+   ],
+   "como_lo_dice": "Tono de amistad y confianza: \"Su banco amigo\" y \"¡Cuentamiga está del lado de tu negocio!\", con un segmento propio llamado \"Empresarios\", asesor en oficina y WhatsApp. Su banner principal, sin embargo, es una tarjeta débito, más frío que su filosofía.",
+   "le_falta": "Un cobro digital de bajo costo para el mostrador y una educación que explique los seguros con claridad, más allá de un curso genérico."
+  },
+  "3": {
+   "titular": "Crédito cooperativo para el asociado: la comunidad existe, pero el micronegocio todavía no tiene puerta.",
+   "propuesta": "Este espacio promete lo que un banco comercial no puede: financiar dentro de un modelo solidario, donde el empresario es asociado y \"nunca está solo\". Hoy esa promesa le habla a la pyme y al asociado de la cooperativa; para el micronegocio es más una oportunidad abierta que una oferta.",
+   "por_que": [
+    {
+     "marca": "Bancoomeva",
+     "razon": "Cree en la banca cooperativa (el asociado no está solo) y su oferta es crédito empresarial de fomento, rotativo y de tesorería, por eso queda en el préstamo respaldado por la institución de origen."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Crédito",
+     "producto": "Crédito de fomento (Bancóldex, Findeter)",
+     "para_que": "Financiar inversiones de la empresa con recursos de Bancóldex y Findeter."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Crédito",
+     "producto": "Crédito rotativo y de tesorería",
+     "para_que": "Cubrir la caja del día a día."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Crédito",
+     "producto": "Crédito cartera ordinaria",
+     "para_que": "Préstamo comercial estándar para la empresa."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Pagos",
+     "producto": "Recaudos, pagos, cuentas y tarjetas",
+     "para_que": "Manejar los cobros, los pagos y la plata de la empresa."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Otro",
+     "producto": "Banca Cooperativa",
+     "para_que": "Entrar al modelo cooperativo como asociado."
+    },
+    {
+     "marca": "Bancoomeva",
+     "tipo": "Formación",
+     "producto": "Iniciativas de educación financiera (en construcción)",
+     "para_que": "Invita a las empresas a contar lo que necesitan para diseñarlas."
+    }
+   ],
+   "como_lo_dice": "Promete compañía: \"¡Aquí nunca estás solo!\" y \"¡Tu empresa tiene mucho por contarnos!\", pero el canal es autoservicio: el portal de empresas y \"descarga ya tu app\" Bancoomeva Móvil.",
+   "le_falta": "Una línea visible para el micronegocio: hoy lo cooperativo es para la pyme y el asociado."
+  }
+ },
+ "1": {
+  "0": {
+   "titular": "Crecer entre pares: crédito con formación, mentores, premios y una comunidad de empresarios.",
+   "propuesta": "Frente al banco que solo presta, este espacio promete que el negocio crece cuando su dueño aprende y se rodea de otros empresarios: un MBA, cursos y talleres gratuitos, premios y una comunidad a la que pertenecer, con el crédito como parte del camino. Le habla al microempresario que ya produce (la famiempresa, el taller) y quiere dar el salto, y lo trata de \"empresario\" aunque sea pequeño.",
+   "por_que": [
+    {
+     "marca": "Interactuar",
+     "razon": "Cree que al empresario le puede faltar plata, saber o guía, y lo acompaña como una hinchada: hasta presta plata para formarse, con el Crédito para Fortalecer tu Conocimiento Empresarial."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "razon": "Cree que la empresa crece conectada con otros empresarios y formándose, y lo ofrece con Tu Comunidad Empresarial y Maestros del hacer; pero su catálogo es pyme y no tiene línea para el micronegocio."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Interactuar",
+     "tipo": "Crédito",
+     "producto": "Crédito para Fortalecer tu Negocio",
+     "para_que": "Capital para el negocio, acompañado de cursos."
+    },
+    {
+     "marca": "Interactuar",
+     "tipo": "Crédito",
+     "producto": "Crédito para Fortalecer tu Conocimiento Empresarial",
+     "para_que": "Financiar la formación del propio empresario."
+    },
+    {
+     "marca": "Interactuar",
+     "tipo": "Formación",
+     "producto": "MBA Empresarial Interactuar, programa Alístate y cursos y talleres sin costo",
+     "para_que": "Aprender a gestionar el negocio: costos, mercadeo y ventas."
+    },
+    {
+     "marca": "Interactuar",
+     "tipo": "Acompañamiento",
+     "producto": "Sucursal del Empresario y premio Famiempresario Interactuar",
+     "para_que": "Pertenecer a una comunidad y ser reconocido entre empresarios."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "tipo": "Acompañamiento",
+     "producto": "Tu Comunidad Empresarial",
+     "para_que": "Conectar con empresarios, formación y nuevas oportunidades."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "tipo": "Formación",
+     "producto": "Maestros del hacer",
+     "para_que": "Plataforma de formación empresarial."
+    },
+    {
+     "marca": "Banco de Occidente",
+     "tipo": "Seguros",
+     "producto": "Cuota protegida para independientes y transportadores",
+     "para_que": "Cubrir la cuota del crédito si el ingreso falla."
+    }
+   ],
+   "como_lo_dice": "Interactuar habla como hincha del negocio: \"Más que dar créditos, somos los fans #1 de tu negocio\" y pregunta \"¿Plata, conocimiento o que alguien te guíe?\". Banco de Occidente invita: \"Únete a Tu Comunidad Empresarial\", con una imagen de directivos en un vestuario que le habla a la empresa mediana.",
+   "le_falta": "Que la comunidad sea una red operativa de pares (compras conjuntas, proveedores) y no solo vitrina y premio, y que Banco de Occidente baje su oferta al micronegocio."
+  },
+  "1": {
+   "titular": "Espacio libre: nadie enseña el oficio entre colegas del mismo gremio.",
+   "propuesta": "Aquí podría estar la marca que reúne a quienes hacen lo mismo (panaderos, mecánicos, peluqueros, confeccionistas) para que mejoren la técnica de su oficio aprendiendo unos de otros, y que financie lo que esa red necesita, como equipos o compras conjuntas. Ninguna de las 21 marcas lo ocupa: la formación técnica que existe llega de un asesor del banco (la asistencia en finca de Contactar) o en cursos generales de gestión, no de pares del oficio.",
+   "por_que": [],
+   "productos": [],
+   "como_lo_dice": "Ninguna marca comunica desde aquí; la comunidad aparece como premio o vitrina (Sucursal del Empresario, Tu Comunidad Empresarial), no como gremio que comparte el saber del oficio.",
+   "le_falta": "Una marca que convoque redes por oficio, con talleres técnicos entre pares y productos financieros ligados a esa red (compras conjuntas, crédito para equipos del oficio)."
+  },
+  "2": {
+   "titular": "Un asesor que lleva hasta el microempresario el crédito, la cuenta, el cobro digital y la formación.",
+   "propuesta": "Frente a la app que deja solo al usuario y al banco que solo presta, este espacio pone a una persona al lado: un asesor que explica, coloca el crédito y lo rodea de ahorro, cobro digital, seguros y cursos para ordenar la plata del negocio. Le promete al microempresario, sobre todo a las mujeres y a quien vive en lo rural, que progresar es sencillo si alguien lo guía.",
+   "por_que": [
+    {
+     "marca": "Bancamía",
+     "razon": "Nace de la Fundación BBVA Microfinanzas, cree que el microempresario progresa con crédito, formación y una red de apoyo, y tiene plataforma de formación propia (Creciendo Juntos) junto a crédito, ahorro, seguros y QR."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Bancamía",
+     "tipo": "Crédito",
+     "producto": "Créditos para el negocio y crédito agropecuario",
+     "para_que": "Financiar el negocio o la producción con el acompañamiento del asesor."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Ahorro",
+     "producto": "Cuentas de ahorro y CDT",
+     "para_que": "Guardar e invertir la plata del negocio."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Pagos",
+     "producto": "QR Bancamía, Bre-B y Transfiya",
+     "para_que": "Cobrar y mover plata en digital."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Seguros",
+     "producto": "Cuota Protegida y Mi Transacción Protegida",
+     "para_que": "Cubrir la cuota del crédito y proteger los pagos frente al fraude."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Seguros",
+     "producto": "Mi Inversión Protegida",
+     "para_que": "Microseguro que cubre los cultivos frente al clima."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Formación",
+     "producto": "Creciendo Juntos y Bancapedia",
+     "para_que": "Plataforma de formación y salud financiera."
+    },
+    {
+     "marca": "Bancamía",
+     "tipo": "Formación",
+     "producto": "EMPROPAZ",
+     "para_que": "Programa con cursos en línea e historias por regiones."
+    }
+   ],
+   "como_lo_dice": "Promete facilitar más que dar: \"Facilitamos su progreso\" y \"crecer es sencillo\", con trato de usted, informes de desempeño social y muchos canales (oficinas, corresponsales, Puntos Express, WhatsApp, Lineamía). Su banner, sin embargo, vende la app para recibir plata y no la formación que la distingue.",
+   "le_falta": "Seguros para los activos y la continuidad del negocio, más allá de los atados a la cuota, la transacción y el cultivo."
+  },
+  "3": {
+   "titular": "Crédito con asistencia técnica en la finca: el banco que también enseña a producir.",
+   "propuesta": "Frente al crédito agropecuario que solo desembolsa, este espacio promete que la inversión rinde porque llega con un técnico que visita la finca, talleres y alertas del clima. Le habla al pequeño productor y al negocio urbano y rural que necesita plata y saber hacer al mismo tiempo, con casos probados en el café de Nariño.",
+   "por_que": [
+    {
+     "marca": "Banco Contactar",
+     "razon": "Cree que el negocio urbano y rural progresa con financiación y fortalecimiento empresarial, y es la marca que acompaña su crédito con programas de asesoría técnica en finca."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Crédito",
+     "producto": "AgroCrédito",
+     "para_que": "Financiar la producción agropecuaria."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Crédito",
+     "producto": "BioClima (crédito verde)",
+     "para_que": "Financiar inversiones con enfoque climático."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Crédito",
+     "producto": "CrediNegocio con garantías del FNG",
+     "para_que": "Crédito para el negocio, respaldado con garantía."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Acompañamiento",
+     "producto": "Programas de fortalecimiento empresarial con asesoría técnica",
+     "para_que": "Visitas a finca, talleres, boletines agroclimáticos y alertas sanitarias."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Formación",
+     "producto": "Educación Financiera para todos",
+     "para_que": "Aprender presupuesto, costos de producción y uso del crédito."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Ahorro",
+     "producto": "Cuenta de Ahorro Mi Propósito y CDT Productivo",
+     "para_que": "Ahorrar con una meta y poner a rendir lo guardado."
+    },
+    {
+     "marca": "Banco Contactar",
+     "tipo": "Seguros",
+     "producto": "Microseguros de vida, accidentes personales y deuda",
+     "para_que": "Proteger a las personas clave y la deuda."
+    }
+   ],
+   "como_lo_dice": "Se presenta como un puente: \"Somos conexión para el progreso de Colombia\", y lo prueba con casos de campo, como el de 256 caficultores de Nariño con 3.175 visitas a finca y 26 talleres. En su sitio, los íconos flotantes tapan el titular.",
+   "le_falta": "Un seguro agropecuario o pecuario propio y un medio de cobro digital, que hoy no tiene."
+  }
+ },
+ "2": {
+  "0": {
+   "titular": "Cobrar y mover la plata con las herramientas del banco de empresas.",
+   "propuesta": "Este espacio promete que el negocio no pierda ventas ni tiempo: el celular como datáfono, link y QR para cobrar, adelanto de lo vendido y un portal para recaudar y pagar, con un gerente o la oficina como respaldo. Se lo promete a la pyme formal que ya es cliente del banco; el micronegocio sin RUT ni historial se queda en la puerta.",
+   "por_que": [
+    {
+     "marca": "BBVA",
+     "razon": "Cree que el negocio crece con herramientas de cobro y crédito a la medida, y tiene siete soluciones de cobro; pero primero hay que ser cliente BBVA para pedir el QR."
+    },
+    {
+     "marca": "Banco de Bogotá",
+     "razon": "Cree que la empresa necesita operar su tesorería con seguridad: su oferta es portal, recaudo, Bre-B Empresas y Gerente de Relación, sin línea para el micronegocio."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "BBVA",
+     "tipo": "Pagos",
+     "producto": "Cobro al Toque",
+     "para_que": "Convertir el celular en datáfono."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Pagos",
+     "producto": "Link de pago, pagos QR y botón de pagos",
+     "para_que": "Cobrar a distancia, por internet y en el punto de venta."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Crédito",
+     "producto": "Adelanto de ventas",
+     "para_que": "Recibir antes la plata de las ventas con tarjeta."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Ahorro",
+     "producto": "Cuentas Ahorradiario y El Libretón",
+     "para_que": "Ahorrar la plata del negocio."
+    },
+    {
+     "marca": "BBVA",
+     "tipo": "Acompañamiento",
+     "producto": "BBVA Spark",
+     "para_que": "Impulsar a escalar a los negocios que ya están creciendo."
+    },
+    {
+     "marca": "Banco de Bogotá",
+     "tipo": "Pagos",
+     "producto": "Portal Conexión en Línea, Bre-B Empresas y PSE",
+     "para_que": "Recaudar, pagar y mover el dinero de la empresa."
+    },
+    {
+     "marca": "Banco de Bogotá",
+     "tipo": "Seguros",
+     "producto": "Seguros Pyme",
+     "para_que": "Proteger la empresa."
+    }
+   ],
+   "como_lo_dice": "Lenguaje práctico y de banca de empresas: BBVA dice \"tu celular ahora es el datáfono de tu negocio\" y \"Cada vez tienes más motivos para usar tu QR Bre-B\"; Banco de Bogotá habla de código seguro, ACH y Gerente de Relación, con WhatsApp 24/7.",
+   "le_falta": "Una puerta de entrada para el micronegocio sin RUT ni historial, con costos explicados en lenguaje claro."
+  },
+  "1": {
+   "titular": "Financiar la máquina, el local o la caja de la empresa, de la mano de un gerente de relación.",
+   "propuesta": "La promesa de este espacio es financiación completa para crecer: capital de trabajo, leasing para tener local o maquinaria sin pagarlos de contado y factoring para no esperar a que paguen las facturas, con un gerente que atiende la cuenta. Le habla a la pyme formal y a la empresa proveedora; al micronegocio casi no le llega, ni en producto ni en mensaje.",
+   "por_que": [
+    {
+     "marca": "Banco Popular",
+     "razon": "Cree que el negocio necesita financiación ordenada en un portafolio y lo ofrece como catálogo técnico de crédito y leasing; su foco real es gobierno, pensionados y libranza."
+    },
+    {
+     "marca": "AV Villas",
+     "razon": "Cree que la empresa crece con respaldo financiero a la mano: tarjeta empresarial, Agro-Renting y factoring, atendidos por Gerente de Relación."
+    },
+    {
+     "marca": "Serfinanza",
+     "razon": "Cree que la empresa proveedora necesita liquidez para operar con la cadena: factoring, confirming, leasing y tesorería, sin nada para el micronegocio en su web."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco Popular",
+     "tipo": "Crédito",
+     "producto": "Capital de trabajo y crédito sobre cheque",
+     "para_que": "Financiar la operación de la empresa."
+    },
+    {
+     "marca": "Banco Popular",
+     "tipo": "Crédito",
+     "producto": "Leasing inmobiliario y de maquinaria",
+     "para_que": "Usar el local o los equipos pagándolos por cuotas, sin comprarlos de contado."
+    },
+    {
+     "marca": "Banco Popular",
+     "tipo": "Pagos",
+     "producto": "Recaudo con código de barras, pagos ACH y Bre-B Empresas",
+     "para_que": "Recibir y hacer los pagos de la empresa."
+    },
+    {
+     "marca": "AV Villas",
+     "tipo": "Crédito",
+     "producto": "Tarjeta de Crédito Empresarial \"La Co-equipera\"",
+     "para_que": "Cupo para los gastos del negocio."
+    },
+    {
+     "marca": "AV Villas",
+     "tipo": "Otro",
+     "producto": "Agro-Renting con Rentek",
+     "para_que": "Alquilar maquinaria agrícola en vez de comprarla."
+    },
+    {
+     "marca": "AV Villas",
+     "tipo": "Pagos",
+     "producto": "Botón Bre-B en AvalPay Center",
+     "para_que": "Recibir pagos inmediatos."
+    },
+    {
+     "marca": "Serfinanza",
+     "tipo": "Crédito",
+     "producto": "Factoring, confirming y crédito de tesorería a proveedores",
+     "para_que": "Convertir en plata las facturas por cobrar y tener liquidez para atender la cadena."
+    }
+   ],
+   "como_lo_dice": "Catálogos técnicos sin promesa para el micronegocio. AV Villas pone el único guiño de tono (\"Impulsa tu empresa haciendo equipo con ella\", \"La Co-equipera\") y atiende por Gerente de Relación; Banco Popular dice \"Soluciones para tu negocio\" desde un portal empresarial, y Serfinanza no le habla al micronegocio.",
+   "le_falta": "Un producto y un mensaje para el micronegocio: estas tres marcas casi no le hablan, aunque Serfinanza opera con corresponsales en unas 800 tiendas."
+  },
+  "2": {
+   "titular": "La billetera que convierte el celular en caja registradora y en la puerta al primer crédito.",
+   "propuesta": "Frente al banco que pide ir a la oficina, este espacio pone todo en el celular: cobrar con QR y llaves, comprobar al instante que el pago es real, pagarle al proveedor y pedir un primer crédito pequeño, sin hablar con nadie. Le promete al tendero y al comerciante urbano que no va a frenar sus ventas por no tener cómo cobrar.",
+   "por_que": [
+    {
+     "marca": "DaviPlata",
+     "razon": "Cree que el negocio necesita cobrar seguro y mover plata: su oferta es la billetera con QR que se puede comprobar y el nanocrédito, aunque no tiene página propia de negocios."
+    },
+    {
+     "marca": "Davivienda",
+     "razon": "Cree que al negocio lo frenan los medios de pago y la liquidez, y baja su portafolio pyme al micronegocio con Mi Negocio en la app personal, que pide RUT."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "DaviPlata",
+     "tipo": "Pagos",
+     "producto": "Cobro con QR y llaves, y QR para comprobar el pago",
+     "para_que": "Recibir pagos y verificar al instante que son reales."
+    },
+    {
+     "marca": "DaviPlata",
+     "tipo": "Pagos",
+     "producto": "Pagar facturas a proveedores",
+     "para_que": "Pagarle al proveedor desde la misma billetera."
+    },
+    {
+     "marca": "DaviPlata",
+     "tipo": "Crédito",
+     "producto": "Nanocrédito",
+     "para_que": "Primer crédito pequeño desde la billetera (está en la sección de personas)."
+    },
+    {
+     "marca": "DaviPlata",
+     "tipo": "Acompañamiento",
+     "producto": "Programa en plazas de mercado con alcaldías",
+     "para_que": "Llevar QR, links de pago, nanocrédito, catálogo gratis y educación en herramientas digitales a unos 20.000 comerciantes de más de 106 plazas."
+    },
+    {
+     "marca": "Davivienda",
+     "tipo": "Pagos",
+     "producto": "Mi Negocio en la app (datáfono, QR y llaves)",
+     "para_que": "Cobrar como negocio desde la app personal, con abono inmediato."
+    },
+    {
+     "marca": "Davivienda",
+     "tipo": "Crédito",
+     "producto": "Crédito de capital de trabajo y de maquinaria y equipos",
+     "para_que": "Financiar el inventario y las máquinas del negocio."
+    },
+    {
+     "marca": "Davivienda",
+     "tipo": "Seguros",
+     "producto": "Seguros de equipo electrónico, maquinaria e incendio",
+     "para_que": "Proteger los equipos y el local."
+    }
+   ],
+   "como_lo_dice": "Mensajes cortos de velocidad y ventas: \"Reciba pagos por cualquier medio y en minutos\", \"Cobrar bien, CAE BIEN\", \"Deje de frenar sus ventas\". DaviPlata suma seguridad (\"Aquí pensamos en tu seguridad\") y va en persona a las plazas de mercado con las alcaldías.",
+   "le_falta": "Claridad de costos y comisiones y educación sobre crédito y seguros dentro de la app; además, DaviPlata no tiene página de negocios y Davivienda pide RUT sin ayudar a sacarlo."
+  },
+  "3": {
+   "titular": "Un \"Sí\" a tiempo: microcrédito para impulsar el negocio, con un asesor al lado.",
+   "propuesta": "Este espacio promete plata rápida y a la medida del microempresario (para inventario, remodelar el local o comprar el taxi que da el sustento), con asesoría personalizada en vez de un trámite frío. Le habla a quien ya tiene un negocio andando y sueña con hacerlo crecer; los requisitos (un año de negocio, facturas, cero reportes) dejan afuera a quien empieza.",
+   "por_que": [
+    {
+     "marca": "Banco W",
+     "razon": "Cree que el sueño del emprendedor se cumple con crédito a tiempo y asesoría: sus seis líneas de crédito, todas \"con asesoría personalizada\", lo ponen en el préstamo, y su apoyo es el del asesor, no el de una comunidad."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Microcrédito",
+     "para_que": "Fortalecer y hacer crecer el negocio."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Yo Construyo",
+     "para_que": "Remodelar o restaurar el negocio."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Crédito para taxi y crédito de vehículo",
+     "para_que": "Comprar el vehículo que genera ingresos propios."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Crédito",
+     "producto": "Gotahorro",
+     "para_que": "Acceder fácilmente a préstamos para impulsar el negocio."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Seguros",
+     "producto": "Seguro hogar y negocio, y seguros de vida con Colmena",
+     "para_que": "Cubrir daños y hurto en el local y proteger a las personas clave."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Ahorro",
+     "producto": "CDT desmaterializado y crediahorro",
+     "para_que": "Ahorrar e invertir."
+    },
+    {
+     "marca": "Banco W",
+     "tipo": "Pagos",
+     "producto": "Giros internacionales y pago de servicios e impuestos",
+     "para_que": "Recibir giros y pagar cuentas."
+    }
+   ],
+   "como_lo_dice": "Tono de ilusión y cercanía: \"Créditos para personas como tú que buscan impulsar su negocio\", \"juntos hacemos realidad grandes sueños\", \"un Sí en tu bolsillo\", siempre \"con asesoría personalizada\".",
+   "le_falta": "Explicar tasas y seguros antes de endeudar, y un crédito al ritmo del ingreso (cosecha, contrato, fin de semana)."
+  }
+ },
+ "3": {
+  "0": {
+   "titular": "Herramientas para vender en digital y un programa para aprender a crecer.",
+   "propuesta": "Frente a la billetera que solo cobra, este espacio junta dos cosas: tecnología para vender en todos lados (el celular como datáfono, cobros por redes y web, llaves Bre-B) y un programa de formación en ventas, mercadeo y contabilidad. Le promete al negocio que ya cobra en digital que puede dar el salto si tiene buenas herramientas y aprende a gestionarse.",
+   "por_que": [
+    {
+     "marca": "Bancolombia",
+     "razon": "Cree que el negocio crece si tiene buenas herramientas y aprende a gestionarse: une Wompi para cobrar con Elevate, el autodiagnóstico y Agrimanager, sobre un portafolio financiero completo."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Bancolombia",
+     "tipo": "Pagos",
+     "producto": "App Wompi y Wompi",
+     "para_que": "Usar el celular como datáfono (1,98 %) y cobrar en web, redes y presencial."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Pagos",
+     "producto": "Llaves para tu negocio (Bre-B)",
+     "para_que": "Recibir transferencias inmediatas."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Formación",
+     "producto": "Elevate",
+     "para_que": "Formación empresarial en ventas, mercadeo, contabilidad y más."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Otro",
+     "producto": "Autodiagnóstico de competitividad empresarial",
+     "para_que": "Medir en qué punto está el negocio."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Otro",
+     "producto": "Agrimanager",
+     "para_que": "App para gestionar cultivos."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Seguros",
+     "producto": "Plan Pyme Protegido",
+     "para_que": "Proteger el negocio."
+    },
+    {
+     "marca": "Bancolombia",
+     "tipo": "Crédito",
+     "producto": "Créditos, factoring y tarjetas de crédito empresariales",
+     "para_que": "Financiar el negocio."
+    }
+   ],
+   "como_lo_dice": "Empática y práctica: \"Sabemos lo que cuesta construir un negocio\" y \"convierte tu celular en datáfono\", con la tarifa a la vista; Elevate invita a \"haz crecer tu negocio con formación empresarial\" e inspira con historias de pymes.",
+   "le_falta": "Educación breve dentro del flujo de cobro (costos, fraude, seguros) y oferta para el campo y para quien no se maneja bien con el celular; el crédito pasa por un comercial que el micronegocio no tiene."
+  },
+  "1": {
+   "titular": "La escuela que enseña a manejar la plata del negocio mientras presta.",
+   "propuesta": "Frente al crédito que solo se entrega y se cobra, este espacio promete que el microempresario aprenda a endeudarse bien, ahorrar y administrar, con academias, asesores virtuales y programas de fortalecimiento junto al préstamo. Le habla sobre todo a la mujer que emprende y quiere progresar por su propio empuje y ser independiente.",
+   "por_que": [
+    {
+     "marca": "Mibanco",
+     "razon": "Cree que el microempresario progresa por su propio empuje si tiene crédito a la medida y aprende a manejar su plata: nueve líneas de crédito junto a MiAcademia del progreso y el Doctor Financiero."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "razon": "Cree que la mujer que emprende puede ser independiente si tiene crédito y herramientas para desarrollarse, y acompaña el crédito con programas de fortalecimiento, Club de Talentos y La Plaza."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Mibanco",
+     "tipo": "Formación",
+     "producto": "MiAcademia del progreso",
+     "para_que": "Cursos de endeudamiento responsable, conciencia financiera y marketing digital."
+    },
+    {
+     "marca": "Mibanco",
+     "tipo": "Acompañamiento",
+     "producto": "Consultorio del Doctor Financiero y Franco Mibanco",
+     "para_que": "Resolver dudas financieras, con un asistente disponible 24 horas."
+    },
+    {
+     "marca": "Mibanco",
+     "tipo": "Crédito",
+     "producto": "Pal Negocio, Mejoras Locativas y Mujeres Pa'lante",
+     "para_que": "Crédito para inventario y mejoras, con una línea para mujeres."
+    },
+    {
+     "marca": "Mibanco",
+     "tipo": "Ahorro",
+     "producto": "Mi Cuenta Ahorro Para Crecer, Con Propósito y Depósito de Bajo Monto",
+     "para_que": "Ahorrar con un propósito, desde montos pequeños."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "tipo": "Crédito",
+     "producto": "Créditos productivos (\"¡Inviértele a tu negocio!\") y créditos para negocio rural",
+     "para_que": "Capital de trabajo, modernización y activos."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "tipo": "Seguros",
+     "producto": "Microseguros (\"Protege lo que más importa\")",
+     "para_que": "Vida grupo, cuota amparada y accidentes personales, con Colmena."
+    },
+    {
+     "marca": "Fundación delamujer",
+     "tipo": "Acompañamiento",
+     "producto": "Programas de fortalecimiento, Club de Talentos y La Plaza",
+     "para_que": "Herramientas para desarrollar el negocio y un espacio para vender."
+    }
+   ],
+   "como_lo_dice": "Mibanco promete progreso (\"Un crédito para seguir creciendo\", \"Tu progreso comienza con Mibanco\") y atiende con Franco por WhatsApp; Fundación delamujer habla con la voz de sus clientas, \"Quise ser independiente y pude hacerlo\", bajo el lema \"Apoyamos tu negocio\", con Fidebot, WhatsApp y línea gratuita.",
+   "le_falta": "Mostrar la formación en la comunicación (la campaña de Mibanco muestra héroes solos) y decir cuánto se presta, qué se pide y en cuánto tiempo (Fundación delamujer no lo dice)."
+  },
+  "2": {
+   "titular": "Aprender sobre la marcha dentro de la app con la que ya se cobra.",
+   "propuesta": "Frente al banco que exige asesor y oficina, este espacio promete todo en autoservicio: cobrar barato desde cualquier banco, ver al instante lo vendido, vender en línea, pedir crédito y tomar cursos cortos en la misma app. Le habla al comercio urbano que ya vive en el celular (tiendas, peluquerías, comidas) y quiere crecer con tecnología simple.",
+   "por_que": [
+    {
+     "marca": "Nequi",
+     "razon": "Cree que el negocio crece si se digitaliza: cobra, vende en línea, accede a crédito y aprende tecnología; todo es autoservicio, sin a quién preguntarle más allá del diagnóstico de la web."
+    }
+   ],
+   "productos": [
+    {
+     "marca": "Nequi",
+     "tipo": "Pagos",
+     "producto": "App Nequi Negocios y QR Bre-B con control de ventas",
+     "para_que": "Cobrar desde cualquier banco y llevar el registro de ventas."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Pagos",
+     "producto": "Botón Nequi, giros a un link y suscripciones",
+     "para_que": "Cobrar en línea y recibir pagos automáticos."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Crédito",
+     "producto": "Capital para tu negocio y Cobra con crédito",
+     "para_que": "Crédito al negocio desde la app y la opción de que los clientes paguen con crédito Nequi."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Ahorro",
+     "producto": "Bolsillos y Colchón",
+     "para_que": "Separar la plata dentro de la app."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Otro",
+     "producto": "Tienda Virtual con cashback y Nequi Ads",
+     "para_que": "Vender en línea y anunciar la marca."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Formación",
+     "producto": "Escuela Nequi Negocios con AWS",
+     "para_que": "Cursos gratis de IA, nube y herramientas."
+    },
+    {
+     "marca": "Nequi",
+     "tipo": "Acompañamiento",
+     "producto": "Diagnóstico guiado \"¿Qué buscas solucionar con Nequi?\"",
+     "para_que": "Recomendar la mejor opción según la necesidad."
+    }
+   ],
+   "como_lo_dice": "Directo y masivo: \"cobra fácil a más de 25 millones de colombianos\" y \"tecnología simple y segura\", con una pregunta que guía al usuario en la web.",
+   "le_falta": "Contenidos sobre costos, fraude y seguros en el momento del cobro, y seguros para el negocio."
+  },
+  "3": {
+   "titular": "Espacio libre: nadie le enseña al micronegocio a llevar sus cuentas por su cuenta.",
+   "propuesta": "Aquí podría estar la marca que le enseña al micronegocio a manejar su plata solo, en el día a día: separar la del hogar y la del negocio, calcular costos y entender tasas, comisiones y seguros, con herramientas que se usan mientras se cobra. Ninguna de las 21 marcas lo ocupa como apuesta propia (hay piezas sueltas, como las calculadoras de Mibanco o los bolsillos de Nequi), y es justo el pedido número uno del estudio: claridad de tasas y costos, cómo evitar fraudes y para qué sirve un seguro.",
+   "por_que": [],
+   "productos": [],
+   "como_lo_dice": "Ninguna marca comunica desde aquí; la educación financiera aparece como sección genérica del sitio, no como servicio que se usa a diario.",
+   "le_falta": "Una marca que ofrezca contenidos breves y herramientas prácticas (presupuesto, costos, separar hogar y negocio, entender tasas y seguros) dentro del flujo diario de cobro."
+  }
+ }
+},SDm={
+ "0": {
+  "0": {
+   "titular": "Ahorrar y protegerse con el propio grupo, como en la natillera.",
+   "de_que_trata": "Es el espacio del micronegocio que guarda la plata con su gente, en natilleras y en efectivo, y espera que el grupo o alguien que lo visita lo respalde cuando algo sale mal. La necesidad es un colchón para imprevistos y temporadas bajas que no dependa de ir a una oficina.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Ya ahorran en grupo y viven del efectivo: los Artesanos manejan todos efectivo y uno de cada cinco ahorra en natillera; el Pequeño productor pecuario mixto también usa la natillera. Este cuadrante es el que reconoce esa lógica de comunidad.",
+     "Quieren que la protección y el crédito les lleguen por el grupo o por una visita, no por una oficina: el Pequeño productor pecuario mixto pone el seguro agropecuario por encima de todo y aquí se lo incentivan junto al crédito (Banco Agrario); los Artesanos encuentran crédito en grupo y un analista que los visita (Banco Mundo Mujer)."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Dos comercios urbanos también ahorran en natillera, pero su negocio gira en otra cosa: la Tienda pequeña de ropa y accesorios cobra todo por billetera y quiere crédito para mercancía con cobro barato por link (elige La escuela del emprendedor); la Ferretería pequeña quiere tasas claras con capacitación y formalizar lo que ya ahorra para pagarles a sus proveedores (elige La red de empresarios).",
+     "Domiciliarios y Mototaxistas ahorran en natillera y en efectivo, pero no encuentran primera opción en ningún cuadrante: necesitan crédito para la moto aunque no tengan historial y un seguro de daños a terceros o que proteja la continuidad de su trabajo. Lo más cercano son los bolsillos de Nequi y el crédito de vehículo de Banco W."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 10 % ahorra en natilleras: va del 4 % (Pequeño productor pecuario mixto) al 20 % (Artesanos).",
+    "Solo el 31 % ahorra formalmente, en promedio (5 de 6 con dato; Mototaxistas no lo tiene).",
+    "En los 6, dos de cada tres o más tomarían crédito."
+   ],
+   "voces": [
+    {
+     "a": "artesano",
+     "cita": "100% en efectivo y 20% en natilleras"
+    },
+    {
+     "a": "mototaxi",
+     "cita": "Suele crear ahorros o fondos de emergencia para cubrir daños y reparaciones de la motocicleta."
+    }
+   ],
+   "oferta": "Crezcamos responde a la mitad: protege (seguro de lluvias, seguro de negocio) y acompaña en comunidad con su Ruta del emprendimiento, pero su ahorro viene en paquete con crédito y seguros y no se ve uno en grupo que tome el lugar de la natillera, ni el seguro de daños a terceros que piden Domiciliarios y Mototaxistas."
+  },
+  "1": {
+   "titular": "El primer crédito formal, para quien nunca lo ha tenido, que llega por el grupo o por un analista que visita.",
+   "de_que_trata": "Es la puerta de entrada al crédito para micronegocios sin historial: casi ninguno tiene crédito con una entidad y la mayoría lo tomaría. La necesidad es que alguien los respalde (el grupo) o les explique los requisitos en su propio negocio, en vez de exigirles un historial que no tienen.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "No tienen historial y el grupo les sirve de respaldo: ni los Artesanos ni el Vendedor ambulante de comidas preparadas tienen crédito, y el crédito en grupo (Núcleos Solidarios del Banco Agrario) les abre la puerta sin pedírselo.",
+     "Necesitan que alguien se lo explique en persona: el Vendedor ambulante de comidas preparadas pide información clara de requisitos y trámites, y los Artesanos valoran al analista que los visita (Banco Mundo Mujer).",
+     "Lo quieren para trabajar: los Artesanos, para materia prima; el Vendedor ambulante de comidas preparadas, para remodelar o adecuar, y además quiere ahorro programado."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Cuatro negocios urbanos también arrancan sin crédito, pero ya cobran por billetera y prefieren que el crédito les llegue en la app con la que cobran: Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Taller de confección de prendas de vestir y Salón de belleza o peluquería eligen La escuela del emprendedor. La peluquería sí tiene este cuadrante como segunda opción, por el crédito para adecuar el local junto a otras peluquerías.",
+     "Dos lo quieren con otra cosa primero: el Maestro de Obra necesita máquina, materiales y seguro de daños a terceros, y solo lo encuentra en El banco financiador; el Establecimiento para el consumo de bebidas alcohólicas pide educación en crédito responsable (La red de empresarios).",
+     "Mototaxistas y Negocio ambulante de venta de chance no encuentran primera opción en ningún cuadrante: necesitan crédito sin historial para la moto, o acorde a ingresos por comisión, y un seguro que proteja su trabajo o su ingreso."
+    ]
+   },
+   "cifras": [
+    "En 4 de los 10 prácticamente nadie tiene crédito con una entidad financiera; en promedio, solo el 7 % lo tiene.",
+    "En promedio, el 80 % lo tomaría.",
+    "7 de 10 piden capacitación o educación para el crédito."
+   ],
+   "voces": [
+    {
+     "a": "ambulante",
+     "cita": "Información clara de requisitos y trámites, con capacitación."
+    },
+    {
+     "a": "confeccion",
+     "cita": "recurre a préstamos de familiares, conocidos o prestamistas."
+    }
+   ],
+   "oferta": "Banco Agrario (Núcleos Solidarios, Crédito a Pulso) y Banco Mundo Mujer (crédito con analista que visita, cupo rotativo) son justo la puerta que piden. Lo que falta es que esa puerta llegue al comercio urbano que ya cobra por billetera: aquí no hay cobro digital confiable ni se formaliza el ahorro en grupo que ya existe."
+  },
+  "2": {
+   "titular": "Ahorrar solo donde la plata esté a salvo: una entidad de confianza, de origen comunitario.",
+   "de_que_trata": "Es el espacio de quien ahorraría en una entidad solo si siente que su plata está segura. La necesidad no es rendimiento sino confianza: una institución conocida y cercana, que no cobre de más.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Para ellos la seguridad del dinero va antes que todo y desconfían de las entidades: el Pequeño productor pecuario mixto prefiere lo informal y valora la seguridad del dinero depositado; los Artesanos piden capacitación y seguridad del dinero, y temen impuestos y bajos rendimientos.",
+     "Llegan a este cuadrante por el crédito y la protección (seguro agropecuario, crédito en grupo, analista que visita); se lee como que el ahorro seguro lo esperan de esa misma entidad cercana en la que ya confían."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Dos negocios urbanos también piden seguridad para ahorrar, pero su día a día es cobrar en digital: la Tienda pequeña de ropa y accesorios quiere cobrar con link, barato, y crédito para mercancía; el Restaurante / cafetería quiere recibir transferencias y proteger la operación. Los dos eligen La escuela del emprendedor.",
+     "El Agricultor especializado valora la seguridad del dinero en entidades, pero casi no quiere crédito y, si lo toma, quiere que le enseñen a usarlo y le protejan la cosecha en la finca: elige La red de empresarios. Aquí lo buscaría como segunda opción, por el incentivo al seguro agropecuario.",
+     "El Negocio ambulante de venta de chance pide garantía de seguridad y confianza, pero no tiene primera opción: necesita crédito acorde a ingresos por comisión, seguro de ingresos y canales sin brecha tecnológica."
+    ]
+   },
+   "cifras": [
+    "En promedio, solo el 25 % ahorra formalmente.",
+    "En promedio, el 49 % guarda su ahorro en efectivo (5 de 6 con dato; el Agricultor especializado no lo tiene).",
+    "Su confianza en los otros promedia 0,47 sobre 1."
+   ],
+   "voces": [
+    {
+     "a": "chance",
+     "cita": "Garantía de seguridad y confianza."
+    },
+    {
+     "a": "restaurante",
+     "cita": "Siente que el banco da pocos beneficios al pequeño ahorrador."
+    }
+   ],
+   "oferta": "Banco Caja Social tiene en su portafolio lo que piden (Rentafácil, DíaDía, CDT tasa fija, Cuentamiga, y Tu Ingreso Protegido para el ingreso del dueño), pero ninguno de estos seis lo tiene en su ruta en el cruce. Le falta un cobro digital de bajo costo y explicar los seguros con claridad."
+  },
+  "3": {
+   "titular": "Seguir creciendo con el crédito de la cooperativa o la microfinanciera que ya conocen.",
+   "de_que_trata": "Es el espacio de quien ya entró al crédito formal por una cooperativa o una microfinanciera y quiere seguir ahí. La necesidad es más crédito, al ritmo de su actividad, de una entidad que ya le ha prestado.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Ya están dentro del crédito formal y lo quieren para producir: los Productores agrícolas lo tienen en 43,8 % (una parte con microfinanciera y cooperativa) y lo quieren para insumos y remodelaciones; el Pequeño productor pecuario mixto lo tiene en 26,1 % y lo quiere para mejorar la infraestructura productiva.",
+     "Eligen la comunidad porque ahí el crédito viene con lo que el campo necesita: seguro agropecuario incentivado (Banco Agrario), seguro de lluvias (Crezcamos) y crédito en grupo."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero no encuentran dónde quedarse",
+    "razones": [
+     "Los Domiciliarios tienen crédito con bancos, microfinancieras y cooperativas, pero no encuentran primera opción en ningún cuadrante: necesitan seguro de daños a terceros y crédito para su medio de trabajo; el estudio propone crédito según su historial de actividad en las plataformas."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 32 % tiene crédito con una entidad: el más alto de los cuatro subcuadrantes de este cuadrante.",
+    "En promedio, el 68 % tomaría más crédito.",
+    "Los 3 son del campo (2) o de la calle (1)."
+   ],
+   "voces": [
+    {
+     "a": "plaza",
+     "cita": "43,8% tiene crédito con entidades financieras (63% banco, 13% microfinanciera, 13% cooperativa)"
+    },
+    {
+     "a": "pecuario",
+     "cita": "73,9% solicitaría crédito para adecuar o mejorar la infraestructura productiva"
+    }
+   ],
+   "oferta": "No les responde: Bancoomeva, la única marca aquí, ofrece crédito de fomento, rotativo y de cartera ordinaria para empresas y asociados, sin una línea visible para el micronegocio ni para el campo. Por eso los productores terminan en Banco Agrario y Crezcamos, que están en otros subcuadrantes."
+  }
+ },
+ "1": {
+  "0": {
+   "titular": "Aprender a manejar la plata y el crédito junto a otros empresarios.",
+   "de_que_trata": "Es el espacio de quien quiere entender antes de endeudarse o de ahorrar en una entidad, y aprenderlo en comunidad: cursos, red y reconocimiento entre empresarios. Lo buscan 19 de los 24 arquetipos; como el estudio no dice si prefieren aprender con pares o con un asesor, el grupo se parece mucho al de El asesor de cuentas.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Quieren crédito, pero con tasas claras y que les enseñen a usarlo: Taller mecánico (maquinaria), Ferretería pequeña, Panadería y Establecimiento para el consumo de bebidas alcohólicas (inventario e insumos). Aquí el crédito llega con cursos de costos (Interactuar) y educación financiera (Contactar).",
+     "Son negocios de familia que necesitan ordenar la plata: la Panadería mezcla la plata de la casa y la del negocio, y la famiempresa es la clienta de siempre de Interactuar; la Ferretería pequeña quiere formalizar lo que ya ahorra para pagarles a sus proveedores.",
+     "El Agricultor especializado lo elige por la formación, no por la plata: casi no quiere crédito y, si lo toma, quiere que le enseñen a usarlo bien y que vengan a la finca."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Los comercios que ya cobran por billetera prefieren aprender en la app con la que cobran: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Micronegocio de elaboración de platos preparados, Taller de confección de prendas de vestir y Salón de belleza o peluquería eligen La escuela del emprendedor (QR barato, bolsillos, crédito en la app).",
+     "El campo y la calle prefieren que la plata llegue por el grupo o por la visita: Pequeño acuicultor, Productores agrícolas, Artesanos y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad (crédito al ritmo del ciclo, seguro de lluvias, crédito en grupo, analista que visita). Para los tres primeros este cuadrante es la segunda opción.",
+     "Maestro de Obra y Negocio de hospedaje necesitan plata para un activo concreto y eligen El banco financiador; Domiciliarios, Mototaxistas y Empresa de almacenamiento y depósito no encuentran primera opción en ningún cuadrante."
+    ]
+   },
+   "cifras": [
+    "15 de 19 piden capacitación para el crédito y 11 de 19, para el ahorro.",
+    "En promedio, el 72 % tomaría crédito.",
+    "Solo 5 de 19 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "panaderia",
+     "cita": "No separa finanzas del hogar y del negocio."
+    },
+    {
+     "a": "taller",
+     "cita": "Claridad en tasas, plazos y costos, más capacitación."
+    }
+   ],
+   "oferta": "Interactuar es la que mejor les responde: Crédito para Fortalecer tu Negocio con formación, MBA Empresarial, programa Alístate, Sucursal del Empresario y premio Famiempresario. Falta que la comunidad sea una red operativa de pares (compras conjuntas, proveedores) y no solo vitrina y premio; Banco de Occidente promete comunidad (Tu Comunidad Empresarial, Maestros del hacer), pero no la baja al micronegocio."
+  },
+  "1": {
+   "titular": "Aprender el oficio, y lo financiero del oficio, con colegas del mismo gremio.",
+   "de_que_trata": "Es el espacio de los oficios y talleres que piden capacitación en algún producto financiero, incluso en seguros, y que podrían aprenderla entre colegas que hacen lo mismo. Hoy ninguna marca lo ocupa.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Solo el Taller mecánico lo pone primero, y por el crédito: lo quiere para maquinaria, con tasas claras y capacitación; aquí el crédito viene con curso de costos (Interactuar) y educación financiera (Contactar).",
+     "También quiere entender los seguros: pide capacitación y educación financiera sobre seguros y valora los que protejan sus herramientas y su patrimonio."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Maestro de Obra y Negocio de hospedaje también piden capacitación, pero lo urgente para ellos es un activo (máquina, materiales y seguro de daños a terceros, o plata para remodelar), y eso lo encuentran en El banco financiador.",
+     "Taller de confección de prendas de vestir y Salón de belleza o peluquería prefieren aprender y cobrar desde la app (La escuela del emprendedor); los Artesanos, el crédito en grupo con un analista que los visita (El banco de la comunidad).",
+     "La Empresa de almacenamiento y depósito pide capacitación en ahorro formal, pero no encuentra primera opción en ningún cuadrante: el 71 % no quiere crédito, que es lo que todos ofrecen."
+    ]
+   },
+   "cifras": [
+    "4 de 7 piden capacitación también en seguros.",
+    "Los 7 mencionan el fraude o la estafa al hablar de sus pagos.",
+    "En promedio, solo el 20 % tiene algún seguro."
+   ],
+   "voces": [
+    {
+     "a": "obra",
+     "cita": "Claridad en costos, coberturas y exclusiones, más capacitación."
+    },
+    {
+     "a": "taller",
+     "cita": "Valora seguros que protejan activos físicos, herramientas y patrimonio."
+    }
+   ],
+   "oferta": "Nadie ocupa este espacio: ninguna marca convoca redes por oficio, con talleres técnicos entre pares y productos ligados a esa red (compras conjuntas, crédito para equipos del oficio). Y en La red de empresarios casi no hay seguros de activos, que es justo lo que estos oficios piden entender."
+  },
+  "2": {
+   "titular": "Que un asesor les explique el crédito antes de tomarlo.",
+   "de_que_trata": "Es el espacio de quien quiere crédito pero no se endeuda a ciegas: pide que le expliquen tasas, plazos y costos, y cómo usarlo bien, de la mano de un asesor de la entidad. Como el estudio no dice si prefieren aprender con un asesor o entre pares, el grupo es casi el mismo de El club de empresarios.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Quieren crédito para producir y que alguien se lo aterrice: Taller mecánico (maquinaria), Ferretería pequeña (inventario), Panadería (materia prima y remodelaciones) y Establecimiento para el consumo de bebidas alcohólicas (inventario e insumos) piden tasas claras con capacitación o educación en uso responsable del crédito.",
+     "Necesitan ordenar la plata antes de endeudarse: la Panadería no separa las finanzas del hogar y del negocio, y el Establecimiento para el consumo de bebidas alcohólicas ahorra para pagar deudas. Se lee como que el asesor les sirve para poner orden, no solo para colocar el crédito.",
+     "El Agricultor especializado no tiene crédito y casi no lo quiere; si lo toma, pide que le enseñen a usarlo bien."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Tienda pequeña de ropa y accesorios, Taller de confección de prendas de vestir y Salón de belleza o peluquería también piden educación para el crédito, pero eligen La escuela del emprendedor porque allí cobran barato, organizan la plata en bolsillos y piden el crédito desde el celular.",
+     "Productores agrícolas, Artesanos y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad, donde el analista que visita o el crédito en grupo ya les explica y respalda; Maestro de Obra y Negocio de hospedaje eligen El banco financiador porque necesitan plata para un activo concreto.",
+     "Domiciliarios y Mototaxistas piden capacitación sobre uso responsable del crédito y del endeudamiento, pero no encuentran primera opción en ningún cuadrante: necesitan crédito para la moto sin historial y seguro de daños a terceros o de continuidad."
+    ]
+   },
+   "cifras": [
+    "Los 15 piden capacitación o educación para el crédito.",
+    "En promedio, el 73 % tomaría crédito, pero solo el 17 % lo tiene hoy con una entidad.",
+    "5 de 15 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "domiciliario",
+     "cita": "Capacitación sobre uso responsable del crédito y del endeudamiento."
+    },
+    {
+     "a": "ropa",
+     "cita": "Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."
+    }
+   ],
+   "oferta": "Bancamía es la marca de este espacio y ofrece justo eso: créditos con asesor en campo, QR y Bre-B, y formación en Creciendo Juntos y EMPROPAZ. Le falta proteger los activos y la continuidad del negocio más allá de la cuota y la transacción, y en el cruce aparece sobre todo con el campo y los Artesanos, no con los comercios urbanos de este grupo."
+  },
+  "3": {
+   "titular": "Crédito con asistencia técnica en la finca: el banco que también sabe de cultivos y animales.",
+   "de_que_trata": "Es el espacio del productor del campo que necesita aprender en su propio territorio, con alguien que va a la finca: crédito con asistencia técnica, alertas climáticas y educación en seguros. Para este grupo el estudio recomienda asistencia técnica en el territorio.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "El Agricultor especializado lo elige porque no quiere endeudarse a ciegas: ninguno tiene crédito y pocos lo quieren; si lo toma, quiere que le enseñen a usarlo bien.",
+     "Su riesgo es el clima y quiere que le protejan la cosecha donde está: aquí Contactar va a la finca (caso Nariño: 256 caficultores) y Bancamía tiene microseguro climático y corresponsales rurales."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "Pequeño productor pecuario mixto, Pequeño acuicultor y Productores agrícolas valoran la asistencia técnica y las alertas (para los tres es la segunda opción), pero lo primero para ellos es la plata y el seguro: crédito al ritmo del ciclo y cerca del municipio, seguro agropecuario o de lluvias, que encuentran en El banco de la comunidad (Banco Agrario, Crezcamos).",
+     "Se lee como una diferencia de punto de partida: el Pequeño acuicultor ya vive del crédito y los Productores agrícolas lo tienen más que la mayoría; quieren más plata y protección, no aprender a usarla."
+    ]
+   },
+   "cifras": [
+    "Los 4 son del campo.",
+    "En promedio, el 42 % tiene crédito con una entidad, pero va de 0 % (Agricultor especializado) a 100 % (Pequeño acuicultor).",
+    "En promedio, solo el 24 % tiene algún seguro, aunque 3 de 4 ponen el seguro agropecuario como lo más relevante."
+   ],
+   "voces": [
+    {
+     "a": "cafe",
+     "cita": "Recurre a prácticas culturales y creencias religiosas para afrontar los riesgos asociados a fenómenos climáticos y pérdidas en la producción."
+    },
+    {
+     "a": "pecuario",
+     "cita": "Capacitación para entender y usar los seguros."
+    }
+   ],
+   "oferta": "Banco Contactar les responde con AgroCrédito, BioClima y programas con visitas a finca y talleres. Le falta un seguro agropecuario o pecuario propio, que es lo que estos productores ponen primero, y llegar fuera de sus regiones fuertes (Nariño y el suroccidente)."
+  }
+ },
+ "2": {
+  "0": {
+   "titular": "Cobrar por transferencia con el respaldo de un banco de empresas.",
+   "de_que_trata": "Es el espacio del negocio que ya recibe buena parte de sus pagos por transferencia y quiere moverlos como empresa: recaudo, link de pago, datáfono en el celular, con oficina o gerente detrás. La necesidad es cobrar más y con seguridad, sin depender del efectivo.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Solo el Maestro de Obra lo pone primero, y no por el cobro: recibe transferencias y billetera, pero prefiere el efectivo por fraude, costos e impuestos. Lo elige porque aquí está lo único que encuentra pensado para su trabajo: leasing de maquinaria (BBVA) y crédito de maquinaria con seguro de responsabilidad civil (Davivienda).",
+     "Cobra por avance de obra y con anticipos; se lee como que llega al banco de empresas por la máquina y el seguro de daños a terceros, y el cobro viene por añadidura."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "Tienda pequeña de ropa y accesorios y Tienda de accesorios tecnológicos reciben muchas transferencias, pero quieren cobrar desde la app, barato, con link o datáfono en el celular: eligen La escuela del emprendedor (Nequi Negocios, Bancolombia).",
+     "Ferretería pequeña y Establecimiento para el consumo de bebidas alcohólicas también reciben transferencias, pero lo que más piden es crédito con tasas claras y educación en crédito responsable: eligen La red de empresarios."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 70 % recibe transferencias.",
+    "En promedio, el 90 % cobra también por billetera.",
+    "4 de 5 mencionan el fraude o la estafa al hablar de sus pagos."
+   ],
+   "voces": [
+    {
+     "a": "ferreteria",
+     "cita": "Validar transferencias para entregar mercancía."
+    },
+    {
+     "a": "obra",
+     "cita": "83,3% recibe billeteras pero prefiere efectivo (fraude, costos, impuestos)"
+    }
+   ],
+   "oferta": "BBVA tiene cobro para el pequeño (Cobro al Toque, link de pago, QR, Adelanto de ventas) y Banco de Bogotá, recaudo y gerente de relación pensados para la empresa. Les falta una puerta de entrada para el micronegocio sin RUT ni historial, con costos explicados; se lee como la razón de que las tiendas prefieran cobrar desde la app."
+  },
+  "1": {
+   "titular": "Plata para un activo concreto: la máquina, el local, la remodelación.",
+   "de_que_trata": "Es el espacio del crédito de inversión: comprar o arrendar maquinaria, remodelar o mejorar la infraestructura, tramitado con un gerente u oficina. La necesidad es grande y concreta, y casi todos los de este grupo tomarían ese crédito.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Tienen claro el activo y las cuentas ordenadas: el Negocio de hospedaje separa estrictamente sus finanzas, ahorra un porcentaje fijo y quiere plata para remodelar; el Maestro de Obra necesita máquina y materiales.",
+     "Necesitan proteger el activo, no solo financiarlo: seguro de daños a terceros para el Maestro de Obra; seguro de incendio y del inmueble para el Negocio de hospedaje. Aun así, piden que les expliquen tasas y costos, y aquí nadie lo hace."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Quieren remodelar o equiparse, pero con capacitación o desde la app: Taller mecánico y Panadería prefieren el crédito con curso de costos de La red de empresarios; Tienda de barrio o supermercado pequeño, Taller de confección de prendas de vestir y Salón de belleza o peluquería, el crédito con QR y bolsillos de La escuela del emprendedor. Para el taller, la panadería y la tienda de barrio, este cuadrante es la segunda opción.",
+     "Quieren mejorar la infraestructura productiva o adecuar el negocio sin historial: Pequeño productor pecuario mixto, Productores agrícolas y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad, donde el crédito llega con seguro agropecuario, en grupo o con un analista.",
+     "Domiciliarios y Mototaxistas quieren crédito para su medio de trabajo, pero no encuentran primera opción en ningún cuadrante."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 74 % tomaría este crédito, pero solo el 19 % tiene hoy crédito con una entidad.",
+    "10 de 12 piden capacitación para el crédito.",
+    "Solo 2 de 12 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "hospedaje",
+     "cita": "programa ahorros fijos de 10% a 25%. Separa estrictamente las finanzas."
+    },
+    {
+     "a": "mototaxi",
+     "cita": "88,8% aceptaría crédito para comprar o alquilar equipos de trabajo"
+    }
+   ],
+   "oferta": "No les responde: Banco Popular (leasing inmobiliario y de maquinaria), AV Villas (tarjeta empresarial, Agro-Renting) y Serfinanza (leasing, factoring) tienen el producto, pero no le hablan al micronegocio. En el cruce, el crédito para el activo se lo dan otros: BBVA, Davivienda y Banco W."
+  },
+  "2": {
+   "titular": "Cobrar con el celular porque los clientes lo piden.",
+   "de_que_trata": "Es el espacio del negocio que ya cobra casi todo por billetera digital (QR, llaves, Bre-B) y quiere que esa misma app le sirva de caja y de primer crédito. La necesidad es cobrar rápido, confirmar que la plata entró y no caer en fraudes.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Cobran en digital, pero no es eso lo que los trae: el Negocio de hospedaje recibe billeteras y transferencias para modernizar el negocio y quiere cobrar en línea; el Maestro de Obra cobra por billetera aunque prefiere el efectivo.",
+     "Los dos eligen El banco financiador por el crédito para un activo (remodelar, máquina) y el seguro que lo acompaña; aquí el cobro es parte del paquete (link de pago, datáfono, abono con Bre-B)."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "La mayoría de quienes cobran por billetera prefiere La escuela del emprendedor: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos, Taller de confección de prendas de vestir, Salón de belleza o peluquería y Restaurante / cafetería quieren QR barato, confirmación inmediata, bolsillos y crédito pequeño en la app.",
+     "Taller mecánico, Ferretería pequeña y Establecimiento para el consumo de bebidas alcohólicas cobran por billetera, pero desconfían (fraudes, estafas) y lo que más piden es crédito con tasas claras y capacitación: eligen La red de empresarios.",
+     "Productores agrícolas y Artesanos cobran por billetera para no perder clientes o porque es fácil, pero su primera opción es El banco de la comunidad (seguro de lluvias, crédito en grupo, analista que visita)."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 90 % cobra por billetera.",
+    "11 de 13 mencionan el fraude o la estafa al hablar de sus pagos.",
+    "6 de 13 tienen como primera opción La escuela del emprendedor; solo 2 eligen este cuadrante."
+   ],
+   "voces": [
+    {
+     "a": "tendero",
+     "cita": "83,3% recibe billeteras digitales por demanda de los clientes"
+    },
+    {
+     "a": "plaza",
+     "cita": "81,3% recibe billeteras para no perder clientes"
+    }
+   ],
+   "oferta": "DaviPlata y Davivienda responden al cobro: QR y llaves, QR para comprobar el pago, nanocrédito, pago a proveedores y Bre-B con abono inmediato. Les falta claridad en costos y comisiones y educación sobre seguros y crédito, y DaviPlata no tiene página propia de negocios; se lee como parte de la razón de que la mayoría elija otro cuadrante."
+  },
+  "3": {
+   "titular": "Capital de trabajo rápido para insumos, materia prima o mercancía.",
+   "de_que_trata": "Es el espacio del microcrédito ágil para reponer lo que se vende o se transforma: harina, madera, mercancía, insumos. Es una necesidad muy extendida (11 arquetipos), pero nadie lo pone de primero.",
+   "primera": {
+    "titulo": "Nadie lo elige primero",
+    "razones": []
+   },
+   "segunda": {
+    "titulo": "Todos lo buscan, pero se quedan con otro",
+    "razones": [
+     "Quieren el crédito para insumos, pero con alguien que les explique: Taller mecánico, Ferretería pequeña, Panadería, Carpintería / ebanistería y Establecimiento para el consumo de bebidas alcohólicas eligen La red de empresarios, donde el crédito viene con tasas claras, asesoría y cursos de costos (Interactuar, Contactar).",
+     "Lo quieren dentro de la app con la que ya cobran: Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos y Micronegocio de elaboración de platos preparados eligen La escuela del emprendedor (Capital para tu negocio de Nequi; Crediflash y Pal Negocio de Mibanco).",
+     "Lo necesitan al ritmo del ciclo o sin historial: Pequeño acuicultor (plazos al ritmo de su ciclo y cerca de su municipio), Productores agrícolas y Artesanos (crédito en grupo, analista que visita) eligen El banco de la comunidad."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 73 % tomaría crédito.",
+    "7 de 11 lo tienen como segunda opción en el cruce.",
+    "7 de 11 piden capacitación para el crédito."
+   ],
+   "voces": [
+    {
+     "a": "platos",
+     "cita": "Todos aceptarían crédito, para materia prima e insumos"
+    },
+    {
+     "a": "panaderia",
+     "cita": "33% con vendedores de insumos"
+    }
+   ],
+   "oferta": "Banco W tiene justo el producto (Microcrédito, Gotahorro, Yo Construyo, seguro hogar y negocio) y en el cruce es segunda opción de varios. Pero no explica tasas ni seguros antes de endeudar ni ofrece crédito al ritmo del ingreso (cosecha, contrato, fin de semana); se lee como la razón de que nadie lo elija primero."
+  }
+ },
+ "3": {
+  "0": {
+   "titular": "Que pasarse a lo digital traiga premio: programas e incentivos por cobrar con el celular.",
+   "de_que_trata": "Es el espacio del negocio que ya cobra en digital y quiere que eso le traiga beneficios (incentivos, cashback, programas para vender más) dentro de un programa estructurado. La necesidad es que digitalizarse valga la pena.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "El Salón de belleza o peluquería cobra casi todo por billetera, por facilidad, ahorro de tiempo y menos efectivo, y pide programas de apoyo, incentivos o beneficios por usar pagos digitales.",
+     "Ya organiza la plata en bolsillos o alcancías y quiere herramientas que sigan esa lógica: bolsillos, QR con propinas y registro de empleados, y cashback en la Tienda Virtual de Nequi."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "El Negocio de hospedaje quiere beneficios y seguridad al cobrar en digital, pero lo que lo define es la plata para remodelar: elige El banco financiador.",
+     "El Vendedor ambulante de comidas preparadas pide programas de apoyo e incentivos por usar pagos digitales, pero no tiene historial: su puerta es el crédito en grupo y un analista que le explique requisitos, en El banco de la comunidad."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 90 % cobra por billetera.",
+    "En promedio, solo el 9 % tiene crédito con una entidad, y el 83 % lo tomaría."
+   ],
+   "voces": [
+    {
+     "a": "peluqueria",
+     "cita": "Programas de apoyo, incentivos o beneficios por usar pagos digitales."
+    },
+    {
+     "a": "hospedaje",
+     "cita": "100% recibe billeteras y transferencias para modernizar el negocio"
+    }
+   ],
+   "oferta": "Bancolombia ofrece cobro (Wompi, Llaves para tu negocio) y formación (Elevate, Autodiagnóstico de competitividad empresarial), pero no muestra incentivos por cobrar en digital, que es lo que piden; el cashback está en Nequi, en otro subcuadrante. Falta educación breve dentro del flujo de cobro."
+  },
+  "1": {
+   "titular": "Aprender a ahorrar y a manejar la plata del negocio en un programa.",
+   "de_que_trata": "Es el espacio de quien quiere ahorrar formalmente pero no sabe cómo, o desconfía de los cobros del banco, y pide que le enseñen en un programa estructurado. La necesidad es pasar del efectivo y la alcancía a un ahorro que entienda y en el que confíe.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Desconfían de lo que cobra el banco: la Tienda de barrio o supermercado pequeño siente que en el banco la plata se queda quieta y desconfía de cobros y comisiones; el Micronegocio de elaboración de platos preparados desconfía de cobros injustos u ocultos y prefiere guardar en casa.",
+     "Quieren ahorrar y aprender en la misma billetera con la que cobran: el Taller de confección de prendas de vestir quisiera ahorrar en billeteras digitales y tomar su primer crédito con capacitación; aquí encuentran bolsillos con rentabilidad (Nequi), Depósito de Bajo Monto sin cuota de manejo y MiAcademia (Mibanco)."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Ferretería pequeña, Panadería y Establecimiento para el consumo de bebidas alcohólicas piden capacitación en ahorro, pero su urgencia es el crédito con tasas claras y educación: eligen La red de empresarios.",
+     "Pequeño acuicultor, Artesanos y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad: crédito al ritmo del ciclo, en grupo o con analista. El Vendedor ambulante además quiere ahorro programado, y allí lo encuentra en Cuenta tu Meta de Banco Mundo Mujer.",
+     "Mototaxistas y Empresa de almacenamiento y depósito piden educación en ahorro formal, pero no encuentran primera opción en ningún cuadrante; la Empresa de almacenamiento y depósito no quiere crédito y necesita un ahorro que le dé confianza."
+    ]
+   },
+   "cifras": [
+    "Los 11 piden capacitación o educación para el ahorro.",
+    "En promedio, solo el 32 % ahorra formalmente (10 de 11 con dato; Mototaxistas no lo tiene).",
+    "Solo 3 de 11 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "tendero",
+     "cita": "siente que en el banco 'la plata se queda quieta'"
+    },
+    {
+     "a": "confeccion",
+     "cita": "Quisiera ahorrar en billeteras digitales."
+    }
+   ],
+   "oferta": "Mibanco les responde con MiAcademia del progreso (endeudamiento responsable, conciencia financiera), el Consultorio del Doctor Financiero y crédito con Pal Negocio y Mujeres Pa'lante; Fundación delamujer centra su oferta en crédito y microseguros. Falta crédito ajustado al ritmo del ingreso, sobre todo en el campo, y seguros de activos y continuidad."
+  },
+  "2": {
+   "titular": "Cobrar en digital seguro y barato, aprendiendo sobre la marcha en la app.",
+   "de_que_trata": "Es el espacio de quien ya cobra con el celular y quiere hacerlo sin fraudes y sin comisiones, aprendiendo dentro de la misma app. Es la preocupación más común: la mencionan 21 de los 24 arquetipos.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Son comercios urbanos que cobran por billetera porque sus clientes se lo piden: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Taller de confección de prendas de vestir y Restaurante / cafetería quieren QR barato, link de pago y datáfono en el celular.",
+     "Quieren ver al instante que la plata entró, sin cobros ocultos ni comisiones altas: así lo dicen el Micronegocio de elaboración de platos preparados y la Tienda de barrio o supermercado pequeño; aquí el QR Bre-B de Nequi Negocios notifica y lleva el registro de ventas.",
+     "Y quieren el crédito pequeño en la misma app (Capital para tu negocio de Nequi; Crediflash y Pal Negocio de Mibanco), salvo el Restaurante / cafetería, que casi no quiere crédito."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Talleres y negocios de familia que temen el fraude, pero quieren crédito con capacitación: Taller mecánico, Ferretería pequeña, Panadería, Carpintería / ebanistería y Establecimiento para el consumo de bebidas alcohólicas eligen La red de empresarios.",
+     "Pequeño productor pecuario mixto, Pequeño acuicultor, Productores agrícolas y Artesanos también piden seguridad contra fraudes, pero lo primero para ellos es el crédito al ritmo del ciclo, el seguro agropecuario o el crédito en grupo: eligen El banco de la comunidad. Maestro de Obra y Negocio de hospedaje eligen El banco financiador por el crédito para un activo.",
+     "Domiciliarios, Mototaxistas, Empresa de almacenamiento y depósito y Negocio ambulante de venta de chance preguntan por costos, comisiones o fraude, pero no encuentran primera opción en ningún cuadrante; la Empresa de almacenamiento y depósito incluso evita las aplicaciones para no caer en fraude."
+    ]
+   },
+   "cifras": [
+    "17 de 21 piden seguridad contra fraudes y 4 de 21, costos y comisiones bajos o claros.",
+    "En promedio, el 78 % cobra por billetera.",
+    "6 de 21 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "platos",
+     "cita": "valora confirmar al instante que entró el dinero"
+    },
+    {
+     "a": "reciclaje",
+     "cita": "Para evitar el fraude digital, evita el uso de aplicaciones móviles."
+    }
+   ],
+   "oferta": "Nequi les responde en el cobro (QR Bre-B con control de ventas, Tienda Virtual con cashback, Capital para tu negocio), pero su Escuela Nequi Negocios enseña IA, nube y herramientas, no a evitar fraudes ni a entender costos y comisiones, que es lo que piden; y no llega a quien evita las aplicaciones."
+  },
+  "3": {
+   "titular": "Información clara para decidir solo: tasas, costos y coberturas sin letra menuda.",
+   "de_que_trata": "Es el espacio de quien no pide un curso sino información clara para decidir por su cuenta: cuánto cuesta el crédito, qué cubre el seguro, qué rinde el ahorro. Lo buscan 17 arquetipos y ninguna marca lo ocupa.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Son comercios urbanos que deciden solos, con el celular en la mano: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Salón de belleza o peluquería y Restaurante / cafetería eligen el cuadrante donde se aprende por cuenta propia.",
+     "Piden ver los números: tasas, plazos y costos claros del crédito (Tienda de barrio o supermercado pequeño, Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Restaurante / cafetería), los beneficios de ahorrar en una entidad frente al efectivo (Salón de belleza o peluquería, Tienda de accesorios tecnológicos) o qué seguros existen (Tienda pequeña de ropa y accesorios).",
+     "Desconfían de lo que no se ve: el Micronegocio de elaboración de platos preparados, de los cobros injustos u ocultos; el Restaurante / cafetería siente que el banco da pocos beneficios al pequeño ahorrador."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "El campo también pide tasas y costos claros (Pequeño productor pecuario mixto, Pequeño acuicultor) o las ventajas de ahorrar en entidades (Productores agrícolas), pero su primera opción es El banco de la comunidad, donde hay crédito al ritmo del ciclo y seguro agropecuario.",
+     "Maestro de Obra y Negocio de hospedaje piden claridad en costos, rendimientos y coberturas, pero eligen El banco financiador por la plata para un activo; Panadería y Carpintería / ebanistería eligen La red de empresarios porque quieren asesoría o educación para el crédito.",
+     "Domiciliarios, Mototaxistas, Empresa de almacenamiento y depósito y Negocio ambulante de venta de chance piden sobre todo claridad en seguros (costos, coberturas, exclusiones, beneficios) y no encuentran primera opción en ningún cuadrante: necesitan seguros de daños a terceros, de continuidad o de ingresos que hoy nadie les explica."
+    ]
+   },
+   "cifras": [
+    "10 de 17 piden información clara sobre seguros; 8, sobre crédito, y 7, sobre ahorro.",
+    "6 de 17 lo eligen primero; 4 no tienen primera opción en ningún cuadrante.",
+    "En promedio, solo el 22 % tiene algún seguro."
+   ],
+   "voces": [
+    {
+     "a": "chance",
+     "cita": "Tasas, plazos y costos claros, acordes a su capacidad de pago."
+    },
+    {
+     "a": "platos",
+     "cita": "desconfía de cobros 'injustos u ocultos' (cuota de manejo, seguros no pedidos, 4x1000)"
+    }
+   ],
+   "oferta": "Nadie ocupa este espacio: no hay una marca con contenidos breves y herramientas prácticas (presupuesto, costos, separar hogar y negocio, entender tasas y seguros) dentro del flujo diario de cobro. Lo más cercano está en otros subcuadrantes: el diagnóstico guiado de Nequi y el Consultorio del Doctor Financiero de Mibanco."
+  }
+ }
+};// contenido de oferta y demanda por subcuadrante// puntaje por eje madre (x: -2 plata · +2 capacidades; y: -2 solo · +2 comunidad) e hijo; ver textos/puntajes-ejes.md// fuerza 0-3 con que cada cuadrante le habla a cada arquetipo [comunidad, red, financiador, escuela]
 const BUSCA={agrario:"crédito cerca de su municipio aunque no tengan historial, en grupo si hace falta, y un empujón para asegurar la cosecha",bancamia:"aprender a manejar el crédito y proteger la cosecha del clima, con un asesor y corresponsales en lo rural",bancolombia:"cobrar en línea, por transferencia o con el celular como datáfono, y modernizar el negocio",bancow:"un microcrédito para la máquina, el inventario o la remodelación, con un asesor al lado y un seguro para el local o las personas clave",bbva:"financiar la máquina o el local y cobrar con tarjeta o link sin datáfono",cajasocial:"mejorar el local y proteger a las personas clave con un banco cercano",contactar:"un crédito explicado con calma y con capacitación; en el campo, asistencia técnica en la finca",crezcamos:"protegerse de un mal golpe, como la lluvia o un incendio, y caminar junto a otros negocios como el suyo",daviplata:"cobrar con QR y comprobar al instante que el pago es real, y dar el primer paso al crédito con un nanocrédito",davivienda:"maquinaria y capital de trabajo con seguros para el equipo, y cobros Bre-B que abonan de inmediato",delamujer:"su primer crédito por WhatsApp o en línea, sin trámites de oficina",interactuar:"entender costos y tasas antes de endeudarse: crédito con cursos y una comunidad de empresarios",mibanco:"crédito pequeño y rápido para inventario o mejoras, ahorro sin cuota de manejo y formación para manejar la plata",mundomujer:"un analista que los visite, crédito en grupo o para el agro, y ahorro con meta",nequi:"cobrar barato con QR, ver al instante que entró la plata, separar la plata en bolsillos y un crédito pequeño desde la app"};
 const NADIE={bogota:"la empresa que opera su tesorería con un gerente de relación",occidente:"la empresa mediana con junta directiva",popular:"la pyme que necesita financiación técnica",avvillas:"la empresa con tarjeta empresarial y comercio exterior",bancoomeva:"la empresa y el asociado de la cooperativa",serfinanza:"la empresa proveedora que necesita liquidez"};
 const $=id=>document.getElementById(id);
@@ -712,7 +2117,7 @@ const QW=[0,1,2,3].map(k=>PL.filter(p=>p.q===k&&p.r===1).reduce((s,p)=>s+W[p.a],
 const SINW=SIN.reduce((s,a)=>s+W[a],0);
 const segOf=L=>{const c={com:0,pro:0,ser:0};L.forEach(a=>c[G(a)]+=W[a]);return c};
 const M=v=>(v/100*5.297).toFixed(2).replace(".",",")+" M";
-const st={mode:"marcas",sel:null,zoom:null,sub:null,acc:-1,em:null,seg:null};
+const st={mode:"marcas",sel:null,zoom:null,sub:null,acc:-1,pacc:null,em:null,seg:null};
 try{const h=location.hash.slice(1).split("/");if(h[0]==="arquetipos")st.mode="arquetipos";if(h[1]!==undefined&&h[1]!=="")st.zoom=+h[1]}catch(e){}
 const ctx=document.createElement("canvas").getContext("2d");
 const tw=(t,f,w)=>{ctx.font=`${w||600} ${f}px "Schibsted Grotesk",system-ui,sans-serif`;return ctx.measureText(t).width};
@@ -811,9 +2216,7 @@ const SUBD=[
  ["Formación en gestión y finanzas entre pares: cursos, comunidad y premios de empresarios.","La técnica del oficio aprendida entre pares del mismo gremio.","Un asesor de la entidad que enseña a manejar la plata, los costos y el crédito.","Asistencia técnica productiva de la entidad en el lugar de trabajo, como la visita a la finca."],
  ["Cobrar y mover la plata con un gerente u oficina: recaudo, tesorería y cuentas.","Crédito y leasing que se tramitan con un gerente u oficina.","Cobrar y mover la plata desde la app: QR, llaves y Bre-B.","Crédito rápido que se pide sin pasar por un gerente."],
  ["Programas estructurados para vender en línea y digitalizar el negocio.","Programas estructurados para aprender a manejar la plata y el crédito.","Herramientas para cobrar y vender, con contenidos que cada quien consume por su cuenta.","Contenido de finanzas para aprender solo: calculadoras, consejos y videos."]];
-function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
- const glyph=j=>`<span class="pg" aria-hidden="true">${[0,1,2,3].map(x=>`<i${x===j?' class="on"':""}></i>`).join("")}</span>`;
- const item=(id,title,sub,body)=>`<section class="ai${id===-1?" qitem":" sitem"}${open===id?" on":""}"${id===-1?` style="--qt:${QT[k]}"`:""}><button class="ah" data-acc="${id}" aria-expanded="${open===id}">${id===-1?glyph(k):glyph(id)}<span><em>${id===-1?"Cuadrante":"Subcuadrante"}</em><b>${title}</b><small>${sub}</small></span><i>${open===id?"−":"+"}</i></button>${open===id?`<div class="ab">${body}</div>`:""}</section>`;
+function qBody(k){const MK=st.mode==="marcas",c=CH[k];
  const prim=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>W[b.a]-W[a.a]),sec=PL.filter(p=>p.q===k&&p.r===2),bl=Object.keys(c.b);
  let qb;
  if(MK){qb=`<p class="lead">${esc(AX.qd[k])}</p>
@@ -825,6 +2228,11 @@ function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
   <h3>Qué necesitan</h3><div class="cards">${prim.map(p=>`<div class="pc">${chipH(p.a,1)}<b style="margin-top:6px">“${esc(p.por)}”</b><span class="all" style="display:block;margin-top:4px">Le responde: ${esc(p.prod.split(" · ")[0])}</span></div>`).join("")}</div>
   ${sec.length?`<h3>Lo buscan como plan B</h3><div class="chips">${sec.map(p=>chipH(p.a,2)).join("")}</div>`:""}
   <h3>Lo que no encuentran</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`}
+ return qb}
+function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
+ const glyph=j=>`<span class="pg" aria-hidden="true">${[0,1,2,3].map(x=>`<i${x===j?' class="on"':""}></i>`).join("")}</span>`;
+ const item=(id,title,sub,body)=>`<section class="ai${id===-1?" qitem":" sitem"}${open===id?" on":""}"${id===-1?` style="--qt:${QT[k]}"`:""}><button class="ah" data-acc="${id}" aria-expanded="${open===id}">${id===-1?glyph(k):glyph(id)}<span><em>${id===-1?"Cuadrante":"Subcuadrante"}</em><b>${title}</b><small>${sub}</small></span><i>${open===id?"−":"+"}</i></button>${open===id?`<div class="ab">${body}</div>`:""}</section>`;
+ const bl=Object.keys(c.b),qb=qBody(k);
  let h=item(-1,AX.q[k],AX.qa[k],qb);
  h+=`<p class="subhd">Sus cuatro subcuadrantes</p><div class="subs">`;
  c.sub.forEach((n,j)=>{const bs=bl.filter(id=>subOf(...c.b[id])===j),as=PL.filter(p=>p.q===k&&subOf(p.cx,p.cy)===j).sort((a,b)=>a.r-b.r||W[b.a]-W[a.a]);
@@ -832,12 +2240,25 @@ function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
   const nd=DEM[k][j].items.length;const meta=MK?(bs.length?`${bs.length} ${bs.length>1?"marcas":"marca"}`:"Ninguna marca"):(nd?`${nd} arquetipos lo buscan`:"Sin dato en el estudio");
   let body=`<p class="lead" style="font-size:15px">${esc(SUBD[k][j])}</p><p class="all">${esc(c.x[j%2])} · ${esc(c.y[j<2?1:0])}</p>`;
   const xL=dem(k,j),xB=bs;
-  const crossA=xL.length?`<h3>La demanda aquí</h3><p class="all">${xL.length} arquetipos lo buscan; ${xL.filter(d=>d.r===1).length} como primera opción.</p><div class="chips" style="margin-top:6px">${xL.map(d=>chipH(d.a,d.r)).join("")}</div>`:`<h3>La demanda aquí</h3><p class="all">El estudio de arquetipos no tiene un dato que muestre quién busca esto.</p>`;
-  const crossB=xB.length?`<h3>La oferta aquí</h3><div class="lb">${xB.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div>`:`<h3>La oferta aquí</h3><p class="all">Ninguna marca está en este subcuadrante.</p>`;
-  if(MK)body+=bs.length?`<div class="blist" style="margin-top:10px">${bs.map(id=>{const d=byId[id];return `<button data-sel="${id}"><img src="logos/${id}.png" alt=""><span><b>${esc(nm(d))}</b><q>${esc(d[7])}</q></span></button>`}).join("")}</div>`:`<div class="gapbox" style="margin-top:10px">Ninguna marca está aquí: es un espacio libre en la oferta.</div>`;
-  else{const dd=DEM[k][j],L=dem(k,j);body+=`<p style="margin-top:10px"><span class="ctag">${esc(dd.cat||"Sin dato")}</span> ${esc(dd.criterio)}</p>`;
-   body+=L.length?`<p class="all" style="margin-top:6px">Chip lleno: este cuadrante es su primera opción. Punteado: lo busca, pero su primera opción es otro cuadrante.</p><ul class="offer">${L.map(d=>`<li>${chipH(d.a,d.r)}<span>${esc(d.ev)}</span></li>`).join("")}</ul>`:`<div class="gapbox" style="margin-top:10px">El estudio de arquetipos no tiene un dato que permita decir quién busca esto.</div>`}
-  body+=MK?crossA:crossB;
+  const crossA=xL.length?`<h3>Quién lo busca</h3><p class="all">${xL.length} tipos de micronegocio; ${xL.filter(d=>d.r===1).length} lo tienen como primera opción.</p><div class="chips" style="margin-top:6px">${xL.map(d=>chipH(d.a,d.r)).join("")}</div>`:`<h3>La demanda aquí</h3><p class="all">El estudio de arquetipos no tiene un dato que muestre quién busca esto.</p>`;
+  const crossB=xB.length?`<h3>Las marcas aquí</h3><div class="lb">${xB.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div>`:`<h3>Las marcas aquí</h3><p class="all">Ninguna marca está en este subcuadrante.</p>`;
+  const bid=nmB=>{const x=(nmB||"").toLowerCase();return bl.find(id=>{const a=byId[id][1].toLowerCase(),c=nm(byId[id]).toLowerCase();return a.includes(x)||x.includes(c)||c.includes(x)})};
+  if(MK){const O=(SO[k]||{})[j];
+   if(O){body=`<p class="lead">${esc(O.titular)}</p><p>${esc(O.propuesta||O.que_es||"")}</p>`;
+    if(O.por_que&&O.por_que.length)body+=`<h3>Por qué estas marcas están aquí</h3><div class="blist">${O.por_que.map(x=>{const id=bid(x.marca);return `<button ${id?`data-sel="${id}"`:""}>${id?`<img src="logos/${id}.png" alt="">`:""}<span><b>${esc(x.marca)}</b><small class="pq">${esc(x.razon)}</small></span></button>`}).join("")}</div>`;
+    if(O.productos&&O.productos.length)body+=`<h3>Qué ofrecen</h3><div class="prods">${O.productos.map(pr=>{const id=bid(pr.marca);return `<div class="prod">${id?`<img src="logos/${id}.png" alt="">`:""}<div><small>${esc(pr.marca)}${pr.tipo?` · ${esc(pr.tipo)}`:""}</small><b>${esc(pr.producto)}</b><span>${esc(pr.para_que)}</span></div></div>`}).join("")}</div>`;
+    if(O.como_lo_dice)body+=`<h3>Cómo lo dicen</h3><p>${esc(O.como_lo_dice)}</p>`;
+    body+=`<h3>Lo que le falta</h3><div class="gapbox">${esc(O.le_falta)}</div>`}
+   body+=crossA;}
+  else{const L=dem(k,j),Dd=(SDm[k]||{})[j];
+   if(Dd){body=`<p class="lead">${esc(Dd.titular)}</p><p>${esc(Dd.de_que_trata||Dd.quien||"")}</p>`;
+    const blk=o=>o?`<h3>${esc(o.titulo)}</h3>${o.razones&&o.razones.length?`<ul class="bul">${o.razones.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}`:"";
+    body+=blk(Dd.primera)+blk(Dd.segunda);
+    if(Dd.cifras&&Dd.cifras.length)body+=`<h3>En cifras</h3><ul class="bul">${Dd.cifras.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+    if(Dd.voces&&Dd.voces.length)body+=`<h3>En sus palabras</h3>${Dd.voces.map(v=>`<blockquote class="voz">“${esc(v.cita)}”<span>${AB[v.a]?chipH(v.a,PQ[v.a]===k?1:2):""}</span></blockquote>`).join("")}`;
+    if(Dd.oferta)body+=`<h3>¿Le responde la oferta de aquí?</h3><p>${esc(Dd.oferta)}</p>`}
+   body+=crossB;
+   if(L.length)body+=`<details class="more"><summary>Ver los ${L.length} arquetipos uno por uno ▾</summary><ul class="offer">${L.map(d=>`<li>${chipH(d.a,d.r)}<span>${esc(d.ev)}</span></li>`).join("")}</ul></details>`;}
   h+=item(j,n,meta,body)});
  return `<div class="acc">${h}</div></div>`}
 
@@ -868,10 +2289,7 @@ function openSheet(h){$("sheetin").innerHTML=h;try{$("sheet").showModal();$("she
 
 // ---------- cierre ----------
 function closeH(){const meth=`<details class="meth"><summary>Método y fuentes ▾</summary><p>Marcas: se leyeron 23 capturas y las páginas para negocios de 21 entidades (9 de diciembre de 2026). Un auditor de marca, un gerente de marca y un analista de CX eligieron ejes que miran la filosofía de la marca (en qué cree) y no su producto. Los ejes hijos del zoom abren cada eje madre dentro del cuadrante. Las posiciones son una lectura experta, no una medición.</p><p>Arquetipos: los 24 de Banca de las Oportunidades (2026). Cuatro agentes, uno por cuadrante, le propusieron a cada arquetipo productos, marcas y acompañamiento verificados en la web; luego, desde la voz de cada arquetipo, se decidió qué cuadrante le habla de verdad (principal) y cuál es su plan B. En el zoom cada arquetipo va en el subcuadrante de la marca que más lo atiende. Cuatro arquetipos no quedaron en ningún cuadrante porque ninguna oferta responde a su necesidad principal: Domiciliarios, Mototaxistas, Negocio ambulante de venta de chance y Empresa de almacenamiento y depósito (ficha "Bodega de reciclaje").</p><p>Peso de mercado (aproximación): EMICRON 2024 (DANE) da el % de micronegocios por actividad; no existe un dato por arquetipo. El % de cada actividad se reparte en partes iguales entre sus arquetipos (por ejemplo, comercio 23,9% entre 5 arquetipos = 4,8% cada uno) y cada arquetipo suma solo a su cuadrante principal. Los grandes sectores agrupan actividades: Comercio (comercio y reparación de vehículos); Manufactura y producción (industria, agro, construcción y minería); Servicios (transporte, alojamiento y comida, actividades artísticas y demás servicios). El 9,1% de actividades sin arquetipo (financieras, profesionales, salud, educación, información, minería) queda por fuera.</p></details>`;
- if(st.mode==="marcas")return `<h2>Lo que deja ver la matriz</h2><div class="g3">
-  <div><div class="n">8 de 21</div><h3>La banca cree que al micro le falta plata</h3><p>Ocho entidades están en "El banco financiador". BBVA y Davivienda tienen los catálogos más grandes, sin formación ni comunidad visibles.</p></div>
-  <div><div class="n">1</div><h3>Solo Interactuar hace de la formación su filosofía</h3><p>Casi todos forman (Elevate, Escuela Nequi, MiAcademia, Creciendo Juntos), pero de complemento. Interactuar hasta presta plata para formarse.</p></div>
-  <div><div class="n">2</div><h3>La comunidad con producto es rara</h3><p>El Agrario (Núcleos Solidarios, crédito en grupo) y Mundo Mujer (el analista que visita) son los únicos que la aterrizan.</p></div></div>${meth}`;
+
  return meth}
 
 // ---------- render ----------
@@ -880,11 +2298,11 @@ function render(){
  document.body.className=(MK?"m-marcas":"m-arq")+(Z?" zoomon":"");
  document.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
  $("thesis").textContent=MK?"La banca cree que al micronegocio le falta plata; casi nadie le apuesta a que aprenda con otros.":`El mercado está en otro lado: los cuadrantes de capacidades le hablan a casi la mitad de los micronegocios, y el banco financiador, con 8 marcas, a menos del ${Math.ceil(QW[2])}%.`;
- $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector. Cada círculo está en el cuadrante que es su primera opción; dentro, se ubica según su puntaje en cada eje madre, calculado con las fichas del documento. El tamaño es su peso aproximado en el mercado.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
+
  $("segtop").innerHTML=MK?"":segTop();
  if(!Z){
   $("view").innerHTML=`<div class="main"><div class="fig" id="fig"><svg role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div><aside class="panel" id="panel"></aside></div>`;
-  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>La oferta: cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<div class="segin">${segTop()}</div><h2>La demanda: quién busca cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector. Está en el cuadrante que es su primera opción; dentro, se ubica según su puntaje en cada eje (plata o capacidades; solo o en comunidad), calculado con las fichas del documento. El tamaño es su peso aproximado en el mercado. Toca uno para ver quién es. En el celular, el nombre corto es el encabezado de la ficha en el documento.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
+  $("panel").innerHTML=`${MK?"":`<div class="segin">${segTop()}</div>`}<h2>${MK?"La oferta: cuatro creencias sobre el micronegocio":"La demanda: quién busca cada cuadrante"}</h2><p class="hint" style="margin:8px 0 14px">${MK?"Cada marca está donde la pone su oferta y su filosofía.":"Cada punto es un tipo de micronegocio, en el cuadrante que es su primera opción, del color de su sector."} Abre un cuadrante para leerlo, o entra a su zoom.</p><div class="acc">${[0,1,2,3].map(k=>`<section class="ai qitem${st.pacc===k?" on":""}" style="--qt:${QT[k]}"><button class="ah" data-pacc="${k}" aria-expanded="${st.pacc===k}"><span class="pg" aria-hidden="true">${[0,1,2,3].map(x=>`<i${x===k?' class="on"':""}></i>`).join("")}</span><span><em>Cuadrante</em><b>${AX.q[k]}</b><small>${AX.qa[k]}</small></span><i>${st.pacc===k?"−":"+"}</i></button>${st.pacc===k?`<div class="ab">${qBody(k)}<p style="margin-top:14px"><button class="home" data-zoom="${k}">Entrar al zoom de ${AX.q[k]} →</button></p></div>`:""}</section>`).join("")}</div>`;
   const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
  }else{
   const k=st.zoom;
@@ -901,10 +2319,11 @@ function go(k){st.zoom=k;st.sub=null;st.acc=-1;setHash();render();try{$("view").
 // ---------- eventos ----------
 document.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b||b.dataset.m===st.mode)return;st.mode=b.dataset.m;setHash();render();e.stopPropagation()},true);
 document.addEventListener("click",e=>{const t=e.target;
- const id=t.closest("svg [data-id]");if(id){st.sel=id.dataset.id;if(st.zoom===null&&innerWidth>980)render();else{render();openSheet(brandCard(st.sel))}return}
+ const id=t.closest("svg [data-id]");if(id){st.sel=id.dataset.id;openSheet(brandCard(st.sel));return}
  const a=t.closest("svg [data-a]");if(a){openSheet(archCard(a.dataset.a));return}
  const q=t.closest("svg [data-q]");if(q){go(+q.dataset.q);return}
  const sb=t.closest("svg [data-sub]");if(sb){const j=+sb.dataset.sub;setAcc(st.acc===j?-1:j);return}
+ const pa=t.closest("[data-pacc]");if(pa){const k=+pa.dataset.pacc;st.pacc=st.pacc===k?null:k;render();return}
  const ac=t.closest("[data-acc]");if(ac){const j=+ac.dataset.acc;setAcc(st.acc===j?null:j);return}
  const z=t.closest("[data-zoom]");if(z){if($("sheet").open)$("sheet").close();go(+z.dataset.zoom);return}
  if(t.closest("[data-home]")){st.zoom=null;st.sub=null;setHash();render();return}
@@ -912,7 +2331,7 @@ document.addEventListener("click",e=>{const t=e.target;
  const sl=t.closest("[data-sel]");if(sl){st.sel=sl.dataset.sel;openSheet(brandCard(st.sel));return}
  const sa=t.closest("[data-sela]");if(sa){openSheet(archCard(sa.dataset.sela));return}
  const sg=t.closest("[data-seg]");if(sg){st.seg=st.seg===sg.dataset.seg?null:sg.dataset.seg;render();return}
- const em=t.closest("[data-em]");if(em){st.em=em.dataset.em||null;render();$("how").open=true;return}
+ const em=t.closest("[data-em]");if(em){st.em=em.dataset.em||null;render();return}
  const o=t.closest("[data-open]");if(o){$("dlgimg").src="campanas/"+o.dataset.open+".jpg";$("dlgcap").textContent=byId[o.dataset.b][1]+" · captura del 9 dic 2026";try{$("dlg").showModal()}catch(err){}}
 });
 document.addEventListener("keydown",e=>{if($("sheet").open||$("dlg").open)return;

@@ -1,0 +1,565 @@
+{
+ "0": {
+  "0": {
+   "titular": "Ahorrar y protegerse con el propio grupo, como en la natillera.",
+   "de_que_trata": "Es el espacio del micronegocio que guarda la plata con su gente, en natilleras y en efectivo, y espera que el grupo o alguien que lo visita lo respalde cuando algo sale mal. La necesidad es un colchón para imprevistos y temporadas bajas que no dependa de ir a una oficina.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Ya ahorran en grupo y viven del efectivo: los Artesanos manejan todos efectivo y uno de cada cinco ahorra en natillera; el Pequeño productor pecuario mixto también usa la natillera. Este cuadrante es el que reconoce esa lógica de comunidad.",
+     "Quieren que la protección y el crédito les lleguen por el grupo o por una visita, no por una oficina: el Pequeño productor pecuario mixto pone el seguro agropecuario por encima de todo y aquí se lo incentivan junto al crédito (Banco Agrario); los Artesanos encuentran crédito en grupo y un analista que los visita (Banco Mundo Mujer)."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Dos comercios urbanos también ahorran en natillera, pero su negocio gira en otra cosa: la Tienda pequeña de ropa y accesorios cobra todo por billetera y quiere crédito para mercancía con cobro barato por link (elige La escuela del emprendedor); la Ferretería pequeña quiere tasas claras con capacitación y formalizar lo que ya ahorra para pagarles a sus proveedores (elige La red de empresarios).",
+     "Domiciliarios y Mototaxistas ahorran en natillera y en efectivo, pero no encuentran primera opción en ningún cuadrante: necesitan crédito para la moto aunque no tengan historial y un seguro de daños a terceros o que proteja la continuidad de su trabajo. Lo más cercano son los bolsillos de Nequi y el crédito de vehículo de Banco W."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 10 % ahorra en natilleras: va del 4 % (Pequeño productor pecuario mixto) al 20 % (Artesanos).",
+    "Solo el 31 % ahorra formalmente, en promedio (5 de 6 con dato; Mototaxistas no lo tiene).",
+    "En los 6, dos de cada tres o más tomarían crédito."
+   ],
+   "voces": [
+    {
+     "a": "artesano",
+     "cita": "100% en efectivo y 20% en natilleras"
+    },
+    {
+     "a": "mototaxi",
+     "cita": "Suele crear ahorros o fondos de emergencia para cubrir daños y reparaciones de la motocicleta."
+    }
+   ],
+   "oferta": "Crezcamos responde a la mitad: protege (seguro de lluvias, seguro de negocio) y acompaña en comunidad con su Ruta del emprendimiento, pero su ahorro viene en paquete con crédito y seguros y no se ve uno en grupo que tome el lugar de la natillera, ni el seguro de daños a terceros que piden Domiciliarios y Mototaxistas."
+  },
+  "1": {
+   "titular": "El primer crédito formal, para quien nunca lo ha tenido, que llega por el grupo o por un analista que visita.",
+   "de_que_trata": "Es la puerta de entrada al crédito para micronegocios sin historial: casi ninguno tiene crédito con una entidad y la mayoría lo tomaría. La necesidad es que alguien los respalde (el grupo) o les explique los requisitos en su propio negocio, en vez de exigirles un historial que no tienen.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "No tienen historial y el grupo les sirve de respaldo: ni los Artesanos ni el Vendedor ambulante de comidas preparadas tienen crédito, y el crédito en grupo (Núcleos Solidarios del Banco Agrario) les abre la puerta sin pedírselo.",
+     "Necesitan que alguien se lo explique en persona: el Vendedor ambulante de comidas preparadas pide información clara de requisitos y trámites, y los Artesanos valoran al analista que los visita (Banco Mundo Mujer).",
+     "Lo quieren para trabajar: los Artesanos, para materia prima; el Vendedor ambulante de comidas preparadas, para remodelar o adecuar, y además quiere ahorro programado."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Cuatro negocios urbanos también arrancan sin crédito, pero ya cobran por billetera y prefieren que el crédito les llegue en la app con la que cobran: Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Taller de confección de prendas de vestir y Salón de belleza o peluquería eligen La escuela del emprendedor. La peluquería sí tiene este cuadrante como segunda opción, por el crédito para adecuar el local junto a otras peluquerías.",
+     "Dos lo quieren con otra cosa primero: el Maestro de Obra necesita máquina, materiales y seguro de daños a terceros, y solo lo encuentra en El banco financiador; el Establecimiento para el consumo de bebidas alcohólicas pide educación en crédito responsable (La red de empresarios).",
+     "Mototaxistas y Negocio ambulante de venta de chance no encuentran primera opción en ningún cuadrante: necesitan crédito sin historial para la moto, o acorde a ingresos por comisión, y un seguro que proteja su trabajo o su ingreso."
+    ]
+   },
+   "cifras": [
+    "En 4 de los 10 prácticamente nadie tiene crédito con una entidad financiera; en promedio, solo el 7 % lo tiene.",
+    "En promedio, el 80 % lo tomaría.",
+    "7 de 10 piden capacitación o educación para el crédito."
+   ],
+   "voces": [
+    {
+     "a": "ambulante",
+     "cita": "Información clara de requisitos y trámites, con capacitación."
+    },
+    {
+     "a": "confeccion",
+     "cita": "recurre a préstamos de familiares, conocidos o prestamistas."
+    }
+   ],
+   "oferta": "Banco Agrario (Núcleos Solidarios, Crédito a Pulso) y Banco Mundo Mujer (crédito con analista que visita, cupo rotativo) son justo la puerta que piden. Lo que falta es que esa puerta llegue al comercio urbano que ya cobra por billetera: aquí no hay cobro digital confiable ni se formaliza el ahorro en grupo que ya existe."
+  },
+  "2": {
+   "titular": "Ahorrar solo donde la plata esté a salvo: una entidad de confianza, de origen comunitario.",
+   "de_que_trata": "Es el espacio de quien ahorraría en una entidad solo si siente que su plata está segura. La necesidad no es rendimiento sino confianza: una institución conocida y cercana, que no cobre de más.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Para ellos la seguridad del dinero va antes que todo y desconfían de las entidades: el Pequeño productor pecuario mixto prefiere lo informal y valora la seguridad del dinero depositado; los Artesanos piden capacitación y seguridad del dinero, y temen impuestos y bajos rendimientos.",
+     "Llegan a este cuadrante por el crédito y la protección (seguro agropecuario, crédito en grupo, analista que visita); se lee como que el ahorro seguro lo esperan de esa misma entidad cercana en la que ya confían."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Dos negocios urbanos también piden seguridad para ahorrar, pero su día a día es cobrar en digital: la Tienda pequeña de ropa y accesorios quiere cobrar con link, barato, y crédito para mercancía; el Restaurante / cafetería quiere recibir transferencias y proteger la operación. Los dos eligen La escuela del emprendedor.",
+     "El Agricultor especializado valora la seguridad del dinero en entidades, pero casi no quiere crédito y, si lo toma, quiere que le enseñen a usarlo y le protejan la cosecha en la finca: elige La red de empresarios. Aquí lo buscaría como segunda opción, por el incentivo al seguro agropecuario.",
+     "El Negocio ambulante de venta de chance pide garantía de seguridad y confianza, pero no tiene primera opción: necesita crédito acorde a ingresos por comisión, seguro de ingresos y canales sin brecha tecnológica."
+    ]
+   },
+   "cifras": [
+    "En promedio, solo el 25 % ahorra formalmente.",
+    "En promedio, el 49 % guarda su ahorro en efectivo (5 de 6 con dato; el Agricultor especializado no lo tiene).",
+    "Su confianza en los otros promedia 0,47 sobre 1."
+   ],
+   "voces": [
+    {
+     "a": "chance",
+     "cita": "Garantía de seguridad y confianza."
+    },
+    {
+     "a": "restaurante",
+     "cita": "Siente que el banco da pocos beneficios al pequeño ahorrador."
+    }
+   ],
+   "oferta": "Banco Caja Social tiene en su portafolio lo que piden (Rentafácil, DíaDía, CDT tasa fija, Cuentamiga, y Tu Ingreso Protegido para el ingreso del dueño), pero ninguno de estos seis lo tiene en su ruta en el cruce. Le falta un cobro digital de bajo costo y explicar los seguros con claridad."
+  },
+  "3": {
+   "titular": "Seguir creciendo con el crédito de la cooperativa o la microfinanciera que ya conocen.",
+   "de_que_trata": "Es el espacio de quien ya entró al crédito formal por una cooperativa o una microfinanciera y quiere seguir ahí. La necesidad es más crédito, al ritmo de su actividad, de una entidad que ya le ha prestado.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Ya están dentro del crédito formal y lo quieren para producir: los Productores agrícolas lo tienen en 43,8 % (una parte con microfinanciera y cooperativa) y lo quieren para insumos y remodelaciones; el Pequeño productor pecuario mixto lo tiene en 26,1 % y lo quiere para mejorar la infraestructura productiva.",
+     "Eligen la comunidad porque ahí el crédito viene con lo que el campo necesita: seguro agropecuario incentivado (Banco Agrario), seguro de lluvias (Crezcamos) y crédito en grupo."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero no encuentran dónde quedarse",
+    "razones": [
+     "Los Domiciliarios tienen crédito con bancos, microfinancieras y cooperativas, pero no encuentran primera opción en ningún cuadrante: necesitan seguro de daños a terceros y crédito para su medio de trabajo; el estudio propone crédito según su historial de actividad en las plataformas."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 32 % tiene crédito con una entidad: el más alto de los cuatro subcuadrantes de este cuadrante.",
+    "En promedio, el 68 % tomaría más crédito.",
+    "Los 3 son del campo (2) o de la calle (1)."
+   ],
+   "voces": [
+    {
+     "a": "plaza",
+     "cita": "43,8% tiene crédito con entidades financieras (63% banco, 13% microfinanciera, 13% cooperativa)"
+    },
+    {
+     "a": "pecuario",
+     "cita": "73,9% solicitaría crédito para adecuar o mejorar la infraestructura productiva"
+    }
+   ],
+   "oferta": "No les responde: Bancoomeva, la única marca aquí, ofrece crédito de fomento, rotativo y de cartera ordinaria para empresas y asociados, sin una línea visible para el micronegocio ni para el campo. Por eso los productores terminan en Banco Agrario y Crezcamos, que están en otros subcuadrantes."
+  }
+ },
+ "1": {
+  "0": {
+   "titular": "Aprender a manejar la plata y el crédito junto a otros empresarios.",
+   "de_que_trata": "Es el espacio de quien quiere entender antes de endeudarse o de ahorrar en una entidad, y aprenderlo en comunidad: cursos, red y reconocimiento entre empresarios. Lo buscan 19 de los 24 arquetipos; como el estudio no dice si prefieren aprender con pares o con un asesor, el grupo se parece mucho al de El asesor de cuentas.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Quieren crédito, pero con tasas claras y que les enseñen a usarlo: Taller mecánico (maquinaria), Ferretería pequeña, Panadería y Establecimiento para el consumo de bebidas alcohólicas (inventario e insumos). Aquí el crédito llega con cursos de costos (Interactuar) y educación financiera (Contactar).",
+     "Son negocios de familia que necesitan ordenar la plata: la Panadería mezcla la plata de la casa y la del negocio, y la famiempresa es la clienta de siempre de Interactuar; la Ferretería pequeña quiere formalizar lo que ya ahorra para pagarles a sus proveedores.",
+     "El Agricultor especializado lo elige por la formación, no por la plata: casi no quiere crédito y, si lo toma, quiere que le enseñen a usarlo bien y que vengan a la finca."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Los comercios que ya cobran por billetera prefieren aprender en la app con la que cobran: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Micronegocio de elaboración de platos preparados, Taller de confección de prendas de vestir y Salón de belleza o peluquería eligen La escuela del emprendedor (QR barato, bolsillos, crédito en la app).",
+     "El campo y la calle prefieren que la plata llegue por el grupo o por la visita: Pequeño acuicultor, Productores agrícolas, Artesanos y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad (crédito al ritmo del ciclo, seguro de lluvias, crédito en grupo, analista que visita). Para los tres primeros este cuadrante es la segunda opción.",
+     "Maestro de Obra y Negocio de hospedaje necesitan plata para un activo concreto y eligen El banco financiador; Domiciliarios, Mototaxistas y Empresa de almacenamiento y depósito no encuentran primera opción en ningún cuadrante."
+    ]
+   },
+   "cifras": [
+    "15 de 19 piden capacitación para el crédito y 11 de 19, para el ahorro.",
+    "En promedio, el 72 % tomaría crédito.",
+    "Solo 5 de 19 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "panaderia",
+     "cita": "No separa finanzas del hogar y del negocio."
+    },
+    {
+     "a": "taller",
+     "cita": "Claridad en tasas, plazos y costos, más capacitación."
+    }
+   ],
+   "oferta": "Interactuar es la que mejor les responde: Crédito para Fortalecer tu Negocio con formación, MBA Empresarial, programa Alístate, Sucursal del Empresario y premio Famiempresario. Falta que la comunidad sea una red operativa de pares (compras conjuntas, proveedores) y no solo vitrina y premio; Banco de Occidente promete comunidad (Tu Comunidad Empresarial, Maestros del hacer), pero no la baja al micronegocio."
+  },
+  "1": {
+   "titular": "Aprender el oficio, y lo financiero del oficio, con colegas del mismo gremio.",
+   "de_que_trata": "Es el espacio de los oficios y talleres que piden capacitación en algún producto financiero, incluso en seguros, y que podrían aprenderla entre colegas que hacen lo mismo. Hoy ninguna marca lo ocupa.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Solo el Taller mecánico lo pone primero, y por el crédito: lo quiere para maquinaria, con tasas claras y capacitación; aquí el crédito viene con curso de costos (Interactuar) y educación financiera (Contactar).",
+     "También quiere entender los seguros: pide capacitación y educación financiera sobre seguros y valora los que protejan sus herramientas y su patrimonio."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Maestro de Obra y Negocio de hospedaje también piden capacitación, pero lo urgente para ellos es un activo (máquina, materiales y seguro de daños a terceros, o plata para remodelar), y eso lo encuentran en El banco financiador.",
+     "Taller de confección de prendas de vestir y Salón de belleza o peluquería prefieren aprender y cobrar desde la app (La escuela del emprendedor); los Artesanos, el crédito en grupo con un analista que los visita (El banco de la comunidad).",
+     "La Empresa de almacenamiento y depósito pide capacitación en ahorro formal, pero no encuentra primera opción en ningún cuadrante: el 71 % no quiere crédito, que es lo que todos ofrecen."
+    ]
+   },
+   "cifras": [
+    "4 de 7 piden capacitación también en seguros.",
+    "Los 7 mencionan el fraude o la estafa al hablar de sus pagos.",
+    "En promedio, solo el 20 % tiene algún seguro."
+   ],
+   "voces": [
+    {
+     "a": "obra",
+     "cita": "Claridad en costos, coberturas y exclusiones, más capacitación."
+    },
+    {
+     "a": "taller",
+     "cita": "Valora seguros que protejan activos físicos, herramientas y patrimonio."
+    }
+   ],
+   "oferta": "Nadie ocupa este espacio: ninguna marca convoca redes por oficio, con talleres técnicos entre pares y productos ligados a esa red (compras conjuntas, crédito para equipos del oficio). Y en La red de empresarios casi no hay seguros de activos, que es justo lo que estos oficios piden entender."
+  },
+  "2": {
+   "titular": "Que un asesor les explique el crédito antes de tomarlo.",
+   "de_que_trata": "Es el espacio de quien quiere crédito pero no se endeuda a ciegas: pide que le expliquen tasas, plazos y costos, y cómo usarlo bien, de la mano de un asesor de la entidad. Como el estudio no dice si prefieren aprender con un asesor o entre pares, el grupo es casi el mismo de El club de empresarios.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Quieren crédito para producir y que alguien se lo aterrice: Taller mecánico (maquinaria), Ferretería pequeña (inventario), Panadería (materia prima y remodelaciones) y Establecimiento para el consumo de bebidas alcohólicas (inventario e insumos) piden tasas claras con capacitación o educación en uso responsable del crédito.",
+     "Necesitan ordenar la plata antes de endeudarse: la Panadería no separa las finanzas del hogar y del negocio, y el Establecimiento para el consumo de bebidas alcohólicas ahorra para pagar deudas. Se lee como que el asesor les sirve para poner orden, no solo para colocar el crédito.",
+     "El Agricultor especializado no tiene crédito y casi no lo quiere; si lo toma, pide que le enseñen a usarlo bien."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Tienda pequeña de ropa y accesorios, Taller de confección de prendas de vestir y Salón de belleza o peluquería también piden educación para el crédito, pero eligen La escuela del emprendedor porque allí cobran barato, organizan la plata en bolsillos y piden el crédito desde el celular.",
+     "Productores agrícolas, Artesanos y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad, donde el analista que visita o el crédito en grupo ya les explica y respalda; Maestro de Obra y Negocio de hospedaje eligen El banco financiador porque necesitan plata para un activo concreto.",
+     "Domiciliarios y Mototaxistas piden capacitación sobre uso responsable del crédito y del endeudamiento, pero no encuentran primera opción en ningún cuadrante: necesitan crédito para la moto sin historial y seguro de daños a terceros o de continuidad."
+    ]
+   },
+   "cifras": [
+    "Los 15 piden capacitación o educación para el crédito.",
+    "En promedio, el 73 % tomaría crédito, pero solo el 17 % lo tiene hoy con una entidad.",
+    "5 de 15 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "domiciliario",
+     "cita": "Capacitación sobre uso responsable del crédito y del endeudamiento."
+    },
+    {
+     "a": "ropa",
+     "cita": "Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."
+    }
+   ],
+   "oferta": "Bancamía es la marca de este espacio y ofrece justo eso: créditos con asesor en campo, QR y Bre-B, y formación en Creciendo Juntos y EMPROPAZ. Le falta proteger los activos y la continuidad del negocio más allá de la cuota y la transacción, y en el cruce aparece sobre todo con el campo y los Artesanos, no con los comercios urbanos de este grupo."
+  },
+  "3": {
+   "titular": "Crédito con asistencia técnica en la finca: el banco que también sabe de cultivos y animales.",
+   "de_que_trata": "Es el espacio del productor del campo que necesita aprender en su propio territorio, con alguien que va a la finca: crédito con asistencia técnica, alertas climáticas y educación en seguros. Para este grupo el estudio recomienda asistencia técnica en el territorio.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "El Agricultor especializado lo elige porque no quiere endeudarse a ciegas: ninguno tiene crédito y pocos lo quieren; si lo toma, quiere que le enseñen a usarlo bien.",
+     "Su riesgo es el clima y quiere que le protejan la cosecha donde está: aquí Contactar va a la finca (caso Nariño: 256 caficultores) y Bancamía tiene microseguro climático y corresponsales rurales."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "Pequeño productor pecuario mixto, Pequeño acuicultor y Productores agrícolas valoran la asistencia técnica y las alertas (para los tres es la segunda opción), pero lo primero para ellos es la plata y el seguro: crédito al ritmo del ciclo y cerca del municipio, seguro agropecuario o de lluvias, que encuentran en El banco de la comunidad (Banco Agrario, Crezcamos).",
+     "Se lee como una diferencia de punto de partida: el Pequeño acuicultor ya vive del crédito y los Productores agrícolas lo tienen más que la mayoría; quieren más plata y protección, no aprender a usarla."
+    ]
+   },
+   "cifras": [
+    "Los 4 son del campo.",
+    "En promedio, el 42 % tiene crédito con una entidad, pero va de 0 % (Agricultor especializado) a 100 % (Pequeño acuicultor).",
+    "En promedio, solo el 24 % tiene algún seguro, aunque 3 de 4 ponen el seguro agropecuario como lo más relevante."
+   ],
+   "voces": [
+    {
+     "a": "cafe",
+     "cita": "Recurre a prácticas culturales y creencias religiosas para afrontar los riesgos asociados a fenómenos climáticos y pérdidas en la producción."
+    },
+    {
+     "a": "pecuario",
+     "cita": "Capacitación para entender y usar los seguros."
+    }
+   ],
+   "oferta": "Banco Contactar les responde con AgroCrédito, BioClima y programas con visitas a finca y talleres. Le falta un seguro agropecuario o pecuario propio, que es lo que estos productores ponen primero, y llegar fuera de sus regiones fuertes (Nariño y el suroccidente)."
+  }
+ },
+ "2": {
+  "0": {
+   "titular": "Cobrar por transferencia con el respaldo de un banco de empresas.",
+   "de_que_trata": "Es el espacio del negocio que ya recibe buena parte de sus pagos por transferencia y quiere moverlos como empresa: recaudo, link de pago, datáfono en el celular, con oficina o gerente detrás. La necesidad es cobrar más y con seguridad, sin depender del efectivo.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Solo el Maestro de Obra lo pone primero, y no por el cobro: recibe transferencias y billetera, pero prefiere el efectivo por fraude, costos e impuestos. Lo elige porque aquí está lo único que encuentra pensado para su trabajo: leasing de maquinaria (BBVA) y crédito de maquinaria con seguro de responsabilidad civil (Davivienda).",
+     "Cobra por avance de obra y con anticipos; se lee como que llega al banco de empresas por la máquina y el seguro de daños a terceros, y el cobro viene por añadidura."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "Tienda pequeña de ropa y accesorios y Tienda de accesorios tecnológicos reciben muchas transferencias, pero quieren cobrar desde la app, barato, con link o datáfono en el celular: eligen La escuela del emprendedor (Nequi Negocios, Bancolombia).",
+     "Ferretería pequeña y Establecimiento para el consumo de bebidas alcohólicas también reciben transferencias, pero lo que más piden es crédito con tasas claras y educación en crédito responsable: eligen La red de empresarios."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 70 % recibe transferencias.",
+    "En promedio, el 90 % cobra también por billetera.",
+    "4 de 5 mencionan el fraude o la estafa al hablar de sus pagos."
+   ],
+   "voces": [
+    {
+     "a": "ferreteria",
+     "cita": "Validar transferencias para entregar mercancía."
+    },
+    {
+     "a": "obra",
+     "cita": "83,3% recibe billeteras pero prefiere efectivo (fraude, costos, impuestos)"
+    }
+   ],
+   "oferta": "BBVA tiene cobro para el pequeño (Cobro al Toque, link de pago, QR, Adelanto de ventas) y Banco de Bogotá, recaudo y gerente de relación pensados para la empresa. Les falta una puerta de entrada para el micronegocio sin RUT ni historial, con costos explicados; se lee como la razón de que las tiendas prefieran cobrar desde la app."
+  },
+  "1": {
+   "titular": "Plata para un activo concreto: la máquina, el local, la remodelación.",
+   "de_que_trata": "Es el espacio del crédito de inversión: comprar o arrendar maquinaria, remodelar o mejorar la infraestructura, tramitado con un gerente u oficina. La necesidad es grande y concreta, y casi todos los de este grupo tomarían ese crédito.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Tienen claro el activo y las cuentas ordenadas: el Negocio de hospedaje separa estrictamente sus finanzas, ahorra un porcentaje fijo y quiere plata para remodelar; el Maestro de Obra necesita máquina y materiales.",
+     "Necesitan proteger el activo, no solo financiarlo: seguro de daños a terceros para el Maestro de Obra; seguro de incendio y del inmueble para el Negocio de hospedaje. Aun así, piden que les expliquen tasas y costos, y aquí nadie lo hace."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Quieren remodelar o equiparse, pero con capacitación o desde la app: Taller mecánico y Panadería prefieren el crédito con curso de costos de La red de empresarios; Tienda de barrio o supermercado pequeño, Taller de confección de prendas de vestir y Salón de belleza o peluquería, el crédito con QR y bolsillos de La escuela del emprendedor. Para el taller, la panadería y la tienda de barrio, este cuadrante es la segunda opción.",
+     "Quieren mejorar la infraestructura productiva o adecuar el negocio sin historial: Pequeño productor pecuario mixto, Productores agrícolas y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad, donde el crédito llega con seguro agropecuario, en grupo o con un analista.",
+     "Domiciliarios y Mototaxistas quieren crédito para su medio de trabajo, pero no encuentran primera opción en ningún cuadrante."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 74 % tomaría este crédito, pero solo el 19 % tiene hoy crédito con una entidad.",
+    "10 de 12 piden capacitación para el crédito.",
+    "Solo 2 de 12 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "hospedaje",
+     "cita": "programa ahorros fijos de 10% a 25%. Separa estrictamente las finanzas."
+    },
+    {
+     "a": "mototaxi",
+     "cita": "88,8% aceptaría crédito para comprar o alquilar equipos de trabajo"
+    }
+   ],
+   "oferta": "No les responde: Banco Popular (leasing inmobiliario y de maquinaria), AV Villas (tarjeta empresarial, Agro-Renting) y Serfinanza (leasing, factoring) tienen el producto, pero no le hablan al micronegocio. En el cruce, el crédito para el activo se lo dan otros: BBVA, Davivienda y Banco W."
+  },
+  "2": {
+   "titular": "Cobrar con el celular porque los clientes lo piden.",
+   "de_que_trata": "Es el espacio del negocio que ya cobra casi todo por billetera digital (QR, llaves, Bre-B) y quiere que esa misma app le sirva de caja y de primer crédito. La necesidad es cobrar rápido, confirmar que la plata entró y no caer en fraudes.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Cobran en digital, pero no es eso lo que los trae: el Negocio de hospedaje recibe billeteras y transferencias para modernizar el negocio y quiere cobrar en línea; el Maestro de Obra cobra por billetera aunque prefiere el efectivo.",
+     "Los dos eligen El banco financiador por el crédito para un activo (remodelar, máquina) y el seguro que lo acompaña; aquí el cobro es parte del paquete (link de pago, datáfono, abono con Bre-B)."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "La mayoría de quienes cobran por billetera prefiere La escuela del emprendedor: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos, Taller de confección de prendas de vestir, Salón de belleza o peluquería y Restaurante / cafetería quieren QR barato, confirmación inmediata, bolsillos y crédito pequeño en la app.",
+     "Taller mecánico, Ferretería pequeña y Establecimiento para el consumo de bebidas alcohólicas cobran por billetera, pero desconfían (fraudes, estafas) y lo que más piden es crédito con tasas claras y capacitación: eligen La red de empresarios.",
+     "Productores agrícolas y Artesanos cobran por billetera para no perder clientes o porque es fácil, pero su primera opción es El banco de la comunidad (seguro de lluvias, crédito en grupo, analista que visita)."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 90 % cobra por billetera.",
+    "11 de 13 mencionan el fraude o la estafa al hablar de sus pagos.",
+    "6 de 13 tienen como primera opción La escuela del emprendedor; solo 2 eligen este cuadrante."
+   ],
+   "voces": [
+    {
+     "a": "tendero",
+     "cita": "83,3% recibe billeteras digitales por demanda de los clientes"
+    },
+    {
+     "a": "plaza",
+     "cita": "81,3% recibe billeteras para no perder clientes"
+    }
+   ],
+   "oferta": "DaviPlata y Davivienda responden al cobro: QR y llaves, QR para comprobar el pago, nanocrédito, pago a proveedores y Bre-B con abono inmediato. Les falta claridad en costos y comisiones y educación sobre seguros y crédito, y DaviPlata no tiene página propia de negocios; se lee como parte de la razón de que la mayoría elija otro cuadrante."
+  },
+  "3": {
+   "titular": "Capital de trabajo rápido para insumos, materia prima o mercancía.",
+   "de_que_trata": "Es el espacio del microcrédito ágil para reponer lo que se vende o se transforma: harina, madera, mercancía, insumos. Es una necesidad muy extendida (11 arquetipos), pero nadie lo pone de primero.",
+   "primera": {
+    "titulo": "Nadie lo elige primero",
+    "razones": []
+   },
+   "segunda": {
+    "titulo": "Todos lo buscan, pero se quedan con otro",
+    "razones": [
+     "Quieren el crédito para insumos, pero con alguien que les explique: Taller mecánico, Ferretería pequeña, Panadería, Carpintería / ebanistería y Establecimiento para el consumo de bebidas alcohólicas eligen La red de empresarios, donde el crédito viene con tasas claras, asesoría y cursos de costos (Interactuar, Contactar).",
+     "Lo quieren dentro de la app con la que ya cobran: Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos y Micronegocio de elaboración de platos preparados eligen La escuela del emprendedor (Capital para tu negocio de Nequi; Crediflash y Pal Negocio de Mibanco).",
+     "Lo necesitan al ritmo del ciclo o sin historial: Pequeño acuicultor (plazos al ritmo de su ciclo y cerca de su municipio), Productores agrícolas y Artesanos (crédito en grupo, analista que visita) eligen El banco de la comunidad."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 73 % tomaría crédito.",
+    "7 de 11 lo tienen como segunda opción en el cruce.",
+    "7 de 11 piden capacitación para el crédito."
+   ],
+   "voces": [
+    {
+     "a": "platos",
+     "cita": "Todos aceptarían crédito, para materia prima e insumos"
+    },
+    {
+     "a": "panaderia",
+     "cita": "33% con vendedores de insumos"
+    }
+   ],
+   "oferta": "Banco W tiene justo el producto (Microcrédito, Gotahorro, Yo Construyo, seguro hogar y negocio) y en el cruce es segunda opción de varios. Pero no explica tasas ni seguros antes de endeudar ni ofrece crédito al ritmo del ingreso (cosecha, contrato, fin de semana); se lee como la razón de que nadie lo elija primero."
+  }
+ },
+ "3": {
+  "0": {
+   "titular": "Que pasarse a lo digital traiga premio: programas e incentivos por cobrar con el celular.",
+   "de_que_trata": "Es el espacio del negocio que ya cobra en digital y quiere que eso le traiga beneficios (incentivos, cashback, programas para vender más) dentro de un programa estructurado. La necesidad es que digitalizarse valga la pena.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "El Salón de belleza o peluquería cobra casi todo por billetera, por facilidad, ahorro de tiempo y menos efectivo, y pide programas de apoyo, incentivos o beneficios por usar pagos digitales.",
+     "Ya organiza la plata en bolsillos o alcancías y quiere herramientas que sigan esa lógica: bolsillos, QR con propinas y registro de empleados, y cashback en la Tienda Virtual de Nequi."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro",
+    "razones": [
+     "El Negocio de hospedaje quiere beneficios y seguridad al cobrar en digital, pero lo que lo define es la plata para remodelar: elige El banco financiador.",
+     "El Vendedor ambulante de comidas preparadas pide programas de apoyo e incentivos por usar pagos digitales, pero no tiene historial: su puerta es el crédito en grupo y un analista que le explique requisitos, en El banco de la comunidad."
+    ]
+   },
+   "cifras": [
+    "En promedio, el 90 % cobra por billetera.",
+    "En promedio, solo el 9 % tiene crédito con una entidad, y el 83 % lo tomaría."
+   ],
+   "voces": [
+    {
+     "a": "peluqueria",
+     "cita": "Programas de apoyo, incentivos o beneficios por usar pagos digitales."
+    },
+    {
+     "a": "hospedaje",
+     "cita": "100% recibe billeteras y transferencias para modernizar el negocio"
+    }
+   ],
+   "oferta": "Bancolombia ofrece cobro (Wompi, Llaves para tu negocio) y formación (Elevate, Autodiagnóstico de competitividad empresarial), pero no muestra incentivos por cobrar en digital, que es lo que piden; el cashback está en Nequi, en otro subcuadrante. Falta educación breve dentro del flujo de cobro."
+  },
+  "1": {
+   "titular": "Aprender a ahorrar y a manejar la plata del negocio en un programa.",
+   "de_que_trata": "Es el espacio de quien quiere ahorrar formalmente pero no sabe cómo, o desconfía de los cobros del banco, y pide que le enseñen en un programa estructurado. La necesidad es pasar del efectivo y la alcancía a un ahorro que entienda y en el que confíe.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Desconfían de lo que cobra el banco: la Tienda de barrio o supermercado pequeño siente que en el banco la plata se queda quieta y desconfía de cobros y comisiones; el Micronegocio de elaboración de platos preparados desconfía de cobros injustos u ocultos y prefiere guardar en casa.",
+     "Quieren ahorrar y aprender en la misma billetera con la que cobran: el Taller de confección de prendas de vestir quisiera ahorrar en billeteras digitales y tomar su primer crédito con capacitación; aquí encuentran bolsillos con rentabilidad (Nequi), Depósito de Bajo Monto sin cuota de manejo y MiAcademia (Mibanco)."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Ferretería pequeña, Panadería y Establecimiento para el consumo de bebidas alcohólicas piden capacitación en ahorro, pero su urgencia es el crédito con tasas claras y educación: eligen La red de empresarios.",
+     "Pequeño acuicultor, Artesanos y Vendedor ambulante de comidas preparadas eligen El banco de la comunidad: crédito al ritmo del ciclo, en grupo o con analista. El Vendedor ambulante además quiere ahorro programado, y allí lo encuentra en Cuenta tu Meta de Banco Mundo Mujer.",
+     "Mototaxistas y Empresa de almacenamiento y depósito piden educación en ahorro formal, pero no encuentran primera opción en ningún cuadrante; la Empresa de almacenamiento y depósito no quiere crédito y necesita un ahorro que le dé confianza."
+    ]
+   },
+   "cifras": [
+    "Los 11 piden capacitación o educación para el ahorro.",
+    "En promedio, solo el 32 % ahorra formalmente (10 de 11 con dato; Mototaxistas no lo tiene).",
+    "Solo 3 de 11 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "tendero",
+     "cita": "siente que en el banco 'la plata se queda quieta'"
+    },
+    {
+     "a": "confeccion",
+     "cita": "Quisiera ahorrar en billeteras digitales."
+    }
+   ],
+   "oferta": "Mibanco les responde con MiAcademia del progreso (endeudamiento responsable, conciencia financiera), el Consultorio del Doctor Financiero y crédito con Pal Negocio y Mujeres Pa'lante; Fundación delamujer centra su oferta en crédito y microseguros. Falta crédito ajustado al ritmo del ingreso, sobre todo en el campo, y seguros de activos y continuidad."
+  },
+  "2": {
+   "titular": "Cobrar en digital seguro y barato, aprendiendo sobre la marcha en la app.",
+   "de_que_trata": "Es el espacio de quien ya cobra con el celular y quiere hacerlo sin fraudes y sin comisiones, aprendiendo dentro de la misma app. Es la preocupación más común: la mencionan 21 de los 24 arquetipos.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Son comercios urbanos que cobran por billetera porque sus clientes se lo piden: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Taller de confección de prendas de vestir y Restaurante / cafetería quieren QR barato, link de pago y datáfono en el celular.",
+     "Quieren ver al instante que la plata entró, sin cobros ocultos ni comisiones altas: así lo dicen el Micronegocio de elaboración de platos preparados y la Tienda de barrio o supermercado pequeño; aquí el QR Bre-B de Nequi Negocios notifica y lleva el registro de ventas.",
+     "Y quieren el crédito pequeño en la misma app (Capital para tu negocio de Nequi; Crediflash y Pal Negocio de Mibanco), salvo el Restaurante / cafetería, que casi no quiere crédito."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "Talleres y negocios de familia que temen el fraude, pero quieren crédito con capacitación: Taller mecánico, Ferretería pequeña, Panadería, Carpintería / ebanistería y Establecimiento para el consumo de bebidas alcohólicas eligen La red de empresarios.",
+     "Pequeño productor pecuario mixto, Pequeño acuicultor, Productores agrícolas y Artesanos también piden seguridad contra fraudes, pero lo primero para ellos es el crédito al ritmo del ciclo, el seguro agropecuario o el crédito en grupo: eligen El banco de la comunidad. Maestro de Obra y Negocio de hospedaje eligen El banco financiador por el crédito para un activo.",
+     "Domiciliarios, Mototaxistas, Empresa de almacenamiento y depósito y Negocio ambulante de venta de chance preguntan por costos, comisiones o fraude, pero no encuentran primera opción en ningún cuadrante; la Empresa de almacenamiento y depósito incluso evita las aplicaciones para no caer en fraude."
+    ]
+   },
+   "cifras": [
+    "17 de 21 piden seguridad contra fraudes y 4 de 21, costos y comisiones bajos o claros.",
+    "En promedio, el 78 % cobra por billetera.",
+    "6 de 21 lo eligen primero."
+   ],
+   "voces": [
+    {
+     "a": "platos",
+     "cita": "valora confirmar al instante que entró el dinero"
+    },
+    {
+     "a": "reciclaje",
+     "cita": "Para evitar el fraude digital, evita el uso de aplicaciones móviles."
+    }
+   ],
+   "oferta": "Nequi les responde en el cobro (QR Bre-B con control de ventas, Tienda Virtual con cashback, Capital para tu negocio), pero su Escuela Nequi Negocios enseña IA, nube y herramientas, no a evitar fraudes ni a entender costos y comisiones, que es lo que piden; y no llega a quien evita las aplicaciones."
+  },
+  "3": {
+   "titular": "Información clara para decidir solo: tasas, costos y coberturas sin letra menuda.",
+   "de_que_trata": "Es el espacio de quien no pide un curso sino información clara para decidir por su cuenta: cuánto cuesta el crédito, qué cubre el seguro, qué rinde el ahorro. Lo buscan 17 arquetipos y ninguna marca lo ocupa.",
+   "primera": {
+    "titulo": "Por qué lo eligen primero",
+    "razones": [
+     "Son comercios urbanos que deciden solos, con el celular en la mano: Tienda de barrio o supermercado pequeño, Tienda pequeña de ropa y accesorios, Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Salón de belleza o peluquería y Restaurante / cafetería eligen el cuadrante donde se aprende por cuenta propia.",
+     "Piden ver los números: tasas, plazos y costos claros del crédito (Tienda de barrio o supermercado pequeño, Tienda de accesorios tecnológicos, Micronegocio de elaboración de platos preparados, Restaurante / cafetería), los beneficios de ahorrar en una entidad frente al efectivo (Salón de belleza o peluquería, Tienda de accesorios tecnológicos) o qué seguros existen (Tienda pequeña de ropa y accesorios).",
+     "Desconfían de lo que no se ve: el Micronegocio de elaboración de platos preparados, de los cobros injustos u ocultos; el Restaurante / cafetería siente que el banco da pocos beneficios al pequeño ahorrador."
+    ]
+   },
+   "segunda": {
+    "titulo": "Lo buscan, pero se quedan con otro o con ninguno",
+    "razones": [
+     "El campo también pide tasas y costos claros (Pequeño productor pecuario mixto, Pequeño acuicultor) o las ventajas de ahorrar en entidades (Productores agrícolas), pero su primera opción es El banco de la comunidad, donde hay crédito al ritmo del ciclo y seguro agropecuario.",
+     "Maestro de Obra y Negocio de hospedaje piden claridad en costos, rendimientos y coberturas, pero eligen El banco financiador por la plata para un activo; Panadería y Carpintería / ebanistería eligen La red de empresarios porque quieren asesoría o educación para el crédito.",
+     "Domiciliarios, Mototaxistas, Empresa de almacenamiento y depósito y Negocio ambulante de venta de chance piden sobre todo claridad en seguros (costos, coberturas, exclusiones, beneficios) y no encuentran primera opción en ningún cuadrante: necesitan seguros de daños a terceros, de continuidad o de ingresos que hoy nadie les explica."
+    ]
+   },
+   "cifras": [
+    "10 de 17 piden información clara sobre seguros; 8, sobre crédito, y 7, sobre ahorro.",
+    "6 de 17 lo eligen primero; 4 no tienen primera opción en ningún cuadrante.",
+    "En promedio, solo el 22 % tiene algún seguro."
+   ],
+   "voces": [
+    {
+     "a": "chance",
+     "cita": "Tasas, plazos y costos claros, acordes a su capacidad de pago."
+    },
+    {
+     "a": "platos",
+     "cita": "desconfía de cobros 'injustos u ocultos' (cuota de manejo, seguros no pedidos, 4x1000)"
+    }
+   ],
+   "oferta": "Nadie ocupa este espacio: no hay una marca con contenidos breves y herramientas prácticas (presupuesto, costos, separar hogar y negocio, entender tasas y seguros) dentro del flujo diario de cobro. Lo más cercano está en otros subcuadrantes: el diagnóstico guiado de Nequi y el Consultorio del Doctor Financiero de Mibanco."
+  }
+ }
+}
