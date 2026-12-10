@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Matriz micronegocios Colombia</title>
+<meta name="claude:search" content="Matriz de cuatro cuadrantes que ubica a bancos tradicionales, microfinancieras y soluciones digitales de bancos según la propuesta de valor que le hacen al micronegocio en Colombia. Los puntos son los logos de cada entidad; un interruptor cambia a la vista de campañas activas con las miniaturas de sus banners. Cada ficha explica por qué la marca está en su cuadrante, la brecha que vive el cliente y la captura que lo sustenta. Mapa perceptual o matriz de posicionamiento con moodboard.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: lámina de estrategia de marca para decidir territorio frente al micronegocio
+   IDEA el mapa perceptual de un comité de marca, con la evidencia (logos y banners) puesta encima
+   PICTURE plano de 4 cuadrantes con los logos como puntos; interruptor a miniaturas de campañas
+   COLOUR blanco y tinta; cuadrantes en dos tintes suaves; tipos: azul banca, naranja microcrédito, morado digital de banco
+   TYPE Schibsted Grotesk 800 + Schibsted Grotesk
+   LAYOUT laptop: matriz 2/3 + ficha 1/3; teléfono: matriz cuadrada, ficha debajo */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6470,#9aa4b1);--rule:light-dark(#d9dde2,#2c333d);--q1:light-dark(#f3f6fb,#131922);--q2:light-dark(#fbf6f1,#1a1612);--card:light-dark(#ffffff,#141920);--trad:light-dark(#1f5fd6,#6d9bff);--micro:light-dark(#e2650f,#ff9a4d);--dig:light-dark(#7a2fd0,#b98bff);--gap:light-dark(#d12d5a,#ff6f95)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1360px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(28px,3.6vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+.lede{color:var(--mute);margin:0 0 16px;max-width:76ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-bottom:12px}
+.seg{display:grid;grid-auto-flow:column;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.seg button{font:inherit;font-size:15px;background:transparent;color:var(--ink);border:0;border-right:1px solid var(--rule);padding:10px 18px;cursor:pointer;min-height:44px}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute)}
+.legend span{display:flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
+.t-trad{background:var(--trad)}.t-micro{background:var(--micro)}.t-dig{background:var(--dig)}
+.find{font-size:18px;font-weight:600;margin:4px 0 14px;max-width:84ch}
+.main{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.fig{position:relative;aspect-ratio:1/1;max-height:840px;width:100%}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.pt{cursor:pointer}
+.pt:focus{outline:none}
+.pt:hover .ring,.pt:focus .ring{stroke:var(--ink);stroke-width:3}
+.card{border:1px solid var(--rule);border-radius:14px;padding:18px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);background:var(--card)}
+.card .hd{display:flex;gap:12px;align-items:center}
+.card .hd img{width:52px;height:52px;border-radius:50%;border:1px solid var(--rule)}
+.card h2{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;color:#fff;display:inline-block;margin-top:4px}
+.quad{font-size:14px;color:var(--mute);margin:10px 0 0}
+.quote{font-size:17px;font-weight:600;margin:12px 0 0;line-height:1.35}
+.card h3{font-size:13px;margin:14px 0 3px;color:var(--mute);font-weight:600}
+.card p{margin:0;font-size:15px}
+.thumbs{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.thumbs button{padding:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden;cursor:pointer;background:none;width:calc(50% - 4px)}
+.thumbs img{display:block;width:100%;height:auto}
+.dots{display:flex;gap:4px;align-items:center;font-size:13px;color:var(--mute)}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--rule);display:inline-block}
+.dots i.on{background:var(--ink)}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px;margin-top:34px}
+.q h3{font-size:21px;font-weight:800;letter-spacing:-.01em;margin:0}
+.q .def{margin:2px 0 8px;color:var(--mute)}
+.q .who{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.q .who button{display:flex;align-items:center;gap:6px;font:inherit;font-size:14px;background:var(--q1);border:1px solid var(--rule);border-radius:20px;padding:3px 10px 3px 3px;cursor:pointer;color:var(--ink)}
+.q .who img{width:24px;height:24px;border-radius:50%}
+.q .ins{font-size:15px;margin:0}
+.q .mood{font-size:14px;color:var(--mute);margin-top:6px}
+.find2{border-top:1px solid var(--rule);margin-top:34px;padding-top:24px}
+.find2 h2{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
+.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 26px}
+.fl h3{font-size:17px;margin:0 0 4px}
+.fl p{margin:0;color:var(--mute);font-size:15px}
+.small{font-size:13px;color:var(--mute);margin-top:22px}
+dialog{border:0;border-radius:14px;padding:0;max-width:min(980px,94vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog img{display:block;width:100%;height:auto}
+dialog .cap{padding:12px 16px;font-size:14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+dialog button{font:inherit;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:8px;padding:8px 14px;cursor:pointer}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.card{position:static}}
+@media(max-width:700px){.qs{grid-template-columns:minmax(0,1fr)}.fig{aspect-ratio:4/5}}
+</style>
+</head>
+<body>
+<div class="band">
+  <h1>Cómo le hablan al micronegocio: banca, microcrédito y soluciones digitales</h1>
+  <p class="lede">21 entidades ubicadas por su propuesta de valor al micronegocio, leída en su sitio web el 9 de diciembre de 2026. Toca un logo para ver por qué está ahí. El interruptor cambia a las campañas activas: cada banner va donde lo pone lo que él mismo promete, y la flecha roja marca cuando la campaña se aleja de la marca.</p>
+  <div class="bar">
+    <div class="seg" id="mode" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="true">Marcas</button><button data-m="campanas" aria-pressed="false">Campañas activas</button></div>
+    <div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño y opacidad: qué tan central es el micronegocio</span></div>
+  </div>
+  <p class="find" id="find"></p>
+  <div class="main">
+    <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div>
+    <aside class="card" id="card" aria-live="polite"></aside>
+  </div>
+  <section class="qs" id="qs" aria-label="Los cuatro cuadrantes"></section>
+  <section class="find2">
+    <h2>Lo que deja ver la matriz</h2>
+    <div class="fl">
+      <div><h3>Las microfinancieras se parten en dos bandos</h3><p>Mundo Mujer, Crezcamos y Contactar prometen que el negocio no caiga. Mibanco, Interactuar y Banco W prometen que crezca. Las seis acompañan, pero cuentan historias opuestas. Quien entre a competir en micro tiene que escoger una.</p></div>
+      <div><h3>Bancamía se pasó al lado de Nequi</h3><p>Su campaña es la app: "Crecer es sencillo con Bancamía en el bolsillo". Es la única microfinanciera en "El datáfono". Si sigue por ahí, el micro va a comparar app contra app, sin asesor de por medio.</p></div>
+      <div><h3>"El candado" está vacío</h3><p>Con Bre-B, cobrar ya no diferencia a nadie: diez entidades ofrecen QR o llaves. Cobrar sin miedo al fraude o al mal mes sí podría hacerlo, y ninguna marca que le hable al micro lo vende como algo que el tendero activa solo desde el celular.</p></div>
+      <div><h3>Nadie da respaldo desde el bolsillo donde se cobra</h3><p>Nequi y DaviPlata ven a diario el flujo de caja del micronegocio, que es justo el dato que permitiría prestarle sin facturas. No lo convierten en crédito para el negocio: DaviPlata ni siquiera tiene página de negocios (da error 404).</p></div>
+      <div><h3>La compañía se promete más de lo que se opera</h3><p>Bancoomeva dice "¡Aquí nunca estás solo!" y manda a descargar la app. Banco W promete "un Sí en tu bolsillo" y pide un año de negocio, facturas y cero reportes. Bancolombia ofrece ayuda por el sismo a través de "tu comercial", que el micro no tiene.</p></div>
+      <div><h3>El mismo micronegocio en todas las fotos</h3><p>El delantal y la tienda se repiten en casi todas las campañas. No aparecen el vendedor ambulante, la peluquería ni el taller. En varios bancos grandes, el protagonista de la foto es el banco y no el cliente.</p></div>
+    </div>
+    <p class="small">Método: un auditor de marca leyó las 23 capturas y los textos de cada sitio; un gerente de marca y un analista de CX discutieron los ejes. Se eligió el par Promesa × Rol porque es el único que no repite la división entre bancos y microfinancieras. Corte del 9 de diciembre de 2026, con campañas del sismo y de Navidad: conviene volver a medir en marzo. Las posiciones son una lectura experta de la evidencia, no una medición. Fuera del mapa: dale! Comercios, porque su página da error 404.</p>
+  </section>
+</div>
+<dialog id="dlg"><img id="dlgimg" alt=""><div class="cap"><span id="dlgcap"></span><button id="dlgx">Cerrar</button></div></dialog>
+
+<script>
+{
+const T={trad:"Banca tradicional",micro:"Microcrédito",dig:"Digital de un banco"};
+const AX={x:["Proteger lo que tienes","Hacerlo crecer"],y:["Herramienta","Compañía"],
+ q:["La mano tendida","El empujón","El candado","El datáfono"],
+ qd:["Estamos contigo para que el negocio no caiga.","Estamos contigo para que llegues más lejos.","Te damos con qué protegerte tú solo.","Te damos con qué vender más tú solo."],
+ qi:["La ocupan las microfinancieras de protección y los bancos que hablan del sismo. Mundo Mujer la prueba con un proceso: el analista va a la casa.","Interactuar tiene la idea más propia del mercado: 'los fans #1 de tu negocio'. Banco W y delamujer se quedan en el medio y no se distinguen.","Nadie que le hable al micronegocio está aquí. Solo DaviPlata, con 'confirma tus pagos con nuestro QR', toca un dolor real del mostrador.","Es el cuadrante más lleno: QR, datáfono y app. Con Bre-B todos dicen lo mismo, y aquí acaba de llegar Bancamía."]};
+// [id, nombre, tipo, x, y, centralidad 1-3, promesa (cita), por qué aquí, brecha que vive el cliente, cómo se entra, capturas]
+const D=[
+["bancolombia","Bancolombia Negocios","trad",-1,1,2,"Hoy ponemos lo que somos a tu servicio","Su campaña principal muestra voluntarios de camiseta amarilla descargando un camión para damnificados del sismo: protección y compañía. Más abajo, Wompi (cobrar con el celular al 1,98%) la jala hacia herramienta.","La ayuda se pide por 'tu comercial' u oficina, un canal que el micronegocio no tiene.","Comercial, oficina, teléfono; Wompi en app.",["bancolombia-negocios_01"]],
+["nequi","Nequi Negocios","dig",1,-1.5,3,"Recibe pagos, vende más, accede a crédito y administra tu negocio","Tenderos con el celular en la mano y nadie de la marca: herramienta pura para vender más. 'Nequi pa' pagar, Nequi Negocios pa' cobrar'.","Dice 'accede a crédito' pero no lo desarrolla: ve el flujo diario del negocio y no lo convierte en respaldo.","App, sin papeles; Escuela Nequi Negocios.",["nequi-negocios_01"]],
+["davivienda","Davivienda / Mi Negocio","trad",1.5,-1.5,2,"Con Mi Negocio aumente sus ventas","Todo apunta a vender más con medios de pago: 'Reciba pagos por cualquier medio y en minutos', 'Cobrar bien, CAE BIEN'. La marca no aparece al lado del cliente.","Pide persona natural con RUT y no ayuda a sacarlo. 'Deje de frenar sus ventas' le insinúa al micro que él es el freno.","App personal con RUT; pyme hasta 20 mil millones al año.",["davivienda-negocios_01","davivienda-negocios_02"]],
+["daviplata","DaviPlata negocios","dig",-.5,-2,1,"Aquí pensamos en tu seguridad: confirma tus pagos con nuestro QR","Su único mensaje de marca para el negocio es de seguridad; lo demás es una lista de funciones. 'Lleva tu negocio a otro nivel' se reduce a aumentar topes.","No tiene página de negocios (/negocios da 404): el micro que ya cobra con DaviPlata no tiene a dónde ir cuando quiere más.","Billetera sin papeles; menú dentro del sitio de personas.",["daviplata-negocios_01"]],
+["bbva","BBVA Empresas","trad",1,-1,2,"Cada vez tienes más motivos para usar tu QR Bre-B de BBVA","El héroe es el QR sobre la mesa del negocio: herramienta para vender. BBVA Spark, 'te impulsa a escalar', le suma algo de acompañamiento.","Los tent cards se piden desde la app: hay que ser cliente BBVA primero.","App BBVA; Spark para el que escala.",["bbva-empresas_01"]],
+["bogota","Banco de Bogotá Empresas","trad",-1,-1.5,1,"Primer ingreso al portal con código seguro","La promesa es operar seguro: portal, código, ciclos ACH. La foto es una ejecutiva frente al portal. Le habla a un tesorero, no a un tendero.","Siglas y jerga de tesorería: para el micro cada una dice 'esto no es para mí'.","Portal Conexión en Línea y Gerente de Relación.",["banco-de-bogota-empresas_01"]],
+["occidente","Occidente Empresas","trad",1.5,1,1,"Impulsa el potencial de tu empresa","'Únete a Tu Comunidad Empresarial': directivos planeando una jugada en un tablero, en un vestuario de fútbol. Compañía de club, para crecer.","La comunidad es para empresas con junta directiva; la oferta visible es pasarela, moneda extranjera y crédito constructor.","Hazte cliente; comunidad empresarial.",["banco-de-occidente-empresas_01"]],
+["popular","Banco Popular Pyme","trad",.5,-2,1,"Soluciones para tu negocio","Es un catálogo de productos con descripciones técnicas (capital de trabajo, crédito sobre cheque, leasing). El panadero de la foto es decorado.","Crédito sobre cheque y leasing inmobiliario en lenguaje técnico: no le habla al micro aunque lo muestre.","Zona transaccional; catálogo.",["banco-popular-pyme_01"]],
+["avvillas","AV Villas Empresas","trad",1,-.5,1,"Impulsa tu empresa haciendo equipo con ella","La 'co-equipera' es una tarjeta de crédito, no la marca. Agro-Renting promete maquinaria 'sin afectar tu flujo de caja'.","Todo termina en 'contacta a tu Gerente de Relación'.","Gerente de Relación; portal.",["av-villas-empresas_01"]],
+["cajasocial","Caja Social Empresarios","trad",-1,.5,2,"¡Cuentamiga está del lado de tu negocio!","'Su banco amigo' bajo el logo, franja de acompañamiento a damnificados del sismo, crédito para muebles del negocio. Es de los pocos que le dice 'empresario' al micro.","Su campaña principal es una tarjeta débito empresarial, mucho más fría que su marca.","Botón 'Solicitar Crédito Productivo'; WhatsApp.",["caja-social-microempresas_01"]],
+["agrario","Banco Agrario","trad",-.5,.5,2,"Quiero crecer mi actividad productiva","La primera solución visible es IIGRA, un incentivo para gestionar riesgos agropecuarios: protección. Promete 'atención especializada y permanente con servicio postventa'.","Siglas (IIGRA), GOV.CO y Banca Virtual: lenguaje institucional para el pequeño productor.","'Soy productor / Soy microempresario'; asistente Anita.",["banco-agrario_01"]],
+["bancoomeva","Bancoomeva Empresas","trad",.5,-1,1,"¡Aquí nunca estás solo!","El eslogan promete compañía, pero el acto es 'Haz lo que necesites sin salir de casa. Descarga ya tu app'. Se puntúa el acto.","La contradicción más limpia del mercado: compañía prometida, autoservicio entregado.","App Bancoomeva Móvil.",["bancoomeva-empresas_01"]],
+["serfinanza","Serfinanza","trad",-.5,-1.5,1,"Te invitamos a ser el primero en conocer nuestros cambios","La campaña anuncia tarifas nuevas. La oferta de empresas es factoring y confirming para proveedores de la cadena Olímpica.","Opera con corresponsales en unas 800 tiendas Olímpica e Ísimo (prensa) y no le dedica una línea al tendero.","Portal; factoring para proveedores.",["serfinanza_01"]],
+["bancow","Banco W","micro",1.5,.5,3,"Créditos flexibles para pequeños empresarios y emprendedores","'Fortalecer y hacer crecer tu negocio', con un hombre riendo con billetes. En el home navideño, 'juntos hacemos realidad grandes sueños' le pone la compañía.","Promete 'un Sí en tu bolsillo' y pide negocio con 1 año, facturas, referencias y cero reportes negativos.","Asesor personalizado; solicitud en línea.",["banco-w_01","banco-w_02"]],
+["bancamia","Bancamía","micro",1,-.5,3,"Crecer es sencillo con Bancamía en el bolsillo","La campaña es la app ('Recibe y envía dinero', 'Consulta tu saldo', Bre-B) en manos de la microempresaria. El acompañamiento queda debajo, fuera de la campaña.","Es la única que imprime una línea gratuita en el banner: cuida que la app no deje solo al cliente.","App con Bre-B; asesores; línea 01 8000.",["bancamia_01"]],
+["mundomujer","Banco Mundo Mujer","micro",-1.5,2,3,"Le damos la mano a Colombia","La asesora uniformada abraza a la clienta: es la única foto donde cliente y entidad están juntos. 'En los momentos difíciles la unión nos hace más fuertes'.","La marca más coherente: la promesa se prueba con un proceso, el analista visita la casa o el negocio.","Visita del analista; WhatsApp.",["banco-mundo-mujer_01"]],
+["contactar","Banco Contactar","micro",-.5,1.5,3,"Somos conexión para el progreso de Colombia","Asesor con tablet junto al caficultor en la finca; financiación sostenible, BioClima y microseguros. 'Progreso' en el titular la acerca al centro.","La cercanía se cae en pantalla: los íconos flotantes tapan el titular.","Asesoría técnica en finca; WhatsApp.",["banco-contactar_01"]],
+["delamujer","Fundación delamujer","micro",.5,.5,3,"Apoyamos tu negocio","'Club de Talentos: experiencias, formación y alianzas pensadas solo para ti'. Compañía de programa de lealtad, sin rostros: queda débil hacia los dos lados.","'Beneficios exclusivos' es lenguaje de tarjeta premium para quien ha vivido la exclusión; no dice cuánto, qué piden ni en cuánto tiempo.","Crédito en línea; club.",["fundacion-delamujer_01"]],
+["mibanco","Mibanco","micro",2,.5,3,"Tu progreso comienza con Mibanco","Dos microempresarios en contrapicado mirando al horizonte: la promesa de crecer más pura del set. 'Surte tu negocio', 'Mujeres Pa' Lante: nada la detiene'.","La compañía (WhatsApp con el chatbot Franco, capacitación) existe pero no está en la foto.","WhatsApp; más de 2.600 asesores; capacitación gratis.",["mibanco_01"]],
+["interactuar","Interactuar","micro",1,2,3,"El empujoncito que sí paga","'Más que dar créditos, somos los fans #1 de tu negocio'; 'Hablamos en tu idioma'; '¿Plata, conocimiento o que alguien te guíe?'. Compañía de hinchada para crecer.","Le dice 'empresario' al micro y lo ordena por etapa: es lo más cercano a acompañar el paso a lo formal.","Sucursal del empresario; WhatsApp; crédito en línea.",["interactuar_01"]],
+["crezcamos","Crezcamos","micro",-2,1,3,"Tu historia es nuestro propósito","Sus testimonios son de protección: seguro de hogar tras un incendio, seguro de lluvias para el agricultor, seguro de vida del transportador.","Su campaña principal le habla al ahorrador ('Tu CDT apoya negocios de verdad') y deja al micro como causa ajena. Es la brecha más larga del set.","'Soy Microempresario / Agroempresario'; app; WhatsApp.",["crezcamos_01"]]
+];
+// campañas: [archivo, id marca, x, y, quién sale, delantal]
+const C=[
+["bancolombia-negocios_01","bancolombia",-2,1.5,"El banco",0],["nequi-negocios_01","nequi",1,-1.5,"Cliente",1],["davivienda-negocios_01","davivienda",1.5,-1.5,"Cliente",1],["davivienda-negocios_02","davivienda",1,-1.5,"Clientes",0],
+["daviplata-negocios_01","daviplata",-.5,-2,"El banco",0],["bbva-empresas_01","bbva",1,-1,"Cliente",1],["banco-de-bogota-empresas_01","bogota",-1,-1.5,"Ejecutiva",0],["banco-de-occidente-empresas_01","occidente",1.5,1,"Directivos",0],
+["banco-popular-pyme_01","popular",.5,-2,"Cliente",1],["av-villas-empresas_01","avvillas",1,-.5,"Cliente",0],["caja-social-microempresas_01","cajasocial",.5,-1.5,"Producto",0],["banco-agrario_01","agrario",-.5,.5,"Cliente",0],
+["bancoomeva-empresas_01","bancoomeva",.5,-1,"Cliente",0],["serfinanza_01","serfinanza",-.5,-1.5,"Pareja (consumo)",0],["banco-w_01","bancow",1.5,-1,"Cliente",0],["banco-w_02","bancow",1,1,"Clientes",1],
+["bancamia_01","bancamia",1,-.5,"Cliente",0],["banco-mundo-mujer_01","mundomujer",-1.5,2,"Cliente y entidad",1],["banco-contactar_01","contactar",-.5,1.5,"Cliente y entidad",0],["fundacion-delamujer_01","delamujer",.5,.5,"Nadie",0],
+["mibanco_01","mibanco",2,.5,"Cliente",1],["interactuar_01","interactuar",1,2,"Cliente",0],["crezcamos_01","crezcamos",.5,-1.5,"Cliente",1]
+];
+const capFile={};
+const st={mode:"marcas",sel:"mundomujer"};
+try{if(location.hash==="#campanas")st.mode="campanas"}catch(e){}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byId=Object.fromEntries(D.map(d=>[d[0],d]));
+const qOf=(x,y)=>(y>0?0:2)+(x>0?1:0);
+const fig=$("fig"),svg=$("svg");
+function capPath(k){return "campanas/"+k+".jpg"}
+function fullPath(k){return capFile[k]||capPath(k)}
+$("mode").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.mode=b.dataset.m;try{history.replaceState(null,"","#"+st.mode)}catch(err){}render()};
+svg.addEventListener("click",e=>{const g=e.target.closest("[data-id]");if(!g)return;if(g.dataset.cap){openCap(g.dataset.cap)}st.sel=g.dataset.id;render()});
+svg.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const g=e.target.closest("[data-id]");if(!g)return;e.preventDefault();st.sel=g.dataset.id;render()});
+function openCap(k){const c=C.find(c=>c[0]===k);$("dlgimg").src=capPath(k);$("dlgimg").alt="Campaña de "+(byId[c[1]]||[,""])[1];$("dlgcap").textContent=`${byId[c[1]][1]} · quién sale: ${c[4]}${c[5]?" · con delantal":""} · captura del 9 dic 2026`;try{$("dlg").showModal()}catch(e){}}
+$("dlgx").onclick=()=>$("dlg").close();
+document.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openCap(b.dataset.open);const s=e.target.closest("[data-sel]");if(s){st.sel=s.dataset.sel;render();try{$("card").scrollIntoView({behavior:"smooth",block:"nearest"})}catch(err){}}});
+const ctx=document.createElement("canvas").getContext("2d");
+function draw(){
+ const W=fig.clientWidth,H=fig.clientHeight,sm=W<520;
+ const qf=sm?13:16,fs=sm?12:13;
+ const m={l:4,r:4,t:qf+fs+22,b:qf+2*fs+34};
+ const pw=W-m.l-m.r,ph=H-m.t-m.b,cx=m.l+pw/2,cy=m.t+ph/2;
+ const X=v=>cx+v/2.5*(pw/2),Y=v=>cy-v/2.5*(ph/2);
+ let s=`<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--gap)"/></marker></defs>`;
+ s+=`<rect x="${m.l}" y="${m.t}" width="${pw/2}" height="${ph/2}" fill="var(--q1)"/><rect x="${cx}" y="${m.t}" width="${pw/2}" height="${ph/2}" fill="var(--q2)"/><rect x="${m.l}" y="${cy}" width="${pw/2}" height="${ph/2}" fill="var(--q2)"/><rect x="${cx}" y="${cy}" width="${pw/2}" height="${ph/2}" fill="var(--q1)"/>`;
+ s+=`<g font-weight="800" font-size="${qf}" fill="var(--mute)"><text x="${m.l}" y="${qf}">${AX.q[0]}</text><text x="${m.l+pw}" y="${qf}" text-anchor="end">${AX.q[1]}</text><text x="${m.l}" y="${H-4}">${AX.q[2]}</text><text x="${m.l+pw}" y="${H-4}" text-anchor="end">${AX.q[3]}</text></g>`;
+ s+=`<g stroke="var(--ink)" stroke-width="1.5"><line x1="${m.l}" y1="${cy}" x2="${m.l+pw}" y2="${cy}"/><line x1="${cx}" y1="${m.t}" x2="${cx}" y2="${m.t+ph}"/></g>`;
+ s+=`<g font-size="${fs}" font-weight="600" fill="var(--ink)"><text x="${m.l}" y="${m.t+ph+fs+6}">← ${AX.x[0]}</text><text x="${m.l+pw}" y="${m.t+ph+fs+6}" text-anchor="end">${AX.x[1]} →</text><text x="${cx}" y="${m.t-8}" text-anchor="middle">↑ ${AX.y[1]}</text><text x="${cx}" y="${m.t+ph+2*fs+12}" text-anchor="middle">↓ ${AX.y[0]}</text></g>`;
+ if(st.mode==="marcas"){
+  const R=c=>(sm?[0,9,12,15]:[0,13,17,21])[c];
+  const pts=D.map((d,j)=>({d,r:R(d[5]),x:X(d[3])+Math.cos(j*2.4)*4,y:Y(d[4])+Math.sin(j*2.4)*4,sx:d[3]>0,sy:d[4]>0}));
+  relax(pts,(a,b)=>a.r+b.r+(sm?4:8),m,pw,ph,cx,cy);
+  ctx.font=`600 ${fs-1}px "Schibsted Grotesk",system-ui,sans-serif`;
+  const lb=labels(pts,fs-1,m,pw,ph);
+  s+=pts.map((p,i)=>{const d=p.d,sel=d[0]===st.sel,op=d[5]===1?.5:1,r=p.r+(sel?3:0),b=lb[i];
+   const tx=b.an==="start"?b.b[0]:b.an==="end"?b.b[2]:(b.b[0]+b.b[2])/2;
+   return `<g class="pt" tabindex="0" role="button" data-id="${d[0]}" aria-label="${esc(d[1])}" opacity="${op}"><circle cx="${p.x}" cy="${p.y}" r="${r+3}" fill="var(--${d[2]})"/><image href="logos/${d[0]}.png" x="${p.x-r}" y="${p.y-r}" width="${2*r}" height="${2*r}"/><circle class="ring" cx="${p.x}" cy="${p.y}" r="${r+3}" fill="none" stroke="${sel?"var(--ink)":"none"}" stroke-width="3"/><text x="${tx}" y="${b.b[3]-3}" font-size="${fs-1}" font-weight="${sel?800:600}" fill="var(--ink)" text-anchor="${b.an}">${esc(d[1].replace(/ (Negocios|Empresas|Pyme|negocios)$/,"").replace(" / Mi Negocio",""))}</text></g>`}).join("");
+ }else{
+  const tw=sm?56:Math.min(92,Math.round(W*.105)),th=Math.round(tw*.62);
+  const pts=C.map((c,j)=>({c,x:X(c[2])+Math.cos(j*2.4)*5,y:Y(c[3])+Math.sin(j*2.4)*5,sx:c[2]>0,sy:c[3]>0,w:tw,h:th}));
+  relaxRect(pts,m,pw,ph,cx,cy);
+  // gaps: brand -> campaign when distance >= 1
+  pts.forEach(p=>{const d=byId[p.c[1]],dist=Math.hypot(d[3]-p.c[2],d[4]-p.c[3]);if(dist>=1){const bx=X(d[3]),by=Y(d[4]);s+=`<g opacity=".95"><circle cx="${bx}" cy="${by}" r="${sm?9:12}" fill="var(--bg)" stroke="var(--gap)" stroke-width="2" stroke-dasharray="3 2"/><image href="logos/${d[0]}.png" x="${bx-(sm?7:10)}" y="${by-(sm?7:10)}" width="${sm?14:20}" height="${sm?14:20}"/><line x1="${bx}" y1="${by}" x2="${p.x}" y2="${p.y}" stroke="var(--gap)" stroke-width="2" marker-end="url(#ar)"/></g>`}});
+  s+=pts.map(p=>{const d=byId[p.c[1]],sel=d[0]===st.sel;
+   return `<g class="pt" tabindex="0" role="button" data-id="${d[0]}" data-cap="${p.c[0]}" aria-label="Campaña de ${esc(d[1])}"><rect x="${p.x-p.w/2-2}" y="${p.y-p.h/2-2}" width="${p.w+4}" height="${p.h+4}" rx="5" fill="var(--${d[2]})"/><image href="${capPath(p.c[0])}" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" preserveAspectRatio="xMidYMid slice"/><rect class="ring" x="${p.x-p.w/2-2}" y="${p.y-p.h/2-2}" width="${p.w+4}" height="${p.h+4}" rx="5" fill="none" stroke="${sel?"var(--ink)":"none"}" stroke-width="3"/><image href="logos/${d[0]}.png" x="${p.x+p.w/2-14}" y="${p.y-p.h/2-8}" width="20" height="20"/></g>`}).join("");
+ }
+ svg.innerHTML=s;
+}
+function relax(pts,minD,m,pw,ph,cx,cy){for(let it=0;it<220;it++){for(let i=0;i<pts.length;i++)for(let k=i+1;k<pts.length;k++){const p=pts[i],q=pts[k];let dx=q.x-p.x,dy=q.y-p.y,dd=Math.hypot(dx,dy)||.01,md=minD(p,q);if(dd<md){const f=(md-dd)/2/dd;p.x-=dx*f;p.y-=dy*f;q.x+=dx*f;q.y+=dy*f}}
+ pts.forEach(p=>{const r=p.r||0;p.x=Math.max(m.l+r+4,Math.min(m.l+pw-r-4,p.x));p.y=Math.max(m.t+r+4,Math.min(m.t+ph-r-4,p.y));p.x=p.sx?Math.max(cx+r+4,p.x):Math.min(cx-r-4,p.x);p.y=p.sy?Math.min(cy-r-4,p.y):Math.max(cy+r+4,p.y)})}}
+function relaxRect(pts,m,pw,ph,cx,cy){for(let it=0;it<900;it++){for(let i=0;i<pts.length;i++)for(let k=i+1;k<pts.length;k++){const p=pts[i],q=pts[k];const ox=(p.w+q.w)/2+8-Math.abs(q.x-p.x),oy=(p.h+q.h)/2+8-Math.abs(q.y-p.y);if(ox>0&&oy>0){const jx=(q.x===p.x?((i+k)%2?1:-1):(q.x>p.x?1:-1)),jy=(q.y===p.y?((i*k)%2?1:-1):(q.y>p.y?1:-1));if(ox<oy){const s=jx*ox*.5;p.x-=s;q.x+=s;const t=jy*oy*.08;p.y-=t;q.y+=t}else{const s=jy*oy*.5;p.y-=s;q.y+=s;const t=jx*ox*.08;p.x-=t;q.x+=t}}}
+ pts.forEach(p=>{const hw=p.w/2+3,hh=p.h/2+3;p.x=Math.max(m.l+hw,Math.min(m.l+pw-hw,p.x));p.y=Math.max(m.t+hh,Math.min(m.t+ph-hh,p.y));p.x=p.sx?Math.max(cx+hw,p.x):Math.min(cx-hw,p.x);p.y=p.sy?Math.min(cy-hh,p.y):Math.max(cy+hh,p.y)})}}
+function labels(pts,lf,m,pw,ph){const hit=(b,c)=>b[0]<c[2]&&b[2]>c[0]&&b[1]<c[3]&&b[3]>c[1];const boxes=pts.map(p=>[p.x-p.r-3,p.y-p.r-3,p.x+p.r+3,p.y+p.r+3]);
+ const place=o=>{const placed=[],res=new Map();let tot=0;o.forEach(p=>{const nm=p.d[1].replace(/ (Negocios|Empresas|Pyme|negocios)$/,"").replace(" / Mi Negocio",""),w=ctx.measureText(nm).width+4,h=lf+2,cs=[];[p.r+6,p.r+16].forEach(g=>cs.push([p.x+g,p.y-h/2,"start"],[p.x-g-w,p.y-h/2,"end"],[p.x-w/2,p.y-g-h,"middle"],[p.x-w/2,p.y+g,"middle"],[p.x+g-4,p.y-g-h+6,"start"],[p.x+g-4,p.y+g-6,"start"],[p.x-g-w+4,p.y-g-h+6,"end"],[p.x-g-w+4,p.y+g-6,"end"]));
+  let best=null,bs=1e9;cs.forEach(([x0,y0,an],ci)=>{const b=[x0,y0,x0+w,y0+h];let sc=ci>=8?1:0;if(b[0]<m.l||b[2]>m.l+pw||b[1]<m.t||b[3]>m.t+ph)sc+=50;placed.forEach(c=>{if(hit(b,c))sc+=10});boxes.forEach(c=>{if(hit(b,c))sc+=10});if(sc<bs){bs=sc;best={b,an}}});tot+=bs;placed.push(best.b);res.set(p,best)});return{tot,res}};
+ const os=[pts.slice(),pts.slice().reverse(),pts.slice().sort((a,b)=>a.y-b.y),pts.slice().sort((a,b)=>a.x-b.x)];for(let k=0;k<6;k++){const o=pts.slice();let z=k+3;o.sort(()=>((z=z*16807%2147483647)/2147483647)-.5);os.push(o)}
+ let best=null;os.forEach(o=>{const r=place(o);if(!best||r.tot<best.tot)best=r});return pts.map(p=>best.res.get(p))}
+function render(){
+ document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
+ $("find").textContent=st.mode==="marcas"?"Las microfinancieras se parten entre proteger y hacer crecer; los bancos se quedan casi todos en herramienta, y nadie que le hable al micronegocio ocupa \"El candado\".":"Las flechas rojas marcan las campañas que se alejan de su marca: Crezcamos, Caja Social, Banco W y Bancolombia dicen en su banner otra cosa que en su propuesta.";
+ draw();
+ const d=byId[st.sel]||D[0],qi=qOf(d[3],d[4]);
+ const cen=["","Casi no le habla al micronegocio","El micronegocio es un segmento dentro de un portafolio amplio","El micronegocio es su razón de ser"][d[5]];
+ $("card").innerHTML=`<div class="hd"><img src="logos/${d[0]}.png" alt=""><div><h2>${esc(d[1])}</h2><span class="tag t-${d[2]}">${T[d[2]]}</span></div></div>
+  <p class="quad">Cuadrante: <b>${AX.q[qi]}</b> · ${d[3]>0?"hacerlo crecer":"proteger"} y ${d[4]>0?"compañía":"herramienta"}</p>
+  <p class="quote">“${esc(d[6])}”</p>
+  <h3>Por qué está aquí</h3><p>${esc(d[7])}</p>
+  <h3>Lo que vive el cliente</h3><p>${esc(d[8])}</p>
+  <h3>Cómo se entra</h3><p>${esc(d[9])}</p>
+  <h3>Centralidad del micronegocio</h3><div class="dots">${[1,2,3].map(i=>`<i class="${i<=d[5]?"on":""}"></i>`).join("")}<span>${cen}</span></div>
+  <h3>Evidencia (toca para ampliar)</h3><div class="thumbs">${d[10].map(k=>`<button data-open="${k}" aria-label="Ver captura"><img src="${capPath(k)}" alt="Captura de ${esc(d[1])}" loading="lazy"></button>`).join("")}</div>`;
+ const cell=[[],[],[],[]];D.forEach(x=>cell[qOf(x[3],x[4])].push(x));
+ const cc=[[],[],[],[]];C.forEach(c=>cc[qOf(c[2],c[3])].push(c));
+ $("qs").innerHTML=AX.q.map((n,k)=>`<div class="q"><h3>${n}</h3><p class="def">${AX.qd[k]}</p><div class="who">${cell[k].map(x=>`<button data-sel="${x[0]}"><img src="logos/${x[0]}.png" alt="">${esc(x[1].replace(/ (Negocios|Empresas|Pyme|negocios)$/,"").replace(" / Mi Negocio",""))}</button>`).join("")}</div><p class="ins">${AX.qi[k]}</p><p class="mood">Campañas en este cuadrante: ${cc[k].length}. Con delantal: ${cc[k].filter(c=>c[5]).length}. Con el banco en la foto: ${cc[k].filter(c=>/banco|entidad|Ejecutiva/i.test(c[4])).length}.</p></div>`).join("");
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+render();
+}
+</script>
+</body>
+</html>
