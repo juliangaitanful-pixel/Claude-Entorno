@@ -127,102 +127,208 @@
  },
  "1": {
   "0": {
-   "criterio": "El estudio no preguntó si quieren aprender con otros empresarios: no hay dato.",
-   "items": [],
-   "cat": ""
-  },
-  "1": {
-   "criterio": "El estudio no preguntó si quieren aprender el oficio con pares: no hay dato.",
-   "items": [],
-   "cat": ""
-  },
-  "2": {
-   "criterio": "Para tomar crédito piden capacitación o educación financiera.",
+   "cat": "Atributos",
+   "criterio": "Piden capacitación o educación para el crédito o el ahorro. El estudio no dice si lo prefieren con un asesor o entre pares; por eso aparecen en los dos.",
    "items": [
     [
      "taller",
-     "Valora en el crédito: Claridad en tasas, plazos y costos, más capacitación."
+     "Crédito: Claridad en tasas, plazos y costos, más capacitación."
+    ],
+    [
+     "tendero",
+     "Ahorro: Capacitación y orientación sobre ahorro formal."
     ],
     [
      "ropa",
-     "Valora en el crédito: Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."
+     "Crédito: Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."
     ],
     [
      "ferreteria",
-     "Valora en el crédito: Tasas, plazos y costos, junto con capacitación."
-    ],
-    [
-     "plaza",
-     "Valora en el crédito: Capacitación para un uso responsable del crédito."
-    ],
-    [
-     "cafe",
-     "Valora en el crédito: Capacitación sobre uso responsable del crédito."
-    ],
-    [
-     "obra",
-     "Valora en el crédito: Claridad en tasas, plazos y costos, más capacitación."
-    ],
-    [
-     "domiciliario",
-     "Valora en el crédito: Capacitación sobre uso responsable del crédito y del endeudamiento."
-    ],
-    [
-     "mototaxi",
-     "Valora en el crédito: Capacitación sobre uso responsable del crédito y endeudamiento."
-    ],
-    [
-     "panaderia",
-     "Valora en el crédito: Educación financiera sobre uso responsable del crédito."
-    ],
-    [
-     "confeccion",
-     "Valora en el crédito: Capacitación sobre uso responsable del crédito."
-    ],
-    [
-     "artesano",
-     "Valora en el crédito: Tasas, plazos, costos y capacitación."
-    ],
-    [
-     "peluqueria",
-     "Valora en el crédito: Educación financiera sobre uso responsable del crédito."
-    ],
-    [
-     "bar",
-     "Valora en el crédito: Educación sobre uso responsable del crédito."
-    ],
-    [
-     "hospedaje",
-     "Valora en el crédito: Tasas, plazos y costos claros, con educación financiera."
-    ],
-    [
-     "ambulante",
-     "Valora en el crédito: Información clara de requisitos y trámites, con capacitación."
-    ]
-   ],
-   "cat": "Crédito"
-  },
-  "3": {
-   "criterio": "Son del clúster agrícola y rural, para el que el estudio recomienda asistencia técnica en el territorio.",
-   "items": [
-    [
-     "pecuario",
-     "Clúster de economías agrícolas y rurales."
+     "Crédito: Tasas, plazos y costos, junto con capacitación. · Ahorro: Capacitación sobre ahorro formal."
     ],
     [
      "acuicultor",
-     "Clúster de economías agrícolas y rurales."
+     "Ahorro: Capacitación sobre ahorro formal."
     ],
     [
      "plaza",
-     "Clúster de economías agrícolas y rurales."
+     "Crédito: Capacitación para un uso responsable del crédito."
     ],
     [
      "cafe",
-     "Clúster de economías agrícolas y rurales."
+     "Crédito: Capacitación sobre uso responsable del crédito."
+    ],
+    [
+     "obra",
+     "Crédito: Claridad en tasas, plazos y costos, más capacitación."
+    ],
+    [
+     "domiciliario",
+     "Crédito: Capacitación sobre uso responsable del crédito y del endeudamiento."
+    ],
+    [
+     "mototaxi",
+     "Crédito: Capacitación sobre uso responsable del crédito y endeudamiento. · Ahorro: Educación sobre ahorro formal; costos y rendimientos."
+    ],
+    [
+     "reciclaje",
+     "Ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "panaderia",
+     "Crédito: Educación financiera sobre uso responsable del crédito. · Ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "platos",
+     "Ahorro: Capacitación sobre productos de ahorro."
+    ],
+    [
+     "confeccion",
+     "Crédito: Capacitación sobre uso responsable del crédito. · Ahorro: Educación sobre ahorro formal."
+    ],
+    [
+     "artesano",
+     "Crédito: Tasas, plazos, costos y capacitación. · Ahorro: Capacitación y seguridad del dinero."
+    ],
+    [
+     "peluqueria",
+     "Crédito: Educación financiera sobre uso responsable del crédito."
+    ],
+    [
+     "bar",
+     "Crédito: Educación sobre uso responsable del crédito. · Ahorro: Información y capacitación sobre ahorro formal."
+    ],
+    [
+     "hospedaje",
+     "Crédito: Tasas, plazos y costos claros, con educación financiera."
+    ],
+    [
+     "ambulante",
+     "Crédito: Información clara de requisitos y trámites, con capacitación. · Ahorro: Capacitación sobre alternativas de ahorro formal."
     ]
-   ],
-   "cat": "Recomendación del estudio"
+   ]
+  },
+  "1": {
+   "cat": "Atributos",
+   "criterio": "Son oficios y talleres que piden capacitación en algún producto. El estudio no dice si lo prefieren con un asesor o entre pares; por eso aparecen en los dos.",
+   "items": [
+    [
+     "taller",
+     "Crédito: Claridad en tasas, plazos y costos, más capacitación. · Seguros: Capacitación y educación financiera sobre seguros."
+    ],
+    [
+     "obra",
+     "Crédito: Claridad en tasas, plazos y costos, más capacitación. · Seguros: Claridad en costos, coberturas y exclusiones, más capacitación."
+    ],
+    [
+     "reciclaje",
+     "Ahorro: Capacitación sobre ahorro formal."
+    ],
+    [
+     "confeccion",
+     "Crédito: Capacitación sobre uso responsable del crédito. · Ahorro: Educación sobre ahorro formal. · Seguros: Capacitación sobre tipos y beneficios de seguros."
+    ],
+    [
+     "artesano",
+     "Crédito: Tasas, plazos, costos y capacitación. · Ahorro: Capacitación y seguridad del dinero. · Seguros: Beneficios, coberturas y procedimientos, con capacitación."
+    ],
+    [
+     "peluqueria",
+     "Crédito: Educación financiera sobre uso responsable del crédito."
+    ],
+    [
+     "hospedaje",
+     "Crédito: Tasas, plazos y costos claros, con educación financiera."
+    ]
+   ]
+  },
+  "2": {
+   "cat": "Atributos",
+   "criterio": "Para el crédito piden capacitación o educación financiera.",
+   "items": [
+    [
+     "taller",
+     "Crédito: Claridad en tasas, plazos y costos, más capacitación."
+    ],
+    [
+     "ropa",
+     "Crédito: Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."
+    ],
+    [
+     "ferreteria",
+     "Crédito: Tasas, plazos y costos, junto con capacitación."
+    ],
+    [
+     "plaza",
+     "Crédito: Capacitación para un uso responsable del crédito."
+    ],
+    [
+     "cafe",
+     "Crédito: Capacitación sobre uso responsable del crédito."
+    ],
+    [
+     "obra",
+     "Crédito: Claridad en tasas, plazos y costos, más capacitación."
+    ],
+    [
+     "domiciliario",
+     "Crédito: Capacitación sobre uso responsable del crédito y del endeudamiento."
+    ],
+    [
+     "mototaxi",
+     "Crédito: Capacitación sobre uso responsable del crédito y endeudamiento."
+    ],
+    [
+     "panaderia",
+     "Crédito: Educación financiera sobre uso responsable del crédito."
+    ],
+    [
+     "confeccion",
+     "Crédito: Capacitación sobre uso responsable del crédito."
+    ],
+    [
+     "artesano",
+     "Crédito: Tasas, plazos, costos y capacitación."
+    ],
+    [
+     "peluqueria",
+     "Crédito: Educación financiera sobre uso responsable del crédito."
+    ],
+    [
+     "bar",
+     "Crédito: Educación sobre uso responsable del crédito."
+    ],
+    [
+     "hospedaje",
+     "Crédito: Tasas, plazos y costos claros, con educación financiera."
+    ],
+    [
+     "ambulante",
+     "Crédito: Información clara de requisitos y trámites, con capacitación."
+    ]
+   ]
+  },
+  "3": {
+   "cat": "Atributos y clúster",
+   "criterio": "Son del clúster agrícola y rural, para el que el estudio recomienda asistencia técnica en el territorio, y piden capacitación.",
+   "items": [
+    [
+     "pecuario",
+     "Seguros: Capacitación para entender y usar los seguros."
+    ],
+    [
+     "acuicultor",
+     "Ahorro: Capacitación sobre ahorro formal. · Seguros: Educación financiera sobre seguros."
+    ],
+    [
+     "plaza",
+     "Crédito: Capacitación para un uso responsable del crédito. · Seguros: Beneficios de estar asegurado y capacitación."
+    ],
+    [
+     "cafe",
+     "Crédito: Capacitación sobre uso responsable del crédito. · Seguros: Capacitación sobre uso y beneficios de los seguros."
+    ]
+   ]
   }
  },
  "2": {
@@ -417,184 +523,236 @@
  },
  "3": {
   "0": {
+   "cat": "Atributos",
    "criterio": "Piden programas, incentivos o beneficios por usar pagos digitales.",
    "items": [
     [
      "peluqueria",
-     "Valora en pagos: Programas de apoyo, incentivos o beneficios por usar pagos digitales."
+     "Pagos: Programas de apoyo, incentivos o beneficios por usar pagos digitales."
     ],
     [
      "hospedaje",
-     "Valora en pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."
+     "Pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."
     ],
     [
      "ambulante",
-     "Valora en pagos: Programas de apoyo e incentivos por usar pagos digitales."
+     "Pagos: Programas de apoyo e incentivos por usar pagos digitales."
     ]
-   ],
-   "cat": "Pagos"
+   ]
   },
   "1": {
-   "criterio": "Para ahorrar piden capacitación o educación.",
+   "cat": "Atributos",
+   "criterio": "Para el ahorro piden capacitación o educación: quieren aprender a manejar la plata.",
    "items": [
     [
      "tendero",
-     "Valora en el ahorro: Capacitación y orientación sobre ahorro formal."
+     "Ahorro: Capacitación y orientación sobre ahorro formal."
     ],
     [
      "ferreteria",
-     "Valora en el ahorro: Capacitación sobre ahorro formal."
+     "Ahorro: Capacitación sobre ahorro formal."
     ],
     [
      "acuicultor",
-     "Valora en el ahorro: Capacitación sobre ahorro formal."
+     "Ahorro: Capacitación sobre ahorro formal."
     ],
     [
      "mototaxi",
-     "Valora en el ahorro: Educación sobre ahorro formal; costos y rendimientos."
+     "Ahorro: Educación sobre ahorro formal; costos y rendimientos."
     ],
     [
      "reciclaje",
-     "Valora en el ahorro: Capacitación sobre ahorro formal."
+     "Ahorro: Capacitación sobre ahorro formal."
     ],
     [
      "panaderia",
-     "Valora en el ahorro: Capacitación sobre ahorro formal."
+     "Ahorro: Capacitación sobre ahorro formal."
     ],
     [
      "platos",
-     "Valora en el ahorro: Capacitación sobre productos de ahorro."
+     "Ahorro: Capacitación sobre productos de ahorro."
     ],
     [
      "confeccion",
-     "Valora en el ahorro: Educación sobre ahorro formal."
+     "Ahorro: Educación sobre ahorro formal."
     ],
     [
      "artesano",
-     "Valora en el ahorro: Capacitación y seguridad del dinero."
+     "Ahorro: Capacitación y seguridad del dinero."
     ],
     [
      "bar",
-     "Valora en el ahorro: Información y capacitación sobre ahorro formal."
+     "Ahorro: Información y capacitación sobre ahorro formal."
     ],
     [
      "ambulante",
-     "Valora en el ahorro: Capacitación sobre alternativas de ahorro formal."
+     "Ahorro: Capacitación sobre alternativas de ahorro formal."
     ]
-   ],
-   "cat": "Ahorro"
+   ]
   },
   "2": {
-   "criterio": "En pagos piden seguridad y orientación contra fraudes.",
+   "cat": "Atributos",
+   "criterio": "En pagos piden seguridad contra fraudes o costos bajos: lo resuelven con herramientas y contenidos por su cuenta.",
    "items": [
     [
      "taller",
-     "Valora en pagos: Seguridad y protección frente a fraudes."
+     "Pagos: Seguridad y protección frente a fraudes."
     ],
     [
-     "ferreteria",
-     "Valora en pagos: Seguridad y cómo evitar fraudes."
-    ],
-    [
-     "tecno",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "pecuario",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "acuicultor",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "plaza",
-     "Valora en pagos: Seguridad y orientación contra fraudes."
-    ],
-    [
-     "obra",
-     "Valora en pagos: Seguridad y orientación contra fraudes."
-    ],
-    [
-     "reciclaje",
-     "Valora en pagos: Seguridad y orientación contra fraudes."
-    ],
-    [
-     "panaderia",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "platos",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "confeccion",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "carpinteria",
-     "Valora en pagos: Seguridad y cómo evitar fraudes."
-    ],
-    [
-     "artesano",
-     "Valora en pagos: Seguridad y prevención de fraudes."
-    ],
-    [
-     "chance",
-     "Valora en pagos: Seguridad y orientación contra fraudes."
-    ],
-    [
-     "bar",
-     "Valora en pagos: Orientación sobre uso seguro."
-    ],
-    [
-     "hospedaje",
-     "Valora en pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."
-    ],
-    [
-     "restaurante",
-     "Valora en pagos: Seguridad y orientación contra fraudes."
-    ]
-   ],
-   "cat": "Pagos"
-  },
-  "3": {
-   "criterio": "Para ahorrar piden información para decidir solos: beneficios, productos, costos y rendimientos.",
-   "items": [
-    [
-     "taller",
-     "Valora en el ahorro: Bajos costos y comisiones, rendimientos atractivos."
+     "tendero",
+     "Pagos: Bajos costos; comisiones reducidas o nulas por transacción."
     ],
     [
      "ropa",
-     "Valora en el ahorro: Beneficios y seguridad de ahorrar en entidades frente al efectivo."
+     "Pagos: Bajos costos y comisiones."
+    ],
+    [
+     "ferreteria",
+     "Pagos: Seguridad y cómo evitar fraudes."
     ],
     [
      "tecno",
-     "Valora en el ahorro: Beneficios de ahorrar en entidades frente al efectivo."
+     "Pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "pecuario",
+     "Pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "acuicultor",
+     "Pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "plaza",
+     "Pagos: Seguridad y orientación contra fraudes."
     ],
     [
      "obra",
-     "Valora en el ahorro: Claridad en costos, comisiones y rendimientos."
+     "Pagos: Seguridad y orientación contra fraudes."
     ],
     [
      "domiciliario",
-     "Valora en el ahorro: Información sobre ahorro formal, costos y rendimientos."
+     "Pagos: Costos y comisiones de cada medio de pago."
+    ],
+    [
+     "mototaxi",
+     "Pagos: Claridad en costos y comisiones."
+    ],
+    [
+     "reciclaje",
+     "Pagos: Seguridad y orientación contra fraudes."
+    ],
+    [
+     "panaderia",
+     "Pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "platos",
+     "Pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "confeccion",
+     "Pagos: Seguridad y prevención de fraudes."
     ],
     [
      "carpinteria",
-     "Valora en el ahorro: Tipos de productos de ahorro disponibles."
+     "Pagos: Seguridad y cómo evitar fraudes."
     ],
     [
-     "peluqueria",
-     "Valora en el ahorro: Beneficios de ahorrar en entidades frente al efectivo."
+     "artesano",
+     "Pagos: Seguridad y prevención de fraudes."
+    ],
+    [
+     "chance",
+     "Pagos: Seguridad y orientación contra fraudes."
+    ],
+    [
+     "bar",
+     "Pagos: Orientación sobre uso seguro."
     ],
     [
      "hospedaje",
-     "Valora en el ahorro: Conocer los productos de ahorro disponibles."
+     "Pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."
+    ],
+    [
+     "restaurante",
+     "Pagos: Seguridad y orientación contra fraudes."
     ]
-   ],
-   "cat": "Ahorro"
+   ]
+  },
+  "3": {
+   "cat": "Atributos",
+   "criterio": "No piden capacitación sino información para decidir solos: claridad en tasas, costos, coberturas o productos.",
+   "items": [
+    [
+     "tendero",
+     "Crédito: Tasas competitivas, plazos flexibles, costos claros y asequibles."
+    ],
+    [
+     "ropa",
+     "Seguros: Tipos de seguros y beneficios de estar asegurado."
+    ],
+    [
+     "tecno",
+     "Crédito: Tasas competitivas, plazos flexibles y costos claros. · Ahorro: Beneficios de ahorrar en entidades frente al efectivo. · Seguros: Costos, coberturas y exclusiones."
+    ],
+    [
+     "pecuario",
+     "Crédito: Tasas competitivas, plazos adecuados, costos claros."
+    ],
+    [
+     "acuicultor",
+     "Crédito: Tasas competitivas, plazos adecuados, costos claros."
+    ],
+    [
+     "plaza",
+     "Ahorro: Ventajas de ahorrar en entidades frente al efectivo."
+    ],
+    [
+     "obra",
+     "Ahorro: Claridad en costos, comisiones y rendimientos."
+    ],
+    [
+     "domiciliario",
+     "Ahorro: Información sobre ahorro formal, costos y rendimientos. · Seguros: Información clara de costos, coberturas y exclusiones."
+    ],
+    [
+     "mototaxi",
+     "Seguros: Información clara de costos, coberturas y exclusiones."
+    ],
+    [
+     "reciclaje",
+     "Crédito: Claridad en tasas, plazos y costos. · Seguros: Beneficios de estar asegurado."
+    ],
+    [
+     "panaderia",
+     "Seguros: Beneficios de tener un seguro."
+    ],
+    [
+     "platos",
+     "Crédito: Información clara de tasas, plazos y costos. · Seguros: Costos, coberturas, exclusiones y beneficios claros."
+    ],
+    [
+     "carpinteria",
+     "Ahorro: Tipos de productos de ahorro disponibles. · Seguros: Beneficios de tener un seguro."
+    ],
+    [
+     "peluqueria",
+     "Ahorro: Beneficios de ahorrar en entidades frente al efectivo."
+    ],
+    [
+     "chance",
+     "Crédito: Tasas, plazos y costos claros, acordes a su capacidad de pago. · Seguros: Costos, coberturas, exclusiones y beneficios claros."
+    ],
+    [
+     "hospedaje",
+     "Ahorro: Conocer los productos de ahorro disponibles. · Seguros: Coberturas, riesgos, montos y tiempos de respuesta claros."
+    ],
+    [
+     "restaurante",
+     "Crédito: Información clara de tasas, plazos y costos."
+    ]
+   ]
   }
  }
 }
