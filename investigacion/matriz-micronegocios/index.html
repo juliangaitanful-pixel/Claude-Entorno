@@ -44,7 +44,7 @@ details.how[open]>summary{background:var(--soft)}
 .sechd b{font-size:15px}
 .sechd span{font-size:13px;color:var(--mute)}
 .bar100{display:flex;gap:3px;height:20px}
-.bar100 span{border-radius:999px;min-width:6px;cursor:pointer}
+.bar100 span{border-radius:999px;min-width:6px;cursor:pointer}.bar100.big{height:34px}.bar100.big span{display:flex;align-items:center;justify-content:center;gap:5px;font-size:14px;white-space:nowrap;overflow:hidden}.bar100.big span b{font-size:20px;font-weight:800}
 .bar100 span.hatch,.hatchbg{background:repeating-linear-gradient(135deg,var(--faint) 0 3px,transparent 3px 7px)!important;border:1px solid var(--faint)}
 .leg8{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px 10px;margin-top:8px;font-size:13px}
 .leg8 button{font:inherit;font-size:13px;background:none;border:0;color:var(--ink);display:flex;gap:6px;align-items:flex-start;text-align:left;padding:2px;cursor:pointer;border-radius:6px;line-height:1.25}
@@ -160,7 +160,7 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
 [hidden]{display:none!important}
 @media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.zgrid{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.leg8{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:600px){.leg8 small{display:none}.leg8 button b{font-size:13px}.pn b{font-size:15px;padding:0 4px}.znav{gap:8px}.home{padding:0 12px}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:80vh}}
+@media(max-width:600px){.fig{aspect-ratio:3/4}.bar100.big span i{display:none}.leg8 small{display:none}.leg8 button b{font-size:13px}.pn b{font-size:15px;padding:0 4px}.znav{gap:8px}.home{padding:0 12px}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:80vh}}
 @media(prefers-reduced-motion:reduce){.zoom{animation:none}}
 </style>
 </head>
@@ -260,8 +260,8 @@ function setHash(){try{history.replaceState(null,"","#"+st.mode+(st.zoom!==null?
 function chipH(a,r){const s=SEG[G(a)];return `<button class="chip${r===2?" s2":""}" data-sela="${a}" style="--c:${s[2]};--t:${s[3]}">${esc(SHORT[a])}</button>`}
 function segTop(){const ks=Object.keys(SEG);
  return `<div class="secwrap"><div class="sechd"><b>De cada 100 micronegocios en Colombia, cuántos son de cada sector</b><span>EMICRON 2024, DANE · 5,3 millones de micronegocios</span></div>
- <div class="bar100">${ks.map(k=>`<span data-seg="${k}" title="${SEG[k][0]}: ${f1(SEG[k][1])}%" style="flex:${SEG[k][1]};background:${SEG[k][2]};opacity:${st.seg&&st.seg!==k?.25:1}"></span>`).join("")}</div>
- <div class="leg8" style="grid-template-columns:repeat(3,minmax(0,1fr))">${ks.map(k=>`<button data-seg="${k}" aria-pressed="${st.seg===k}"><i class="sw" style="background:${SEG[k][2]}"></i><span><b>${f1(SEG[k][1])}% ${SEG[k][0]}</b><small>${esc(SEG[k][4])}</small></span></button>`).join("")}</div></div>`}
+ <div class="bar100 big">${ks.map(k=>`<span data-seg="${k}" title="${SEG[k][0]}: ${f1(SEG[k][1])}%" style="flex:${SEG[k][1]};background:${SEG[k][2]};color:${SEG[k][3]};opacity:${st.seg&&st.seg!==k?.25:1}"><b>${Math.round(SEG[k][1])}</b><i style="font-style:normal">de cada 100</i></span>`).join("")}</div>
+ <div class="leg8" style="grid-template-columns:repeat(3,minmax(0,1fr))">${ks.map(k=>`<button data-seg="${k}" aria-pressed="${st.seg===k}"><i class="sw" style="background:${SEG[k][2]}"></i><span><b>${SEG[k][0]} · ${Math.round(SEG[k][1])} de cada 100</b><small>${esc(SEG[k][4])}</small></span></button>`).join("")}</div></div>`}
 function segScale(c){const ks=Object.keys(SEG).filter(k=>c[k]>0);return `<div class="scale"><div>${ks.map(k=>`<span style="width:${c[k]}%;background:${SEG[k][2]}"></span>`).join("")}</div></div><div class="slist">${ks.map(k=>`<span><i class="sw" style="background:${SEG[k][2]}"></i>${SEG[k][0]} ${f1(c[k])}%</span>`).join("")}</div>`}
 function marketPanel(){const rows=[[2,QW[2]],[0,QW[0]],[1,QW[1]],[3,QW[3]]].sort((a,b)=>b[1]-a[1]);
  const L=k=>PL.filter(p=>p.q===k&&p.r===1).map(p=>p.a);
@@ -293,15 +293,18 @@ function mapSvg(el){const W0=el.clientWidth,H=el.clientHeight,sm=W0<520,F=frame(
   const lb=sm?null:labels(pts,f-1,m,pw,ph,obst);
   s+=pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,(st.em&&p.d[9]!==st.em)?.12:(p.d[5]===1?.55:1),f-1,lb&&lb[i])).join("");
  }else{
-  const mx=Math.max(...QW),cap=sm?.6:.66;
-  s+=rr.map(([x0,y0],k)=>{const L=k%2===0,T=k<2,side=cap*Math.min(Q,QH)*Math.sqrt(QW[k]/mx);
-   const gp=4,bx=L?cx-side-gp:cx+gp,by=T?cy-side-gp:cy+gp;const c=segOf(PL.filter(p=>p.q===k&&p.r===1).map(p=>p.a));let o="",xx=bx;
-   Object.keys(SEG).forEach(g=>{if(!c[g])return;const w=side*c[g]/QW[k];o+=`<rect x="${xx}" y="${by}" width="${w}" height="${side}" fill="${SEG[g][2]}" opacity="${st.seg&&st.seg!==g?.2:1}"><title>${SEG[g][0]}: ${f1(c[g])}%</title></rect>`;xx+=w});o=`<clipPath id="cq${k}"><rect x="${bx}" y="${by}" width="${side}" height="${side}" rx="10"/></clipPath><g clip-path="url(#cq${k})">${o}</g>`;
-   const pr=PL.filter(p=>p.q===k&&p.r===1).length,sc=PL.filter(p=>p.q===k&&p.r===2).length;
-   const tx=L?x0+12:x0+Q-12,an=L?"start":"end";const lines=[[AX.q[k],nf,800,"var(--ink)"],[`${f1(QW[k])}%`,bf+4,800,"var(--ink)",` ≈${M(QW[k])}`],[`${pr} lo eligen primero · ${sc} de plan B`,sm?10:13,600,"var(--mute)"]];
-   let ty=T?y0+nf+8:y0+QH-10-(sm?10:13)-(bf+10)-6;
-   const txt=lines.map((l,i)=>{const y=T?ty+(i===1?bf+6:i===2?bf+nf+8:0):(i===0?ty:i===1?ty+bf+8:ty+bf+(sm?10:13)+14);return `<text x="${tx}" y="${y}" text-anchor="${an}" font-size="${l[1]}" font-weight="${l[2]}" fill="${l[3]}">${esc(l[0])}${l[4]?`<tspan font-size="${sm?11:14}" font-weight="600" fill="var(--mute)">${esc(l[4])}</tspan>`:""}</text>`}).join("");
-   return `<g pointer-events="none">${o}${txt}</g>`}).join("");
+  const mxw=Math.max(...Object.values(W));
+  s+=rr.map(([x0,y0],k)=>{const T=k<2,Lf=k%2===0,pad=sm?8:14,lh=nf+(sm?14:20);const ax0=x0+pad,aw=Q-2*pad,ay0=T?y0+lh:y0+pad,ah=QH-lh-pad;
+   const P=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>Object.keys(SEG).indexOf(G(a.a))-Object.keys(SEG).indexOf(G(b.a))||W[b.a]-W[a.a]);
+   const tx=Lf?x0+12:x0+Q-12,an=Lf?"start":"end",ty=T?y0+nf+8:y0+QH-10;
+   let o=`<text x="${tx}" y="${ty}" text-anchor="${an}" font-size="${nf}" font-weight="800" fill="var(--ink)" pointer-events="none">${AX.q[k]}</text>`;
+   const n=P.length;if(!n)return o;const cols=Math.min(n,Math.max(1,Math.round(Math.sqrt(n*aw/ah)))),rows=Math.ceil(n/cols);
+   const cw=aw/cols,chh=ah/rows,lf=sm?10:13,rmax=Math.min(cw*.28,chh*.26,sm?20:30);
+   P.forEach((p,i)=>{const r=i%rows===0&&false?0:0;const c=i%cols,rw=Math.floor(i/cols);const inRow=Math.min(cols,n-rw*cols);const off=(cols-inRow)*cw/2;
+    const cx0=ax0+off+c*cw+cw/2,cy0=ay0+rw*chh+chh*.42,rad=Math.max(sm?7:10,rmax*Math.sqrt(W[p.a]/mxw));const g=SEG[G(p.a)];
+    const words=SHORT[p.a].split(" ");let l1=SHORT[p.a],l2="";if(tw(l1,lf,700)>cw-6&&words.length>1){let best=1,bd=1e9;for(let j=1;j<words.length;j++){const a=words.slice(0,j).join(" "),b=words.slice(j).join(" ");const d=Math.max(tw(a,lf,700),tw(b,lf,700));if(d<bd){bd=d;best=j}}l1=words.slice(0,best).join(" ");l2=words.slice(best).join(" ")}
+    o+=`<g class="pt" tabindex="0" role="button" data-a="${p.a}" aria-label="${esc(AB[p.a].nombre)}" opacity="${st.seg&&st.seg!==G(p.a)?.2:1}"><circle cx="${cx0}" cy="${cy0}" r="${rad}" fill="${g[2]}"/><circle class="ring" cx="${cx0}" cy="${cy0}" r="${rad+3}" fill="none" stroke="none"/><text x="${cx0}" y="${cy0+rad+lf+4}" text-anchor="middle" font-size="${lf}" font-weight="700" fill="var(--ink)">${esc(l1)}${l2?`<tspan x="${cx0}" dy="${lf+2}">${esc(l2)}</tspan>`:""}</text></g>`});
+   return o}).join("");
  }
  el.querySelector("svg").innerHTML=s}
 function brandNode(p,sel,op,fs,b){const d=p.d,r=p.r+(sel?3:0);let t="";
@@ -384,16 +387,12 @@ function archCard(id){const a=AB[id],s=SEG[G(id)],L=PL.filter(p=>p.a===id).sort(
 function openSheet(h){$("sheetin").innerHTML=h;try{$("sheet").showModal();$("sheetin").scrollTop=0}catch(e){}}
 
 // ---------- cierre ----------
-function closeH(){const meth=`<details class="meth"><summary>Método y fuentes ▾</summary><p>Marcas: se leyeron 23 capturas y las páginas para negocios de 21 entidades (9 de diciembre de 2026). Un auditor de marca, un gerente de marca y un analista de CX eligieron ejes que miran la filosofía de la marca (en qué cree) y no su producto. Los ejes hijos del zoom abren cada eje madre dentro del cuadrante. Las posiciones son una lectura experta, no una medición.</p><p>Arquetipos: los 24 de Banca de las Oportunidades (2026). Cuatro agentes, uno por cuadrante, le propusieron a cada arquetipo productos, marcas y acompañamiento verificados en la web; luego, desde la voz de cada arquetipo, se decidió qué cuadrante le habla de verdad (principal) y cuál es su plan B. En el zoom cada arquetipo va en el subcuadrante de la marca que más lo atiende.</p><p>Peso de mercado (aproximación): EMICRON 2024 (DANE) da el % de micronegocios por actividad; no existe un dato por arquetipo. El % de cada actividad se reparte en partes iguales entre sus arquetipos (por ejemplo, comercio 23,9% entre 5 arquetipos = 4,8% cada uno) y cada arquetipo suma solo a su cuadrante principal. Los grandes sectores agrupan actividades: Comercio (comercio y reparación de vehículos); Manufactura y producción (industria, agro, construcción y minería); Servicios (transporte, alojamiento y comida, actividades artísticas y demás servicios). El 9,1% de actividades sin arquetipo (financieras, profesionales, salud, educación, información, minería) queda por fuera.</p></details>`;
+function closeH(){const meth=`<details class="meth"><summary>Método y fuentes ▾</summary><p>Marcas: se leyeron 23 capturas y las páginas para negocios de 21 entidades (9 de diciembre de 2026). Un auditor de marca, un gerente de marca y un analista de CX eligieron ejes que miran la filosofía de la marca (en qué cree) y no su producto. Los ejes hijos del zoom abren cada eje madre dentro del cuadrante. Las posiciones son una lectura experta, no una medición.</p><p>Arquetipos: los 24 de Banca de las Oportunidades (2026). Cuatro agentes, uno por cuadrante, le propusieron a cada arquetipo productos, marcas y acompañamiento verificados en la web; luego, desde la voz de cada arquetipo, se decidió qué cuadrante le habla de verdad (principal) y cuál es su plan B. En el zoom cada arquetipo va en el subcuadrante de la marca que más lo atiende. Cuatro arquetipos no quedaron en ningún cuadrante porque ninguna oferta responde a su necesidad principal: domiciliario, mototaxista, vendedor de chance y bodega de reciclaje.</p><p>Peso de mercado (aproximación): EMICRON 2024 (DANE) da el % de micronegocios por actividad; no existe un dato por arquetipo. El % de cada actividad se reparte en partes iguales entre sus arquetipos (por ejemplo, comercio 23,9% entre 5 arquetipos = 4,8% cada uno) y cada arquetipo suma solo a su cuadrante principal. Los grandes sectores agrupan actividades: Comercio (comercio y reparación de vehículos); Manufactura y producción (industria, agro, construcción y minería); Servicios (transporte, alojamiento y comida, actividades artísticas y demás servicios). El 9,1% de actividades sin arquetipo (financieras, profesionales, salud, educación, información, minería) queda por fuera.</p></details>`;
  if(st.mode==="marcas")return `<h2>Lo que deja ver la matriz</h2><div class="g3">
   <div><div class="n">8 de 21</div><h3>La banca cree que al micro le falta plata</h3><p>Ocho entidades están en "El financiador". BBVA y Davivienda tienen los catálogos más grandes, sin formación ni comunidad visibles.</p></div>
   <div><div class="n">1</div><h3>Solo Interactuar hace de la formación su filosofía</h3><p>Casi todos forman (Elevate, Escuela Nequi, MiAcademia, Creciendo Juntos), pero de complemento. Interactuar hasta presta plata para formarse.</p></div>
   <div><div class="n">2</div><h3>La comunidad con producto es rara</h3><p>El Agrario (Núcleos Solidarios, crédito en grupo) y Mundo Mujer (el analista que visita) son los únicos que la aterrizan.</p></div></div>${meth}`;
- return `<h2>A nadie le hablan</h2><p>Cuatro arquetipos no encontraron un cuadrante con un producto que responda a su necesidad principal: ≈${f1(SINW)}% de los micronegocios.</p><div class="g4">${CR.sin.map(([a,t])=>`<div><div class="n">≈${f1(W[a])}%</div><p style="margin-top:6px">${chipH(a,1)}</p><p>${esc(t)}</p></div>`).join("")}</div>
- <h2 style="margin-top:48px">Lo que dejan ver los arquetipos</h2><div class="g3">
-  <div><div class="n">${f1(QW[2])}%</div><h3>El cuadrante más lleno es el menos elegido</h3><p>El financiador tiene 8 de las 21 marcas, pero solo le habla de verdad al hospedaje y al maestro de obra. Para otros ocho es plan B: presta o cobra, pero no explica tasas ni seguros.</p></div>
-  <div><div class="n">${f1(QW[1]+QW[3])}%</div><h3>Lo que eligen es aprender o cobrar mejor</h3><p>La red de empresarios (crédito con formación) y la escuela del emprendedor (cobro, ahorro y crédito pequeño en la app) se llevan casi la mitad del mercado. En la red pesan la claridad de costos y la capacitación; en la escuela, cobrar barato y ver al instante que entró la plata.</p></div>
-  <div><div class="n">≈${f1(SINW)}%</div><h3>Los que se quedan sin casa</h3><p>Domiciliarios y mototaxistas necesitan crédito para la moto y seguros contra daños a terceros o la pérdida del vehículo; el vendedor de chance, crédito acorde a sus comisiones y un seguro de ingresos; la bodega de reciclaje no quiere crédito (71,4 %) y necesita un ahorro formal que le dé confianza. Nadie les ofrece eso.</p></div></div>${meth}`}
+ return meth}
 
 // ---------- render ----------
 function render(){
@@ -404,7 +403,7 @@ function render(){
  $("segtop").innerHTML=MK?"":segTop();
  if(!Z){
   $("view").innerHTML=`<div class="main"><div class="fig" id="fig"><svg role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div><aside class="panel" id="panel"></aside></div>`;
-  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>Cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):marketPanel();
+  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>Cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<h2>Quién elige cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector, en el cuadrante cuya oferta le responde mejor. El tamaño es su peso aproximado en el mercado.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
   const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
  }else{
   const k=st.zoom;
