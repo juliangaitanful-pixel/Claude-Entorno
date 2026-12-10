@@ -24,10 +24,12 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 
 ## Fichas por arquetipo
 
+Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del documento (cotejados contra el PDF el 10 de diciembre de 2026). Entre paréntesis va el encabezado que el documento usa en cada ficha.
+
 ### Comercio y reparación de vehículos
 
 #### Taller mecánico
-*Servitecas de barrio, talleres de latonería y pintura, mecánicos de motos.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 72)
+*Establecimientos como servitecas de barrio, talleres de latonería y pintura, o mecánicos de motocicletas. (Encabezado de la ficha: Taller mecánico.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 72)
 
 - **Relación con el crédito:** 33% tiene crédito con entidades financieras (80% con banco); 8% informal con proveedores o familia. 75% aceptaría crédito para materia prima e insumos y para comprar o arrendar maquinaria y equipos.
 - **Relación con el ahorro:** 25% ahorra formalmente (percibe barreras por impuestos y cobros); 58% ahorra informalmente porque valora la liquidez y el control. Ahorro preventivo para meses malos.
@@ -39,8 +41,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y protección frente a fraudes.
   - Seguros: Capacitación y educación financiera sobre seguros.
 
-#### Tienda de barrio
-*Tiendas de esquina, minimercados familiares, revuelterías y venta de abarrotes.* Clúster: Comercios urbanos. Flujo de ingresos: Diario (constante). (p. 77)
+#### Tienda de barrio o supermercado pequeño
+*Incluye tiendas de esquina clásicas, minimercados familiares, revuelterías y negocios de venta de abarrotes. (Encabezado de la ficha: Tendero.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario (constante). (p. 77)
 
 - **Relación con el crédito:** 25% tiene crédito (16,7% con entidades financieras, 8,3% con entidades formales no financieras). 58% aceptaría crédito, sobre todo para remodelar o adecuar el negocio.
 - **Relación con el ahorro:** 8,3% ahorra formalmente; 25% en efectivo. Prefiere lo informal y desconfía de cobros y comisiones; siente que en el banco 'la plata se queda quieta'. 83% de quienes no ahorran quisieran hacerlo.
@@ -52,8 +54,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Bajos costos; comisiones reducidas o nulas por transacción.
   - Seguros: Capacitación sobre seguros.
 
-#### Tienda de ropa
-*Boutiques independientes y locales en galerías o barrios comerciales.* Clúster: Comercios urbanos. Flujo de ingresos: Sin flujo definido. (p. 82)
+#### Tienda pequeña de ropa y accesorios
+*Boutiques independientes de prendas de vestir y pequeños locales ubicados en galerías o barrios comerciales. (Encabezado de la ficha: Tienda de ropa.)* Clúster: Comercios urbanos. Flujo de ingresos: Sin flujo definido. (p. 82)
 
 - **Relación con el crédito:** 26,7% tiene crédito formal, sobre todo con bancos. 80% solicitaría crédito para inventario e insumos.
 - **Relación con el ahorro:** 6,7% ahorra en bancos; 53% en efectivo; natilleras e inversiones 7% cada una. Ahorra para inventario y emergencias. 75% de quienes no ahorran quisieran hacerlo en bancos.
@@ -65,8 +67,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Bajos costos y comisiones.
   - Seguros: Tipos de seguros y beneficios de estar asegurado.
 
-#### Ferretería
-*Ferreterías de barrio, vidrierías y pinturerías independientes.* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 87)
+#### Ferretería pequeña
+*Ferreterías de barrio, vidrierías y pinturerías independientes que proveen materiales básicos para construcción o el hogar. (Encabezado de la ficha: Ferretería.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 87)
 
 - **Relación con el crédito:** 25% tiene crédito formal (bancos); 25% se financia con proveedores. 66,7% solicitaría crédito para inventario y mercancía.
 - **Relación con el ahorro:** 50% ahorra con mecanismos formales (con cierta desconfianza); efectivo 25%, natilleras 8%. Guarda dinero para pagar a proveedores.
@@ -78,8 +80,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y cómo evitar fraudes.
   - Seguros: Educación financiera sobre seguros.
 
-#### Accesorios tecnológicos
-*Locales o islas de repuestos y servicio técnico de celulares y computadores.* Clúster: Comercios urbanos. Flujo de ingresos: Diario (no constante). (p. 92)
+#### Tienda de accesorios tecnológicos
+*Locales o islas comerciales orientados a la venta de repuestos y a la prestación de servicio técnico. (Encabezado de la ficha: Tienda accesorios tecnológicos.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario (no constante). (p. 92)
 
 - **Relación con el crédito:** 9,1% tiene crédito con entidades financieras; de los que tienen préstamo, 50% con bancos y 50% con prestamistas informales. 73% aceptaría crédito para materia prima e insumos.
 - **Relación con el ahorro:** 45% ahorra formalmente (percibe baja rentabilidad); 36% en efectivo; 9% inversiones. Organizado y con ahorro constante.
@@ -93,8 +95,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 
 ### Agricultura, ganadería y pesca
 
-#### Productor pecuario
-*Cría y levante de animales: porcicultura, avicultura o ganadería combinadas.* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Diario (huevos), cada 40-45 días (pollo), trimestral (cerdo), semestral (agrícola). (p. 98)
+#### Pequeño productor pecuario mixto
+*Productores enfocados en la cría y levante de animales que combinan actividades porcinas, avícolas o de ganadería. (Encabezado de la ficha: Productor pecuario.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Diario (huevos), cada 40-45 días (pollo), trimestral (cerdo), semestral (agrícola). (p. 98)
 
 - **Relación con el crédito:** 26,1% tiene crédito formal (bancos, luego microfinancieras y cooperativas). 73,9% solicitaría crédito para adecuar o mejorar la infraestructura productiva.
 - **Relación con el ahorro:** 34,8% ahorra formalmente; 30% en efectivo; natilleras 4%. Prefiere lo informal y desconfía de las entidades.
@@ -106,8 +108,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Capacitación para entender y usar los seguros.
 
-#### Acuicultor
-*Piscicultura: tilapia, trucha o cachama.* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Semanal o mensual. (p. 103)
+#### Pequeño acuicultor
+*Productores dedicados a la piscicultura y cría de especies acuáticas, primordialmente tilapia, trucha o cachama. (Encabezado de la ficha: Acuicultor.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Semanal o mensual. (p. 103)
 
 - **Relación con el crédito:** 100% tiene crédito con entidades financieras: es vital por los altos costos de la actividad. 75% aceptaría más crédito para materia prima e insumos.
 - **Relación con el ahorro:** 50% ahorra formalmente (percibe costos, impuestos y bajos rendimientos); prefiere reinvertir en la producción.
@@ -119,8 +121,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Educación financiera sobre seguros.
 
-#### Productor de plaza de mercado
-*Agricultores que venden su propia producción en plazas o en sus veredas.* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Estacional (cosechas), con ventas complementarias. (p. 108)
+#### Productores agrícolas
+*Agricultores que comercializan directamente su producción final. (Encabezado de la ficha: Plaza de mercado.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Estacional (cosechas), con ventas complementarias. (p. 108)
 
 - **Relación con el crédito:** 43,8% tiene crédito con entidades financieras (63% banco, 13% microfinanciera, 13% cooperativa); también con casas comerciales y cajas de compensación. 63% aceptaría crédito para insumos y remodelaciones.
 - **Relación con el ahorro:** 37,5% ahorra formalmente; le cuesta por los ingresos por ciclos y ve baja rentabilidad. No separa la plata del negocio y la del hogar.
@@ -132,8 +134,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Beneficios de estar asegurado y capacitación.
 
-#### Agricultor especializado (café, flores, cacao)
-*Cultivadores de productos con dinámicas propias de mercado, como el café.* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Semestral (cosecha), con ingresos diarios o semanales secundarios. (p. 113)
+#### Agricultor especializado
+*Cultivadores centrados en productos con dinámicas específicas de mercado, tales como el café, las flores o el cacao. (Encabezado de la ficha: Agricultor especializado.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Semestral (cosecha), con ingresos diarios o semanales secundarios. (p. 113)
 
 - **Relación con el crédito:** 0% tiene crédito con entidades financieras ni formales no financieras. Solo 33% aceptaría crédito, para nómina y gastos personales.
 - **Relación con el ahorro:** 33% ahorra formalmente; lo ve importante para emergencias pero difícil.
@@ -147,8 +149,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 
 ### Transporte y almacenamiento
 
-#### Domiciliario
-*Trabajan con plataformas o acuerdos con negocios locales, en moto.* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario o semanal. (p. 125)
+#### Domiciliarios
+*Trabajadores que operan mediante plataformas digitales o acuerdos directos con negocios locales utilizando motocicletas. (Encabezado de la ficha: Domiciliario.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario o semanal. (p. 125)
 
 - **Relación con el crédito:** 25% tiene crédito con entidades financieras (bancos, microfinancieras, cooperativas). 67% aceptaría crédito para medios de trabajo y gastos personales.
 - **Relación con el ahorro:** 25% ahorra formalmente; 25% en efectivo; 8% natilleras. Mezcla finanzas del negocio y del hogar.
@@ -160,8 +162,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Costos y comisiones de cada medio de pago.
   - Seguros: Información clara de costos, coberturas y exclusiones.
 
-#### Mototaxista
-*Transporte urbano de última milla desde paraderos improvisados.* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario (constante). (p. 130)
+#### Mototaxistas
+*Prestadores de transporte urbano masivo que operan desde paraderos improvisados para cubrir trayectos de última milla. (Encabezado de la ficha: Mototaxi.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario (constante). (p. 130)
 
 - **Relación con el crédito:** Generalmente no tiene crédito financiero; 11% con entidades formales no financieras. 88,8% aceptaría crédito para comprar o alquilar equipos de trabajo.
 - **Relación con el ahorro:** Ahorro sobre todo informal: 56% en efectivo, 11% natilleras; usa la billetera también para ahorrar.
@@ -173,8 +175,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Claridad en costos y comisiones.
   - Seguros: Información clara de costos, coberturas y exclusiones.
 
-#### Bodega de reciclaje
-*Bodegas de almacenamiento y depósito, incluido el reciclaje.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Quincenal o mensual. (p. 135)
+#### Empresa de almacenamiento y depósito
+*Negocios que alquilan bodegas y espacios reducidos para importadores o comerciantes en zonas industriales. (Encabezado de la ficha: Bodega de reciclaje.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Quincenal o mensual. (p. 135)
 
 - **Relación con el crédito:** 28,6% tiene crédito financiero. 71,4% NO aceptaría crédito, por temor al endeudamiento y a intereses y comisiones altos.
 - **Relación con el ahorro:** 43% ahorra formalmente, aunque prefiere lo informal por desconfianza; ahorra para materia prima y maquinaria.
@@ -189,7 +191,7 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 ### Industria manufacturera
 
 #### Panadería
-*Panaderías de barrio que hornean y venden su propio pan.* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 141)
+*Establecimientos de barrio especializados en hornear y vender su propio pan y productos afines. (Encabezado de la ficha: Panadería.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 141)
 
 - **Relación con el crédito:** 42,9% tiene crédito con bancos; 33% con vendedores de insumos. 57,1% aceptaría crédito para materia prima y remodelaciones.
 - **Relación con el ahorro:** Ninguno ahorra formalmente: prefiere invertir en el negocio; ahorra para remodelaciones e imprevistos. No separa finanzas del hogar y del negocio.
@@ -201,8 +203,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Beneficios de tener un seguro.
 
-#### Platos preparados (producción)
-*Fabrican dulces tradicionales, empanadas, tamales o platos típicos.* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 146)
+#### Micronegocio de elaboración de platos preparados
+*Unidades dedicadas a fabricar dulces tradicionales, empanadas, tamales o platos típicos listos para el consumo. (Encabezado de la ficha: Comidas preparadas.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 146)
 
 - **Relación con el crédito:** 14,3% tiene crédito con bancos. Todos aceptarían crédito, para materia prima e insumos.
 - **Relación con el ahorro:** 28,6% ahorra en efectivo; 43% formalmente, pero desconfía de cobros 'injustos u ocultos' (cuota de manejo, seguros no pedidos, 4x1000). Prefiere guardar en casa.
@@ -214,8 +216,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Costos, coberturas, exclusiones y beneficios claros.
 
-#### Taller de confección
-*Maquilas y talleres satélite de costura y ensamble textil.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Por contratos de confección y arreglos. (p. 151)
+#### Taller de confección de prendas de vestir
+*Maquilas y talleres satélite que prestan servicios de costura y ensamble textil en distintos barrios y ciudades. (Encabezado de la ficha: Taller de confección.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Por contratos de confección y arreglos. (p. 151)
 
 - **Relación con el crédito:** Ninguno tiene crédito. 67% aceptaría crédito para remodelar y para gastos personales.
 - **Relación con el ahorro:** 33,3% ahorra formalmente; 17% en efectivo y 17% en inversiones. Quisiera ahorrar en billeteras digitales.
@@ -227,8 +229,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Capacitación sobre tipos y beneficios de seguros.
 
-#### Carpintería
-*Talleres de cocinas, puertas y muebles sobre pedido.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Variable, según proyectos. (p. 156)
+#### Carpintería / ebanistería
+*Talleres orientados al diseño y fabricación de cocinas, puertas y muebles sobre pedido. (Encabezado de la ficha: Carpintería.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Variable, según proyectos. (p. 156)
 
 - **Relación con el crédito:** 16,7% tiene crédito con bancos. 50% aceptaría crédito para materia prima e insumos.
 - **Relación con el ahorro:** 16,7% ahorra formalmente; 50% en efectivo. Mala imagen del banco por cobros y cuotas de manejo, pero valora el CDT.
@@ -240,8 +242,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y cómo evitar fraudes.
   - Seguros: Beneficios de tener un seguro.
 
-#### Artesano
-*Joyería, marroquinería, cerámica, instrumentos y tejidos.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 161)
+#### Artesanos
+*Productores de joyería, marroquinería, cerámica, instrumentos y tejidos utilizando diversos materiales y fibras. (Encabezado de la ficha: Artesano.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 161)
 
 - **Relación con el crédito:** Ninguno tiene crédito. 80% aceptaría crédito para materia prima e insumos.
 - **Relación con el ahorro:** 40% ahorra formalmente; 100% en efectivo y 20% en natilleras. Teme impuestos y bajos rendimientos; prefiere invertir en el negocio.
@@ -255,8 +257,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 
 ### Actividades artísticas y otros servicios
 
-#### Peluquería
-*Peluquerías unisex, barberías y salones de manicure de barrio.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 167)
+#### Salón de belleza o peluquería
+*Negocios de cuidado personal a nivel local que abarcan peluquerías unisex, barberías y salones de manicure. (Encabezado de la ficha: Peluquería.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 167)
 
 - **Relación con el crédito:** 8,3% tiene crédito con bancos. 83,3% aceptaría crédito para remodelar o adecuar el local.
 - **Relación con el ahorro:** 33% ahorra formalmente; 42% en efectivo. Organiza la plata en bolsillos o alcancías y ahorra para imprevistos.
@@ -268,8 +270,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Programas de apoyo, incentivos o beneficios por usar pagos digitales.
   - Seguros: Beneficios y protección de estar asegurado.
 
-#### Vendedor de chance
-*Vendedores de lotería y chance en plazas y zonas de alto tránsito.* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario, por comisiones. (p. 172)
+#### Negocio ambulante de venta de chance
+*Vendedores de lotería y juegos de azar situados en plazas públicas y zonas de alta circulación peatonal. (Encabezado de la ficha: Vendedor de chance.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario, por comisiones. (p. 172)
 
 - **Relación con el crédito:** 8,3% tiene crédito financiero. 75% solicitaría crédito para pagar deudas, mejorar la vivienda, gastos personales o el negocio.
 - **Relación con el ahorro:** 8,3% ahorra formalmente; 25% en efectivo. Ahorra sobre todo para pagar deudas.
@@ -283,8 +285,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 
 ### Alojamiento y servicios de comida
 
-#### Bar o estadero
-*Estaderos, cigarrerías y bares de barrio.* Clúster: Comercios urbanos. Flujo de ingresos: Semanal, concentrado en fines de semana. (p. 178)
+#### Establecimiento para el consumo de bebidas alcohólicas
+*Estaderos, cigarrerías, bares de barrio y lugares destinados al esparcimiento y consumo de licor. (Encabezado de la ficha: Bar.)* Clúster: Comercios urbanos. Flujo de ingresos: Semanal, concentrado en fines de semana. (p. 178)
 
 - **Relación con el crédito:** 14,3% tiene crédito con bancos. 86% aceptaría crédito para inventario e insumos.
 - **Relación con el ahorro:** 14,3% ahorra formalmente; prefiere guardar efectivo por desconfianza, fraude y costos de cuenta. Ahorra para pagar deudas.
@@ -296,8 +298,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Orientación sobre uso seguro.
   - Seguros: Educación sobre coberturas y beneficios.
 
-#### Hospedaje
-*Hostales, pequeños hoteles de centro histórico y fincas.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario. (p. 183)
+#### Negocio de hospedaje
+*Emprendimientos orientados a ofrecer posada, como hostales, pequeños hoteles de centro histórico y fincas. (Encabezado de la ficha: Hospedaje.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario. (p. 183)
 
 - **Relación con el crédito:** 20% tiene crédito formal con bancos. 100% aceptaría crédito para remodelar y pagar deudas.
 - **Relación con el ahorro:** 40% ahorra formalmente (desconfía de la baja rentabilidad y de los topes de retiro); programa ahorros fijos de 10% a 25%. Separa estrictamente las finanzas.
@@ -309,8 +311,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad, prevención de fraudes y beneficios por usar pagos digitales.
   - Seguros: Coberturas, riesgos, montos y tiempos de respuesta claros.
 
-#### Restaurante o cafetería
-*Restaurantes fijos de menú del día, comida típica o asaderos.* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 188)
+#### Restaurante / cafetería
+*Establecimientos gastronómicos fijos que sirven menú del día, comida local típica o asaderos. (Encabezado de la ficha: Restaurante.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 188)
 
 - **Relación con el crédito:** 12,5% tiene crédito con bancos. Solo 25% aceptaría crédito, para mejoras o deudas.
 - **Relación con el ahorro:** 25% ahorra formalmente; 38% en efectivo. Siente que el banco da pocos beneficios al pequeño ahorrador.
@@ -322,8 +324,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Beneficios de estar asegurado y educación sobre su alcance.
 
-#### Vendedor ambulante de comidas
-*Venta móvil de comidas rápidas, fritos y tintos en el espacio público.* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario. (p. 193)
+#### Vendedor ambulante de comidas preparadas
+*Negocios móviles en el espacio público dedicados a la venta de comidas rápidas, fritos y tintos. (Encabezado de la ficha: Comidas preparadas.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario. (p. 193)
 
 - **Relación con el crédito:** Ninguno tiene crédito. 67% aceptaría crédito para remodelaciones o adecuaciones.
 - **Relación con el ahorro:** 33,3% ahorra formalmente; 38% en efectivo. Prefiere efectivo o billetera y le interesa el ahorro programado para crecer.
@@ -337,8 +339,8 @@ Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva m
 
 ### Construcción
 
-#### Maestro de obra
-*Construcción y remodelación: obra civil, acabados, mantenimiento de vivienda.* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Quincenal o semanal según avance de obra, con anticipos. (p. 119)
+#### Maestro de Obra
+*Trabajadores dedicados a la construcción y remodelación (obra civil, acabados, mantenimiento de vivienda). (Encabezado de la ficha: Maestro de obra.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Quincenal o semanal según avance de obra, con anticipos. (p. 119)
 
 - **Relación con el crédito:** 16,7% tiene crédito con entidades financieras. 83,3% aceptaría crédito para materiales y para comprar o arrendar maquinaria y equipos.
 - **Relación con el ahorro:** 16,7% ahorra formalmente; no confía en el ahorro en bancos y prefiere lo informal; ahorra en temporada alta.
