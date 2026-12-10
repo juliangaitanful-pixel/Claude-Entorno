@@ -1,5 +1,5 @@
 {
- "nota": "Cuadrantes: 0 El banco de la comunidad, 1 La red de empresarios, 2 El financiador, 3 La escuela del emprendedor. r=1 cuadrante principal, r=2 secundario. cx, cy = posición en los ejes hijos del cuadrante (-2 a 2).",
+ "nota": "Cuadrantes: 0 El banco de la comunidad, 1 La red de empresarios, 2 El banco financiador, 3 La escuela del emprendedor. r=1 cuadrante principal, r=2 secundario. cx, cy = posición en los ejes hijos del cuadrante (-2 a 2).",
  "q": [
   {
    "por": "Les habla a quienes viven del territorio y del grupo: productores que necesitan crédito cerca de su municipio, con plazos al ciclo y seguro agropecuario, y a quienes no tienen historial o manejan efectivo.",
