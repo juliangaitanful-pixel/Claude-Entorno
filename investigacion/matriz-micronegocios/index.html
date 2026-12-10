@@ -159,6 +159,38 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .pl .quote{font-size:15px;margin:4px 0}
 .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
 [hidden]{display:none!important}
+body.zoomon .thesis{display:none}
+.segin{display:none}
+.segin .secwrap{margin-bottom:22px}.segin .leg8{grid-template-columns:minmax(0,1fr)!important;gap:8px}.segin .bar100.big span i{display:none}
+@media(min-width:981px){body.m-arq .segin{display:block}}
+.acc{display:flex;flex-direction:column;gap:8px}
+.ai{border:1px solid var(--rule);border-radius:12px;background:var(--card)}
+.ai.on{border-color:var(--ink)}
+.ah{font:inherit;width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;color:var(--ink);text-align:left;padding:12px 16px;cursor:pointer;min-height:56px}
+.ah b{display:block;font-size:17px;font-weight:800}
+.ai:first-child .ah b{font-size:22px}
+.ah small{display:block;font-size:13px;color:var(--mute)}
+.ah i{font-style:normal;font-size:22px;font-weight:600;color:var(--mute)}
+.ab{padding:0 16px 16px}
+.ab .lead{font-size:16px;margin:0 0 4px}
+.blist{display:grid;gap:8px}
+.blist button{font:inherit;display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--soft);border:1px solid var(--rule);border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--ink)}
+.blist img{width:34px;height:34px;border-radius:50%;flex:none}
+.blist b{display:block;font-size:15px}
+.blist q{display:block;font-size:13px;color:var(--mute)}
+.pc .chip{margin-top:0}
+@media(min-width:981px){
+ body.zoomon #segtop{display:none}
+ body.zoomon .band{padding-top:18px}
+ body.zoomon h1{font-size:28px;margin-bottom:10px}
+ .zgrid{grid-template-columns:minmax(0,min(50%,calc(100vh - 230px))) minmax(0,1fr)}
+ .desc{max-height:calc(100vh - 200px);overflow:auto;padding-right:6px}
+ .main{grid-template-columns:auto minmax(340px,1fr);gap:40px}
+ .fig{width:min(calc(100vh - 230px),58vw,860px);max-width:none;min-width:440px}
+ body.m-arq #segtop{display:none}
+ .panel{position:sticky;top:12px}
+ .panel{max-height:calc(100vh - 40px)}
+}
 @media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.zgrid{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.leg8{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:600px){.fig{aspect-ratio:3/4}.bar100.big span i{display:none}.leg8 small{display:none}.leg8 button b{font-size:13px}.pn b{font-size:15px;padding:0 4px}.znav{gap:8px}.home{padding:0 12px}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:80vh}}
 @media(prefers-reduced-motion:reduce){.zoom{animation:none}}
@@ -250,7 +282,7 @@ const QW=[0,1,2,3].map(k=>PL.filter(p=>p.q===k&&p.r===1).reduce((s,p)=>s+W[p.a],
 const SINW=SIN.reduce((s,a)=>s+W[a],0);
 const segOf=L=>{const c={com:0,pro:0,ser:0};L.forEach(a=>c[G(a)]+=W[a]);return c};
 const M=v=>(v/100*5.297).toFixed(2).replace(".",",")+" M";
-const st={mode:"marcas",sel:null,zoom:null,sub:null,em:null,seg:null};
+const st={mode:"marcas",sel:null,zoom:null,sub:null,acc:-1,em:null,seg:null};
 try{const h=location.hash.slice(1).split("/");if(h[0]==="arquetipos")st.mode="arquetipos";if(h[1]!==undefined&&h[1]!=="")st.zoom=+h[1]}catch(e){}
 const ctx=document.createElement("canvas").getContext("2d");
 const tw=(t,f,w)=>{ctx.font=`${w||600} ${f}px "Schibsted Grotesk",system-ui,sans-serif`;return ctx.measureText(t).width};
@@ -299,9 +331,9 @@ function mapSvg(el){const W0=el.clientWidth,H=el.clientHeight,sm=W0<520,F=frame(
    const tx=Lf?x0+12:x0+Q-12,an=Lf?"start":"end",ty=T?y0+nf+8:y0+QH-10;
    let o=`<text x="${tx}" y="${ty}" text-anchor="${an}" font-size="${nf}" font-weight="800" fill="var(--ink)" pointer-events="none">${AX.q[k]}</text>`;
    const n=P.length;if(!n)return o;const cols=Math.min(n,Math.max(1,Math.round(Math.sqrt(n*aw/ah)))),rows=Math.ceil(n/cols);
-   const cw=aw/cols,chh=ah/rows,lf=sm?10:13,rmax=Math.min(cw*.28,chh*.26,sm?20:30);
+   const cw=aw/cols,chh=ah/rows,lf=sm?10:13,rmax=Math.max(sm?7:10,Math.min(cw*.28,(chh-2*(lf+2)-12)/2,sm?20:30));
    P.forEach((p,i)=>{const r=i%rows===0&&false?0:0;const c=i%cols,rw=Math.floor(i/cols);const inRow=Math.min(cols,n-rw*cols);const off=(cols-inRow)*cw/2;
-    const cx0=ax0+off+c*cw+cw/2,cy0=ay0+rw*chh+chh*.42,rad=Math.max(sm?7:10,rmax*Math.sqrt(W[p.a]/mxw));const g=SEG[G(p.a)];
+    const rad=Math.max(sm?6:9,rmax*Math.sqrt(W[p.a]/mxw)),blockH=2*rmax+2*(lf+2)+6,cx0=ax0+off+c*cw+cw/2,cy0=ay0+rw*chh+(chh-blockH)/2+rmax;const g=SEG[G(p.a)];
     const words=SHORT[p.a].split(" ");let l1=SHORT[p.a],l2="";if(tw(l1,lf,700)>cw-6&&words.length>1){let best=1,bd=1e9;for(let j=1;j<words.length;j++){const a=words.slice(0,j).join(" "),b=words.slice(j).join(" ");const d=Math.max(tw(a,lf,700),tw(b,lf,700));if(d<bd){bd=d;best=j}}l1=words.slice(0,best).join(" ");l2=words.slice(best).join(" ")}
     o+=`<g class="pt" tabindex="0" role="button" data-a="${p.a}" aria-label="${esc(AB[p.a].nombre)}" opacity="${st.seg&&st.seg!==G(p.a)?.2:1}"><circle cx="${cx0}" cy="${cy0}" r="${rad}" fill="${g[2]}"/><circle class="ring" cx="${cx0}" cy="${cy0}" r="${rad+3}" fill="none" stroke="none"/><text x="${cx0}" y="${cy0+rad+lf+4}" text-anchor="middle" font-size="${lf}" font-weight="700" fill="var(--ink)">${esc(l1)}${l2?`<tspan x="${cx0}" dy="${lf+2}">${esc(l2)}</tspan>`:""}</text></g>`});
    return o}).join("");
@@ -333,7 +365,7 @@ function zoomSvg(el){const k=st.zoom,c=CH[k],W0=el.clientWidth,H=el.clientHeight
   s+=pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,1,f,lb[i])).join("");
  }else{
   rr.forEach(([x0,y0],j)=>{const T=j<2,lh=2*nf+16,pad=sm?6:10;const bx=x0+pad,bw=Q-2*pad,by=T?y0+lh:y0+pad,bh=QH-lh-pad;
-   const items=brands.filter(([id,v])=>inSub(v[0],v[1])===j).map(([id])=>({t:"b",id,label:nm(byId[id])})).concat(arch.filter(p=>inSub(p.cx,p.cy)===j).sort((u,v)=>u.r-v.r||W[v.a]-W[u.a]).map(p=>({t:"a",p,label:SHORT[p.a]})));
+   const items=(arch.filter(p=>inSub(p.cx,p.cy)===j).sort((u,v)=>u.r-v.r||W[v.a]-W[u.a]).map(p=>({t:"a",p,label:SHORT[p.a]})));
    if(!items.length)return;let ft=sm?12:14,lay;
    for(;ft>=8;ft--){const h=ft+(sm?9:12),gap=sm?4:6;let x=0,y=0;lay=[];for(const it of items){const w=tw(it.label,ft,700)+(it.t==="b"?h+8:(sm?14:20));if(x>0&&x+w>bw){x=0;y+=h+gap}lay.push([it,x,y,Math.min(w,bw),h]);x+=w+gap}if(y+h<=bh)break}
    if(ft<9){const na=items.filter(i=>i.t==="a").length,nb2=items.length-na;s+=`<text class="ns" x="${bx}" y="${by+14}" font-size="12" font-weight="700" fill="var(--ink)">${nb2?nb2+(nb2>1?" marcas · ":" marca · "):""}${na} arquetipos</text><text class="ns" x="${bx}" y="${by+30}" font-size="11" fill="var(--mute)">Toca para verlos</text>`;return}
@@ -344,22 +376,34 @@ function zoomSvg(el){const k=st.zoom,c=CH[k],W0=el.clientWidth,H=el.clientHeight
  }
  el.querySelector("svg").innerHTML=s}
 
-// ---------- descripción del cuadrante ----------
-function descH(k){const prim=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>W[b.a]-W[a.a]),sec=PL.filter(p=>p.q===k&&p.r===2);const c=segOf(prim.map(p=>p.a));
- const bl=Object.keys(CH[k].b);
- const b1=`<p class="qn">${AX.q[k]}</p><p class="ax">${AX.qa[k]}.</p><p class="all" style="font-size:15px">${esc(AX.qd[k])}</p>`;
- const b2=`<h3>A quién le habla</h3><div class="bigrow"><span class="big">${f1(QW[k])}%</span><span>de los micronegocios · ≈${M(QW[k])}</span></div>${segScale(c)}
-  <div class="who">${prim.map(p=>`<button data-sela="${p.a}"><i class="sw" style="background:${SEG[G(p.a)][2]}"></i>${esc(AB[p.a].nombre)}<em>≈${f1(W[p.a])}%</em></button>`).join("")}</div>
-  ${sec.length?`<p class="planb">Plan B para: ${sec.map(p=>esc(SHORT[p.a])).join(", ")}.</p>`:""}<p style="margin-top:10px">${esc(CR.q[k].por)}</p>`;
- const b3=`<h3>Con qué les habla y por qué</h3><div class="cards">${prim.slice(0,3).map(p=>`<div class="pc"><b>${esc(p.prod.split(" · ")[0])}</b><q>${esc(p.por)}</q>${chipH(p.a,1)}</div>`).join("")}</div>`;
- const bm=`<h3>Las marcas</h3><div class="lb">${bl.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div><p class="all" style="margin-top:8px">${esc(AX.qi[k])}</p>`;
- const b4=`<h3>Lo que le falta</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`;
- return st.mode==="marcas"?b1+bm+b3+b2+b4:b1+b2+b3+bm+b4}
-function moreH(k){const L=PL.filter(p=>p.q===k).sort((a,b)=>a.r-b.r);return `<details class="more"><summary>Ver las ${L.length} ofertas, una por arquetipo ▾</summary><ul class="offer">${L.map(p=>`<li>${chipH(p.a,p.r)}<span>${esc(p.prod)}</span></li>`).join("")}</ul></details>`}
-function subH(k){if(st.sub===null)return `<p class="hint" style="margin-top:12px;font-size:13px">Toca un subcuadrante para ver quién está ahí.</p>`;const j=st.sub,c=CH[k];
- const bs=Object.entries(c.b).filter(([id,v])=>subOf(v[0],v[1])===j).map(([id])=>id),as=PL.filter(p=>p.q===k&&subOf(p.cx,p.cy)===j).sort((a,b)=>a.r-b.r);
- return `<div class="subbox"><h4>${esc(c.sub[j])}</h4><p class="all">${esc(c.x[j%2])} · ${esc(c.y[j<2?1:0])}</p>${bs.length?`<div class="lb" style="margin-top:8px">${bs.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div>`:`<p><b style="color:var(--acc)">Ninguna marca está aquí.</b></p>`}
- ${st.mode==="arquetipos"?(as.length?`<div class="chips" style="margin-top:8px">${as.map(p=>chipH(p.a,p.r)).join("")}</div>`:`<p>Ningún arquetipo.</p>`):""}</div>`}
+// ---------- descripción: acordeón (cuadrante + 4 subcuadrantes) ----------
+const SUBD=[
+ ["Protección y ahorro que llegan por el grupo o la visita: seguros contra un mal golpe y ahorro con meta.","Crédito que llega a la operación: el analista que va al negocio o a la finca, el crédito en grupo.","Protección y ahorro desde una entidad de origen comunitario, como una fundación o una caja.","Crédito desde la cooperativa o la entidad de origen comunitario, sobre todo para sus asociados."],
+ ["Formación en gestión y finanzas entre pares: cursos, comunidad y premios de empresarios.","La técnica del oficio aprendida entre pares del mismo gremio.","Un asesor de la entidad que enseña a manejar la plata, los costos y el crédito.","Asistencia técnica productiva de la entidad en el lugar de trabajo, como la visita a la finca."],
+ ["Cobrar y mover la plata con un gerente u oficina: recaudo, tesorería y cuentas.","Crédito y leasing que se tramitan con un gerente u oficina.","Cobrar y mover la plata desde la app: QR, llaves y Bre-B.","Crédito rápido que se pide sin pasar por un gerente."],
+ ["Programas estructurados para vender en línea y digitalizar el negocio.","Programas estructurados para aprender a manejar la plata y el crédito.","Herramientas para cobrar y vender, con contenidos que cada quien consume por su cuenta.","Contenido de finanzas para aprender solo: calculadoras, consejos y videos."]];
+function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
+ const item=(id,title,sub,body)=>`<section class="ai${open===id?" on":""}"><button class="ah" data-acc="${id}" aria-expanded="${open===id}"><span><b>${title}</b><small>${sub}</small></span><i>${open===id?"−":"+"}</i></button>${open===id?`<div class="ab">${body}</div>`:""}</section>`;
+ const prim=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>W[b.a]-W[a.a]),sec=PL.filter(p=>p.q===k&&p.r===2),bl=Object.keys(c.b);
+ let qb;
+ if(MK){qb=`<p class="lead">${esc(AX.qd[k])}</p>
+  <h3>Las marcas y lo que prometen</h3><div class="blist">${bl.map(id=>{const d=byId[id];return `<button data-sel="${id}"><img src="logos/${id}.png" alt=""><span><b>${esc(nm(d))}</b><q>${esc(d[6])}</q></span></button>`}).join("")}</div>
+  <h3>Cómo lo aterrizan</h3><p>${esc(AX.qi[k])}</p>
+  <h3>Lo que le falta a esta oferta</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`}
+ else{const cs=segOf(prim.map(p=>p.a));qb=`<p class="lead">${esc(CR.q[k].por)}</p>
+  <h3>Cuántos lo buscan</h3><div class="bigrow"><span class="big">${f1(QW[k])}%</span><span>de los micronegocios · ≈${M(QW[k])} (aproximación)</span></div>${segScale(cs)}
+  <h3>Qué necesitan</h3><div class="cards">${prim.map(p=>`<div class="pc">${chipH(p.a,1)}<b style="margin-top:6px">“${esc(p.por)}”</b><span class="all" style="display:block;margin-top:4px">Le responde: ${esc(p.prod.split(" · ")[0])}</span></div>`).join("")}</div>
+  ${sec.length?`<h3>Lo buscan como plan B</h3><div class="chips">${sec.map(p=>chipH(p.a,2)).join("")}</div>`:""}
+  <h3>Lo que no encuentran</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`}
+ let h=item(-1,AX.q[k],AX.qa[k],qb);
+ c.sub.forEach((n,j)=>{const bs=bl.filter(id=>subOf(...c.b[id])===j),as=PL.filter(p=>p.q===k&&subOf(p.cx,p.cy)===j).sort((a,b)=>a.r-b.r||W[b.a]-W[a.a]);
+  const w=as.filter(p=>p.r===1).reduce((t,p)=>t+W[p.a],0);
+  const meta=MK?(bs.length?`${bs.length} ${bs.length>1?"marcas":"marca"}`:"Ninguna marca"):(as.some(p=>p.r===1)?`≈${f1(w)}% del mercado`:"Nadie lo elige primero");
+  let body=`<p class="lead" style="font-size:15px">${esc(SUBD[k][j])}</p><p class="all">${esc(c.x[j%2])} · ${esc(c.y[j<2?1:0])}</p>`;
+  if(MK)body+=bs.length?`<div class="blist" style="margin-top:10px">${bs.map(id=>{const d=byId[id];return `<button data-sel="${id}"><img src="logos/${id}.png" alt=""><span><b>${esc(nm(d))}</b><q>${esc(d[7])}</q></span></button>`}).join("")}</div>`:`<div class="gapbox" style="margin-top:10px">Ninguna marca está aquí: es un espacio libre en la oferta.</div>`;
+  else body+=as.length?`<div class="cards" style="margin-top:10px">${as.map(p=>`<div class="pc">${chipH(p.a,p.r)}${p.r===2?'<small class="all"> plan B</small>':`<small class="all"> ≈${f1(W[p.a])}%</small>`}<b style="margin-top:6px">“${esc(p.por)}”</b></div>`).join("")}</div>`:`<div class="gapbox" style="margin-top:10px">Ningún arquetipo busca esto.</div>`;
+  h+=item(j,n,meta,body)});
+ return `<div class="acc">${h}</div>`}
 
 // ---------- fichas ----------
 function brandCard(id){const d=byId[id],qi=qOf(d[3],d[4]);
@@ -397,24 +441,26 @@ function closeH(){const meth=`<details class="meth"><summary>Método y fuentes �
 // ---------- render ----------
 function render(){
  const MK=st.mode==="marcas",Z=st.zoom!==null;
+ document.body.className=(MK?"m-marcas":"m-arq")+(Z?" zoomon":"");
  document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
  $("thesis").textContent=MK?"La banca cree que al micronegocio le falta plata; casi nadie le apuesta a que aprenda con otros.":`El mercado está en otro lado: los cuadrantes de capacidades le hablan a casi la mitad de los micronegocios, y el financiador, con 8 marcas, a menos del ${Math.ceil(QW[2])}%.`;
- $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Bloque de cada cuadrante: su área es su peso en el mercado; los colores, los tres grandes sectores.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
+ $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector; el tamaño es su peso aproximado en el mercado.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
  $("segtop").innerHTML=MK?"":segTop();
  if(!Z){
   $("view").innerHTML=`<div class="main"><div class="fig" id="fig"><svg role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div><aside class="panel" id="panel"></aside></div>`;
-  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>Cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<h2>Quién elige cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector, en el cuadrante cuya oferta le responde mejor. El tamaño es su peso aproximado en el mercado.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
+  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>La oferta: cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<div class="segin">${segTop()}</div><h2>La demanda: quién busca cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector, en el cuadrante cuya oferta le responde mejor. El tamaño es su peso aproximado en el mercado.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
   const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
  }else{
   const k=st.zoom;
   $("view").innerHTML=`<div class="zoom"><nav class="znav" aria-label="Navegación entre cuadrantes"><button class="home" data-home>⊞ Los 4 cuadrantes</button><div class="mini" role="group" aria-label="Ir a cuadrante">${[0,1,2,3].map(j=>`<button data-zoom="${j}" aria-label="${AX.q[j]}" aria-current="${j===k}"></button>`).join("")}</div><div class="pn"><button data-step="-1" aria-label="Cuadrante anterior">‹</button><b>${AX.q[k]}</b><button data-step="1" aria-label="Cuadrante siguiente">›</button></div></nav>
-   <div class="zgrid"><div><p class="all" style="margin:0 0 6px"><b style="color:var(--ink)">${CH[k].xt}</b> ${esc(CH[k].x[0])} ↔ ${esc(CH[k].x[1])} · <b style="color:var(--ink)">${CH[k].yt}</b> ${esc(CH[k].y[0])} ↔ ${esc(CH[k].y[1])}</p><div class="zfig" id="zfig"><svg role="img" aria-label="Subcuadrantes de ${AX.q[k]}"></svg></div><div id="subh">${subH(k)}</div></div><div class="desc">${descH(k)}</div></div>${moreH(k)}</div>`;
+   <div class="zgrid"><div><p class="all" style="margin:0 0 6px"><b style="color:var(--ink)">${CH[k].xt}</b> ${esc(CH[k].x[0])} ↔ ${esc(CH[k].x[1])} · <b style="color:var(--ink)">${CH[k].yt}</b> ${esc(CH[k].y[0])} ↔ ${esc(CH[k].y[1])}</p><div class="zfig" id="zfig"><svg role="img" aria-label="Subcuadrantes de ${AX.q[k]}"></svg></div><p class="hint" style="font-size:13px;margin-top:8px">Toca un subcuadrante para ver ${st.mode==="marcas"?"qué marcas están ahí":"qué micronegocios lo buscan"}.</p></div><div class="desc" id="desc">${accH(k)}</div></div></div>`;
   const zf=$("zfig");zoomSvg(zf);ro.disconnect();ro.observe(zf);
  }
  $("close").innerHTML=closeH();
 }
 const ro=new ResizeObserver(()=>{const f=$("fig"),z=$("zfig");if(f)mapSvg(f);if(z)zoomSvg(z)});
-function go(k){st.zoom=k;st.sub=null;setHash();render();try{$("view").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
+function setAcc(j){st.acc=j;st.sub=j>=0?j:null;zoomSvg($("zfig"));$("desc").innerHTML=accH(st.zoom);$("desc").scrollTop=0;if(innerWidth<=980)try{$("desc").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
+function go(k){st.zoom=k;st.sub=null;st.acc=-1;setHash();render();try{$("view").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
 
 // ---------- eventos ----------
 $("mode").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.mode=b.dataset.m;st.sub=null;setHash();render()};
@@ -422,7 +468,8 @@ document.addEventListener("click",e=>{const t=e.target;
  const id=t.closest("svg [data-id]");if(id){st.sel=id.dataset.id;if(st.zoom===null&&innerWidth>980)render();else{render();openSheet(brandCard(st.sel))}return}
  const a=t.closest("svg [data-a]");if(a){openSheet(archCard(a.dataset.a));return}
  const q=t.closest("svg [data-q]");if(q){go(+q.dataset.q);return}
- const sb=t.closest("svg [data-sub]");if(sb){const j=+sb.dataset.sub;st.sub=st.sub===j?null:j;zoomSvg($("zfig"));$("subh").innerHTML=subH(st.zoom);return}
+ const sb=t.closest("svg [data-sub]");if(sb){const j=+sb.dataset.sub;setAcc(st.acc===j?-1:j);return}
+ const ac=t.closest("[data-acc]");if(ac){const j=+ac.dataset.acc;setAcc(st.acc===j&&j!==-1?-1:j);return}
  const z=t.closest("[data-zoom]");if(z){if($("sheet").open)$("sheet").close();go(+z.dataset.zoom);return}
  if(t.closest("[data-home]")){st.zoom=null;st.sub=null;setHash();render();return}
  const sp=t.closest("[data-step]");if(sp){go((st.zoom+ +sp.dataset.step+4)%4);return}
