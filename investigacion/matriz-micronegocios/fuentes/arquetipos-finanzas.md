@@ -1,4 +1,4 @@
-# 24 arquetipos de micronegocios: relación con crédito, ahorro, pagos digitales, seguros y atributos que valoran
+# 24 arquetipos de micronegocios: relación con crédito, ahorro, pagos digitales, seguros, atributos que valoran y relación con la comunidad
 
 Fuente: Banca de las Oportunidades, *24 arquetipos de micronegocios: una nueva mirada para su inclusión financiera* (2026). Extracto de las secciones "Las finanzas de mi negocio" y "Atributos que le interesan sobre los productos financieros" de cada arquetipo. Muestra cualitativa y cuantitativa no representativa (223 encuestas en 12 departamentos); los porcentajes describen al arquetipo, no al universo.
 
@@ -40,6 +40,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Bajos costos y comisiones, rendimientos atractivos.
   - Pagos digitales: Seguridad y protección frente a fraudes.
   - Seguros: Capacitación y educación financiera sobre seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,35 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** suelen apoyar las labores administrativas del taller, por lo que las decisiones relevantes del negocio, como la compra de productos e insumos, se toman de manera conjunta. Asimismo, algunos se encuentran aprendiendo el oficio y colaboran en las actividades operativas del taller.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Mitiga riesgos mediante ahorro preventivo, control de inventarios, extensión de la jornada laboral e implementación de medidas básicas de seguridad en el taller.
 
 #### Tienda de barrio o supermercado pequeño
 *Incluye tiendas de esquina clásicas, minimercados familiares, revuelterías y negocios de venta de abarrotes. (Encabezado de la ficha: Tendero.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario (constante). (p. 77)
@@ -53,6 +56,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación y orientación sobre ahorro formal.
   - Pagos digitales: Bajos costos; comisiones reducidas o nulas por transacción.
   - Seguros: Capacitación sobre seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,48 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia cumple un papel central en el negocio, brindando apoyo en la atención de la tienda, respaldo económico cuando es necesario y ayuda en el uso de herramientas tecnológicas.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Cámaras de vigilancia. Realizar ejercicio. Cerrar temporalmente el local.
 
 #### Tienda pequeña de ropa y accesorios
 *Boutiques independientes de prendas de vestir y pequeños locales ubicados en galerías o barrios comerciales. (Encabezado de la ficha: Tienda de ropa.)* Clúster: Comercios urbanos. Flujo de ingresos: Sin flujo definido. (p. 82)
@@ -66,6 +72,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Beneficios y seguridad de ahorrar en entidades frente al efectivo.
   - Pagos digitales: Bajos costos y comisiones.
   - Seguros: Tipos de seguros y beneficios de estar asegurado.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,52 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia le brinda apoyo en la atención del negocio durante períodos de alta demanda o cuando no puede trabajar.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Ahorro para afrontar temporadas bajas. No contrata personal fijo. Reducción de gastos personales. Pide pagos anticipados. Delega en familiares la atención del negocio cuando se enferma.
 
 #### Ferretería pequeña
 *Ferreterías de barrio, vidrierías y pinturerías independientes que proveen materiales básicos para construcción o el hogar. (Encabezado de la ficha: Ferretería.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 87)
@@ -79,6 +88,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación sobre ahorro formal.
   - Pagos digitales: Seguridad y cómo evitar fraudes.
   - Seguros: Educación financiera sobre seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,46 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** la pareja puede apoyarlo, sin embargo, la ferretería suele ser atendida y administrada sólo por su dueño y ser apoyado por sus trabajadores.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Validar transferencias para entregar mercancía. Colocar rejas en el local. Cerrar el local ante enfermedades o citas médicas. Se apoya en sus creencias religiosas como mecanismo de afrontamiento ante situaciones de incertidumbre.
 
 #### Tienda de accesorios tecnológicos
 *Locales o islas comerciales orientados a la venta de repuestos y a la prestación de servicio técnico. (Encabezado de la ficha: Tienda accesorios tecnológicos.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario (no constante). (p. 92)
@@ -92,6 +104,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Beneficios de ahorrar en entidades frente al efectivo.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Costos, coberturas y exclusiones.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,45 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** Recibe apoyo de su familia en la atención, administración y toma de decisiones del negocio.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Implementa medidas de control sobre la mercancía y los pagos, exige anticipos para algunos servicios y mantiene ahorros como respaldo ante imprevistos o períodos de bajas ventas.
 
 ### Agricultura, ganadería y pesca
 
@@ -107,6 +122,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Seguridad y protección del dinero depositado.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Capacitación para entender y usar los seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,49 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La ficha no trae este campo.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Aplica medidas de bioseguridad, realiza mantenimiento preventivo, utiliza prácticas tradicionales para el cuidado de los animales y afronta las temporadas difíciles mediante el ahorro, la adaptación y el apoyo de sus creencias religiosas.
 
 #### Pequeño acuicultor
 *Productores dedicados a la piscicultura y cría de especies acuáticas, primordialmente tilapia, trucha o cachama. (Encabezado de la ficha: Acuicultor.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Semanal o mensual. (p. 103)
@@ -120,6 +138,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación sobre ahorro formal.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Educación financiera sobre seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,5 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La ficha no trae este campo.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Modificación de infraestructura para evitar afectaciones climáticas. Medidas preventivas para evitar riesgos biológicos. Compra de insumos por adelantado. Ahorro para enfrentar temporadas de ventas bajas.
 
 #### Productores agrícolas
 *Agricultores que comercializan directamente su producción final. (Encabezado de la ficha: Plaza de mercado.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Estacional (cosechas), con ventas complementarias. (p. 108)
@@ -133,6 +154,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Ventajas de ahorrar en entidades frente al efectivo.
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Beneficios de estar asegurado y capacitación.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,51 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La ficha no trae este campo.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Control de plagas con productos caseros o comprados. Mejoras en infraestructura para afrontar sequias. No realizar quemas.
 
 #### Agricultor especializado
 *Cultivadores centrados en productos con dinámicas específicas de mercado, tales como el café, las flores o el cacao. (Encabezado de la ficha: Agricultor especializado.)* Clúster: Economías agrícolas y rurales. Flujo de ingresos: Semestral (cosecha), con ingresos diarios o semanales secundarios. (p. 113)
@@ -146,6 +170,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Seguridad del dinero en entidades.
   - Pagos digitales: Información sobre requisitos y acceso a pagos digitales.
   - Seguros: Capacitación sobre uso y beneficios de los seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,57 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La ficha no trae este campo.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Recurre a prácticas culturales y creencias religiosas para afrontar los riesgos asociados a fenómenos climáticos y pérdidas en la producción.
 
 ### Transporte y almacenamiento
 
@@ -161,6 +188,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Información sobre ahorro formal, costos y rendimientos.
   - Pagos digitales: Costos y comisiones de cada medio de pago.
   - Seguros: Información clara de costos, coberturas y exclusiones.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,44 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia del domiciliario no participa en el negocio.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Redes de apoyo para prevenir robos o actuar ante estos. Rechazo zonas peligrosas. Validación de entrega de pedidos y pagos. Solidaridad económica. Mantenimiento preventivo a la moto.
 
 #### Mototaxistas
 *Prestadores de transporte urbano masivo que operan desde paraderos improvisados para cubrir trayectos de última milla. (Encabezado de la ficha: Mototaxi.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario (constante). (p. 130)
@@ -174,6 +204,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Educación sobre ahorro formal; costos y rendimientos.
   - Pagos digitales: Claridad en costos y comisiones.
   - Seguros: Información clara de costos, coberturas y exclusiones.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,56 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** Su familia no participa del negocio.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Suele crear ahorros o fondos de emergencia para cubrir daños y reparaciones de la motocicleta. Generalmente evita rutas que considera inseguras o demasiado alejadas, utiliza plataformas digitales que le brindan mayor seguridad y, en algunos casos, busca actividades económicas complementarias para diversificar sus fuentes de ingreso.
 
 #### Empresa de almacenamiento y depósito
 *Negocios que alquilan bodegas y espacios reducidos para importadores o comerciantes en zonas industriales. (Encabezado de la ficha: Bodega de reciclaje.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Quincenal o mensual. (p. 135)
@@ -187,6 +220,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación sobre ahorro formal.
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Beneficios de estar asegurado.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,35 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La ficha no trae este campo.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Ante la caída de precios, retiene el material hasta que estos suban de nuevo y, si es necesario, recurre a créditos bancarios. Para evitar el fraude digital, evita el uso de aplicaciones móviles. Le interesa acceder a un seguro contra incendios, pero se lo han negado por la alta probabilidad de que este ocurra.
 
 ### Industria manufacturera
 
@@ -202,6 +238,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación sobre ahorro formal.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Beneficios de tener un seguro.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,43 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia tiene un rol activo y participativo pues apoyan en la operación y administración de esta, como la elaboración de pan, la compra de insumos, la venta, y otras actividades del día a día.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Realiza revisiones periódicas de la maquinaria, tomacorrientes y cableado para prevenir daños e incendios. Utiliza indumentaria de protección y cuenta con extintores. Además, procura ahorrar para afrontar periodos de menores ventas.
 
 #### Micronegocio de elaboración de platos preparados
 *Unidades dedicadas a fabricar dulces tradicionales, empanadas, tamales o platos típicos listos para el consumo. (Encabezado de la ficha: Comidas preparadas.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 146)
@@ -215,6 +254,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación sobre productos de ahorro.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Costos, coberturas, exclusiones y beneficios claros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,48 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia cumple un papel activo en el negocio, apoyando actividades como la preparación de alimentos, el aseo, la carga de productos y la gestión diaria de la operación.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Implementa acciones preventivas para evitar pérdidas y garantizar la continuidad del negocio, como revisar periódicamente el inventario, mantener una reserva de dinero para reponer insumos dañados o enfrentar imprevistos, y evitar las ventas fiadas para reducir el riesgo de incumplimientos en los pagos.
 
 #### Taller de confección de prendas de vestir
 *Maquilas y talleres satélite que prestan servicios de costura y ensamble textil en distintos barrios y ciudades. (Encabezado de la ficha: Taller de confección.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Por contratos de confección y arreglos. (p. 151)
@@ -228,6 +270,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Educación sobre ahorro formal.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Capacitación sobre tipos y beneficios de seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,31 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** Su familia no se involucra de manera directa.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Realiza mantenimiento de la maquinaria y la protección eléctrica de los equipos. Ante riesgos operativos, ajusta las rutas de transporte y promueve prácticas seguras de trabajo. Para afrontar periodos de baja actividad o dificultades económicas, aumenta la jornada laboral y recurre a préstamos de familiares, conocidos o prestamistas.
 
 #### Carpintería / ebanistería
 *Talleres orientados al diseño y fabricación de cocinas, puertas y muebles sobre pedido. (Encabezado de la ficha: Carpintería.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Variable, según proyectos. (p. 156)
@@ -241,6 +286,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Tipos de productos de ahorro disponibles.
   - Pagos digitales: Seguridad y cómo evitar fraudes.
   - Seguros: Beneficios de tener un seguro.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,69 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La ficha no trae este campo.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Procura trabajar con precaución, paciencia y sin afán para reducir accidentes, complementando estas prácticas con mantenimiento preventivo de la maquinaria y el uso ocasional de tapabocas. Ante dificultades económicas, recurre al apoyo de familiares y compañeros, así como a préstamos informales.
 
 #### Artesanos
 *Productores de joyería, marroquinería, cerámica, instrumentos y tejidos utilizando diversos materiales y fibras. (Encabezado de la ficha: Artesano.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario (constante). (p. 161)
@@ -254,6 +302,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación y seguridad del dinero.
   - Pagos digitales: Seguridad y prevención de fraudes.
   - Seguros: Beneficios, coberturas y procedimientos, con capacitación.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,4 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia no tiene una participación activa en el negocio.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Implementa medidas preventivas como mecanismos caseros para reducir el riesgo de incendios, el uso de sillas ergonómicas y la realización de pausas activas para mitigar afectaciones físicas. También verifica la recepción efectiva de los pagos digitales para evitar pérdidas. Ante emergencias o dificultades económicas puede suspender temporalmente la actividad y apoyarse en los ingresos de su pareja.
 
 ### Actividades artísticas y otros servicios
 
@@ -269,6 +320,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Beneficios de ahorrar en entidades frente al efectivo.
   - Pagos digitales: Programas de apoyo, incentivos o beneficios por usar pagos digitales.
   - Seguros: Beneficios y protección de estar asegurado.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,36 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** Brinda apoyo ocasional, principalmente logístico o económico, pero no participa de forma permanente en el negocio.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Implementa medidas de bioseguridad y utiliza elementos de protección para reducir riesgos en la prestación de los servicios. Se apoya en su red familiar y social cuando enfrenta dificultades personales o económicas. Se apoya en creencias religiosas.
 
 #### Negocio ambulante de venta de chance
 *Vendedores de lotería y juegos de azar situados en plazas públicas y zonas de alta circulación peatonal. (Encabezado de la ficha: Vendedor de chance.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario, por comisiones. (p. 172)
@@ -282,6 +336,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Garantía de seguridad y confianza.
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Costos, coberturas, exclusiones y beneficios claros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,31 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** Recibe apoyo ocasional en las labores del negocio y respaldo económico en momentos de bajos ingresos.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Portar únicamente el efectivo necesario, priorizar los pagos digitales, procurar la compañía de otra persona durante algunos recorridos y limitar sus desplazamientos cuando las condiciones climáticas son desfavorables.
 
 ### Alojamiento y servicios de comida
 
@@ -297,6 +354,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Información y capacitación sobre ahorro formal.
   - Pagos digitales: Orientación sobre uso seguro.
   - Seguros: Educación sobre coberturas y beneficios.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,33 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia participa activamente en la operación del negocio, apoyando la atención a clientes, la organización de mercancía y la administración.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Reducción de gastos. Ahorro informal para enfrentar imprevistos. No poner resistencia ante robos o "vacunas".
 
 #### Negocio de hospedaje
 *Emprendimientos orientados a ofrecer posada, como hostales, pequeños hoteles de centro histórico y fincas. (Encabezado de la ficha: Hospedaje.)* Clúster: Oficios especializados, manufactura y talleres. Flujo de ingresos: Diario. (p. 183)
@@ -310,6 +370,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Conocer los productos de ahorro disponibles.
   - Pagos digitales: Seguridad, prevención de fraudes y beneficios por usar pagos digitales.
   - Seguros: Coberturas, riesgos, montos y tiempos de respuesta claros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,64 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La participación familiar es limitada, aunque ocasionalmente brinda apoyo en tareas como la limpieza, la recepción de huéspedes y otras labores operativas.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Prevención con algunos clientes y caracterización para evitar problemas. Instalación de cámaras de seguridad. Llamar a la policía. Ahorro para enfrentar temporadas bajas. Uso de seguros patrimoniales.
 
 #### Restaurante / cafetería
 *Establecimientos gastronómicos fijos que sirven menú del día, comida local típica o asaderos. (Encabezado de la ficha: Restaurante.)* Clúster: Comercios urbanos. Flujo de ingresos: Diario. (p. 188)
@@ -323,6 +386,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Seguridad del dinero depositado.
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Beneficios de estar asegurado y educación sobre su alcance.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,5 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia brinda apoyo en la atención a clientes, la preparación de alimentos, los domicilios y otras labores del restaurante, especialmente en momentos de alta demanda.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Realiza mantenimiento de la infraestructura y de los cilindros de gas, el manejo cuidadoso de insumos y la disposición de equipos o suministros de respaldo ante fallas en servicios públicos. También adopta medidas de seguridad para proteger el negocio frente a robos y fraudes, y utiliza canales alternativos de venta, como los domicilios, para mantener la operación ante situaciones que afecten la atención presencial.
 
 #### Vendedor ambulante de comidas preparadas
 *Negocios móviles en el espacio público dedicados a la venta de comidas rápidas, fritos y tintos. (Encabezado de la ficha: Comidas preparadas.)* Clúster: Trabajadores itinerantes. Flujo de ingresos: Diario. (p. 193)
@@ -336,6 +402,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Capacitación sobre alternativas de ahorro formal.
   - Pagos digitales: Programas de apoyo e incentivos por usar pagos digitales.
   - Seguros: Información y capacitación sobre seguros.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,53 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** La familia no participa directamente en la operación del negocio.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Ante condiciones climáticas adversas ajusta o suspende temporalmente la operación. Frente a errores en la preparación de los alimentos, busca soluciones rápidas y destina los productos no aptos para la venta al consumo del hogar. En situaciones de enfermedad, interrumpe temporalmente la actividad y recurre a sus ahorros para sostenerse.
 
 ### Construcción
 
@@ -351,6 +420,9 @@ Los nombres y descripciones son los de las tablas "Arquetipos Sector …" del do
   - Ahorro: Claridad en costos, comisiones y rendimientos.
   - Pagos digitales: Seguridad y orientación contra fraudes.
   - Seguros: Claridad en costos, coberturas y exclusiones, más capacitación.
+- **Confianza en los otros (Perfil actitudinal y motivacional):** 0,46 (escala 0 a 1)
+- **Relación con la familia (Mi entorno):** Su familia no se involucra en su actividad productiva.
+- **Manejo de riesgos (Los riesgos e imprevistos que afronto):** Asistencia a charlas de seguridad y uso de elementos de protección, afiliación a ARL para cubrir riesgos laborales, suspensión preventiva del trabajo en exteriores ante lluvias, aislamiento de espacios interiores para proteger materiales del clima, diversificación de ingresos, uso de redes informales de apoyo financiero (natilleras o cadenas), reducción estricta de gastos personales y del hogar ante pérdidas, diálogo con clientes para gestionar expectativas y reducir presión, estrategias emocionales de desahogo (compartir con familia o compañeros).
 
 ## Fuentes
 - [Banca de las Oportunidades, 24 arquetipos de micronegocios (publicación)](https://www.bancadelasoportunidades.gov.co/publicaciones/24-arquetipos-de-micronegocios-una-nueva-mirada-para-su-inclusion-financiera)

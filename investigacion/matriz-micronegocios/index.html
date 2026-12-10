@@ -159,6 +159,9 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .pl .quote{font-size:15px;margin:4px 0}
 .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
 [hidden]{display:none!important}
+body.zoomon #mode{display:none}
+.zseg button{padding:8px 16px}
+@media(max-width:600px){.znav .zseg{order:3;width:100%}.znav .zseg button{flex:1}.zseg{display:flex}}
 body.zoomon .thesis{display:none}
 .segin{display:none}
 .segin .secwrap{margin-bottom:22px}.segin .leg8{grid-template-columns:minmax(0,1fr)!important;gap:8px}.segin .bar100.big span i{display:none}
@@ -212,7 +215,7 @@ body.zoomon .thesis{display:none}
   <h1>Cómo le hablan al micronegocio</h1>
   <p class="thesis" id="thesis"></p>
   <div class="ctl">
-    <div class="seg" id="mode" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="true">Marcas</button><button data-m="arquetipos" aria-pressed="false">Arquetipos</button></div>
+    <div class="seg" id="mode" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="true">Oferta · marcas</button><button data-m="arquetipos" aria-pressed="false">Demanda · arquetipos</button></div>
     <details class="how" id="how"><summary>Cómo leer ▾</summary><div class="howbox" id="howbox"></div></details>
   </div>
   <div id="segtop"></div>
@@ -278,9 +281,9 @@ const FZ={"taller": [2, 2, 2, 2], "tendero": [3, 3, 3, 3], "ropa": [2, 2, 3, 3],
 const PZ={
  "taller": {
   "x": -0.5,
-  "y": -1,
+  "y": -0.58,
   "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 2 de 4 productos: credito, seguros (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,35 (-1,08); la familia participa activamente (+0,5).",
   "q_puntaje": 2,
   "q_oferta": 1,
   "cx": -1,
@@ -295,10 +298,10 @@ const PZ={
  },
  "tendero": {
   "x": -0.16,
-  "y": -1,
+  "y": 0.5,
   "x_ev": "Aceptaría crédito: 58 % (empuja a 'le falta plata' 1.16); pide capacitación o educación en 2 de 4 productos: ahorro, seguros (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,48 (+0,00); la familia participa activamente (+0,5).",
+  "q_puntaje": 0,
   "q_oferta": 3,
   "cx": 1,
   "cy": -1,
@@ -312,10 +315,10 @@ const PZ={
  },
  "ropa": {
   "x": -1.1,
-  "y": 0,
+  "y": 1.33,
   "x_ev": "Aceptaría crédito: 80 % (empuja a 'le falta plata' 1.6); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Señales de comunidad: ahorra en natilleras",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,52 (+0,33); la familia apoya ocasionalmente (+0,25); ante riesgos se apoya en otros (+0,5); ahorra en natilleras (+0,25).",
+  "q_puntaje": 0,
   "q_oferta": 3,
   "cx": 0,
   "cy": -2,
@@ -329,10 +332,10 @@ const PZ={
  },
  "ferreteria": {
   "x": 0.17,
-  "y": 0,
+  "y": 0.33,
   "x_ev": "Aceptaría crédito: 66.7 % (empuja a 'le falta plata' 1.33); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
-  "y_ev": "Señales de comunidad: ahorra en natilleras",
-  "q_puntaje": 3,
+  "y_ev": "Confianza en los otros 0,46 (-0,17); la familia apoya ocasionalmente (+0,25); ahorra en natilleras (+0,25).",
+  "q_puntaje": 1,
   "q_oferta": 1,
   "cx": -2,
   "cy": 0,
@@ -346,10 +349,10 @@ const PZ={
  },
  "tecno": {
   "x": -1.46,
-  "y": -1,
+  "y": 0.25,
   "x_ev": "Aceptaría crédito: 73 % (empuja a 'le falta plata' 1.46); pide capacitación o educación en 0 de 4 productos: ninguno (empuja a 'le faltan capacidades' 0).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,45 (-0,25); la familia participa activamente (+0,5).",
+  "q_puntaje": 0,
   "q_oferta": 3,
   "cx": 0,
   "cy": -2,
@@ -363,9 +366,9 @@ const PZ={
  },
  "pecuario": {
   "x": -0.98,
-  "y": 2,
+  "y": 0.58,
   "x_ev": "Aceptaría crédito: 73.9 % (empuja a 'le falta plata' 1.48); pide capacitación o educación en 1 de 4 productos: seguros (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Señales de comunidad: ahorra en natilleras; tiene crédito con cooperativas o microfinancieras; clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "y_ev": "Confianza en los otros 0,49 (+0,08); ahorra en natilleras (+0,25); crédito con cooperativas o microfinancieras (+0,25).",
   "q_puntaje": 0,
   "q_oferta": 0,
   "cx": -1,
@@ -380,10 +383,10 @@ const PZ={
  },
  "acuicultor": {
   "x": -0.5,
-  "y": 0,
+  "y": 0.17,
   "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 2 de 4 productos: ahorro, seguros (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Señales de comunidad: clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,5 (+0,17).",
+  "q_puntaje": 0,
   "q_oferta": 0,
   "cx": 0,
   "cy": 0,
@@ -397,9 +400,9 @@ const PZ={
  },
  "plaza": {
   "x": 0.24,
-  "y": 1,
+  "y": 0.5,
   "x_ev": "Aceptaría crédito: 63 % (empuja a 'le falta plata' 1.26); pide capacitación o educación en 3 de 4 productos: credito, pagos, seguros (empuja a 'le faltan capacidades' 1.5).",
-  "y_ev": "Señales de comunidad: tiene crédito con cooperativas o microfinancieras; clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "y_ev": "Confianza en los otros 0,51 (+0,25); crédito con cooperativas o microfinancieras (+0,25).",
   "q_puntaje": 1,
   "q_oferta": 0,
   "cx": 1,
@@ -414,10 +417,10 @@ const PZ={
  },
  "cafe": {
   "x": 0.34,
-  "y": 0,
+  "y": 0.75,
   "x_ev": "Aceptaría crédito: 33 % (empuja a 'le falta plata' 0.66); pide capacitación o educación en 2 de 4 productos: credito, seguros (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Señales de comunidad: clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
-  "q_puntaje": 3,
+  "y_ev": "Confianza en los otros 0,57 (+0,75).",
+  "q_puntaje": 1,
   "q_oferta": 1,
   "cx": -1,
   "cy": -1,
@@ -431,9 +434,9 @@ const PZ={
  },
  "obra": {
   "x": -0.17,
-  "y": -1,
+  "y": -0.17,
   "x_ev": "Aceptaría crédito: 83.3 % (empuja a 'le falta plata' 1.67); pide capacitación o educación en 3 de 4 productos: credito, pagos, seguros (empuja a 'le faltan capacidades' 1.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,46 (-0,17); la familia no participa (−0,5); ante riesgos se apoya en otros (+0,5).",
   "q_puntaje": 2,
   "q_oferta": 2,
   "cx": -1,
@@ -448,9 +451,9 @@ const PZ={
  },
  "domiciliario": {
   "x": -0.84,
-  "y": 1,
+  "y": 0.17,
   "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Señales de comunidad: ahorra en natilleras; tiene crédito con cooperativas o microfinancieras",
+  "y_ev": "Confianza en los otros 0,44 (-0,33); la familia no participa (−0,5); ante riesgos se apoya en otros (+0,5); ahorra en natilleras (+0,25); crédito con cooperativas o microfinancieras (+0,25).",
   "q_puntaje": 0,
   "q_oferta": null,
   "cx": 0,
@@ -465,10 +468,10 @@ const PZ={
  },
  "mototaxi": {
   "x": -0.78,
-  "y": 0,
+  "y": 0.42,
   "x_ev": "Aceptaría crédito: 88.8 % (empuja a 'le falta plata' 1.78); pide capacitación o educación en 2 de 4 productos: credito, ahorro (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Señales de comunidad: ahorra en natilleras",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,56 (+0,67); la familia no participa (−0,5); ahorra en natilleras (+0,25).",
+  "q_puntaje": 0,
   "q_oferta": null,
   "cx": 1,
   "cy": 1,
@@ -482,9 +485,9 @@ const PZ={
  },
  "reciclaje": {
   "x": 0.43,
-  "y": -1,
+  "y": -1.08,
   "x_ev": "Aceptaría crédito: 28.6 % (empuja a 'le falta plata' 0.57); pide capacitación o educación en 2 de 4 productos: ahorro, pagos (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,35 (-1,08).",
   "q_puntaje": 3,
   "q_oferta": null,
   "cx": 1,
@@ -499,10 +502,10 @@ const PZ={
  },
  "panaderia": {
   "x": -0.14,
-  "y": -1,
+  "y": 0.08,
   "x_ev": "Aceptaría crédito: 57.1 % (empuja a 'le falta plata' 1.14); pide capacitación o educación en 2 de 4 productos: credito, ahorro (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,43 (-0,42); la familia participa activamente (+0,5).",
+  "q_puntaje": 0,
   "q_oferta": 1,
   "cx": -2,
   "cy": 0,
@@ -516,10 +519,10 @@ const PZ={
  },
  "platos": {
   "x": -1.5,
-  "y": -1,
+  "y": 0.5,
   "x_ev": "Aceptaría crédito: 100 % (empuja a 'le falta plata' 2); pide capacitación o educación en 1 de 4 productos: ahorro (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,48 (+0,00); la familia participa activamente (+0,5).",
+  "q_puntaje": 0,
   "q_oferta": 3,
   "cx": 1,
   "cy": -1,
@@ -533,9 +536,9 @@ const PZ={
  },
  "confeccion": {
   "x": 0.16,
-  "y": -1,
+  "y": -1.42,
   "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,31 (-1,42); la familia no participa (−0,5); ante riesgos se apoya en otros (+0,5).",
   "q_puntaje": 3,
   "q_oferta": 3,
   "cx": 0,
@@ -550,10 +553,10 @@ const PZ={
  },
  "carpinteria": {
   "x": -1.0,
-  "y": -1,
+  "y": 2,
   "x_ev": "Aceptaría crédito: 50 % (empuja a 'le falta plata' 1); pide capacitación o educación en 0 de 4 productos: ninguno (empuja a 'le faltan capacidades' 0).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,69 (+1,75); ante riesgos se apoya en otros (+0,5).",
+  "q_puntaje": 0,
   "q_oferta": 1,
   "cx": 0,
   "cy": 0,
@@ -567,9 +570,9 @@ const PZ={
  },
  "artesano": {
   "x": -0.1,
-  "y": 0,
+  "y": -0.42,
   "x_ev": "Aceptaría crédito: 80 % (empuja a 'le falta plata' 1.6); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
-  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "y_ev": "Confianza en los otros 0,4 (-0,67); la familia no participa (−0,5); ante riesgos se apoya en otros (+0,5); ahorra en natilleras (+0,25).",
   "q_puntaje": 2,
   "q_oferta": 0,
   "cx": -1,
@@ -584,9 +587,9 @@ const PZ={
  },
  "peluqueria": {
   "x": -1.17,
-  "y": -1,
+  "y": -1.0,
   "x_ev": "Aceptaría crédito: 83.3 % (empuja a 'le falta plata' 1.67); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,36 (-1,00); la familia no participa (−0,5); ante riesgos se apoya en otros (+0,5).",
   "q_puntaje": 2,
   "q_oferta": 3,
   "cx": 0,
@@ -601,9 +604,9 @@ const PZ={
  },
  "chance": {
   "x": -1.0,
-  "y": -1,
+  "y": -0.67,
   "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 1 de 4 productos: pagos (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,31 (-1,42); la familia apoya ocasionalmente (+0,25); ante riesgos se apoya en otros (+0,5).",
   "q_puntaje": 2,
   "q_oferta": null,
   "cx": 0,
@@ -618,9 +621,9 @@ const PZ={
  },
  "bar": {
   "x": 0.28,
-  "y": -1,
+  "y": -0.75,
   "x_ev": "Aceptaría crédito: 86 % (empuja a 'le falta plata' 1.72); pide capacitación o educación en 4 de 4 productos: credito, ahorro, pagos, seguros (empuja a 'le faltan capacidades' 2).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,33 (-1,25); la familia participa activamente (+0,5).",
   "q_puntaje": 3,
   "q_oferta": 1,
   "cx": -2,
@@ -635,10 +638,10 @@ const PZ={
  },
  "hospedaje": {
   "x": -1.5,
-  "y": -1,
+  "y": 1.58,
   "x_ev": "Aceptaría crédito: 100 % (empuja a 'le falta plata' 2); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 2,
+  "y_ev": "Confianza en los otros 0,64 (+1,33); la familia apoya ocasionalmente (+0,25).",
+  "q_puntaje": 0,
   "q_oferta": 2,
   "cx": 0,
   "cy": 0,
@@ -652,10 +655,10 @@ const PZ={
  },
  "restaurante": {
   "x": 0.5,
-  "y": -1,
+  "y": 0.42,
   "x_ev": "Aceptaría crédito: 25 % (empuja a 'le falta plata' 0.5); pide capacitación o educación en 2 de 4 productos: pagos, seguros (empuja a 'le faltan capacidades' 1).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
-  "q_puntaje": 3,
+  "y_ev": "Confianza en los otros 0,5 (+0,17); la familia apoya ocasionalmente (+0,25).",
+  "q_puntaje": 1,
   "q_oferta": 3,
   "cx": 0,
   "cy": -2,
@@ -669,9 +672,9 @@ const PZ={
  },
  "ambulante": {
   "x": 0.16,
-  "y": -1,
+  "y": -0.08,
   "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
-  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "y_ev": "Confianza en los otros 0,53 (+0,42); la familia no participa (−0,5).",
   "q_puntaje": 3,
   "q_oferta": 0,
   "cx": 1,
@@ -828,9 +831,13 @@ function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
   const w=as.filter(p=>p.r===1).reduce((t,p)=>t+W[p.a],0);
   const nd=DEM[k][j].items.length;const meta=MK?(bs.length?`${bs.length} ${bs.length>1?"marcas":"marca"}`:"Ninguna marca"):(nd?`${nd} arquetipos lo buscan`:"Sin dato en el estudio");
   let body=`<p class="lead" style="font-size:15px">${esc(SUBD[k][j])}</p><p class="all">${esc(c.x[j%2])} · ${esc(c.y[j<2?1:0])}</p>`;
+  const xL=dem(k,j),xB=bs;
+  const crossA=xL.length?`<h3>La demanda aquí</h3><p class="all">${xL.length} arquetipos lo buscan; ${xL.filter(d=>d.r===1).length} como primera opción.</p><div class="chips" style="margin-top:6px">${xL.map(d=>chipH(d.a,d.r)).join("")}</div>`:`<h3>La demanda aquí</h3><p class="all">El estudio de arquetipos no tiene un dato que muestre quién busca esto.</p>`;
+  const crossB=xB.length?`<h3>La oferta aquí</h3><div class="lb">${xB.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div>`:`<h3>La oferta aquí</h3><p class="all">Ninguna marca está en este subcuadrante.</p>`;
   if(MK)body+=bs.length?`<div class="blist" style="margin-top:10px">${bs.map(id=>{const d=byId[id];return `<button data-sel="${id}"><img src="logos/${id}.png" alt=""><span><b>${esc(nm(d))}</b><q>${esc(d[7])}</q></span></button>`}).join("")}</div>`:`<div class="gapbox" style="margin-top:10px">Ninguna marca está aquí: es un espacio libre en la oferta.</div>`;
   else{const dd=DEM[k][j],L=dem(k,j);body+=`<p style="margin-top:10px"><span class="ctag">${esc(dd.cat||"Sin dato")}</span> ${esc(dd.criterio)}</p>`;
    body+=L.length?`<p class="all" style="margin-top:6px">Chip lleno: este cuadrante es su primera opción. Punteado: lo busca, pero su primera opción es otro cuadrante.</p><ul class="offer">${L.map(d=>`<li>${chipH(d.a,d.r)}<span>${esc(d.ev)}</span></li>`).join("")}</ul>`:`<div class="gapbox" style="margin-top:10px">El estudio de arquetipos no tiene un dato que permita decir quién busca esto.</div>`}
+  body+=MK?crossA:crossB;
   h+=item(j,n,meta,body)});
  return `<div class="acc">${h}</div></div>`}
 
@@ -871,7 +878,7 @@ function closeH(){const meth=`<details class="meth"><summary>Método y fuentes �
 function render(){
  const MK=st.mode==="marcas",Z=st.zoom!==null;
  document.body.className=(MK?"m-marcas":"m-arq")+(Z?" zoomon":"");
- document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
+ document.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
  $("thesis").textContent=MK?"La banca cree que al micronegocio le falta plata; casi nadie le apuesta a que aprenda con otros.":`El mercado está en otro lado: los cuadrantes de capacidades le hablan a casi la mitad de los micronegocios, y el banco financiador, con 8 marcas, a menos del ${Math.ceil(QW[2])}%.`;
  $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector. Cada círculo está en el cuadrante que es su primera opción; dentro, se ubica según su puntaje en cada eje madre, calculado con las fichas del documento. El tamaño es su peso aproximado en el mercado.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
  $("segtop").innerHTML=MK?"":segTop();
@@ -881,7 +888,7 @@ function render(){
   const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
  }else{
   const k=st.zoom;
-  $("view").innerHTML=`<div class="zoom"><nav class="znav" aria-label="Navegación entre cuadrantes"><button class="home" data-home>⊞ Los 4 cuadrantes</button><div class="mini" role="group" aria-label="Ir a cuadrante">${[0,1,2,3].map(j=>`<button data-zoom="${j}" aria-label="${AX.q[j]}" aria-current="${j===k}"></button>`).join("")}</div><div class="pn"><button data-step="-1" aria-label="Cuadrante anterior">‹</button><b>${AX.q[k]}</b><button data-step="1" aria-label="Cuadrante siguiente">›</button></div></nav>
+  $("view").innerHTML=`<div class="zoom"><nav class="znav" aria-label="Navegación entre cuadrantes"><button class="home" data-home>⊞ Los 4 cuadrantes</button><div class="seg zseg" role="group" aria-label="Vista"><button data-m="marcas" aria-pressed="${st.mode==="marcas"}">Oferta</button><button data-m="arquetipos" aria-pressed="${st.mode==="arquetipos"}">Demanda</button></div><div class="mini" role="group" aria-label="Ir a cuadrante">${[0,1,2,3].map(j=>`<button data-zoom="${j}" aria-label="${AX.q[j]}" aria-current="${j===k}"></button>`).join("")}</div><div class="pn"><button data-step="-1" aria-label="Cuadrante anterior">‹</button><b>${AX.q[k]}</b><button data-step="1" aria-label="Cuadrante siguiente">›</button></div></nav>
    <div class="zgrid"><div><p class="all" style="margin:0 0 6px"><b style="color:var(--ink)">${CH[k].xt}</b> ${esc(CH[k].x[0])} ↔ ${esc(CH[k].x[1])} · <b style="color:var(--ink)">${CH[k].yt}</b> ${esc(CH[k].y[0])} ↔ ${esc(CH[k].y[1])}</p><div class="zfig" id="zfig"><svg role="img" aria-label="Subcuadrantes de ${AX.q[k]}"></svg></div><p class="hint" style="font-size:13px;margin-top:8px">Toca un subcuadrante para ver ${st.mode==="marcas"?"qué marcas están ahí":"qué micronegocios lo buscan"}.</p></div><div class="desc" id="desc">${accH(k)}</div></div></div>`;
   const zf=$("zfig");zoomSvg(zf);ro.disconnect();ro.observe(zf);
  }
@@ -892,7 +899,7 @@ function setAcc(j){st.acc=j;st.sub=(j!==null&&j>=0)?j:null;zoomSvg($("zfig"));$(
 function go(k){st.zoom=k;st.sub=null;st.acc=-1;setHash();render();try{$("view").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){}}
 
 // ---------- eventos ----------
-$("mode").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.mode=b.dataset.m;st.sub=null;setHash();render()};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b||b.dataset.m===st.mode)return;st.mode=b.dataset.m;setHash();render();e.stopPropagation()},true);
 document.addEventListener("click",e=>{const t=e.target;
  const id=t.closest("svg [data-id]");if(id){st.sel=id.dataset.id;if(st.zoom===null&&innerWidth>980)render();else{render();openSheet(brandCard(st.sel))}return}
  const a=t.closest("svg [data-a]");if(a){openSheet(archCard(a.dataset.a));return}
