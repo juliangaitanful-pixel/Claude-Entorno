@@ -274,7 +274,417 @@ const AR=[{"id": "taller", "nombre": "Taller mecánico", "sector": "comercio", "
 AR.forEach(a=>SHORT[a.id]=a.nombre);
 const CR={"nota": "Cuadrantes: 0 El banco de la comunidad, 1 La red de empresarios, 2 El banco financiador, 3 La escuela del emprendedor. r=1 cuadrante principal, r=2 secundario. cx, cy = posición en los ejes hijos del cuadrante (-2 a 2).", "q": [{"por": "Les habla a quienes viven del territorio y del grupo: productores que necesitan crédito cerca de su municipio, con plazos al ciclo y seguro agropecuario, y a quienes no tienen historial o manejan efectivo.", "vacio": "No hay pagos fuertes (ni QR barato ni antifraude) y los seguros atados al crédito chocan con el miedo a los cobros ocultos."}, {"por": "Les habla a quienes piden claridad y capacitación antes de endeudarse: talleres, famiempresas productoras y el campo que necesita asistencia técnica en la finca.", "vacio": "Casi no hay seguros de activos ni cobro digital (solo Bancamía), y la comunidad es más premio y vitrina que red de pares."}, {"por": "Les habla a quienes necesitan plata para un activo concreto y ya tienen las cuentas ordenadas: el hospedaje que separa sus finanzas y ahorra un porcentaje fijo, y el maestro de obra que necesita máquina y seguro de daños a terceros. Aun ellos piden que les expliquen tasas y costos, y aquí nadie lo hace. Para los demás es plan B.", "vacio": "Es el cuadrante con más marcas y el que menos arquetipos elige primero: no explica tasas ni seguros, y Bogotá, Popular, AV Villas y Serfinanza casi no le hablan al micro."}, {"por": "Les habla a los comercios urbanos que ya cobran por billetera: tiendas, peluquerías, comidas y restaurantes que quieren QR barato, confirmación inmediata, bolsillos y crédito pequeño en la app.", "vacio": "La formación es genérica y está fuera del momento de cobrar; hay casi nada para el campo ni para quien no se maneja bien con el celular."}], "p": [["taller", 1, 1, "Pido crédito para maquinaria, pero con tasas claras y capacitación: aquí el crédito viene con curso de costos.", "Interactuar: Crédito para Fortalecer tu Negocio + cursos de costos gratis · Contactar: CrediNegocio con garantía FNG + Educación Financiera", ["interactuar", "contactar"], -0.6, -0.6], ["taller", 2, 2, "Me financian la máquina y me aseguran el equipo, aunque nadie me explica la tasa.", "Davivienda: crédito de maquinaria + seguro de equipo · BBVA: leasing · Banco W: microcrédito con asesoría · DaviPlata: QR que confirma el pago", ["davivienda", "bbva", "bancow", "daviplata"], 1.0, 0.5], ["tendero", 3, 1, "Cobro por billetera porque me lo piden y quiero comisión baja; además quiero remodelar y aprender a ahorrar.", "Nequi Negocios: QR Bre-B + Capital para tu negocio + Escuela Nequi · Mibanco: Mejoras Locativas + Depósito de Bajo Monto + MiAcademia", ["nequi", "mibanco"], -1.0, -0.4], ["tendero", 0, 2, "Me visitan en la tienda y protegen a las personas clave del negocio.", "Mundo Mujer: Crédito para Negocio con analista que visita · Caja Social: mejoras locativas + Vida Protegida · Crezcamos: Ruta del emprendimiento (+6.380 tenderos)", ["mundomujer", "cajasocial", "crezcamos"], 0.6, 0.9], ["tendero", 2, 2, "Cobro por billetera, como me lo piden mis clientes, y me prestan para remodelar.", "DaviPlata: QR y comprobación de pagos + nanocrédito · Banco W: Yo Construyo + seguro de vida con Colmena", ["daviplata", "bancow"], -1.2, -1.0], ["ropa", 3, 1, "Todos recibimos pagos por billetera y el 80 % pediría crédito para inventario: aquí cobro con link, barato, y me prestan para mercancía.", "Nequi Negocios: links de pago, Tienda Virtual, Nequi Ads, Capital para tu negocio · Bancolombia: Wompi + Elevate · Mibanco: Pal Negocio para inventario", ["nequi", "bancolombia", "mibanco"], -1.5, 0.5], ["ropa", 2, 2, "Me prestan para inventario y me cubren el local contra daños y robo.", "Banco W: microcrédito + seguro hogar y negocio · BBVA: Cobro al Toque para recibir tarjeta", ["bancow", "bbva"], 0.3, -0.6], ["ferreteria", 1, 1, "Quiero tasas claras con capacitación y formalizar lo que ya ahorro para pagarles a mis proveedores.", "Contactar: CrediNegocio + Cuenta Mi Propósito + consejos contra fraude · Interactuar: crédito + curso de costos", ["contactar", "interactuar"], -1.2, -0.9], ["ferreteria", 2, 2, "Me dan capital de trabajo, pago a proveedores y aseguran el local.", "Davivienda: capital de trabajo + seguro de incendio · DaviPlata: pago a proveedores y QR verificable", ["davivienda", "daviplata"], -0.4, 0.2], ["tecno", 3, 1, "Quiero empezar a recibir tarjeta y que mi ahorro constante rinda.", "Nequi Negocios y Bancolombia: datáfono en el celular + QR · Mibanco: CDT Digital + Crediflash", ["nequi", "bancolombia", "mibanco"], -0.4, -1.3], ["tecno", 1, 2, "Me ayudan a salir del prestamista informal con acompañamiento.", "Interactuar: Consolidar tus Deudas + acompañamiento financiero · Contactar: CDT Online", ["interactuar", "contactar"], -1.5, -1.4], ["pecuario", 0, 1, "En seguros, lo que más me importa es el agropecuario, y aquí me lo incentivan junto al crédito para mejorar la infraestructura.", "Banco Agrario: crédito Finagro + IIGRA (incentivo al seguro) + oficina en el municipio · Mundo Mujer: Crédito Agropecuario y Biosostenible con analista en la finca", ["agrario", "mundomujer"], 0.5, 0.2], ["pecuario", 1, 2, "El crédito llega con asistencia técnica y alertas sanitarias.", "Contactar: AgroCrédito + asesoría técnica y boletines agroclimáticos · Bancamía: crédito agro + corresponsales", ["contactar", "bancamia"], 1.0, -0.4], ["acuicultor", 1, 2, "Me dan crédito con asesoría y alertas climáticas, con tasas y plazos claros.", "Contactar: AgroCrédito + asesoría técnica, alertas climáticas y microseguro de vida · Interactuar: Crédito para el Agro", ["contactar", "interactuar"], 1.5, -0.2], ["acuicultor", 0, 1, "Vivo del crédito (todos lo tenemos) y quiero más para insumos, con plazos al ritmo de mi ciclo y cerca de mi municipio.", "Banco Agrario: crédito Finagro · Crezcamos: seguro de vida para personas clave", ["agrario", "crezcamos"], 1.3, -0.6], ["plaza", 0, 1, "Nadie me ha asegurado la cosecha: aquí hay seguro de lluvias, crédito en grupo y ahorro con meta para separar la plata.", "Crezcamos: seguro paramétrico de lluvias + Paquete agricultor · Banco Agrario: Núcleos Solidarios · Mundo Mujer: Cuenta tu Meta", ["crezcamos", "agrario", "mundomujer"], -0.8, 1.0], ["plaza", 2, 2, "Llegan a la plaza con QR, primer nanocrédito y educación digital.", "DaviPlata: programa en más de 106 plazas de mercado (QR, links, nanocrédito, catálogo y educación)", ["daviplata"], -1.1, 0.3], ["plaza", 1, 2, "Me enseñan a usar el crédito y me protegen del clima.", "Contactar: AgroCrédito + educación en costos de producción · Bancamía: microseguro climático Mi Inversión Protegida", ["contactar", "bancamia"], 0.6, -1.3], ["cafe", 1, 1, "Ninguno tenemos crédito y pocos lo queremos; si lo tomo, quiero que me enseñen a usarlo bien y que me protejan la cosecha del clima: aquí vienen a la finca.", "Contactar: AgroCrédito + visitas de asistencia técnica (caso Nariño: 256 caficultores) · Bancamía: microseguro climático + corresponsales rurales", ["contactar", "bancamia"], 1.5, -1.2], ["cafe", 0, 2, "Me incentivan el seguro agropecuario.", "Banco Agrario: IIGRA + crédito Finagro · Crezcamos: seguro de lluvias", ["agrario", "crezcamos"], -1.2, -0.4], ["obra", 2, 1, "Necesito máquina, materiales y un seguro de daños a terceros; es lo único que encuentro, pensado para pyme.", "BBVA: leasing de maquinaria · Davivienda: crédito de maquinaria + responsabilidad civil · Banco W: microcrédito", ["bbva", "davivienda", "bancow"], 1.3, 0.9], ["panaderia", 1, 1, "Pido educación para usar bien el crédito y mezclo la plata de la casa y del negocio: la famiempresa es su cliente de siempre.", "Interactuar: crédito + cursos de costos y alistamiento financiero + premio Famiempresario · Contactar: microseguro de vida", ["interactuar", "contactar"], -0.3, 0.9], ["panaderia", 2, 2, "Me prestan para harina y horno y protegen a las personas clave.", "Banco W: microcrédito + Yo Construyo + seguro de vida (Colmena) · DaviPlata: QR verificable", ["bancow", "daviplata"], 1.1, 0.2], ["platos", 3, 1, "Quiero ver al instante que entró la plata, y con menos cobros ocultos.", "Nequi Negocios: QR Bre-B con notificación + Capital para tu negocio · Mibanco: Crediflash + Depósito de Bajo Monto sin cuota de manejo", ["nequi", "mibanco"], -1.3, -1.4], ["platos", 2, 2, "El Bre-B me abona de inmediato.", "Davivienda: Bre-B en el datáfono con abono inmediato · DaviPlata: QR verificable + nanocrédito", ["davivienda", "daviplata"], -1.5, -1.2], ["confeccion", 3, 1, "Quiero ahorrar en la billetera y tomar mi primer crédito para remodelar el taller, con capacitación para usarlo bien.", "Nequi: bolsillos con rentabilidad · Fundación delamujer: crédito con renovación digital, Fidebot y WhatsApp · Mibanco: Mujeres Pa'lante", ["nequi", "delamujer", "mibanco"], 0.7, 0.2], ["confeccion", 1, 2, "Me capacitan para usar bien el crédito y me prestan para remodelar.", "Interactuar: crédito + MBA Empresarial + talleres de costos · Contactar: CrediNegocio", ["interactuar", "contactar"], 0.3, 1.2], ["carpinteria", 1, 1, "Valoro el CDT, pero quiero asesoría para elegir y para financiar la madera.", "Contactar: CDT Productivo + CrediNegocio · Interactuar: crédito + asesoría", ["contactar", "interactuar"], 0.6, -0.3], ["carpinteria", 2, 2, "CDT, y crédito para la madera y los insumos.", "Banco W: CDT + microcrédito · Davivienda: crédito de maquinaria · BBVA: leasing", ["bancow", "davivienda", "bbva"], 0.5, 1.3], ["artesano", 0, 1, "Todos manejamos efectivo, uno de cada cinco ahorra en natillera y el 80 % pediría crédito para materia prima: aquí hay crédito en grupo y un analista que me visita.", "Banco Agrario: Núcleos Solidarios y Mujer Microempresaria · Mundo Mujer: Crédito para Negocio con analista", ["agrario", "mundomujer"], 1.2, 1.3], ["artesano", 1, 2, "Quiero claridad en tasas, plazos y costos, con capacitación.", "Interactuar: crédito + cursos de mercadeo y Sucursal del Empresario · Bancamía: cursos EMPROPAZ", ["interactuar", "bancamia"], -0.9, 1.4], ["peluqueria", 3, 1, "Ya organizo la plata en bolsillos o alcancías y quiero beneficios por cobrar en digital.", "Nequi: bolsillos + QR con propinas y registro de empleados + cashback en Tienda Virtual · Mibanco: Mejoras Locativas", ["nequi", "mibanco"], 0.1, -1.5], ["peluqueria", 0, 2, "Me prestan para adecuar el local y me acompañan junto a otras peluquerías.", "Crezcamos: Ruta del emprendimiento (+1.380 peluquerías y barberías) · Caja Social: mejoras locativas", ["crezcamos", "cajasocial"], 0.8, 0.4], ["bar", 1, 1, "Quiero crédito para inventario y pido educación en crédito responsable.", "Interactuar: crédito + cursos · Contactar: Educación Financiera + consejos de seguridad", ["interactuar", "contactar"], -1.3, 0.5], ["bar", 3, 2, "Cobro por billetera y quiero orientación de uso seguro.", "Nequi Negocios: QR Bre-B + Capital para tu negocio + Escuela Nequi · Mibanco: Pal Negocio", ["nequi", "mibanco"], -0.6, 0.9], ["hospedaje", 2, 1, "Ya separo las finanzas y ahorro un porcentaje fijo: necesito plata para remodelar y cobrar en línea.", "Banco W: Yo Construyo + hipotecario para el negocio · BBVA: Ahorro Fijo + link de pago · Davivienda: CDT + seguro de incendio", ["bancow", "bbva", "davivienda"], 0.6, 0.4], ["hospedaje", 3, 2, "Cobro web y crédito para mejoras con seguro del inmueble.", "Bancolombia: Wompi + datáfono en el celular · Mibanco: Mejoras Locativas + Con Propósito + seguro de incendio y terremoto", ["bancolombia", "mibanco"], 1.2, -1.0], ["restaurante", 3, 1, "Casi no quiero crédito (solo uno de cada cuatro lo tomaría): quiero recibir transferencias, como el 50 % que hoy no las recibe. Proteger la operación, que es lo que más me preocupa, aquí solo lo encuentro a medias.", "Nequi Negocios: QR Bre-B + datáfono en el celular + registro de empleados · Bancolombia: Elevate + Plan Pyme Protegido", ["nequi", "bancolombia"], -1.6, -0.2], ["ambulante", 0, 1, "No tengo historial: el crédito en grupo y un analista que me explique requisitos me abren la puerta; además quiero ahorro programado.", "Banco Agrario: Núcleos Solidarios / Crédito a Pulso · Mundo Mujer: Cuenta tu Meta y Más x Más con analista", ["agrario", "mundomujer"], -0.3, 1.5], ["ambulante", 3, 2, "Ahorro por metas en el celular.", "Nequi: bolsillos y metas + QR · Fundación delamujer: crédito por WhatsApp · Mibanco: Depósito de Bajo Monto", ["nequi", "delamujer", "mibanco"], 0.9, 0.9]], "sin": [["domiciliario", "Necesita seguro de daños a terceros y crédito para su medio de trabajo; el estudio propone ahorro automático en las plataformas y crédito según el historial de actividad. Lo más cercano: bolsillos de Nequi y crédito de vehículo de Banco W."], ["mototaxi", "Necesita crédito o alquiler de la moto aunque no tenga historial crediticio y un seguro que proteja la continuidad de su trabajo si se la dañan o se la roban. Lo más cercano: crédito de vehículo de Banco W y Crédito a Pulso del Agrario."], ["chance", "Necesita crédito acorde a ingresos por comisión, seguro de ingresos y canales sin brecha tecnológica. Lo más cercano: Consolidar tus Deudas de Interactuar y Compra de Cartera de Mibanco."], ["reciclaje", "El 71 % no quiere crédito, que es lo que todos ofrecen. Necesita un ahorro formal que le dé confianza y seguro de daños a terceros. Lo más cercano: el ahorro Con Propósito de Mibanco y la Cuenta Mi Propósito de Contactar."]]};
 const DEM={"0": {"0": {"criterio": "Ahorran en natilleras, es decir, con su grupo.", "items": [["ropa", "natilleras e inversiones 7% cada una"], ["ferreteria", "efectivo 25%, natilleras 8%"], ["pecuario", "natilleras 4%"], ["domiciliario", "8% natilleras"], ["mototaxi", "Ahorro sobre todo informal: 56% en efectivo, 11% natilleras"], ["artesano", "100% en efectivo y 20% en natilleras"]], "cat": "Ahorro"}, "1": {"criterio": "El crédito formal casi no les ha llegado (17 % o menos lo tiene) y al menos dos de cada tres lo tomarían.", "items": [["tecno", "9,1% tiene crédito con entidades financieras; de los que tienen préstamo, 50% con bancos y 50% con prestamistas informales. 73% aceptaría crédito para materia prima e insumos"], ["obra", "16,7% tiene crédito con entidades financieras. 83,3% aceptaría crédito para materiales y para comprar o arrendar maquinaria y equipos"], ["mototaxi", "Generalmente no tiene crédito financiero; 11% con entidades formales no financieras. 88,8% aceptaría crédito para comprar o alquilar equipos de trabajo"], ["platos", "14,3% tiene crédito con bancos. Todos aceptarían crédito, para materia prima e insumos"], ["confeccion", "Ninguno tiene crédito. 67% aceptaría crédito para remodelar y para gastos personales"], ["artesano", "Ninguno tiene crédito. 80% aceptaría crédito para materia prima e insumos"], ["peluqueria", "8,3% tiene crédito con bancos. 83,3% aceptaría crédito para remodelar o adecuar el local"], ["chance", "8,3% tiene crédito financiero. "], ["bar", "14,3% tiene crédito con bancos. 86% aceptaría crédito para inventario e insumos"], ["ambulante", "Ninguno tiene crédito. 67% aceptaría crédito para remodelaciones o adecuaciones"]], "cat": "Crédito"}, "2": {"criterio": "Para ahorrar piden, ante todo, seguridad y confianza en dónde guardan la plata.", "items": [["ropa", "Valora en el ahorro: Beneficios y seguridad de ahorrar en entidades frente al efectivo."], ["pecuario", "Valora en el ahorro: Seguridad y protección del dinero depositado."], ["cafe", "Valora en el ahorro: Seguridad del dinero en entidades."], ["artesano", "Valora en el ahorro: Capacitación y seguridad del dinero."], ["chance", "Valora en el ahorro: Garantía de seguridad y confianza."], ["restaurante", "Valora en el ahorro: Seguridad del dinero depositado."]], "cat": "Ahorro"}, "3": {"criterio": "Ya tienen crédito con cooperativas o microfinancieras.", "items": [["pecuario", "26,1% tiene crédito formal (bancos, luego microfinancieras y cooperativas)"], ["plaza", "43,8% tiene crédito con entidades financieras (63% banco, 13% microfinanciera, 13% cooperativa)"], ["domiciliario", "25% tiene crédito con entidades financieras (bancos, microfinancieras, cooperativas)"]], "cat": "Crédito"}}, "1": {"0": {"cat": "Atributos", "criterio": "Piden capacitación o educación para el crédito o el ahorro. El estudio no dice si lo prefieren con un asesor o entre pares; por eso aparecen en los dos.", "items": [["taller", "Crédito: Claridad en tasas, plazos y costos, más capacitación."], ["tendero", "Ahorro: Capacitación y orientación sobre ahorro formal."], ["ropa", "Crédito: Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."], ["ferreteria", "Crédito: Tasas, plazos y costos, junto con capacitación. · Ahorro: Capacitación sobre ahorro formal."], ["acuicultor", "Ahorro: Capacitación sobre ahorro formal."], ["plaza", "Crédito: Capacitación para un uso responsable del crédito."], ["cafe", "Crédito: Capacitación sobre uso responsable del crédito."], ["obra", "Crédito: Claridad en tasas, plazos y costos, más capacitación."], ["domiciliario", "Crédito: Capacitación sobre uso responsable del crédito y del endeudamiento."], ["mototaxi", "Crédito: Capacitación sobre uso responsable del crédito y endeudamiento. · Ahorro: Educación sobre ahorro formal; costos y rendimientos."], ["reciclaje", "Ahorro: Capacitación sobre ahorro formal."], ["panaderia", "Crédito: Educación financiera sobre uso responsable del crédito. · Ahorro: Capacitación sobre ahorro formal."], ["platos", "Ahorro: Capacitación sobre productos de ahorro."], ["confeccion", "Crédito: Capacitación sobre uso responsable del crédito. · Ahorro: Educación sobre ahorro formal."], ["artesano", "Crédito: Tasas, plazos, costos y capacitación. · Ahorro: Capacitación y seguridad del dinero."], ["peluqueria", "Crédito: Educación financiera sobre uso responsable del crédito."], ["bar", "Crédito: Educación sobre uso responsable del crédito. · Ahorro: Información y capacitación sobre ahorro formal."], ["hospedaje", "Crédito: Tasas, plazos y costos claros, con educación financiera."], ["ambulante", "Crédito: Información clara de requisitos y trámites, con capacitación. · Ahorro: Capacitación sobre alternativas de ahorro formal."]]}, "1": {"cat": "Atributos", "criterio": "Son oficios y talleres que piden capacitación en algún producto. El estudio no dice si lo prefieren con un asesor o entre pares; por eso aparecen en los dos.", "items": [["taller", "Crédito: Claridad en tasas, plazos y costos, más capacitación. · Seguros: Capacitación y educación financiera sobre seguros."], ["obra", "Crédito: Claridad en tasas, plazos y costos, más capacitación. · Seguros: Claridad en costos, coberturas y exclusiones, más capacitación."], ["reciclaje", "Ahorro: Capacitación sobre ahorro formal."], ["confeccion", "Crédito: Capacitación sobre uso responsable del crédito. · Ahorro: Educación sobre ahorro formal. · Seguros: Capacitación sobre tipos y beneficios de seguros."], ["artesano", "Crédito: Tasas, plazos, costos y capacitación. · Ahorro: Capacitación y seguridad del dinero. · Seguros: Beneficios, coberturas y procedimientos, con capacitación."], ["peluqueria", "Crédito: Educación financiera sobre uso responsable del crédito."], ["hospedaje", "Crédito: Tasas, plazos y costos claros, con educación financiera."]]}, "2": {"cat": "Atributos", "criterio": "Para el crédito piden capacitación o educación financiera.", "items": [["taller", "Crédito: Claridad en tasas, plazos y costos, más capacitación."], ["ropa", "Crédito: Tasas competitivas, plazos flexibles, costos claros y capacitación financiera."], ["ferreteria", "Crédito: Tasas, plazos y costos, junto con capacitación."], ["plaza", "Crédito: Capacitación para un uso responsable del crédito."], ["cafe", "Crédito: Capacitación sobre uso responsable del crédito."], ["obra", "Crédito: Claridad en tasas, plazos y costos, más capacitación."], ["domiciliario", "Crédito: Capacitación sobre uso responsable del crédito y del endeudamiento."], ["mototaxi", "Crédito: Capacitación sobre uso responsable del crédito y endeudamiento."], ["panaderia", "Crédito: Educación financiera sobre uso responsable del crédito."], ["confeccion", "Crédito: Capacitación sobre uso responsable del crédito."], ["artesano", "Crédito: Tasas, plazos, costos y capacitación."], ["peluqueria", "Crédito: Educación financiera sobre uso responsable del crédito."], ["bar", "Crédito: Educación sobre uso responsable del crédito."], ["hospedaje", "Crédito: Tasas, plazos y costos claros, con educación financiera."], ["ambulante", "Crédito: Información clara de requisitos y trámites, con capacitación."]]}, "3": {"cat": "Atributos y clúster", "criterio": "Son del clúster agrícola y rural, para el que el estudio recomienda asistencia técnica en el territorio, y piden capacitación.", "items": [["pecuario", "Seguros: Capacitación para entender y usar los seguros."], ["acuicultor", "Ahorro: Capacitación sobre ahorro formal. · Seguros: Educación financiera sobre seguros."], ["plaza", "Crédito: Capacitación para un uso responsable del crédito. · Seguros: Beneficios de estar asegurado y capacitación."], ["cafe", "Crédito: Capacitación sobre uso responsable del crédito. · Seguros: Capacitación sobre uso y beneficios de los seguros."]]}}, "2": {"0": {"criterio": "Reciben transferencias: dos de cada tres o más.", "items": [["ropa", "73,3% transferencias"], ["ferreteria", "66,6% transferencias"], ["tecno", "72,7% transferencias"], ["obra", "66,7% transferencias"], ["bar", "71,4% transferencias"]], "cat": "Pagos"}, "1": {"criterio": "Quieren crédito para comprar equipos, mejorar la infraestructura o remodelar.", "items": [["taller", "75% aceptaría crédito para materia prima e insumos y para comprar o arrendar maquinaria y equipos"], ["tendero", "58% aceptaría crédito, sobre todo para remodelar o adecuar el negocio"], ["pecuario", "73,9% solicitaría crédito para adecuar o mejorar la infraestructura productiva"], ["plaza", "63% aceptaría crédito para insumos y remodelaciones"], ["obra", "83,3% aceptaría crédito para materiales y para comprar o arrendar maquinaria y equipos"], ["domiciliario", "67% aceptaría crédito para medios de trabajo y gastos personales"], ["mototaxi", "88,8% aceptaría crédito para comprar o alquilar equipos de trabajo"], ["panaderia", "57,1% aceptaría crédito para materia prima y remodelaciones"], ["confeccion", "67% aceptaría crédito para remodelar y para gastos personales"], ["peluqueria", "83,3% aceptaría crédito para remodelar o adecuar el local"], ["hospedaje", "100% aceptaría crédito para remodelar y pagar deudas"], ["ambulante", "67% aceptaría crédito para remodelaciones o adecuaciones"]], "cat": "Crédito"}, "2": {"criterio": "Cobran por billetera digital: ocho de cada diez o más.", "items": [["taller", "91% recibe pagos por billeteras digitales (desconfía de fraudes, impuestos y cobros)"], ["tendero", "83,3% recibe billeteras digitales por demanda de los clientes"], ["ropa", "100% recibe billeteras (preocupa el fraude)"], ["ferreteria", "91,7% recibe billeteras (desconfía por estafas)"], ["tecno", "90,9% recibe billeteras"], ["plaza", "81,3% recibe billeteras para no perder clientes"], ["obra", "83,3% recibe billeteras pero prefiere efectivo (fraude, costos, impuestos)"], ["confeccion", "100% recibe billeteras: está en proceso de adopción, empieza a valorar la seguridad y la comodidad"], ["artesano", "80% recibe billeteras (fáciles, teme fraudes)"], ["peluqueria", "91,7% recibe billeteras (facilidad, ahorro de tiempo, menos efectivo)"], ["bar", "85,7% recibe billeteras por preferencia de los clientes"], ["hospedaje", "100% recibe billeteras y transferencias para modernizar el negocio"], ["restaurante", "87,5% recibe billeteras por demanda de clientes (teme fraudes, fallas y costos)"]], "cat": "Pagos"}, "3": {"criterio": "Quieren crédito para insumos, materia prima o inventario.", "items": [["taller", "75% aceptaría crédito para materia prima e insumos y para comprar o arrendar maquinaria y equipos"], ["ropa", "80% solicitaría crédito para inventario e insumos"], ["ferreteria", "66,7% solicitaría crédito para inventario y mercancía"], ["tecno", "73% aceptaría crédito para materia prima e insumos"], ["acuicultor", "75% aceptaría más crédito para materia prima e insumos"], ["plaza", "63% aceptaría crédito para insumos y remodelaciones"], ["panaderia", "33% con vendedores de insumos"], ["platos", "Todos aceptarían crédito, para materia prima e insumos"], ["carpinteria", "50% aceptaría crédito para materia prima e insumos"], ["artesano", "80% aceptaría crédito para materia prima e insumos"], ["bar", "86% aceptaría crédito para inventario e insumos"]], "cat": "Crédito"}}, "3": {"0": {"cat": "Atributos", "criterio": "Piden programas, incentivos o beneficios por usar pagos digitales.", "items": [["peluqueria", "Pagos: Programas de apoyo, incentivos o beneficios por usar pagos digitales."], ["hospedaje", "Pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."], ["ambulante", "Pagos: Programas de apoyo e incentivos por usar pagos digitales."]]}, "1": {"cat": "Atributos", "criterio": "Para el ahorro piden capacitación o educación: quieren aprender a manejar la plata.", "items": [["tendero", "Ahorro: Capacitación y orientación sobre ahorro formal."], ["ferreteria", "Ahorro: Capacitación sobre ahorro formal."], ["acuicultor", "Ahorro: Capacitación sobre ahorro formal."], ["mototaxi", "Ahorro: Educación sobre ahorro formal; costos y rendimientos."], ["reciclaje", "Ahorro: Capacitación sobre ahorro formal."], ["panaderia", "Ahorro: Capacitación sobre ahorro formal."], ["platos", "Ahorro: Capacitación sobre productos de ahorro."], ["confeccion", "Ahorro: Educación sobre ahorro formal."], ["artesano", "Ahorro: Capacitación y seguridad del dinero."], ["bar", "Ahorro: Información y capacitación sobre ahorro formal."], ["ambulante", "Ahorro: Capacitación sobre alternativas de ahorro formal."]]}, "2": {"cat": "Atributos", "criterio": "En pagos piden seguridad contra fraudes o costos bajos: lo resuelven con herramientas y contenidos por su cuenta.", "items": [["taller", "Pagos: Seguridad y protección frente a fraudes."], ["tendero", "Pagos: Bajos costos; comisiones reducidas o nulas por transacción."], ["ropa", "Pagos: Bajos costos y comisiones."], ["ferreteria", "Pagos: Seguridad y cómo evitar fraudes."], ["tecno", "Pagos: Seguridad y prevención de fraudes."], ["pecuario", "Pagos: Seguridad y prevención de fraudes."], ["acuicultor", "Pagos: Seguridad y prevención de fraudes."], ["plaza", "Pagos: Seguridad y orientación contra fraudes."], ["obra", "Pagos: Seguridad y orientación contra fraudes."], ["domiciliario", "Pagos: Costos y comisiones de cada medio de pago."], ["mototaxi", "Pagos: Claridad en costos y comisiones."], ["reciclaje", "Pagos: Seguridad y orientación contra fraudes."], ["panaderia", "Pagos: Seguridad y prevención de fraudes."], ["platos", "Pagos: Seguridad y prevención de fraudes."], ["confeccion", "Pagos: Seguridad y prevención de fraudes."], ["carpinteria", "Pagos: Seguridad y cómo evitar fraudes."], ["artesano", "Pagos: Seguridad y prevención de fraudes."], ["chance", "Pagos: Seguridad y orientación contra fraudes."], ["bar", "Pagos: Orientación sobre uso seguro."], ["hospedaje", "Pagos: Seguridad, prevención de fraudes y beneficios por usar pagos digitales."], ["restaurante", "Pagos: Seguridad y orientación contra fraudes."]]}, "3": {"cat": "Atributos", "criterio": "No piden capacitación sino información para decidir solos: claridad en tasas, costos, coberturas o productos.", "items": [["tendero", "Crédito: Tasas competitivas, plazos flexibles, costos claros y asequibles."], ["ropa", "Seguros: Tipos de seguros y beneficios de estar asegurado."], ["tecno", "Crédito: Tasas competitivas, plazos flexibles y costos claros. · Ahorro: Beneficios de ahorrar en entidades frente al efectivo. · Seguros: Costos, coberturas y exclusiones."], ["pecuario", "Crédito: Tasas competitivas, plazos adecuados, costos claros."], ["acuicultor", "Crédito: Tasas competitivas, plazos adecuados, costos claros."], ["plaza", "Ahorro: Ventajas de ahorrar en entidades frente al efectivo."], ["obra", "Ahorro: Claridad en costos, comisiones y rendimientos."], ["domiciliario", "Ahorro: Información sobre ahorro formal, costos y rendimientos. · Seguros: Información clara de costos, coberturas y exclusiones."], ["mototaxi", "Seguros: Información clara de costos, coberturas y exclusiones."], ["reciclaje", "Crédito: Claridad en tasas, plazos y costos. · Seguros: Beneficios de estar asegurado."], ["panaderia", "Seguros: Beneficios de tener un seguro."], ["platos", "Crédito: Información clara de tasas, plazos y costos. · Seguros: Costos, coberturas, exclusiones y beneficios claros."], ["carpinteria", "Ahorro: Tipos de productos de ahorro disponibles. · Seguros: Beneficios de tener un seguro."], ["peluqueria", "Ahorro: Beneficios de ahorrar en entidades frente al efectivo."], ["chance", "Crédito: Tasas, plazos y costos claros, acordes a su capacidad de pago. · Seguros: Costos, coberturas, exclusiones y beneficios claros."], ["hospedaje", "Ahorro: Conocer los productos de ahorro disponibles. · Seguros: Coberturas, riesgos, montos y tiempos de respuesta claros."], ["restaurante", "Crédito: Información clara de tasas, plazos y costos."]]}}};
-const FZ={"taller": [2, 2, 2, 2], "tendero": [3, 3, 3, 3], "ropa": [2, 2, 3, 3], "ferreteria": [2, 2, 2, 2], "tecno": [1, 2, 2, 3], "pecuario": [3, 3, 2, 1], "acuicultor": [2, 2, 2, 1], "plaza": [3, 3, 3, 1], "cafe": [2, 3, 2, 1], "domiciliario": [1, 1, 1, 1], "mototaxi": [1, 1, 1, 1], "reciclaje": [1, 1, 1, 1], "panaderia": [2, 3, 2, 2], "platos": [2, 2, 2, 3], "confeccion": [1, 2, 2, 2], "carpinteria": [2, 2, 2, 2], "artesano": [2, 2, 1, 2], "peluqueria": [2, 2, 2, 3], "chance": [1, 1, 1, 1], "bar": [1, 2, 2, 2], "hospedaje": [2, 2, 3, 3], "restaurante": [1, 1, 1, 2], "ambulante": [2, 1, 1, 2], "obra": [1, 1, 2, 1]};// fuerza 0-3 con que cada cuadrante le habla a cada arquetipo [comunidad, red, financiador, escuela]
+const FZ={"taller": [2, 2, 2, 2], "tendero": [3, 3, 3, 3], "ropa": [2, 2, 3, 3], "ferreteria": [2, 2, 2, 2], "tecno": [1, 2, 2, 3], "pecuario": [3, 3, 2, 1], "acuicultor": [2, 2, 2, 1], "plaza": [3, 3, 3, 1], "cafe": [2, 3, 2, 1], "domiciliario": [1, 1, 1, 1], "mototaxi": [1, 1, 1, 1], "reciclaje": [1, 1, 1, 1], "panaderia": [2, 3, 2, 2], "platos": [2, 2, 2, 3], "confeccion": [1, 2, 2, 2], "carpinteria": [2, 2, 2, 2], "artesano": [2, 2, 1, 2], "peluqueria": [2, 2, 2, 3], "chance": [1, 1, 1, 1], "bar": [1, 2, 2, 2], "hospedaje": [2, 2, 3, 3], "restaurante": [1, 1, 1, 2], "ambulante": [2, 1, 1, 2], "obra": [1, 1, 2, 1]};
+const PZ={
+ "taller": {
+  "x": -0.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 2 de 4 productos: credito, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 1,
+  "cx": -1,
+  "cy": 1,
+  "subs": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "sub": 0
+ },
+ "tendero": {
+  "x": -0.16,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 58 % (empuja a 'le falta plata' 1.16); pide capacitación o educación en 2 de 4 productos: ahorro, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "sub": 3
+ },
+ "ropa": {
+  "x": -1.1,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 80 % (empuja a 'le falta plata' 1.6); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": -2,
+  "subs": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "ferreteria": {
+  "x": 0.17,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 66.7 % (empuja a 'le falta plata' 1.33); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 3,
+  "q_oferta": 1,
+  "cx": -2,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "sub": 2
+ },
+ "tecno": {
+  "x": -1.46,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 73 % (empuja a 'le falta plata' 1.46); pide capacitación o educación en 0 de 4 productos: ninguno (empuja a 'le faltan capacidades' 0).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": -2,
+  "subs": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "pecuario": {
+  "x": -0.98,
+  "y": 2,
+  "x_ev": "Aceptaría crédito: 73.9 % (empuja a 'le falta plata' 1.48); pide capacitación o educación en 1 de 4 productos: seguros (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras; tiene crédito con cooperativas o microfinancieras; clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 0,
+  "q_oferta": 0,
+  "cx": -1,
+  "cy": -1,
+  "subs": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "acuicultor": {
+  "x": -0.5,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 2 de 4 productos: ahorro, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Señales de comunidad: clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 2,
+  "q_oferta": 0,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sub": null
+ },
+ "plaza": {
+  "x": 0.24,
+  "y": 1,
+  "x_ev": "Aceptaría crédito: 63 % (empuja a 'le falta plata' 1.26); pide capacitación o educación en 3 de 4 productos: credito, pagos, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Señales de comunidad: tiene crédito con cooperativas o microfinancieras; clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 1,
+  "q_oferta": 0,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "sub": 3
+ },
+ "cafe": {
+  "x": 0.34,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 33 % (empuja a 'le falta plata' 0.66); pide capacitación o educación en 2 de 4 productos: credito, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Señales de comunidad: clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 3,
+  "q_oferta": 1,
+  "cx": -1,
+  "cy": -1,
+  "subs": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "obra": {
+  "x": -0.17,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 83.3 % (empuja a 'le falta plata' 1.67); pide capacitación o educación en 3 de 4 productos: credito, pagos, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 2,
+  "cx": -1,
+  "cy": 1,
+  "subs": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "sub": 0
+ },
+ "domiciliario": {
+  "x": -0.84,
+  "y": 1,
+  "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras; tiene crédito con cooperativas o microfinancieras",
+  "q_puntaje": 0,
+  "q_oferta": null,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "sub": null
+ },
+ "mototaxi": {
+  "x": -0.78,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 88.8 % (empuja a 'le falta plata' 1.78); pide capacitación o educación en 2 de 4 productos: credito, ahorro (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 2,
+  "q_oferta": null,
+  "cx": 1,
+  "cy": 1,
+  "subs": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "sub": 1
+ },
+ "reciclaje": {
+  "x": 0.43,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 28.6 % (empuja a 'le falta plata' 0.57); pide capacitación o educación en 2 de 4 productos: ahorro, pagos (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": null,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "sub": 3
+ },
+ "panaderia": {
+  "x": -0.14,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 57.1 % (empuja a 'le falta plata' 1.14); pide capacitación o educación en 2 de 4 productos: credito, ahorro (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 1,
+  "cx": -2,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "sub": 2
+ },
+ "platos": {
+  "x": -1.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 100 % (empuja a 'le falta plata' 2); pide capacitación o educación en 1 de 4 productos: ahorro (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "sub": 3
+ },
+ "confeccion": {
+  "x": 0.16,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "sub": null
+ },
+ "carpinteria": {
+  "x": -1.0,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 50 % (empuja a 'le falta plata' 1); pide capacitación o educación en 0 de 4 productos: ninguno (empuja a 'le faltan capacidades' 0).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 1,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sub": null
+ },
+ "artesano": {
+  "x": -0.1,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 80 % (empuja a 'le falta plata' 1.6); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 2,
+  "q_oferta": 0,
+  "cx": -1,
+  "cy": 1,
+  "subs": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "sub": 0
+ },
+ "peluqueria": {
+  "x": -1.17,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 83.3 % (empuja a 'le falta plata' 1.67); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "sub": null
+ },
+ "chance": {
+  "x": -1.0,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 1 de 4 productos: pagos (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": null,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sub": null
+ },
+ "bar": {
+  "x": 0.28,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 86 % (empuja a 'le falta plata' 1.72); pide capacitación o educación en 4 de 4 productos: credito, ahorro, pagos, seguros (empuja a 'le faltan capacidades' 2).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 1,
+  "cx": -2,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "sub": 2
+ },
+ "hospedaje": {
+  "x": -1.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 100 % (empuja a 'le falta plata' 2); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 2,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "sub": null
+ },
+ "restaurante": {
+  "x": 0.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 25 % (empuja a 'le falta plata' 0.5); pide capacitación o educación en 2 de 4 productos: pagos, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": -2,
+  "subs": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "ambulante": {
+  "x": 0.16,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 0,
+  "cx": 1,
+  "cy": 1,
+  "subs": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "sub": 1
+ }
+};// puntaje por eje madre (x: -2 plata · +2 capacidades; y: -2 solo · +2 comunidad) e hijo; ver textos/puntajes-ejes.md// fuerza 0-3 con que cada cuadrante le habla a cada arquetipo [comunidad, red, financiador, escuela]
 const BUSCA={agrario:"crédito cerca de su municipio aunque no tengan historial, en grupo si hace falta, y un empujón para asegurar la cosecha",bancamia:"aprender a manejar el crédito y proteger la cosecha del clima, con un asesor y corresponsales en lo rural",bancolombia:"cobrar en línea, por transferencia o con el celular como datáfono, y modernizar el negocio",bancow:"un microcrédito para la máquina, el inventario o la remodelación, con un asesor al lado y un seguro para el local o las personas clave",bbva:"financiar la máquina o el local y cobrar con tarjeta o link sin datáfono",cajasocial:"mejorar el local y proteger a las personas clave con un banco cercano",contactar:"un crédito explicado con calma y con capacitación; en el campo, asistencia técnica en la finca",crezcamos:"protegerse de un mal golpe, como la lluvia o un incendio, y caminar junto a otros negocios como el suyo",daviplata:"cobrar con QR y comprobar al instante que el pago es real, y dar el primer paso al crédito con un nanocrédito",davivienda:"maquinaria y capital de trabajo con seguros para el equipo, y cobros Bre-B que abonan de inmediato",delamujer:"su primer crédito por WhatsApp o en línea, sin trámites de oficina",interactuar:"entender costos y tasas antes de endeudarse: crédito con cursos y una comunidad de empresarios",mibanco:"crédito pequeño y rápido para inventario o mejoras, ahorro sin cuota de manejo y formación para manejar la plata",mundomujer:"un analista que los visite, crédito en grupo o para el agro, y ahorro con meta",nequi:"cobrar barato con QR, ver al instante que entró la plata, separar la plata en bolsillos y un crédito pequeño desde la app"};
 const NADIE={bogota:"la empresa que opera su tesorería con un gerente de relación",occidente:"la empresa mediana con junta directiva",popular:"la pyme que necesita financiación técnica",avvillas:"la empresa con tarjeta empresarial y comercio exterior",bancoomeva:"la empresa y el asociado de la cooperativa",serfinanza:"la empresa proveedora que necesita liquidez"};
 const $=id=>document.getElementById(id);
@@ -347,12 +757,12 @@ function mapSvg(el){const W0=el.clientWidth,H=el.clientHeight,sm=W0<520,F=frame(
    s+=`<text x="${tx}" y="${ty}" text-anchor="${an}" font-size="${nf}" font-weight="800" fill="var(--ink)" pointer-events="none">${AX.q[k]}</text>`;obst.push([Lf?tx-4:tx-w,T?ty-nf-2:ty-nf-2,Lf?tx+w:tx+4,ty+6,T?1:-1])});
   // posición por inclinación: fuerzas 0-3 de cada cuadrante (comunidad, red, financiador, escuela)
   const X=v=>cx+v/2.3*Q,Y=v=>cy-v/2.3*QH;
-  const PR=PL.filter(p=>p.r===1),V=PR.map(p=>{const f=FZ[p.a],sx=p.q%2===1,sy=p.q<2;return [(sx?1:-1)*((f[1]+f[3])-(f[0]+f[2])),(sy?1:-1)*((f[0]+f[1])-(f[2]+f[3]))]});
+  const PR=PL.filter(p=>p.r===1),V=PR.map(p=>{const f=FZ[p.a],sx=p.q%2===1,sy=p.q<2;return [(sx?1:-1)*PZ[p.a].x,(sy?1:-1)*PZ[p.a].y]});
   const nx=v=>{const a=V.map(z=>z[0]),lo=Math.min(...a),hi=Math.max(...a);return hi>lo?(v-lo)/(hi-lo):.5},ny=v=>{const a=V.map(z=>z[1]),lo=Math.min(...a),hi=Math.max(...a);return hi>lo?(v-lo)/(hi-lo):.5};
   const pts=PR.map((p,j)=>{const sx=p.q%2===1,sy=p.q<2;
    const ix=nx(V[j][0]),iy=ny(V[j][1]);
    return {a:p.a,name:sm?AB[p.a].titulo_ficha:SHORT[p.a],r:Math.max(sm?5:7,(sm?11:16)*Math.sqrt(W[p.a]/mxw)),x:X((sx?1:-1)*(0.35+1.55*ix))+Math.cos(j*2.4)*3,y:Y((sy?1:-1)*(0.35+1.45*iy))+Math.sin(j*2.4)*3,sx,sy}});
-  relax(pts,(a,b)=>a.r+b.r+(sm?6:10),m,pw,ph,cx,cy,obst);
+  relax(pts,(a,b)=>a.r+b.r+(sm?14:30),m,pw,ph,cx,cy,obst);
   s+=archDots(pts,sm?9:12,m,pw,ph,obst);
  }
  el.querySelector("svg").innerHTML=s}
@@ -463,11 +873,11 @@ function render(){
  document.body.className=(MK?"m-marcas":"m-arq")+(Z?" zoomon":"");
  document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
  $("thesis").textContent=MK?"La banca cree que al micronegocio le falta plata; casi nadie le apuesta a que aprenda con otros.":`El mercado está en otro lado: los cuadrantes de capacidades le hablan a casi la mitad de los micronegocios, y el banco financiador, con 8 marcas, a menos del ${Math.ceil(QW[2])}%.`;
- $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector. Cada círculo está en el cuadrante que es su primera opción; dentro, se inclina hacia los cuadrantes vecinos que también le hablan (según la fuerza 0 a 3 que le dio cada cuadrante). El tamaño es su peso aproximado en el mercado.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
+ $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector. Cada círculo está en el cuadrante que es su primera opción; dentro, se ubica según su puntaje en cada eje madre, calculado con las fichas del documento. El tamaño es su peso aproximado en el mercado.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
  $("segtop").innerHTML=MK?"":segTop();
  if(!Z){
   $("view").innerHTML=`<div class="main"><div class="fig" id="fig"><svg role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div><aside class="panel" id="panel"></aside></div>`;
-  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>La oferta: cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<div class="segin">${segTop()}</div><h2>La demanda: quién busca cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector. Está en el cuadrante que es su primera opción y se inclina hacia los otros cuadrantes que también le hablan. El tamaño es su peso aproximado en el mercado. Toca uno para ver quién es. En el celular, el nombre corto es el encabezado de la ficha en el documento.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
+  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>La oferta: cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<div class="segin">${segTop()}</div><h2>La demanda: quién busca cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector. Está en el cuadrante que es su primera opción; dentro, se ubica según su puntaje en cada eje (plata o capacidades; solo o en comunidad), calculado con las fichas del documento. El tamaño es su peso aproximado en el mercado. Toca uno para ver quién es. En el celular, el nombre corto es el encabezado de la ficha en el documento.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
   const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
  }else{
   const k=st.zoom;

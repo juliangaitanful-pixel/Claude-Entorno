@@ -1,0 +1,410 @@
+{
+ "taller": {
+  "x": -0.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 2 de 4 productos: credito, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 1,
+  "cx": -1,
+  "cy": 1,
+  "subs": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "sub": 0
+ },
+ "tendero": {
+  "x": -0.16,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 58 % (empuja a 'le falta plata' 1.16); pide capacitación o educación en 2 de 4 productos: ahorro, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "sub": 3
+ },
+ "ropa": {
+  "x": -1.1,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 80 % (empuja a 'le falta plata' 1.6); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": -2,
+  "subs": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "ferreteria": {
+  "x": 0.17,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 66.7 % (empuja a 'le falta plata' 1.33); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 3,
+  "q_oferta": 1,
+  "cx": -2,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "sub": 2
+ },
+ "tecno": {
+  "x": -1.46,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 73 % (empuja a 'le falta plata' 1.46); pide capacitación o educación en 0 de 4 productos: ninguno (empuja a 'le faltan capacidades' 0).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": -2,
+  "subs": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "pecuario": {
+  "x": -0.98,
+  "y": 2,
+  "x_ev": "Aceptaría crédito: 73.9 % (empuja a 'le falta plata' 1.48); pide capacitación o educación en 1 de 4 productos: seguros (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras; tiene crédito con cooperativas o microfinancieras; clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 0,
+  "q_oferta": 0,
+  "cx": -1,
+  "cy": -1,
+  "subs": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "acuicultor": {
+  "x": -0.5,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 2 de 4 productos: ahorro, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Señales de comunidad: clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 2,
+  "q_oferta": 0,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sub": null
+ },
+ "plaza": {
+  "x": 0.24,
+  "y": 1,
+  "x_ev": "Aceptaría crédito: 63 % (empuja a 'le falta plata' 1.26); pide capacitación o educación en 3 de 4 productos: credito, pagos, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Señales de comunidad: tiene crédito con cooperativas o microfinancieras; clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 1,
+  "q_oferta": 0,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "sub": 3
+ },
+ "cafe": {
+  "x": 0.34,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 33 % (empuja a 'le falta plata' 0.66); pide capacitación o educación en 2 de 4 productos: credito, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Señales de comunidad: clúster agrícola y rural (el estudio recomienda corresponsales y trabajo asociativo)",
+  "q_puntaje": 3,
+  "q_oferta": 1,
+  "cx": -1,
+  "cy": -1,
+  "subs": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "obra": {
+  "x": -0.17,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 83.3 % (empuja a 'le falta plata' 1.67); pide capacitación o educación en 3 de 4 productos: credito, pagos, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 2,
+  "cx": -1,
+  "cy": 1,
+  "subs": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "sub": 0
+ },
+ "domiciliario": {
+  "x": -0.84,
+  "y": 1,
+  "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras; tiene crédito con cooperativas o microfinancieras",
+  "q_puntaje": 0,
+  "q_oferta": null,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "sub": null
+ },
+ "mototaxi": {
+  "x": -0.78,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 88.8 % (empuja a 'le falta plata' 1.78); pide capacitación o educación en 2 de 4 productos: credito, ahorro (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 2,
+  "q_oferta": null,
+  "cx": 1,
+  "cy": 1,
+  "subs": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "sub": 1
+ },
+ "reciclaje": {
+  "x": 0.43,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 28.6 % (empuja a 'le falta plata' 0.57); pide capacitación o educación en 2 de 4 productos: ahorro, pagos (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": null,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "sub": 3
+ },
+ "panaderia": {
+  "x": -0.14,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 57.1 % (empuja a 'le falta plata' 1.14); pide capacitación o educación en 2 de 4 productos: credito, ahorro (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 1,
+  "cx": -2,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "sub": 2
+ },
+ "platos": {
+  "x": -1.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 100 % (empuja a 'le falta plata' 2); pide capacitación o educación en 1 de 4 productos: ahorro (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 1,
+  "cy": -1,
+  "subs": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "sub": 3
+ },
+ "confeccion": {
+  "x": 0.16,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "sub": null
+ },
+ "carpinteria": {
+  "x": -1.0,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 50 % (empuja a 'le falta plata' 1); pide capacitación o educación en 0 de 4 productos: ninguno (empuja a 'le faltan capacidades' 0).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 1,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sub": null
+ },
+ "artesano": {
+  "x": -0.1,
+  "y": 0,
+  "x_ev": "Aceptaría crédito: 80 % (empuja a 'le falta plata' 1.6); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Señales de comunidad: ahorra en natilleras",
+  "q_puntaje": 2,
+  "q_oferta": 0,
+  "cx": -1,
+  "cy": 1,
+  "subs": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "sub": 0
+ },
+ "peluqueria": {
+  "x": -1.17,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 83.3 % (empuja a 'le falta plata' 1.67); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "sub": null
+ },
+ "chance": {
+  "x": -1.0,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 75 % (empuja a 'le falta plata' 1.5); pide capacitación o educación en 1 de 4 productos: pagos (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": null,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sub": null
+ },
+ "bar": {
+  "x": 0.28,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 86 % (empuja a 'le falta plata' 1.72); pide capacitación o educación en 4 de 4 productos: credito, ahorro, pagos, seguros (empuja a 'le faltan capacidades' 2).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 1,
+  "cx": -2,
+  "cy": 0,
+  "subs": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "sub": 2
+ },
+ "hospedaje": {
+  "x": -1.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 100 % (empuja a 'le falta plata' 2); pide capacitación o educación en 1 de 4 productos: credito (empuja a 'le faltan capacidades' 0.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 2,
+  "q_oferta": 2,
+  "cx": 0,
+  "cy": 0,
+  "subs": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "sub": null
+ },
+ "restaurante": {
+  "x": 0.5,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 25 % (empuja a 'le falta plata' 0.5); pide capacitación o educación en 2 de 4 productos: pagos, seguros (empuja a 'le faltan capacidades' 1).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 3,
+  "cx": 0,
+  "cy": -2,
+  "subs": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sub": 2
+ },
+ "ambulante": {
+  "x": 0.16,
+  "y": -1,
+  "x_ev": "Aceptaría crédito: 67 % (empuja a 'le falta plata' 1.34); pide capacitación o educación en 3 de 4 productos: credito, ahorro, seguros (empuja a 'le faltan capacidades' 1.5).",
+  "y_ev": "Sin señales de comunidad en el estudio (punto de partida: lo logra solo).",
+  "q_puntaje": 3,
+  "q_oferta": 0,
+  "cx": 1,
+  "cy": 1,
+  "subs": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "sub": 1
+ }
+}
