@@ -203,7 +203,7 @@ body.zoomon .thesis{display:none}
  .panel{max-height:calc(100vh - 40px)}
 }
 @media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.zgrid{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.leg8{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:600px){.fig{aspect-ratio:3/4}.bar100.big span i{display:none}.leg8 small{display:none}.leg8 button b{font-size:13px}.pn b{font-size:15px;padding:0 4px}.znav{gap:8px}.home{padding:0 12px}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:80vh}}
+@media(max-width:600px){.offer li{flex-direction:column;gap:4px}.offer li .chip{white-space:normal;text-align:left}.fig{aspect-ratio:3/4}.bar100.big span i{display:none}.leg8 small{display:none}.leg8 button b{font-size:13px}.pn b{font-size:15px;padding:0 4px}.znav{gap:8px}.home{padding:0 12px}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:80vh}}
 @media(prefers-reduced-motion:reduce){.zoom{animation:none}}
 </style>
 </head>
@@ -292,6 +292,7 @@ const G=a=>S2G[AB[a].sector];
 const PL=CR.p.map(p=>{const q=p[1],lead=p[5].find(b=>CH[q].b[b]);const pos=lead?CH[q].b[lead]:[p[6],p[7]];return {a:p[0],q,r:p[2],por:p[3],prod:p[4],b:p[5],lead,cx:pos[0],cy:pos[1]}});
 const SIN=CR.sin.map(s=>s[0]);
 const PQ={};PL.forEach(p=>{if(p.r===1)PQ[p.a]=p.q});
+const SEEK=[0,1,2,3].map(k=>{const set=new Set();Object.values(DEM[k]).forEach(d=>d.items.forEach(i=>set.add(i[0])));PL.filter(p=>p.q===k).forEach(p=>set.add(p.a));return [...set].filter(a=>PQ[a]!==k).sort((x,y)=>Object.keys(SEG).indexOf(G(x))-Object.keys(SEG).indexOf(G(y))||W[y]-W[x])});
 const dem=(k,j)=>{const d=DEM[k][j];return d.items.map(([a,ev])=>({a,ev,r:PQ[a]===k?1:2})).sort((x,y)=>x.r-y.r||W[y.a]-W[x.a])};
 const QW=[0,1,2,3].map(k=>PL.filter(p=>p.q===k&&p.r===1).reduce((s,p)=>s+W[p.a],0));
 const SINW=SIN.reduce((s,a)=>s+W[a],0);
@@ -341,10 +342,12 @@ function mapSvg(el){const W0=el.clientWidth,H=el.clientHeight,sm=W0<520,F=frame(
   s+=pts.map((p,i)=>brandNode(p,p.d[0]===st.sel,(st.em&&p.d[9]!==st.em)?.12:(p.d[5]===1?.55:1),f-1,lb&&lb[i])).join("");
  }else{
   const mxw=Math.max(...Object.values(W));
-  s+=rr.map(([x0,y0],k)=>{const T=k<2,Lf=k%2===0,pad=sm?8:14,lh=nf+(sm?14:20);const ax0=x0+pad,aw=Q-2*pad,ay0=T?y0+lh:y0+pad,ah=QH-lh-pad;
+  s+=rr.map(([x0,y0],k)=>{const T=k<2,Lf=k%2===0,pad=sm?8:14,lh=nf+(sm?14:20);const SK=SEEK[k],dr=sm?4.5:6.5,dg=sm?3:5,perRow=Math.max(1,Math.floor((Q-2*pad)/(2*dr+dg))),sh=SK.length?(sm?14:18)+Math.ceil(SK.length/perRow)*(2*dr+dg)+4:0;const ax0=x0+pad,aw=Q-2*pad,ay0=T?y0+lh:y0+pad,ah=QH-lh-pad-sh;
    const P=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>Object.keys(SEG).indexOf(G(a.a))-Object.keys(SEG).indexOf(G(b.a))||W[b.a]-W[a.a]);
    const tx=Lf?x0+12:x0+Q-12,an=Lf?"start":"end",ty=T?y0+nf+8:y0+QH-10;
    let o=`<text x="${tx}" y="${ty}" text-anchor="${an}" font-size="${nf}" font-weight="800" fill="var(--ink)" pointer-events="none">${AX.q[k]}</text>`;
+   if(SK.length){const sy=ay0+ah+(sm?10:13);o+=`<text class="ns" x="${ax0}" y="${sy}" font-size="${sm?10:12}" font-weight="600" fill="var(--mute)" pointer-events="none">+${SK.length} también lo buscan, como otra opción</text>`;
+    SK.forEach((a,i)=>{const g=SEG[G(a)],cx1=ax0+dr+(i%perRow)*(2*dr+dg),cy1=sy+(sm?6:8)+dr+Math.floor(i/perRow)*(2*dr+dg);o+=`<g class="pt" tabindex="0" role="button" data-a="${a}" aria-label="${esc(AB[a].nombre)}, otra opción" opacity="${st.seg&&st.seg!==G(a)?.2:1}"><title>${esc(AB[a].nombre)}</title><circle cx="${cx1}" cy="${cy1}" r="${dr}" fill="var(--bg)" stroke="${g[2]}" stroke-width="1.8" stroke-dasharray="2.5 2"/></g>`})}
    const n=P.length;if(!n)return o;const cols=Math.min(n,Math.max(1,Math.round(Math.sqrt(n*aw/ah)))),rows=Math.ceil(n/cols);
    const cw=aw/cols,chh=ah/rows,lf=sm?10:13,rmax=Math.max(sm?6:10,Math.min(cw*.28,(chh-3*(lf+1)-12)/2,sm?18:30));
    P.forEach((p,i)=>{const r=i%rows===0&&false?0:0;const c=i%cols,rw=Math.floor(i/cols);const inRow=Math.min(cols,n-rw*cols);const off=(cols-inRow)*cw/2;
@@ -371,7 +374,7 @@ function zoomSvg(el){const k=st.zoom,c=CH[k],W0=el.clientWidth,H=el.clientHeight
  const wsub=[0,1,2,3].map(j=>arch.filter(p=>p.r===1&&inSub(p.cx,p.cy)===j).reduce((a,p)=>a+W[p.a],0));
  const nb=[0,1,2,3].map(j=>brands.filter(([id,v])=>inSub(v[0],v[1])===j).length);
  s+=rr.map(([x0,y0],j)=>{const L=j%2===0,T=j<2,tx=L?x0+10:x0+Q-10,an=L?"start":"end",ty=T?y0+nf+8:y0+QH-10;
-  const nd=dem(k,j).length;const sub2=st.mode==="marcas"?(filled[j]?`${nb[j]} ${nb[j]===1?"marca":"marcas"}`:"Nadie"):(nd?`${nd} lo buscan`:"Sin dato en el estudio");
+  const DL=dem(k,j),nd=DL.length,np=DL.filter(d=>d.r===1).length;const sub2=st.mode==="marcas"?(filled[j]?`${nb[j]} ${nb[j]===1?"marca":"marcas"}`:"Nadie"):(nd?(sm?`${nd} lo buscan (${np} primera)`:`${nd} lo buscan · ${np} como primera opción`):(sm?"Sin dato":"Sin dato en el estudio"));
   const w=Math.max(tw(c.sub[j],nf,800),tw(sub2,nf-2,600))+10;obst.push([L?tx-4:tx-w,T?y0:ty-2*nf-10,L?tx+w:tx+4,T?ty+nf+8:y0+QH,T?1:-1]);
   return `<g pointer-events="none"><text x="${tx}" y="${T?ty:ty-nf-4}" text-anchor="${an}" font-size="${nf}" font-weight="800" fill="var(--ink)">${esc(c.sub[j])}</text><text x="${tx}" y="${T?ty+nf+4:ty}" text-anchor="${an}" font-size="${nf-2}" font-weight="${filled[j]?600:800}" fill="${filled[j]?"var(--mute)":(st.mode==="marcas"?"var(--acc)":"var(--faint)")}">${esc(sub2)}</text></g>`}).join("");
  if(st.mode==="marcas"){
@@ -381,13 +384,12 @@ function zoomSvg(el){const k=st.zoom,c=CH[k],W0=el.clientWidth,H=el.clientHeight
  }else{
   rr.forEach(([x0,y0],j)=>{const T=j<2,lh=2*nf+16,pad=sm?6:10;const bx=x0+pad,bw=Q-2*pad,by=T?y0+lh:y0+pad,bh=QH-lh-pad;
    const items=dem(k,j).map(d=>({t:"a",p:{a:d.a,r:d.r},label:SHORT[d.a]}));
-   if(!items.length)return;let ft=sm?12:14,lay;
-   for(;ft>=8;ft--){const h=ft+(sm?9:12),gap=sm?4:6;let x=0,y=0;lay=[];for(const it of items){const w=tw(it.label,ft,700)+(it.t==="b"?h+8:(sm?14:20));if(x>0&&x+w>bw){x=0;y+=h+gap}lay.push([it,x,y,Math.min(w,bw),h]);x+=w+gap}if(y+h<=bh)break}
-   if(ft<9){const na=items.filter(i=>i.t==="a").length,nb2=items.length-na;s+=`<text class="ns" x="${bx}" y="${by+14}" font-size="12" font-weight="700" fill="var(--ink)">${na} arquetipos lo buscan</text><text class="ns" x="${bx}" y="${by+30}" font-size="11" fill="var(--mute)">Toca para verlos</text>`;return}
-   s+=lay.map(([it,x,y,w,h])=>{const X0=bx+x,Y0=by+y;
-    if(it.t==="b")return `<g class="pt" tabindex="0" role="button" data-id="${it.id}" aria-label="${esc(byId[it.id][1])}"><rect x="${X0}" y="${Y0}" width="${w}" height="${h}" rx="${h/2}" fill="var(--bg)" stroke="var(--rule)"/><image href="logos/${it.id}.png" x="${X0+2}" y="${Y0+2}" width="${h-4}" height="${h-4}"/><text class="ns" x="${X0+h+2}" y="${Y0+h/2+ft*.36}" font-size="${ft}" font-weight="600" fill="var(--mute)">${esc(it.label)}</text></g>`;
-    const p=it.p,g=SEG[G(p.a)],pr=p.r===1;
-    return `<g class="pt" tabindex="0" role="button" data-a="${p.a}" aria-label="${esc(AB[p.a].nombre)}${pr?"":", plan B"}" opacity="${st.seg&&st.seg!==G(p.a)?.2:1}"><rect x="${X0}" y="${Y0}" width="${w}" height="${h}" rx="${h/2}" fill="${pr?g[2]:"var(--bg)"}" stroke="${g[2]}" stroke-width="1.6" ${pr?"":'stroke-dasharray="4 3"'}/><text class="ns" x="${X0+w/2}" y="${Y0+h/2+ft*.36}" font-size="${ft}" font-weight="700" text-anchor="middle" fill="${pr?g[3]:"var(--ink)"}">${esc(it.label)}</text></g>`}).join("")});
+   if(!items.length)return;
+   const ord=Object.keys(SEG);items.sort((u,v)=>(u.p.r-v.p.r)||ord.indexOf(G(u.p.a))-ord.indexOf(G(v.p.a))||W[v.p.a]-W[u.p.a]);
+   const n=items.length;let dr=sm?9:13;for(;dr>4;dr-=.5){const step=2*dr+(sm?4:6),pr=Math.max(1,Math.floor(bw/step));if(Math.ceil(n/pr)*step<=bh)break}
+   const step=2*dr+(sm?4:6),pr=Math.max(1,Math.floor(bw/step)),rowsN=Math.ceil(n/pr),offY=(bh-rowsN*step)/2;
+   items.forEach((it,i)=>{const g=SEG[G(it.p.a)],pr1=it.p.r===1,cx1=bx+dr+(i%pr)*step,cy1=by+Math.max(0,offY)+dr+Math.floor(i/pr)*step;
+    s+=`<g class="pt" tabindex="0" role="button" data-a="${it.p.a}" aria-label="${esc(AB[it.p.a].nombre)}${pr1?"":", otra opción"}" opacity="${st.seg&&st.seg!==G(it.p.a)?.2:1}"><title>${esc(AB[it.p.a].nombre)}${pr1?" (primera opción)":" (otra opción)"}</title><circle cx="${cx1}" cy="${cy1}" r="${dr}" fill="${pr1?g[2]:"var(--bg)"}" stroke="${g[2]}" stroke-width="2" ${pr1?"":'stroke-dasharray="3 2.5"'}/><circle class="ring" cx="${cx1}" cy="${cy1}" r="${dr+3}" fill="none" stroke="none"/></g>`})});
  }
  el.querySelector("svg").innerHTML=s}
 
@@ -462,11 +464,11 @@ function render(){
  document.body.className=(MK?"m-marcas":"m-arq")+(Z?" zoomon":"");
  document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===st.mode));
  $("thesis").textContent=MK?"La banca cree que al micronegocio le falta plata; casi nadie le apuesta a que aprenda con otros.":`El mercado está en otro lado: los cuadrantes de capacidades le hablan a casi la mitad de los micronegocios, y el financiador, con 8 marcas, a menos del ${Math.ceil(QW[2])}%.`;
- $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector; el tamaño es su peso aproximado en el mercado.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
+ $("howbox").innerHTML=MK?`<div class="legend"><span><i class="sw t-trad"></i>Banca tradicional</span><span><i class="sw t-micro"></i>Microcrédito</span><span><i class="sw t-dig"></i>Digital de un banco</span><span>Tamaño del logo: qué tan central es el micronegocio</span></div><div class="emobar"><span>Resaltar por emoción:</span>${[["","Todas"],...Object.entries(EM).map(([k,v])=>[k,v[0],v[1]])].map(([k,n,c])=>`<button data-em="${k}" aria-pressed="${(st.em||"")===k}">${c?`<i class="sw" style="background:${c}"></i>`:""}${n}</button>`).join("")}</div>`:`<div class="legend"><span>Vista de demanda: cada círculo es un arquetipo de micronegocio, del color de su sector. Lleno: ese cuadrante es su primera opción (el tamaño es su peso aproximado en el mercado). Punteado: también lo busca, pero su primera opción es otro.</span><span>En el zoom: chip lleno = le habla de verdad; punteado = plan B. Cada arquetipo va en el subcuadrante de la marca que más lo atiende.</span></div>`;
  $("segtop").innerHTML=MK?"":segTop();
  if(!Z){
   $("view").innerHTML=`<div class="main"><div class="fig" id="fig"><svg role="img" aria-label="Matriz de cuatro cuadrantes"></svg></div><aside class="panel" id="panel"></aside></div>`;
-  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>La oferta: cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<div class="segin">${segTop()}</div><h2>La demanda: quién busca cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector, en el cuadrante cuya oferta le responde mejor. El tamaño es su peso aproximado en el mercado.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
+  $("panel").innerHTML=MK?(st.sel&&innerWidth>980?brandCard(st.sel):`<h2>La oferta: cuatro creencias sobre el micronegocio</h2><p class="hint" style="margin-top:10px">Cada marca está donde la pone su filosofía: qué cree que le falta al micronegocio y si cree que lo logra solo o con otros.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un logo para ver su ficha, o un cuadrante para entrar.</p>`):`<div class="segin">${segTop()}</div><h2>La demanda: quién busca cada cuadrante</h2><p class="hint" style="margin-top:10px">Cada círculo es un arquetipo de micronegocio, del color de su sector. Lleno con nombre: ese cuadrante es su primera opción; el tamaño es su peso aproximado en el mercado. Punteado pequeño: también lo busca, como otra opción. Toca cualquiera para ver quién es.</p><h3>Cuadrantes</h3>${AX.q.map((n,k)=>`<p style="margin:0 0 10px"><button class="lnk" data-zoom="${k}" style="font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline">${n} →</button><br><span class="all">${AX.qa[k]}.</span></p>`).join("")}<p class="hint">Toca un círculo para ver el arquetipo, o un cuadrante para entrar.</p>`;
   const fig=$("fig");mapSvg(fig);ro.disconnect();ro.observe(fig);
  }else{
   const k=st.zoom;
