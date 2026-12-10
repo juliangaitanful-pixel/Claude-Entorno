@@ -2219,7 +2219,8 @@ const SUBD=[
 function qBody(k){const MK=st.mode==="marcas",c=CH[k];
  const prim=PL.filter(p=>p.q===k&&p.r===1).sort((a,b)=>W[b.a]-W[a.a]),sec=PL.filter(p=>p.q===k&&p.r===2),bl=Object.keys(c.b);
  let qb;
- if(MK){qb=`<p class="lead">${esc(AX.qd[k])}</p>
+ if(MK){qb=`<p class="lead">${esc(CR.q[k].por)}</p>
+  <h3>En qué creen las marcas</h3><p>${esc(AX.qd[k])}</p>
   <h3>Las marcas y lo que prometen</h3><div class="blist">${bl.map(id=>{const d=byId[id];return `<button data-sel="${id}"><img src="logos/${id}.png" alt=""><span><b>${esc(nm(d))}</b><q>${esc(d[6])}</q></span></button>`}).join("")}</div>
   <h3>Cómo lo aterrizan</h3><p>${esc(AX.qi[k])}</p>
   <h3>Lo que le falta a esta oferta</h3><div class="gapbox">${esc(CR.q[k].vacio)}</div>`}
@@ -2244,7 +2245,8 @@ function accH(k){const MK=st.mode==="marcas",c=CH[k],open=st.acc;
   const crossB=xB.length?`<h3>Las marcas aquí</h3><div class="lb">${xB.map(id=>`<button data-sel="${id}"><img src="logos/${id}.png" alt="">${esc(nm(byId[id]))}</button>`).join("")}</div>`:`<h3>Las marcas aquí</h3><p class="all">Ninguna marca está en este subcuadrante.</p>`;
   const bid=nmB=>{const x=(nmB||"").toLowerCase();return bl.find(id=>{const a=byId[id][1].toLowerCase(),c=nm(byId[id]).toLowerCase();return a.includes(x)||x.includes(c)||c.includes(x)})};
   if(MK){const O=(SO[k]||{})[j];
-   if(O){body=`<p class="lead">${esc(O.titular)}</p><p>${esc(O.propuesta||O.que_es||"")}</p>`;
+   const Dx=(SDm[k]||{})[j];if(Dx)body=`<p class="lead">${esc(Dx.titular)}</p><p>${esc(Dx.de_que_trata||"")}</p>`;
+   if(O){body+=`<h3>La propuesta de las marcas</h3><p><b>${esc(O.titular)}</b> ${esc(O.propuesta||O.que_es||"")}</p>`;
     if(O.por_que&&O.por_que.length)body+=`<h3>Por qué estas marcas están aquí</h3><div class="blist">${O.por_que.map(x=>{const id=bid(x.marca);return `<button ${id?`data-sel="${id}"`:""}>${id?`<img src="logos/${id}.png" alt="">`:""}<span><b>${esc(x.marca)}</b><small class="pq">${esc(x.razon)}</small></span></button>`}).join("")}</div>`;
     if(O.productos&&O.productos.length)body+=`<h3>Qué ofrecen</h3><div class="prods">${O.productos.map(pr=>{const id=bid(pr.marca);return `<div class="prod">${id?`<img src="logos/${id}.png" alt="">`:""}<div><small>${esc(pr.marca)}${pr.tipo?` · ${esc(pr.tipo)}`:""}</small><b>${esc(pr.producto)}</b><span>${esc(pr.para_que)}</span></div></div>`}).join("")}</div>`;
     if(O.como_lo_dice)body+=`<h3>Cómo lo dicen</h3><p>${esc(O.como_lo_dice)}</p>`;
