@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Presidentas posibles</title>
+<meta name="claude:search" content="Galería de fichas de quince mujeres colombianas de izquierda con proyecto de país. Se toca una foto para ampliar la ficha a pantalla completa y otro toque la voltea para leer el país que sueña, cómo lo viene construyendo y por qué podría ser presidenta. Estilo de cromos o tarjetas coleccionables, pensado para celular, con una guía que explica cómo se miden los puntajes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1f0d16;--bg2:#2c1420;--ink:#f6e9dd;--mut:#cdb5a8;--clay:#e2785a;--acc:#4fd1c5;--line:#4a2a37;
+--cond:'Archivo',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif}
+:root[data-theme=light]{color-scheme:light;--bg:#f6e9dd;--bg2:#efdccd;--ink:#22101a;--mut:#6b4a52;--clay:#b8472b;--acc:#0f7f78;--line:#dcc1b1}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){color-scheme:light;--bg:#f6e9dd;--bg2:#efdccd;--ink:#22101a;--mut:#6b4a52;--clay:#b8472b;--acc:#0f7f78;--line:#dcc1b1}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--cond);font-stretch:100%;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{padding:calc(20px + env(safe-area-inset-top,0px)) max(16px,4vw) 8px}
+h1{font:800 clamp(34px,9vw,52px)/1.02 var(--cond);font-stretch:75%;margin:0;letter-spacing:-.01em}
+.lede{color:var(--mut);margin:10px 0 14px;max-width:60ch;font-size:16px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-weight:700}
+.pill.on{background:var(--ink);color:var(--bg)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px max(16px,4vw) 4px;scrollbar-width:none}
+.chips button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px}
+.chips button.on{background:var(--clay);border-color:var(--clay);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,190px),1fr));gap:12px;padding:12px max(16px,4vw) 40px}
+.tile{position:relative;aspect-ratio:3/4;border:0;padding:0;border-radius:14px;overflow:hidden;background:var(--bg2);text-align:left;box-shadow:0 6px 18px rgb(0 0 0/.25)}
+.tile img,.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile .cap{position:absolute;inset:auto 0 0 0;padding:40px 10px 10px;background:linear-gradient(transparent,rgb(20 6 12/.92));color:#f6e9dd}
+.tile b{display:block;font:800 19px/1.05 var(--cond);font-stretch:80%}
+.tile small{font-size:13px;color:#e8d3c6}
+.score{position:absolute;top:8px;left:8px;background:#f6e9dd;color:#22101a;border-radius:8px;padding:2px 8px;font:800 18px/1.3 var(--cond);font-stretch:80%}
+.score i{font-style:normal;font-weight:500;font-size:12px}
+.ph{display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#5a2a3a,#22101a 70%);color:#f6e9dd;font:900 64px/1 var(--cond);font-stretch:70%}
+.ph span{display:block;font:500 12px/1.3 var(--cond);color:#cdb5a8;text-align:center;padding:0 14px;margin-top:6px}
+footer{padding:0 max(16px,4vw) calc(32px + env(safe-area-inset-bottom,0px));color:var(--mut);font-size:13px}
+/* ficha ampliada */
+.ov{position:fixed;inset:0;z-index:10;background:rgb(10 3 7/.86);display:none;align-items:center;justify-content:center;padding:max(10px,env(safe-area-inset-top,0px)) 10px max(10px,env(safe-area-inset-bottom,0px))}
+.ov.open{display:flex}
+.stage{position:relative;width:min(100%,460px);height:min(100%,860px);perspective:1600px;animation:pop .28s ease-out}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.7,.2,1)}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:20px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:6px solid #f6e9dd;background:#22101a;color:#f6e9dd}
+.back{transform:rotateY(180deg);overflow-y:auto;background:#f6e9dd;color:#22101a;border-color:#22101a;padding:22px 20px 28px;overscroll-behavior:contain}
+.front img,.front .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.front .ph{font-size:110px}
+.fx{position:absolute;inset:auto 0 0 0;padding:120px 18px 18px;background:linear-gradient(transparent,rgb(22 7 14/.82) 30%,#160710 70%)}
+.front h2{font:900 clamp(34px,10vw,46px)/.98 var(--cond);font-stretch:72%;margin:0;text-transform:none}
+.role{color:#e8d3c6;font-size:15px;margin:6px 0 10px;line-height:1.35}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:rgb(246 233 221/.14);border:1px solid rgb(246 233 221/.3)}
+.stats{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center}
+.big{grid-row:span 4;font:900 64px/.9 var(--cond);font-stretch:70%;color:#f6e9dd;padding-right:6px;border-right:2px solid rgb(246 233 221/.35)}
+.big small{display:block;font:600 13px/1.2 var(--cond);color:#cdb5a8;text-align:center;margin-top:4px}
+.st{display:grid;grid-template-columns:6.2em 1fr 1.2em;gap:8px;align-items:center;font-size:13px}
+.st div{height:8px;border-radius:4px;background:rgb(246 233 221/.18);overflow:hidden}
+.st div i{display:block;height:100%;background:var(--acc)}
+.st:nth-child(odd) div i{background:#e2785a}
+.st b{text-align:right}
+.hint{margin-top:12px;font-size:13px;color:#cdb5a8;display:flex;justify-content:space-between;gap:10px}
+.via{display:inline-block;margin-top:2px;font-size:13px;font-weight:700;background:#f6e9dd;color:#22101a;border-radius:6px;padding:2px 8px}
+.x,.q{position:absolute;z-index:3;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgb(20 6 12/.7);color:#f6e9dd;font:700 22px/1 var(--cond);display:grid;place-items:center}
+.x{right:10px}.q{right:60px;font-size:19px}
+.back .x,.back .q{background:#22101a}
+.back h3{font:900 30px/1 var(--cond);font-stretch:72%;margin:0 96px 4px 0}
+.back h4{font:800 13px/1.2 var(--cond);margin:22px 0 6px;color:#b8472b;letter-spacing:.02em}
+.dream{font:italic 400 21px/1.35 var(--serif);margin:0;border-left:4px solid #0f7f78;padding-left:12px}
+.dream+.dream{margin-top:12px}
+.lab{display:inline-block;font:700 12px/1.4 var(--cond);background:#e9d5c7;color:#6b4a52;border-radius:4px;padding:0 6px;margin-left:4px;font-style:normal;vertical-align:middle}
+.back p,.back li{font:16px/1.5 var(--serif);margin:0 0 8px}
+.back ul{padding-left:18px;margin:0}
+.steps{list-style:none;padding:0;margin:0;border-left:2px solid #dcc1b1}
+.steps li{position:relative;padding:0 0 10px 16px}
+.steps li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:#0f7f78}
+.steps b{font-family:var(--cond);display:block;font-size:14px;color:#22101a}
+.src{font-size:14px;font-family:var(--cond)}
+.src a{color:#0f7f78;word-break:break-word}
+.flipb{margin-top:18px;width:100%;min-height:44px;border-radius:12px;border:1.5px solid #22101a;background:transparent;color:#22101a;font-weight:700}
+.credit{font:13px/1.4 var(--cond);color:#6b4a52;margin-top:14px}
+/* referencia */
+.ref{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;display:none;padding:calc(16px + env(safe-area-inset-top,0px)) max(16px,4vw) 40px}
+.ref.open{display:block}
+.ref .in{max-width:720px;margin:0 auto}
+.ref h2{font:900 clamp(32px,8vw,44px)/1 var(--cond);font-stretch:72%;margin:8px 60px 10px 0}
+.ref h3{font:800 20px/1.15 var(--cond);margin:26px 0 8px;color:var(--clay)}
+.ref p,.ref li{max-width:66ch}
+.ref .x{position:fixed;right:max(16px,4vw);top:calc(12px + env(safe-area-inset-top,0px));background:var(--ink);color:var(--bg)}
+.crit{display:grid;gap:10px}
+.crit div{background:var(--bg2);border-radius:12px;padding:12px 14px}
+.crit b{font-size:18px}
+.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:8px;font-size:13px;text-align:center}
+.scale span{background:var(--bg2);border-radius:6px;padding:6px 2px}
+.codes{display:grid;gap:8px;padding:0;list-style:none}
+.codes li{background:var(--bg2);border-radius:10px;padding:10px 12px}
+.codes code{font-family:var(--cond);font-weight:800;color:var(--acc)}
+.tbl{overflow-x:auto}
+.ref table{border-collapse:collapse;width:100%;font-size:14px}
+.ref td,.ref th{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.stage{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Presidentas posibles</h1>
+  <p class="lede">Quince mujeres colombianas de izquierda que ya imaginan otro país, y que en su trabajo diario lo vienen construyendo. Toca una ficha para ampliarla y otra vez para voltearla.</p>
+  <div class="bar"><button class="pill" id="refBtn" type="button">¿Cómo se mide?</button></div>
+</header>
+<nav class="chips" id="chips" aria-label="Filtrar por eje"></nav>
+<main class="grid" id="grid"></main>
+<footer>Investigación de diciembre de 2026. Las citas vienen de titulares y extractos de buscador, y no se han cotejado con el texto completo: cada una lleva su código de evidencia. Fotos de Wikimedia Commons con licencia libre (crédito en el reverso de cada ficha).</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Ficha">
+  <div class="stage" id="stage"></div>
+</div>
+
+<section class="ref" id="ref" role="dialog" aria-modal="true" aria-label="Cómo se mide">
+  <button class="x" id="refX" type="button" aria-label="Cerrar">✕</button>
+  <div class="in">
+    <h2>Cómo se leen las fichas</h2>
+    <p>Cada ficha resume un perfil del informe <em>Mujeres de izquierda para presidir Colombia</em>. Los puntos no miden a la persona: miden lo que la investigación logró documentar de ella en fuentes públicas. Si un criterio sale bajo, muchas veces es porque no encontramos la cita, no porque no lo piense.</p>
+
+    <h3>Los cuatro criterios (de 1 a 5 cada uno, 20 en total)</h3>
+    <p>Salen de tu definición de visión de país: un sueño que incluya a todos los colombianos y diga cómo nos relacionamos, crecemos, prosperamos y vivimos juntos.</p>
+    <div class="crit">
+      <div><b>Sueño</b><br>¿Describe un país al que llegar, o solo lo que está mal? Un 5 es una formulación propia, en sus palabras, del país que imagina.</div>
+      <div><b>Nosotros</b><br>¿Incluye a quien piensa distinto y dice cómo nos relacionamos? Un 5 nombra explícitamente la convivencia con el adversario.</div>
+      <div><b>Cómo</b><br>¿Tiene un camino probado para volverlo real? Leyes aprobadas, sentencias, organizaciones creadas, gestión de Estado. Un 5 es un cambio estructural ya logrado.</div>
+      <div><b>Coherencia</b><br>¿Su vida y su trabajo corresponden a lo que dice? Un 5 son décadas en la misma causa, a veces bajo amenaza.</div>
+    </div>
+    <div class="scale" aria-label="Escala"><span>1<br>sin evidencia</span><span>2<br>indicios</span><span>3<br>claro pero parcial</span><span>4<br>sólido</span><span>5<br>ejemplar</span></div>
+
+    <h3>Cómo se calcula el total</h3>
+    <p>Es la suma simple de los cuatro. Cuando hay empate, decide primero la suma de <b>sueño + nosotros</b> (el corazón de tu definición), luego la calidad de la evidencia (una cita literal pesa más que una paráfrasis) y por último la experiencia de gobierno. Carolina Corcho entra con 14 por excepción: es la única con votos propios, bancada y aspiración presidencial declarada.</p>
+    <p><b>Viabilidad 2030</b> va aparte y no suma: es una lectura de cuánta base electoral y maquinaria tiene hoy cada una.</p>
+
+    <h3>Los ejes (las etiquetas de la portada)</h3>
+    <p>Indican hacia dónde se inclina su proyecto de país, según su trabajo y sus palabras. Una persona puede tener varios. No llevan puntaje.</p>
+    <ul>
+      <li><b>Territorio</b>: tierra, campo, autonomía de pueblos y regiones.</li>
+      <li><b>Antirracismo</b>: igualdad de pueblos negros, indígenas, palenqueros y raizales.</li>
+      <li><b>Feminismo</b>: autonomía de las mujeres, cuidado, paridad.</li>
+      <li><b>Trabajo</b>: derechos laborales, economía popular, redistribución.</li>
+      <li><b>Ambiente</b>: naturaleza, transición energética, Amazonía.</li>
+      <li><b>Paz y memoria</b>: acuerdo de paz, víctimas, verdad, convivencia.</li>
+      <li><b>Salud</b>, <b>Cultura</b>, <b>Economía</b> y <b>Diplomacia</b>: el oficio desde el que piensa el país.</li>
+    </ul>
+
+    <h3>Los códigos de las citas</h3>
+    <p>Durante la investigación la red no dejó abrir las páginas completas de los medios colombianos. Por eso cada cita dice de dónde salió:</p>
+    <ul class="codes">
+      <li><code>titular</code> La frase entre comillas que el medio puso como título y le atribuyó. Muy probable, pero el medio pudo editarla.</li>
+      <li><code>fragmento</code> Texto entre comillas dentro del extracto del buscador. Probablemente literal, no cotejado.</li>
+      <li><code>X</code> Publicación en X recuperada en parte.</li>
+      <li><code>paráfrasis</code> Resumen de lo que dijo. Nunca va entre comillas.</li>
+      <li><code>interpretación</code> El país soñado que deducimos de su obra cuando no hallamos una formulación suya.</li>
+    </ul>
+    <p>Antes de citar cualquiera en público, abre el enlace y confirma la redacción exacta.</p>
+
+    <h3>El momento político</h3>
+    <p>La izquierda perdió la segunda vuelta del 21 de junio de 2026: Abelardo de la Espriella 49,66 % frente a Iván Cepeda 48,70 %, unos 250.000 votos. Desde el 7 de agosto todas estas mujeres están en la oposición o fuera del Estado. Aida Quilcué fue la única mujer en una fórmula presidencial competitiva.</p>
+
+    <h3>Quién no está y por qué</h3>
+    <p>Florence Thomas y Charlotte Schneider no aparecen porque la Constitución (art. 191) exige ser colombiana de nacimiento. Diana Navarro falleció. Quedaron sin investigar unas 35 mujeres más, entre ellas varias activistas trans, lideresas de madres comunitarias y artistas: la galería puede crecer.</p>
+
+    <h3>Tabla completa</h3>
+    <div class="tbl"><table id="tabla"><thead><tr><th>Nombre</th><th>Sueño</th><th>Nosotros</th><th>Cómo</th><th>Coherencia</th><th>Total</th><th>Viabilidad 2030</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<script src="credits.js"></script>
+<script>
+{
+const W=[
+{id:"francia-marquez",img:"francia",n:"Francia Márquez",r:"Exvicepresidenta (2022–2026), lideresa de La Toma, Cauca",ejes:["Antirracismo","Territorio","Feminismo","Ambiente"],s:[5,4,3,5],via:"Media-alta",
+dream:[["Vivir sabroso no es vivir con vagancia; es vivir en dignidad, es vivir en paz, es vivir sin miedo y es vivir con alegría","fragmento","https://lasillavacia.com/historias/historia-academica/el-simbolismo-de-francia-marquez"],["Vamos de la resistencia al poder hasta que la dignidad se haga costumbre","fragmento","https://ctxt.es/es/20220801/Politica/40472/francia-marquez-colombia-la-toma-vivir-sabroso.htm"]],
+read:"Un país donde prosperar es vivir con dignidad, sin miedo, en comunidad y en relación con el territorio: el gobierno de \"los nadies y las nadies\".",
+steps:[["Desde La Toma","Defendió el río y el territorio de su consejo comunitario frente a la minería ilegal (dato de contexto sin verificar en esta ronda)."],["Vicepresidencia","Primera vicepresidenta afrocolombiana; creó el Ministerio de Igualdad con la Ley 2281 de 2023."],["Movimiento propio","Lidera Soy Porque Somos, que no depende de Petro y apoyó a Cepeda en la segunda vuelta."],["Hoy","Fuera del cargo, en un pulso con el gobierno por su seguridad (medida cautelar del 25 de noviembre de 2026)."]],
+why:"La única con experiencia ejecutiva al más alto nivel, reconocimiento internacional y un relato propio que une raza, clase, género, territorio y naturaleza.",
+risk:"La Corte tumbó la ley del Ministerio de Igualdad (2024) y se le criticó una ejecución presupuestal muy baja. La derecha convirtió el \"vivir sabroso\" en \"vivir sin trabajar\".",
+src:[["Semana: los nadies","https://www.semana.com/nacion/articulo/francia-marquez-cita-poema-de-eduardo-galeano-que-refiere-a-los-nadie/202250/"],["Infobae: seguridad, nov. 2026","https://www.infobae.com/colombia/2026/11/25/gobierno-de-abelardo-de-la-espriella-no-podra-quitarle-el-esquema-de-seguridad-a-la-exvicepresidenta-francia-marquez-juzgado-admitio-la-tutela-y-concedio-la-medida-cautelar/"]]},
+{id:"gloria-ines-ramirez",img:"gloria",n:"Gloria Inés Ramírez",r:"Exministra del Trabajo (2022–2025), maestra y sindicalista de FECODE",ejes:["Trabajo","Feminismo"],s:[4,4,5,4],via:"Media-baja",
+dream:[["justo, en paz, digno y dialogante","fragmento","https://www.elespectador.com/politica/elecciones-colombia-2026/elecciones-2026-gloria-ramirez-hablo-de-su-precandidatura-pacto-historico-de-petro-y-reforma-laboral-noticias-hoy/"],["más derechos y felicidad para todos","X","https://x.com/GloriaRamirezRi/status/2006527502286512567"]],
+read:"Un país con trabajo digno para todas y todos y una vejez con dignidad; de las pocas que pone la felicidad colectiva en su sueño.",
+steps:[["Aula y sindicato","Viene del magisterio y de FECODE, con base sindical propia."],["Ministerio","Fue la autora política de la reforma laboral que terminó siendo la Ley 2466 de 2025."],["Resultado","Esa ley abrió la formalización de trabajadoras domésticas y, con el Decreto 0586, convirtió a las madres comunitarias en trabajadoras del ICBF."],["Realismo","\"A la izquierda le tocaron las reformas, no la revolución\" [titular]."]],
+why:"Base sindical y magisterial, gestión ministerial y una reforma convertida en ley: el cómo más demostrado de la lista, al servicio de un sueño que nombra a \"todos\".",
+risk:"Su primera reforma se hundió en 2023 y la versión aprobada la cerró su sucesor. Su militancia comunista limita su alcance electoral, y frases como \"cuando el pueblo gobierna, los privilegios tiemblan\" tensan su lado dialogante.",
+src:[["La Silla Vacía: reformas, no revolución","https://www.lasillavacia.com/silla-nacional/a-la-izquierda-le-tocaron-las-reformas-no-la-revolucion-mintrabajo-ramirez/"],["Semanario Voz","https://semanariovoz.com/mi-compromiso-es-combatir-la-desigualdad-social-gloria-ines-ramirez/"]]},
+{id:"leonor-zalabata",img:"leonor",n:"Leonor Zalabata",r:"Lideresa arhuaca, exembajadora ante la ONU (2022–2026)",ejes:["Territorio","Antirracismo","Paz y memoria","Diplomacia"],s:[4,5,3,5],via:"Baja",
+dream:[["la creación de una sociedad ecológicamente sostenible, socialmente justa y políticamente participativa","fragmento","https://revistas.um.es/hojasdewarmi/article/view/180281/151191"],["No somos capaces de convivir con diferentes ideologías","titular","https://www.radionacional.co/actualidad/politica/entrevista-con-leonor-zabala-primera-indigena-colombiana-en-la-onu"]],
+read:"Un país que entiende sus diferencias como su mayor riqueza, con una paz que también incluye al territorio y una \"convivencia de conocimientos\" (paráfrasis de su entrevista en El Tiempo).",
+steps:[["Sierra Nevada","Décadas defendiendo el territorio y la autonomía del pueblo arhuaco."],["Naciones Unidas","Primera persona indígena en representar a Colombia ante la ONU; defendió el Acuerdo de Paz y su capítulo étnico ante el Consejo de Seguridad."],["Voz regional","Habló en nombre de la CELAC sobre desarme nuclear."],["Hoy","Terminó su misión el 7 de agosto de 2026; su rol actual no se encontró."]],
+why:"La única con política exterior al más alto nivel, y una visión plurinacional y ecológica con un \"nosotros\" construido desde la diferencia.",
+risk:"No se encontraron críticas sustantivas a su gestión. Su límite es la falta de vehículo electoral.",
+src:[["Debates Indígenas: la paz como sistema vivo (2026)","https://debatesindigenas.org/en/2026/02/01/peace-as-a-living-system-indigenous-perspectives-from-the-voice-of-leonor-zalabata-torres/"],["Cancillería: Consejo de Seguridad","https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-reafirma-en-la-onu-compromiso-con-la-implementacion-del-acuerdo-de-paz-e-inclusion-etnica"]]},
+{id:"patricia-ariza",img:"ariza",n:"Patricia Ariza",r:"Dramaturga y poeta, cofundadora del Teatro La Candelaria, exministra de Cultura",ejes:["Cultura","Paz y memoria","Feminismo"],s:[4,5,3,5],via:"Baja",
+dream:[["esta paz tiene que hacerse con la memoria puesta en el futuro","fragmento","https://www.elpais.com.co/entretenimiento/cultura/si-la-paz-de-colombia-no-se-poetiza-no-se-pinta-se-retrasa-patricia-ariza.html"],["Quiero trabajar por una cultura de paz, una cultura que nos ayude a todos a transformar el imaginario de la guerra y de la violencia en un imaginario de paz","fragmento","https://www.semana.com/nacion/articulo/ahora-yo-voy-a-cuidar-a-la-policia-entrevista-con-la-ministra-de-cultura-patricia-ariza/202231/"]],
+read:"Un país con un gran relato común, donde la cultura es un derecho en el que \"tenemos que caber todos y todas\" y lo excluido por fin se escucha.",
+steps:[["Seis décadas de teatro","Cofundó La Candelaria, que cumplió 60 años en 2026, y dirige la Corporación Colombiana de Teatro."],["Mujeres en Escena","Creó el Festival Mujeres en Escena por la Paz, que va por su 35.ª edición."],["Ministerio","Ministra de Cultura en 2022–2023; Petro la sacó a los seis meses."],["Hoy","Al frente de la defensa del sector: \"La cultura no se recorta, se apoya\" [titular, septiembre de 2026]."]],
+why:"Ofrece el relato común que le falta a un país partido en dos, con autonomía frente a Petro y seis décadas construyendo instituciones culturales desde abajo.",
+risk:"Su gestión de Estado fue breve, y su edad avanzada es un límite.",
+src:[["Cambio: la batalla cultural, 2026","https://cambiocolombia.com/cultura/articulo/2026/9/la-cultura-no-se-recorta-se-apoya-exministra-patricia-ariza-hablo-sobre-la-batalla-cultural-del-nuevo-gobierno"],["Redalyc: el gran relato de país","https://www.redalyc.org/journal/6141/614164962009/html/"]]},
+{id:"maria-emma-wills",img:null,n:"María Emma Wills",r:"Politóloga e historiadora de la paz y la memoria",ejes:["Paz y memoria","Feminismo"],s:[5,5,2,4],via:"Muy baja",
+dream:[["juntos, un país para ser-con-los-otros","fragmento","https://www.eltiempo.com/opinion/columnistas/maria-emma-wills/una-nacion-en-busca-de-duelo-133930"],["no me resigno a perder la ilusión de vivir en un país en paz","fragmento","https://books.google.com/books/about/Memorias_para_la_paz_o_memorias_para_la.html?id=RpBlEAAAQBAJ"]],
+read:"La formulación más cercana a tu definición: un país que se construye con los otros, donde toda la sociedad asume su parte, incluso la de haber mirado para otro lado.",
+steps:[["Memoria Histórica","Formó parte del Grupo de Memoria Histórica y asesoró al Centro Nacional de Memoria Histórica."],["La Habana","Integró la Comisión Histórica del Conflicto y sus Víctimas (2015)."],["Escritura","Su libro Memorias para la paz o memorias para la guerra (2022) piensa cómo recordar sin reabrir la guerra."],["Advertencia","Criticó que el Acuerdo \"se convirtió en un botín\" electoral [fragmento]: pide que la paz sea agenda de Estado."]],
+why:"Propone convertir la paz en agenda de Estado y no en botín electoral: el puente que un país partido en dos mitades necesitaría.",
+risk:"No tiene militancia partidista ni gestión ejecutiva, y puede leerse como \"centro\" académico. La derecha disputa los relatos de memoria en que trabajó.",
+src:[["JEP: nuestro destino como nación","https://www.jep.gov.co/Sala-de-Prensa/Paginas/-en-las-audiencias-de-reconocimiento-nos-estamos-jugando-nuestro-destino-como-nacion-maria-emma-wills.aspx"],["Hacemos Memoria","https://hacemosmemoria.org/2020/07/13/la-comision-no-solo-debe-conseguir-la-verdad-tambien-la-paz/"]]},
+{id:"olga-amparo-sanchez",img:null,n:"Olga Amparo Sánchez",r:"Feminista, Casa de la Mujer (Bogotá)",ejes:["Feminismo","Trabajo","Ambiente","Paz y memoria"],s:[4,4,3,5],via:"Muy baja",
+dream:[["Acuerdo que permita derrotar el autoritarismo y sea base para una convivencia democrática, respetuosa de la otredad y de la naturaleza","fragmento · autoría por verificar","https://www.lasillavacia.com/red-de-expertos/red-de-las-mujeres/de-la-guerra-al-autoritarismo/"],["Las mujeres necesitamos ganar la paz","titular","https://colombia.aecid.es/w/las-mujeres-necesitamos-ganar-la-paz-olga-amparo-sanchez"]],
+read:"Un país que une redistribución económica y reconocimiento cultural, con una convivencia democrática que respeta al otro y a la naturaleza.",
+steps:[["Cuatro décadas","Con la Casa de la Mujer ha trabajado por la autonomía física, reproductiva, sexual, económica, política y organizativa de las mujeres."],["Paz","Llevó la voz de las mujeres a los procesos de paz."],["Reforma política","Sostiene que \"la paridad sin reforma política no será efectiva\" [titular]."],["Cuidado y clase","Muestra que la carga del cuidado cambia según la procedencia económica de cada mujer."]],
+why:"La que más conecta género, clase y naturaleza con un antiautoritarismo útil frente al gobierno actual, respaldado por cuarenta años de organización.",
+risk:"Sin gestión estatal ni base electoral; la autoría de su cita central está por verificar y su rol en 2026 no se confirmó.",
+src:[["El Espectador: la paridad","https://www.elespectador.com/politica/elecciones-colombia-2022/la-paridad-sin-reforma-politica-no-sera-efectiva-olga-amparo-sanchez/"],["Casa de la Mujer: Nací rebelde","https://casmujer.com/index.php/2020/03/07/olga-amparo-sanchez-naci-rebelde/"]]},
+{id:"mara-viveros",img:"viveros",n:"Mara Viveros Vigoya",r:"Antropóloga, Universidad Nacional; referente en interseccionalidad",ejes:["Antirracismo","Feminismo","Trabajo"],s:[4,5,2,4],via:"Muy baja",
+dream:[["nuevos pactos de convivencia","fragmento","https://www.clacso.org/repolitizar-la-interseccionalidad-para-mantener-la-esperanza-una-entrevista-a-mara-viveros/"],["Hay que escuchar a los jóvenes de ultraderecha, no solo pensar que son tontos y fascistas","titular","https://www.diaridetarragona.com/tarragona/264765/mara-viveros-jovenes-ultraderecha-hay-escucharlos-pensar-son-tontos-fachistas.html"]],
+read:"Un Estado y una economía que sostengan el \"vivir sabroso\" con la gobernanza colectiva del \"Soy porque somos\", y pactos de convivencia que \"siempre existen como posibilidad\".",
+steps:[["Investigación","Décadas estudiando cómo se cruzan raza, género y clase en Colombia y América Latina."],["Libros","Interseccionalidad. Giro decolonial y comunitario (CLACSO, 2023) y El oxímoron de las clases medias negras (2021)."],["Debate público","Escribió \"La igualada que se cree con derecho a gobernar\" sobre quién tiene legitimidad para mandar."],["Tesis","\"Mientras que en Colombia haya racismo, no habrá paz\" [titular]."]],
+why:"Da el marco intelectual para un proyecto antirracista y redistributivo que además se propone dialogar con el adversario.",
+risk:"Sin gestión pública ni trayectoria electoral; la mayoría de su producción de opinión encontrada es de 2022.",
+src:[["Nodal: La igualada","https://www.nodal.am/2022/07/la-igualada-que-se-cree-con-derecho-a-gobernar-por-mara-viveros-vigoya/"],["Diario Criterio: racismo y paz","https://diariocriterio.com/racismo-colombia-entrevista-mara-viveros/"]]},
+{id:"clara-lopez",img:"clara",n:"Clara López Obregón",r:"Economista, exministra de Trabajo y excandidata presidencial",ejes:["Economía","Trabajo","Paz y memoria"],s:[3,5,4,3],via:"Baja",
+dream:[["Llegó el momento de buscar un cambio que una","titular","https://todossomoscolombia.org/llego-el-momento-de-buscar-un-cambio-que-una-candidata-clara-lopez-ante-junta-nacional-de-la-cut/"],["La reconciliación se hace dándole la mano a la gente que no resiste ni más impuestos, ni más tarifas, ni más corrupción","titular","https://todossomoscolombia.org/la-reconciliacion-se-hace-dandole-la-mano-a-la-gente-que-no-resiste-ni-mas-impuestos-ni-mas-tarifas-ni-mas-corrupcion-clara-lopez/"]],
+read:"Un \"acuerdo país para tramitar sus diferencias\" que elimine la violencia estructural: la propuesta de convivencia más explícita entre las políticas.",
+steps:[["Estado","Larga carrera pública como economista, incluida la cartera de Trabajo."],["Industria","Propuso que el Estado pague la deuda social impulsando a la pequeña y mediana industria [paráfrasis]."],["Paridad","Prometió un gabinete paritario."],["2026","Su coalición Unitarios no obtuvo curules; que luego adhirió a Cepeda consta solo en un extracto sin abrir."]],
+why:"La mayor preparación económica del grupo, experiencia de Estado y capacidad de diálogo con élites y centro.",
+risk:"El fracaso electoral de Unitarios es reciente, depende de la marca Petro y su propuesta constituyente polariza. Ojo: sus citas vienen de un sitio afín a su movimiento.",
+src:[["Todos Somos Colombia: acuerdo país","https://todossomoscolombia.org/sociedad-colombiana-requiere-un-acuerdo-pais-para-tramitar-sus-diferencias-lo-cual-debe-traducirse-en-un-proceso-constituyente-que-elimine-violencia-estructural-caldo-de-cultivo-de-todos-los/"],["Cambio: precandidatura","https://cambiocolombia.com/personajes/articulo/2025/8/clara-lopez-confirma-precandidatura-presidencial-para-2026-y-aspira-al-apoyo-de-petro"]]},
+{id:"aida-quilcue",img:"quilcue",n:"Aida Quilcué",r:"Lideresa nasa del CRIC, representante a la Cámara y exfórmula vicepresidencial",ejes:["Territorio","Antirracismo","Paz y memoria","Ambiente"],s:[4,3,3,5],via:"Media-alta",
+dream:[["es momento de empezar a tejer la convivencia, porque dialogar entre nosotros es posible","fragmento","https://canaltropical.co/2026/05/28/aida-quilcue-desata-polemica-tras-afirmar-que-egresados-de-las-mejores-universidades-solo-aprendieron-a-robarse-la-plata-del-pueblo/"],["No nos han derrotado; vamos por la vida, la dignidad y la transformación de Colombia","titular","https://proclamadelpacifico.com/aida-quilcue-no-nos-han-derrotado-vamos-por-la-vida-la-dignidad-y-la-transformacion-de-colombia/"]],
+read:"Un país donde la tierra no es un recurso sino \"la vida misma\", que amplía la noción de desarrollo sin rechazar al sector privado.",
+steps:[["CRIC y Minga","Viene del gobierno propio del pueblo nasa en el Cauca."],["Senado (2022–2026)","Presidió la Comisión de Paz y propuso una Mesa Permanente por la Paz en el Cauca."],["Campaña 2026","Fórmula de Cepeda: la única mujer en una fórmula presidencial competitiva, a un punto de ganar."],["Hoy","Representante por el Estatuto de la Oposición desde julio de 2026."]],
+why:"La única que ya pasó por una campaña presidencial nacional; encarna un modelo de Estado desde abajo y se abre al sector privado.",
+risk:"En el mismo discurso en que habló de convivencia dijo que los graduados de las mejores universidades aprendieron a \"robarse la plata del pueblo\". No reconoció el triunfo de De la Espriella y tiene una demanda por doble militancia.",
+src:[["Noticias Caracol: no rechazamos al sector privado","https://www.noticiascaracol.com/politica/elecciones-colombia/entrevista-con-aida-quilcue-formula-vicepresidencial-de-ivan-cepeda-no-rechazamos-al-sector-privado-rg10"],["Senado: COP16","https://www.senado.gov.co/index.php/el-senado/noticias/5912-foro-parlamentario-de-la-cop16-senadora-aida-quilcue-dice-que-poblacion-indigena-cuida-80-de-la-biodiversidad-del-mundo"]]},
+{id:"jani-silva",img:null,n:"Jani Silva",r:"Lideresa campesina amazónica, ADISPA (Putumayo)",ejes:["Territorio","Ambiente","Paz y memoria"],s:[4,3,3,5],via:"Muy baja",
+dream:[["la paz y los territorios libres de guerra donde nosotros, los campesinos, podamos vivir tranquilos","fragmento","https://www.revistaraya.com/jani-silva-una-perla-en-la-amazonia-nominada-al-premio-nobel-de-paz.html"],["se puede vivir de lo que dé la tierra sin necesidad de dañar, sin necesidad de tumbar","fragmento","https://pnudcolombia.exposure.co/jani-silva-defensora-de-la-paz-y-cuidadora-de-la-a"]],
+read:"Un país sin miedo, donde se prospera de la tierra sin destruirla: \"Vivir con miedo, con zozobra, no es vivir\" [fragmento].",
+steps:[["Perla Amazónica","Impulsó en el año 2000 la Zona de Reserva Campesina: más de 600 familias en unas 22.000 hectáreas."],["Reconocimiento","Nominada al Nobel de Paz en 2023 por Amnistía Internacional; Premio de la Paz de Hesse en 2025."],["Bajo amenaza","Por las amenazas ya no puede volver al territorio que administra su organización."]],
+why:"La voz de la mujer rural amazónica, con legitimidad internacional para la paz territorial y una coherencia probada bajo amenaza.",
+risk:"Sin afiliación partidista explícita ni experiencia de gestión pública; su inclinación de izquierda se deduce de sus causas.",
+src:[["Amnistía: carta abierta","https://www.es.amnesty.org/en-que-estamos/blog/historia/articulo/debemos-defender-la-vida-en-nuestro-planeta/"],["El Colombiano: nominación al Nobel","https://www.elcolombiano.com/colombia/colombiana-jani-silva-lideresa-social-putumayo-nominada-premio-nobel-de-paz-ND20767093"]]},
+{id:"susana-muhamad",img:"muhamad",n:"Susana Muhamad",r:"Exministra de Ambiente (2022–2025), presidenta de la COP16",ejes:["Ambiente","Paz y memoria","Economía"],s:[4,3,4,4],via:"Media",
+dream:[["no se puede consolidar la paz en el territorio sin hacer también paz con la naturaleza","fragmento","https://www.infobae.com/colombia/2024/10/20/ministra-de-ambiente-dio-la-bienvenida-a-la-cop16-califico-la-cumbre-como-un-camino-de-paz-con-naturaleza/"],["Tendremos el primer gobierno ambientalista","titular","https://www.semana.com/politica/articulo/susana-muhamad-arranco-su-campana-a-la-presidencia-tendremos-el-primer-gobierno-ambientalista/202548/"]],
+read:"Un país en paz con la naturaleza, con una transición energética que \"no puede ser a costa de la vida misma\" [fragmento].",
+steps:[["COP16","Presidió en Cali la cumbre mundial de biodiversidad de 2024."],["Ministerio","Llevó la agenda ambiental del Estado entre 2022 y 2025."],["Independencia","Renunció en 2025 y criticó públicamente el manejo del gobierno."],["Cómo","Propone planificar la descarbonización usando las reservas de petróleo existentes [paráfrasis]."]],
+why:"La visión económico-ecológica más sofisticada del grupo, con credenciales internacionales, experiencia ministerial e independencia frente a Petro.",
+risk:"Baja votación propia (3,2 % en una encuesta de agosto de 2025) y la transición petrolera como flanco fiscal.",
+src:[["Discurso inaugural COP16","https://www.cop16colombia.com/es/en/discurso-susana-muhamad-inauguracion/"],["eldiario.es: entrevista","https://www.eldiario.es/internacional/susana-muhamad-hemos-perdido-nocion-parte-naturaleza_128_12054124.html"]]},
+{id:"carolina-corcho",img:"corcho",n:"Carolina Corcho",r:"Médica psiquiatra, exministra de Salud, senadora (2026–2030)",ejes:["Salud","Trabajo","Feminismo"],s:[4,2,4,4],via:"Alta",
+dream:[["Luchamos por la salud como derecho, por la justicia social como horizonte y por la vida digna como camino común","fragmento / X","https://cuadernosdereencuentro.blog/2025/07/20/discurso-de-carolina-corcho-en-la-convencion-nacional-del-pacto-historico/"],["Somos miles que soñamos con una Colombia distinta","fragmento / X","https://x.com/carolinacorcho/status/1946540973732909138"]],
+read:"Un país de derechos garantizados por el Estado que reduce \"las enormes brechas sociales\"; en su discurso no aparece la palabra convivencia.",
+steps:[["Medicina","Desde la psiquiatría y el gremio médico, defendió que \"la salud no es un negocio, es un derecho\"."],["Ministerio","Ministra de Salud (2022–2023); su reforma a la salud no prosperó."],["Consulta 2025","Segunda en la consulta del Pacto Histórico, con unos 600.000 a 679.000 votos."],["Senado","Encabezó la lista que ganó 25 curules; su elección enfrenta una demanda de nulidad."]],
+why:"La única con aspiración presidencial probada, votos propios, bancada y un programa claro: \"Es hora de una mujer presidenta progresista\" [titular].",
+risk:"Retórica de confrontación (\"poderes fácticos\"), un paso tormentoso por el ministerio y la demanda contra su curul.",
+src:[["Swissinfo/EFE: perfil","https://www.swissinfo.ch/spa/carolina-corcho,-la-exministra-de-petro-que-quiere-afianzar-el-mandato-del-cambio-en-2026/89891234"],["Infobae: demanda de nulidad","https://www.infobae.com/colombia/2026/10/14/consejo-de-estado-admitio-demanda-contra-la-eleccion-de-carolina-corcho-como-senadora-del-pacto-historico/"]]},
+{id:"tatiana-roa",img:null,n:"Tatiana Roa Avendaño",r:"Ecóloga política, Censat Agua Viva, exviceministra de Ambiente",ejes:["Ambiente","Territorio","Economía"],s:[4,3,4,4],via:"Baja",
+dream:[["la transición no es un tema neutral, pues está atravesada por dinámicas de democracia","fragmento · puede ser paráfrasis del relator","https://www.uexternado.edu.co/wp-content/uploads/2026/05/Relatori%CC%81a-Conversatorio-transicio%CC%81n.pdf"]],
+read:"Un país donde la energía deja de ser mercancía y pasa a ser un derecho y un bien común que sostiene el tejido de la vida (fragmento en inglés, traducido), con transiciones justas para todas las generaciones.",
+steps:[["Censat Agua Viva","Coordinó Energía y Justicia Climática en una de las organizaciones ambientales más antiguas del país."],["Ingeniera de petróleos","Conoce la industria que propone transformar."],["Viceministra","Viceministra de Ordenamiento Ambiental del Territorio."],["Ecopetrol","Aparece como miembro no independiente de la junta directiva (vigencia no confirmada)."]],
+why:"Une un sueño ecológico explícito con un cómo técnico desde adentro del sector energético.",
+risk:"Poca exposición electoral; los cargos recientes no están confirmados.",
+src:[["TNI: Energy revolution","https://www.tni.org/en/article/energy-revolution"],["MinAmbiente","https://www.minambiente.gov.co/siac-avanza-hacia-gobernanza-territorial-con-justicia-ambiental/"]]},
+{id:"nohra-padilla",img:null,n:"Nohra Padilla",r:"Recicladora, Asociación de Recicladores de Bogotá, Premio Goldman 2013",ejes:["Trabajo","Ambiente"],s:[3,3,4,5],via:"Baja",
+dream:[["Sueño y trabajo para que todos los recicladores en Colombia sean remunerados justamente","fragmento","https://festivalgabo.com/noticias/2022/10/5-aspectos-a-tener-en-cuenta-al-contar-historias-sobre-reciclaje/"],["Reciclaje sin recicladores es basura","titular","https://www.uasb.edu.ec/entrevistas/nohra-padilla-reciclaje-sin-recicladores-es-basura-id35091/"]],
+read:"No hay transición ecológica sin los más pobres. Su sueño está formulado para su gremio más que para todo el país.",
+steps:[["Desde los siete años","Empezó a reciclar de niña y en 1991 cofundó la Asociación de Recicladores de Bogotá."],["Litigio y organización","Convirtió el reciclaje informal en un servicio público remunerado; según ella, la tarifa sumó entre 180.000 y 250.000 pesos al ingreso [paráfrasis]."],["Premio Goldman","Reconocimiento ambiental internacional en 2013."],["2026","Elegida \"casi por unanimidad\" por los recicladores para la mesa del salario mínimo."]],
+why:"Demostró cómo se transforma el trabajo más precarizado en un derecho, con organización de base y litigio.",
+risk:"Disputas internas en su gremio, perfil centrado en Bogotá y sin gestión de Estado; tensiones con Petro por el precio del material.",
+src:[["Goldman Prize","https://www.goldmanprize.org/recipient/nohra-padilla/"],["Semana: mesa del salario mínimo","https://www.semana.com/politica/articulo/la-lider-de-los-recicladores-que-es-abiertamente-de-izquierda-y-que-esta-en-la-mesa-de-concertacion-del-salario-minimo/202619/"]]},
+{id:"ana-cristina-gonzalez",img:"gonzalez",n:"Ana Cristina González Vélez",r:"Médica y bioeticista, pionera de Causa Justa",ejes:["Feminismo","Salud"],s:[2,3,5,5],via:"Baja",
+dream:[["La libertad es nuestra causa","titular","https://cambiocolombia.com/pais/articulo/2023/2/la-libertad-es-nuestra-causa-ana-cristina-gonzalez-velez-pionera-del-movimiento-causa-justa"],["La penalización del aborto es una forma de control de las vidas de las mujeres","titular","https://www.lasillavacia.com/silla-nacional/la-penalizacion-del-aborto-es-una-forma-de-control-de-las-vidas-de-las-mujeres/"]],
+read:"No se halló un pasaje suyo sobre el país soñado. Causa Justa entiende la autonomía reproductiva como una dimensión de la democracia [interpretación].",
+steps:[["Salud pública","Fue directora nacional de Salud Pública."],["Causa Justa","Construyó un movimiento amplio de organizaciones y profesionales."],["Sentencia C-055 de 2022","Demandante en el fallo que despenalizó el aborto hasta la semana 24: un cambio estructural logrado."],["TIME 100","En la lista de las personas más influyentes de 2022."]],
+why:"El cómo más probado del feminismo colombiano reciente, con experiencia en salud pública nacional.",
+risk:"La prensa la etiqueta como \"líder proaborto\", lo que garantiza polarización.",
+src:[["Sentencia C-055 de 2022","https://orientame.org.co/wp-content/uploads/2022/08/Sentencia-C-055-2022-Aborto-legal-y-libre-en-Colombia.pdf"],["Böll: Causa Justa","https://co.boell.org/es/causa-justa-un-movimiento-por-la-libertad-y-la-autonomia-reproductiva"]]}
+];
+const CR=(window.CREDITS||{});
+const LBL=["Sueño","Nosotros","Cómo","Coherencia"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tot=w=>w.s.reduce((a,b)=>a+b,0);
+const ini=n=>n.split(" ").filter(p=>p.length>2).slice(0,2).map(p=>p[0]).join("");
+const pic=(w,cls)=>w.img?`<img src="img/${w.img}.jpg" alt="Retrato de ${esc(w.n)}" loading="lazy">`:`<div class="ph ${cls||""}" role="img" aria-label="Sin foto de ${esc(w.n)}"><div>${ini(w.n)}<span>Sin retrato con licencia libre todavía</span></div></div>`;
+const grid=document.getElementById("grid"),chips=document.getElementById("chips");
+let filt="Todas";
+const ejes=["Todas",...new Set(W.flatMap(w=>w.ejes))];
+function drawChips(){chips.innerHTML=ejes.map(e=>`<button type="button" class="${e===filt?"on":""}" data-e="${esc(e)}">${esc(e)}</button>`).join("")}
+function drawGrid(){grid.innerHTML=W.filter(w=>filt==="Todas"||w.ejes.includes(filt)).map(w=>`<button type="button" class="tile" data-id="${w.id}" aria-label="Abrir ficha de ${esc(w.n)}">${pic(w)}<span class="score">${tot(w)}<i>/20</i></span><span class="cap"><b>${esc(w.n)}</b><small>${esc(w.ejes.slice(0,2).join(" · "))}</small></span></button>`).join("")}
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filt=b.dataset.e;drawChips();drawGrid()});
+const ov=document.getElementById("ov"),stage=document.getElementById("stage");
+let last=null;
+function card(w){
+const c=CR[w.img];
+return `<div class="card" id="card">
+<div class="face front" id="front" tabindex="0" aria-label="Portada. Toca para voltear">
+${pic(w)}
+<button class="q" type="button" data-ref aria-label="Cómo se mide">?</button>
+<button class="x" type="button" data-close aria-label="Cerrar">✕</button>
+<div class="fx">
+<h2>${esc(w.n)}</h2>
+<p class="role">${esc(w.r)}</p>
+<div class="tags">${w.ejes.map(e=>`<span>${esc(e)}</span>`).join("")}</div>
+<div class="stats"><div class="big">${tot(w)}<small>de 20</small></div>
+${w.s.map((v,i)=>`<div class="st"><span>${LBL[i]}</span><div><i style="width:${v*20}%"></i></div><b>${v}</b></div>`).join("")}
+</div>
+<div class="hint"><span>Viabilidad 2030 <span class="via">${esc(w.via)}</span></span><span>Toca para voltear ↻</span></div>
+</div></div>
+<div class="face back" id="back" aria-label="Reverso">
+<button class="q" type="button" data-ref aria-label="Cómo se mide">?</button>
+<button class="x" type="button" data-close aria-label="Cerrar">✕</button>
+<h3>${esc(w.n)}</h3>
+<h4>El país que sueña</h4>
+${w.dream.map(d=>`<p class="dream">“${esc(d[0])}” <a class="lab" href="${esc(d[2])}" target="_blank" rel="noopener">${esc(d[1])}</a></p>`).join("")}
+<p style="margin-top:12px">${esc(w.read)}</p>
+<h4>Cómo lo viene construyendo</h4>
+<ul class="steps">${w.steps.map(s=>`<li><b>${esc(s[0])}</b>${esc(s[1])}</li>`).join("")}</ul>
+<h4>Por qué presidenta</h4><p>${esc(w.why)}</p>
+<h4>Flancos y críticas</h4><p>${esc(w.risk)}</p>
+<h4>Para leer más</h4>
+<ul class="src">${w.src.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join("")}</ul>
+${c?`<p class="credit">Foto: ${esc(c.artist)}, ${esc(c.license)}, vía <a href="${esc(c.page)}" target="_blank" rel="noopener">Wikimedia Commons</a>. Color y recorte editados.</p>`:""}
+<button class="flipb" type="button" data-flip>Volver a la portada ↻</button>
+</div></div>`}
+function openCard(id,push){const w=W.find(x=>x.id===id);if(!w)return;last=document.activeElement;stage.innerHTML=card(w);ov.classList.add("open");document.body.style.overflow="hidden";document.getElementById("front").focus();if(push!==false&&location.hash!=="#"+id)location.hash=id}
+function closeCard(){if(!ov.classList.contains("open"))return;ov.classList.remove("open");stage.innerHTML="";document.body.style.overflow="";if(location.hash)history.replaceState(null,"",location.pathname+location.search);last&&last.focus&&last.focus()}
+function flip(){const c=document.getElementById("card");c&&c.classList.toggle("flip")}
+grid.addEventListener("click",e=>{const t=e.target.closest(".tile");if(t)openCard(t.dataset.id)});
+stage.addEventListener("click",e=>{
+if(e.target.closest("[data-close]")){closeCard();return}
+if(e.target.closest("[data-ref]")){openRef();return}
+if(e.target.closest("[data-flip]")){flip();return}
+if(e.target.closest("a"))return;
+if(e.target.closest(".front")||e.target.closest(".back"))flip()});
+ov.addEventListener("click",e=>{if(e.target===ov)closeCard()});
+const ref=document.getElementById("ref");
+function openRef(){ref.classList.add("open");document.body.style.overflow="hidden";document.getElementById("refX").focus()}
+function closeRef(){ref.classList.remove("open");if(!ov.classList.contains("open"))document.body.style.overflow=""}
+document.getElementById("refBtn").addEventListener("click",openRef);
+document.getElementById("refX").addEventListener("click",closeRef);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(ref.classList.contains("open"))closeRef();else closeCard()}
+if(ov.classList.contains("open")&&!ref.classList.contains("open")&&(e.key==="Enter"||e.key===" ")&&document.activeElement&&document.activeElement.id==="front"){e.preventDefault();flip()}});
+document.querySelector("#tabla tbody").innerHTML=W.map(w=>`<tr><td>${esc(w.n)}</td>${w.s.map(v=>`<td>${v}</td>`).join("")}<td><b>${tot(w)}</b></td><td>${esc(w.via)}</td></tr>`).join("");
+function route(){const h=location.hash.slice(1);if(h&&W.some(w=>w.id===h))openCard(h,false);else closeCard()}
+window.addEventListener("hashchange",route);
+drawChips();drawGrid();route();
+}
+</script>
+</body>
+</html>
