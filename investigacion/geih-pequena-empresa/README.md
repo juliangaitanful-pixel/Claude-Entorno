@@ -146,3 +146,16 @@ El detalle por actividad (CIIU) está en `resultados/umbral_ganancia_pequena.csv
 - Las ganancias con código 98/99 (no sabe, no informa) se dejan sin dato.
 
 Variables clave de la salida: `posicion`, `sector_decreto_957`, `ventas_anuales`, `ventas_anuales_uvt`, `costos_anuales`, `margen_observado`, `tamano_ventas`, `ganancia_anual`, `ganancia_anual_uvt`, `ingreso_anual_estimado`, `tamano_uvt` y `tamano_personas`. Además, para caracterizar el negocio: `P3271` (sexo), `P6040` (edad), `P3042` (nivel educativo), `P3067`/`P3562` (registro en Cámara de Comercio/RUT del negocio propio), `P6775` (lleva contabilidad), `P6880` (lugar de trabajo) y `DPTO`.
+
+## Agrupación natural de las personas (primera propuesta, 2025)
+
+`scripts/agrupar_pequena.py` agrupa las 192 personas (15.242 al mes) del universo aceptado
+(pequeña por ventas + cuentapropistas autónomos) por cómo son y cómo viven, no solo por su negocio.
+Une, por persona y mes, los módulos de características (P6050, P6070, P6100), datos del hogar
+(P4005, P4030S1A1, P5090, P6008, P5222S3/S4/S7), otros ingresos e impuestos (P7495, P7500S1/S2,
+P7505, P7510S5, P3367, P3370, P3371) y migración (P3373). Usa distancia de Gower y k-medoides
+(30 arranques). Las siluetas de 3 a 8 grupos salen casi iguales (0,10–0,12): la estructura es débil,
+así que los grupos son una propuesta para discutir, no tipos "naturales" fuertes. Se dejan 6 grupos,
+todos con al menos 18 casos. Las casillas P5222Sx vacías cuentan como "no tiene"; P7500Sx y P7510Sx
+cuentan como "no" cuando la pregunta filtro (P7495, P7505) es "no".
+Salidas: `resultados/grupos_naturales_tamano.csv`, `grupos_naturales_perfil.csv`, `grupos_naturales_personas.csv`.

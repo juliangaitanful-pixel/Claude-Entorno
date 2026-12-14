@@ -24,7 +24,8 @@ MESES = {
     "2026-07": "900/download/24791", "2026-08": "900/download/24811", "2026-09": "900/download/24884",
     "2026-10": "900/download/24901",
 }
-MODULOS = {"ocupados": "OCUPADOS.CSV", "caracteristicas": "CARACTER"}
+MODULOS = {"ocupados": "OCUPADOS.CSV", "caracteristicas": "CARACTER", "hogar": "DATOS DEL HOGAR",
+           "otros_ingresos": "OTROS INGRESOS", "migracion": "MIGRACI"}
 
 
 def main():
@@ -37,9 +38,10 @@ def main():
         with urllib.request.urlopen(URL.format(recurso), timeout=600) as r:
             z = zipfile.ZipFile(io.BytesIO(r.read()))
         for nombre, clave in MODULOS.items():
+            def base(n):
+                return n.upper().replace("#U00A0", " ").replace("\xa0", " ").split("/")[-1]
             miembro = next(n for n in z.namelist() if n.upper().endswith(".CSV")
-                           and (n.upper().split("/")[-1] == clave if nombre == "ocupados"
-                                else clave in n.upper().split("/")[-1]))
+                           and (base(n) == clave if nombre == "ocupados" else clave in base(n)))
             crudo = z.read(miembro)
             try:
                 texto = crudo.decode("utf-8")
