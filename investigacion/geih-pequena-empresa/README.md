@@ -63,6 +63,23 @@ Margen observado (ventas − costos) ÷ ventas entre quienes reportan ventas, en
 
 Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuántas personas hay "donde trabaja", así que un vendedor de una plaza de mercado o un conductor de plataforma puede quedar marcado como empresa grande. Para cuenta propia, ese criterio no es confiable.
 
+## Año completo: noviembre de 2025 a octubre de 2026
+
+Para tener más casos se juntaron 12 meses de la GEIH (158.842 autoempleados y dueños en la muestra). Las cifras de personas son el **promedio mensual del año** (factor de expansión ÷ 12), y cada mes se compara con la UVT de su año (2025: $49.799; 2026: $52.374). La microdata cruda no se sube (unos 700 MB): `scripts/descargar_geih.py` la baja a `datos/geih-crudo/` y `scripts/analisis_anual.py` hace el análisis. Resultados: `resultados/anual_pequena_y_candidatos.csv` (un registro por persona), `resultados/anual_resumen_grupos.csv` y `resultados/comparacion_octubre_2025_2026.csv`.
+
+| Grupo (excluyentes) | Casos | Personas (promedio mes) |
+|---|---|---|
+| **A. Pequeña empresa por ventas reales** | 175 | **≈ 11.900** (167 patrones; 8 cuenta propia, de ellos 3 trabajan solos) |
+| **B. Cuenta propia sin ventas cuya ganancia ya está en el rango de ventas de pequeña** | 0 | 0 |
+| **C. Cuenta propia sin ventas con ganancia sobre el piso de ganancia de una pequeña (candidatos)** | 225 | **≈ 20.400** (82 casos y ≈ 6.300 personas trabajan solos) |
+| D. Patrones sin ventas con ganancia sobre ese piso (referencia) | 22 | ≈ 1.800 |
+
+**Quiénes son los del grupo A.** Todos tienen negocio propio, el 80 % en local fijo. Sus actividades principales son comercio al por menor (19 %), construcción (20 %), comercio al por mayor y manufactura. Su ganancia mediana es de $120 millones al año.
+
+**Quiénes son los del grupo C.** El 81 % trabaja **por honorarios o prestación de servicios**, el 42 % en salud (CIIU 86), el 7 % en administración pública (contratistas del Estado), y el resto en finanzas, software, servicios jurídicos y contables. El 81 % tiene título universitario o posgrado. Su ganancia mediana es de $300 millones al año ($25 millones al mes), y ninguno pasa de 22.900 UVT, por debajo del piso de ventas de servicios (32.988 UVT). Como su ganancia es casi lo mismo que facturan, **por la definición de la ley (ventas) no son pequeña empresa**. Tienen el ingreso de una pequeña empresa, pero son profesionales independientes. Para una lectura de "segmento con ingresos de pequeña empresa", A + C suman unas 32.300 personas al mes.
+
+**Octubre 2025 contra octubre 2026.** Grupo A: 10 casos (≈ 4.300 personas) en 2025 contra 21 (≈ 15.100) en 2026. Pero de un mes a otro el grupo A va de 8 a 22 casos, así que la diferencia es sobre todo ruido de muestra y **no permite concluir que hayan aparecido o desaparecido pequeñas empresas**. Para eso sirve más el promedio de 12 meses.
+
 ### Para quienes no reportan ventas: piso de ganancia con la EAM, la EAS y la EAC
 
 A 11.136 de los 12.979 casos (la gran mayoría cuentapropistas por honorarios, por oficio o a destajo) la GEIH solo les pregunta la ganancia. Para saber cuánta ganancia corresponde al piso de pequeña empresa se usaron las encuestas anuales de empresas del DANE de 2024. Están en `datos/encuestas-empresas-2024/`, con sus diccionarios, y el cálculo en `scripts/umbral_ganancia.py`:

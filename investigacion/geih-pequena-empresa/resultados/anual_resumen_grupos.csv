@@ -1,0 +1,17 @@
+grupo,posicion,trabaja_solo,sector_decreto_957,casos_muestra,personas_promedio_mes
+A. Pequeña empresa por ventas reales,Patrón o empleador,False,comercio,52,2320.0
+A. Pequeña empresa por ventas reales,Patrón o empleador,False,manufactura,69,5707.0
+A. Pequeña empresa por ventas reales,Patrón o empleador,False,servicios,46,2606.0
+A. Pequeña empresa por ventas reales,Trabajador por cuenta propia,False,comercio,4,1111.0
+A. Pequeña empresa por ventas reales,Trabajador por cuenta propia,False,manufactura,1,12.0
+A. Pequeña empresa por ventas reales,Trabajador por cuenta propia,True,comercio,2,132.0
+A. Pequeña empresa por ventas reales,Trabajador por cuenta propia,True,servicios,1,15.0
+"C. Cuenta propia sin ventas, ganancia sobre piso de pequeña (candidato)",Trabajador por cuenta propia,False,comercio,6,451.0
+"C. Cuenta propia sin ventas, ganancia sobre piso de pequeña (candidato)",Trabajador por cuenta propia,False,manufactura,8,1040.0
+"C. Cuenta propia sin ventas, ganancia sobre piso de pequeña (candidato)",Trabajador por cuenta propia,False,servicios,129,12650.0
+"C. Cuenta propia sin ventas, ganancia sobre piso de pequeña (candidato)",Trabajador por cuenta propia,True,comercio,18,1092.0
+"C. Cuenta propia sin ventas, ganancia sobre piso de pequeña (candidato)",Trabajador por cuenta propia,True,manufactura,2,351.0
+"C. Cuenta propia sin ventas, ganancia sobre piso de pequeña (candidato)",Trabajador por cuenta propia,True,servicios,62,4813.0
+"D. Patrón sin ventas, ganancia sobre piso de pequeña",Patrón o empleador,False,comercio,5,169.0
+"D. Patrón sin ventas, ganancia sobre piso de pequeña",Patrón o empleador,False,manufactura,4,140.0
+"D. Patrón sin ventas, ganancia sobre piso de pequeña",Patrón o empleador,False,servicios,13,1466.0

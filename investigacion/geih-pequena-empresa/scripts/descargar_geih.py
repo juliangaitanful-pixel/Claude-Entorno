@@ -35,7 +35,8 @@ def main():
             z = zipfile.ZipFile(io.BytesIO(r.read()))
         for nombre, clave in MODULOS.items():
             miembro = next(n for n in z.namelist() if n.upper().endswith(".CSV")
-                           and n.upper().split("/")[-1].startswith(clave))
+                           and (n.upper().split("/")[-1] == clave if nombre == "ocupados"
+                                else clave in n.upper().split("/")[-1]))
             crudo = z.read(miembro)
             try:
                 texto = crudo.decode("utf-8")
