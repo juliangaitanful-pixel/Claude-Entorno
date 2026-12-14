@@ -1,17 +1,20 @@
-"""Análisis de un año completo de la GEIH: noviembre de 2025 a octubre de 2026 (12 meses), más una
-comparación de octubre de 2025 contra octubre de 2026.
+"""Análisis por periodos de la GEIH: línea base 2025 (enero a diciembre) y comparación de
+enero-octubre 2026 contra enero-octubre 2025.
+
+La GEIH encuesta hogares distintos cada mes: no sigue a las mismas personas. Por eso no se puede
+saber qué empresa concreta "se perdió"; lo que se compara es cuántas hay en promedio en cada periodo.
 
 Grupos (excluyentes):
   A. Pequeña empresa por VENTAS reales (P3057 x 12 o P3059), dentro del rango del Decreto 957.
   B. Cuentapropistas SIN dato de ventas cuya ganancia neta anual YA alcanza el piso de ventas de
-     pequeña empresa. Es el criterio estricto: para un independiente que trabaja solo, con pocos
-     costos (honorarios, oficio), la ganancia es casi igual a lo que factura.
+     pequeña empresa (criterio estricto: para un independiente con pocos costos, la ganancia es
+     casi igual a lo que factura).
   C. Cuentapropistas SIN dato de ventas cuya ganancia supera el piso de GANANCIA de una pequeña
      formal (piso de ventas x margen mediano de las pequeñas en la EAM, EAS y EAC 2024), sin
-     llegar al criterio B. Son candidatos, no pequeñas confirmadas.
-  D. Patrones SIN dato de ventas con ganancia sobre ese mismo piso de ganancia (referencia).
-
-Personas expandidas: promedio mensual del año (FEX_C18 / 12).
+     llegar al criterio B.
+  D. Patrones SIN dato de ventas con ganancia sobre ese mismo piso (referencia).
+Ganancia anual: P550 (ganancia de los últimos 12 meses) cuando la encuesta la pregunta; si no,
+P6750 (ganancia del mes) x 12. Personas expandidas: promedio mensual del periodo (FEX_C18 / meses).
 Requiere haber corrido scripts/descargar_geih.py y scripts/umbral_ganancia.py.
 """
 import sys
@@ -34,8 +37,8 @@ def cargar_mes(mes):
     d = CRUDO / mes
     oc = pd.read_csv(d / "ocupados.csv", sep=";", low_memory=False)
     ca = pd.read_csv(d / "caracteristicas.csv", sep=";", low_memory=False, usecols=lambda c: c in COLS_CA)
-    f = oc[oc["P6430"].isin(POSICION)].merge(ca, on=["DIRECTORIO", "SECUENCIA_P", "ORDEN"], how="left")
-    f["mes_encuesta"] = mes
+    f = oc[oc["P6430"].isin(POSICION)].copy().merge(ca, on=["DIRECTORIO", "SECUENCIA_P", "ORDEN"], how="left")
+    f = f.assign(mes_encuesta=mes)
     uvt = UVT[int(mes[:4])]
 
     def limpio(c):
@@ -46,7 +49,7 @@ def cargar_mes(mes):
     f["ventas_anuales"] = (limpio("P3057") * 12).fillna(limpio("P3059"))
     f["ganancia_anual_uvt"] = f["ganancia_anual"] / uvt
     f["ventas_anuales_uvt"] = f["ventas_anuales"] / uvt
-    return f
+    return f.copy()
 
 
 def tamano_uvt(v, sect):
@@ -86,28 +89,42 @@ def resumen(f, meses, por):
     })
 
 
+PERIODOS = {
+    "2025 (ene-dic)": [f"2025-{m:02d}" for m in range(1, 13)],
+    "2025 (ene-oct)": [f"2025-{m:02d}" for m in range(1, 11)],
+    "2026 (ene-oct)": [f"2026-{m:02d}" for m in range(1, 11)],
+}
+NOMBRES_CORTOS = {
+    "A": "A. Pequeña por ventas", "B": "B. Cuenta propia, ganancia en rango de ventas",
+    "C": "C. Cuenta propia, ganancia de pequeña", "D": "D. Patrón sin ventas, ganancia de pequeña",
+}
+
+
 def main():
     u = pd.read_csv(SALIDA / "umbral_ganancia_pequena.csv")
     piso = u[u["actividad"] == "TOTAL SECTOR"].set_index("sector")["piso_ganancia_uvt_mediana"]
+    meses = sorted({m for ms in PERIODOS.values() for m in ms})
+    todo = clasificar(pd.concat([cargar_mes(m) for m in meses], ignore_index=True), piso)
+    todo["fuente_ganancia_anual"] = todo["P550"].where(~todo["P550"].isin(NO_SABE)).notna().map(
+        {True: "P550 (12 meses)", False: "P6750 (mes) x 12"})
 
-    anio = clasificar(pd.concat([cargar_mes(m) for m in ANIO], ignore_index=True), piso)
-    print(f"Autoempleados y dueños, nov-2025 a oct-2026: {len(anio):,} casos, "
-          f"{anio['FEX_C18'].sum() / 12:,.0f} personas en promedio al mes\n")
-    print(resumen(anio, 12, ["grupo"]).to_string(), "\n")
-    print(resumen(anio, 12, ["grupo", "posicion", "trabaja_solo"]).to_string(), "\n")
-    print(resumen(anio, 12, ["grupo", "sector_decreto_957"]).to_string(), "\n")
+    filas = {}
+    for nombre, ms in PERIODOS.items():
+        f = todo[todo["mes_encuesta"].isin(ms)]
+        r = resumen(f, len(ms), ["grupo"])
+        r.loc["Total autoempleados y dueños"] = [len(f), round(f["FEX_C18"].sum() / len(ms))]
+        filas[nombre] = r
+    comp = pd.concat(filas, axis=1)
+    comp.to_csv(SALIDA / "comparacion_periodos.csv")
+    print(comp.to_string(), "\n")
 
-    sel = anio[anio["grupo"] != "resto"]
-    sel.to_csv(SALIDA / "anual_pequena_y_candidatos.csv", index=False)
-    resumen(anio, 12, ["grupo", "posicion", "trabaja_solo", "sector_decreto_957"]).to_csv(
-        SALIDA / "anual_resumen_grupos.csv")
-
-    # Octubre contra octubre: ¿desaparecieron pequeñas empresas?
-    oct25 = clasificar(cargar_mes("2025-10"), piso)
-    oct26 = anio[anio["mes_encuesta"] == "2026-10"]
-    comp = pd.concat({"oct-2025": resumen(oct25, 1, ["grupo"]), "oct-2026": resumen(oct26, 1, ["grupo"])}, axis=1)
-    comp.to_csv(SALIDA / "comparacion_octubre_2025_2026.csv")
-    print("Octubre 2025 vs octubre 2026:\n", comp.to_string())
+    base = todo[todo["mes_encuesta"].isin(PERIODOS["2025 (ene-dic)"])]
+    print(resumen(base, 12, ["grupo", "posicion", "trabaja_solo"]).to_string(), "\n")
+    print(resumen(base, 12, ["grupo", "fuente_ganancia_anual"]).to_string(), "\n")
+    base[base["grupo"] != "resto"].to_csv(SALIDA / "base2025_pequena_y_candidatos.csv", index=False)
+    resumen(base, 12, ["grupo", "posicion", "trabaja_solo", "sector_decreto_957"]).to_csv(
+        SALIDA / "base2025_resumen_grupos.csv")
+    return todo
 
 
 if __name__ == "__main__":

@@ -15,6 +15,9 @@ URL = "https://microdatos.dane.gov.co/index.php/catalog/{}"
 
 # mes -> recurso en el catálogo del DANE (853 = GEIH 2025, 900 = GEIH 2026)
 MESES = {
+    "2025-01": "853/download/24263", "2025-02": "853/download/24264", "2025-03": "853/download/24267",
+    "2025-04": "853/download/24269", "2025-05": "853/download/24268", "2025-06": "853/download/24266",
+    "2025-07": "853/download/24265", "2025-08": "853/download/24307", "2025-09": "853/download/24324",
     "2025-10": "853/download/24382", "2025-11": "853/download/24406", "2025-12": "853/download/24463",
     "2026-01": "900/download/24530", "2026-02": "900/download/24594", "2026-03": "900/download/24674",
     "2026-04": "900/download/24703", "2026-05": "900/download/24731", "2026-06": "900/download/24760",
