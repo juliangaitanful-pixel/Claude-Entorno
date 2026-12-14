@@ -120,6 +120,18 @@ def main():
     f["tamano_personas"] = f["P3069"].map(tamano_por_personas)
     f["tamano_ventas"] = [tamano(v, s) for v, s in zip(f["ventas_anuales"], f["sector_decreto_957"])]
 
+    # Para quien no reporta ventas: piso de GANANCIA de pequeña empresa, calculado con la EAM,
+    # la EAS y la EAC 2024 (scripts/umbral_ganancia.py): piso de ventas x margen mediano de las
+    # pequeñas formales del sector. Es una señal de "candidato", no una clasificación.
+    umbral = SALIDA / "umbral_ganancia_pequena.csv"
+    if umbral.exists():
+        u = pd.read_csv(umbral)
+        piso = u[u["actividad"] == "TOTAL SECTOR"].set_index("sector")["piso_ganancia_uvt_mediana"]
+        f["piso_ganancia_pequena_uvt"] = f["sector_decreto_957"].map(piso)
+        f["candidato_pequena_por_ganancia"] = (
+            f["ventas_anuales"].isna() & (f["ganancia_anual_uvt"] >= f["piso_ganancia_pequena_uvt"])
+        )
+
     cols = [
         "DIRECTORIO", "SECUENCIA_P", "ORDEN", "HOGAR", "MES", "DPTO", "AREA", "CLASE", "FEX_C18",
         "P3271", "P6040", "P3042", "P6430", "posicion", "RAMA2D_R4", "RAMA4D_R4",
@@ -127,7 +139,7 @@ def main():
         "P3045S2", "P3046", "P3067", "P3562", "P6775", "P1800", "P1801S1", "P1801S2", "P1801S3", "P3056", "P3057",
         "P3058S1", "P3058S2", "P3058S3", "P3058S4", "P3058S5", "P3059", "P6750", "P6760", "P550", "INGLABO", "ganancia_mensual",
         "ganancia_anual", "ganancia_anual_uvt", "ingreso_anual_estimado", "ventas_anuales", "ventas_anuales_uvt", "costos_anuales",
-        "margen_observado", "tamano_ventas", "tamano_uvt",
+        "margen_observado", "tamano_ventas", "piso_ganancia_pequena_uvt", "candidato_pequena_por_ganancia", "tamano_uvt",
         "tamano_personas",
     ]
     f = f[[c for c in cols if c in f.columns]]
@@ -150,7 +162,11 @@ def main():
     print("\nTamaño por VENTAS reales (P3057/P3059, solo quien tiene negocio):\n", resumen("tamano_ventas").to_string())
     print("\nTamaño por ingresos (UVT, Decreto 957):\n", resumen("tamano_uvt").to_string())
     print("\nTamaño por personas (criterio Ley 905):\n", resumen("tamano_personas").to_string())
-    print(f"\nPequeña empresa por UVT: {len(peq):,} casos")
+    if "candidato_pequena_por_ganancia" in f:
+        c = f[f["candidato_pequena_por_ganancia"]]
+        c.to_csv(SALIDA / "candidatos_pequena_por_ganancia.csv", index=False)
+        print(f"\nSin dato de ventas, con ganancia sobre el piso de pequeña: {len(c)} casos "
+              f"({c['FEX_C18'].sum():,.0f} personas expandidas)")
 
 
 if __name__ == "__main__":

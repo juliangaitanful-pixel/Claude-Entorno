@@ -13,9 +13,12 @@ Filtro sobre la **Gran Encuesta Integrada de Hogares (GEIH)** del DANE, en su me
 | `scripts/filtrar.py` | Filtro y clasificación |
 | `resultados/autoempleados_y_duenos.csv` | Filtro 1: cuenta propia + patrón o empleador, con tamaño calculado |
 | `resultados/pequena_empresa_ventas.csv` | Filtro 2: pequeña empresa por UVT según las ventas reales (recomendado) |
+| `resultados/candidatos_pequena_por_ganancia.csv` | Sin dato de ventas y con ganancia sobre el piso de pequeña (ver abajo) |
+| `resultados/umbral_ganancia_pequena.csv` | Piso de ganancia de pequeña por sector y actividad, según la EAM, la EAS y la EAC 2024 |
+| `datos/encuestas-empresas-2024/` | Microdata anonimizada de la EAM, la EAS y la EAC 2024, con sus diccionarios |
 | `resultados/pequena_empresa_personas.csv` | Filtro 2 por número de personas (11 a 50) |
 
-Para volver a correrlo, desde la raíz del repo: `python3 investigacion/geih-pequena-empresa/scripts/filtrar.py` (necesita pandas).
+Para volver a correrlo, desde la raíz del repo (necesita pandas): `python3 investigacion/geih-pequena-empresa/scripts/umbral_ganancia.py` y luego `python3 investigacion/geih-pequena-empresa/scripts/filtrar.py`.
 
 ## Filtro 1: quién es autoempleado o dueño
 
@@ -60,10 +63,31 @@ Margen observado (ventas − costos) ÷ ventas entre quienes reportan ventas, en
 
 Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuántas personas hay "donde trabaja", así que un vendedor de una plaza de mercado o un conductor de plataforma puede quedar marcado como empresa grande. Para cuenta propia, ese criterio no es confiable.
 
+### Para quienes no reportan ventas: piso de ganancia con la EAM, la EAS y la EAC
+
+A 11.136 de los 12.979 casos (la gran mayoría cuentapropistas por honorarios, por oficio o a destajo) la GEIH solo les pregunta la ganancia. Para saber cuánta ganancia corresponde al piso de pequeña empresa se usaron las encuestas anuales de empresas del DANE de 2024. Están en `datos/encuestas-empresas-2024/`, con sus diccionarios, y el cálculo en `scripts/umbral_ganancia.py`:
+
+- **EAM** (manufactura, 6.583 establecimientos), **EAS** (servicios, 6.885 empresas) y **EAC** (comercio, 10.238 empresas).
+- Para cada empresa: ganancia = valor agregado − remuneración del personal, que es lo que le queda al negocio después de pagar insumos, servicios y trabajadores. Ventas: `VALORVEN` / `intio` / `VENTA`. Todo pasa a UVT de 2024 ($47.065).
+- Se toman las que están en el rango de pequeña por ventas (2.729 en la EAM, 1.479 en la EAS y 5.416 en la EAC), y se calcula su margen y el piso de ganancia = piso de ventas × margen.
+
+| Sector | Margen mediano de las pequeñas | Personal mediano | Piso de ganancia de pequeña (UVT/año) | En pesos de 2026 |
+|---|---|---|---|---|
+| Comercio | 7,6 % | 18 | 3.384 | ≈ $177 M al año (≈ $15 M al mes) |
+| Manufactura | 17,9 % | 26 | 4.220 | ≈ $221 M al año (≈ $18 M al mes) |
+| Servicios | 13,5 % | 31 | 4.460 | ≈ $234 M al año (≈ $19 M al mes) |
+
+El detalle por actividad (CIIU) está en `resultados/umbral_ganancia_pequena.csv`. Esa tabla también trae el piso con el percentil 25 del margen, que es más permisivo.
+
+**Prueba con quienes sí reportan ventas.** Con los 1.805 casos de la GEIH que tienen ventas y ganancia: de los 33 que superan el piso de ganancia, solo 9 son pequeña por ventas (27 %). Los otros son micro con márgenes altos, porque los negocios de la GEIH reportan márgenes de 35 % a 55 %, muy por encima del de las pequeñas formales. Si además se exige un lugar de trabajo de 6 o más personas (`P3069 >= 4`), el acierto sube a 55 %, pero se detectan menos casos. Las pequeñas reales casi siempre llevan contabilidad, tienen registro mercantil y 3 o más trabajadores pagados. A los cuentapropistas sin ventas no se les preguntan esas cosas.
+
+**Resultado para quienes no reportan ventas.** 16 casos (≈ 10.000 personas) superan el piso de ganancia y están en `resultados/candidatos_pequena_por_ganancia.csv`. Casi todos son **profesionales por honorarios**: médicos (CIIU 86, varios dentro de hospitales de más de 200 personas), abogados y contadores (69) y consultores (70). En ellos la ganancia es casi igual a lo que facturan, porque tienen pocos costos, así que el margen de las empresas no les aplica. Comparada directamente con el piso de ventas de servicios (32.988 UVT), ninguno llega: el más alto tiene unas 17.900 UVT. **Conclusión: entre los cuentapropistas sin dato de ventas no aparecen pequeñas empresas.** Son profesionales independientes de ingresos altos, no empresas.
+
 ## Advertencias
 
 - Es **un solo mes**: las cifras expandidas son del mes. Para tener más casos (sobre todo de pequeña empresa) conviene unir varios meses de 2026; están en el mismo catálogo, de enero a octubre.
 - Con 21 casos en la muestra, cualquier desagregación (por departamento o sector) es muy imprecisa.
+- Las encuestas de empresas son de 2024 y la GEIH de 2026. Se comparan en UVT de cada año para neutralizar la inflación. Su microdata pública está anonimizada (los valores vienen perturbados), y la EAC agrega la actividad a 16 grupos.
 - Las ganancias con código 98/99 (no sabe, no informa) se dejan sin dato.
 
 Variables clave de la salida: `posicion`, `sector_decreto_957`, `ventas_anuales`, `ventas_anuales_uvt`, `costos_anuales`, `margen_observado`, `tamano_ventas`, `ganancia_anual`, `ganancia_anual_uvt`, `ingreso_anual_estimado`, `tamano_uvt` y `tamano_personas`. Además, para caracterizar el negocio: `P3271` (sexo), `P6040` (edad), `P3042` (nivel educativo), `P3067`/`P3562` (registro en Cámara de Comercio/RUT del negocio propio), `P6775` (lleva contabilidad), `P6880` (lugar de trabajo) y `DPTO`.
