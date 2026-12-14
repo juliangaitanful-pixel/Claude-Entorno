@@ -1,0 +1,607 @@
+tabla,variable,descripcion,categorias
+REGISTRO DE VIVIENDA Y HOGAR,DIRECTORIO,Identificador de la vivienda,
+REGISTRO DE VIVIENDA Y HOGAR,SECUENCIA_P,Identificador del hogar,
+REGISTRO DE VIVIENDA Y HOGAR,HOGAR,Número del hogar en la vivienda,
+REGISTRO DE VIVIENDA Y HOGAR,P4005,Tipo de vivienda,1=Casa
+REGISTRO DE VIVIENDA Y HOGAR,P4000,Tipo de vivienda,"2=Apartamento; 3=Cuarto (s); 5=Vivienda indígena; 6=Otra vivienda (carpa,  vagón, embarcación, cueva, refugio natural, etc.)"
+REGISTRO DE VIVIENDA Y HOGAR,P4010,¿Cuál es el material predominante de las paredes exteriores de la vivienda?,"1=Ladrillo, bloque, material prefabricado, piedra; 2=Madera pulida; 3=Adobe o tapia pisada; 4=Bahareque; 5=Madera burda, tabla, tablón; 6=Guadua; 7=Caña, esterilla, otro tipo de material vegetal.; 8=Zinc, tela, cartón, latas, desechos, plástico; 9=Sin paredes"
+REGISTRO DE VIVIENDA Y HOGAR,P4020,¿Cuál es el material predominante de los pisos de la vivienda?,"1=Tierra, arena; 2=Cemento, gravilla; 3=Madera burda, tabla, tablón otro vegetal; 4=Baldosa, vinilo, tableta, ladrillo, laminado; 5=Mármol; 6=Madera pulida, parqué; 7=Alfombra o tapete de pared a pared"
+REGISTRO DE VIVIENDA Y HOGAR,P4030S1,¿Con cuáles de los siguientes servicios cuenta la vivienda? Energía eléctrica,1=Si; 2=No
+REGISTRO DE VIVIENDA Y HOGAR,P4030S1A1,¿Con cuáles de los siguientes servicios cuenta la vivienda? Estrato para tarifa,
+REGISTRO DE VIVIENDA Y HOGAR,P4030S2,¿Con cuáles de los siguientes servicios cuenta la vivienda? Gas natural conectado a red pública,1=Si; 2=No
+REGISTRO DE VIVIENDA Y HOGAR,P4030S3,¿Con cuáles de los siguientes servicios cuenta la vivienda? Alcantarillado,1=Si; 2=No
+REGISTRO DE VIVIENDA Y HOGAR,P4030S4,¿Con cuáles de los siguientes servicios cuenta la vivienda? Recolección de basuras,1=Si; 2=No
+REGISTRO DE VIVIENDA Y HOGAR,P4030S4A1,¿Con cuáles de los siguientes servicios cuenta la vivienda? Veces por semana,
+REGISTRO DE VIVIENDA Y HOGAR,P4030S5,¿Con cuáles de los siguientes servicios cuenta la vivienda? Acueducto,1=Si; 2=No
+REGISTRO DE VIVIENDA Y HOGAR,P70,¿Cuántos hogares hay en esta vivienda?,
+REGISTRO DE VIVIENDA Y HOGAR,P5000,"Incluyendo sala-comedor, ¿de cuántos cuartos en total dispone este hogar?",
+REGISTRO DE VIVIENDA Y HOGAR,P5010,¿En cuántos de esos cuartos duermen las personas de este hogar?,
+REGISTRO DE VIVIENDA Y HOGAR,P5020,El servicio sanitario que utiliza el hogar es:,1=Inodoro conectado a alcantarillado; 2=Inodoro conectado a pozo séptico; 3=Inodoro sin conexión; 4=Letrina; 5=Bajamar; 6=No tiene servicio sanitario
+REGISTRO DE VIVIENDA Y HOGAR,P5030,El servicio sanitario del hogar es:,1=De uso exclusivo de las personas del hogar; 2=Compartido con personas de otros hogares
+REGISTRO DE VIVIENDA Y HOGAR,P5040,¿Cómo eliminan principalmente la basura en este hogar?,"1=Por recolección pública o privada; 2=La tiran a un río, quebrada, caño o laguna; 3=La tiran a un patio, lote, zanja o baldío; 4=La queman o entierran; 5=La eliminan de otra forma"
+REGISTRO DE VIVIENDA Y HOGAR,P5050,¿De dónde obtiene principalmente este hogar el agua para consumo humano?,"1=De acueducto por tubería; 2=De otra fuente por tubería; 3=De pozo con bomba; 4=De pozo sin bomba, aljibe, jagüey o barreno; 5=Aguas lluvias; 6=Rio, quebrada, nacimiento o manantial; 7=De pila pública; 8=Carrotanque; 9=Aguatero; 10=Agua embotellada o en bolsa"
+REGISTRO DE VIVIENDA Y HOGAR,P5070,"¿En cuál de los siguientes lugares, preparan los alimentos las personas de este hogar:","1=En un cuarto usado sólo para cocinar?; 2=En un cuarto usado también para dormir?; 3=En una sala comedor con lavaplatos?; 4=En una sala comedor sin lavaplatos?; 5=En un patio, corredor, enramada, al aire libre?; 6=En ninguna parte, no preparan alimentos?"
+REGISTRO DE VIVIENDA Y HOGAR,P5080,¿Con qué energía o combustibe cocinan principalmente en este hogar?,"1=Electricidad; 2=Petróleo, gasolina, kerosene, alcohol; 3=Gas natural conectado a red pública; 4=Gas propano/GLP (cilindro o pipeta); 5=Leña, madera o carbón de leña; 6=Carbón mineral; 7=Materiales de desecho"
+REGISTRO DE VIVIENDA Y HOGAR,P5090,La vivienda ocupada por este hogar es:,"1=Propia, totalmente pagada; 2=Propia, la están pagando; 3=En arriendo o subarriendo; 4=En usufructo; 5=Posesión sin título; 6=Propiedad colectiva; 7=Otra"
+REGISTRO DE VIVIENDA Y HOGAR,P5090S1,¿Cuál? (Otra),
+REGISTRO DE VIVIENDA Y HOGAR,P5100,¿Cuánto pagan mensualmente por cuota de amortización?,
+REGISTRO DE VIVIENDA Y HOGAR,P5110,"Si usted quisiera vender esta vivienda, ¿Cuál sería el precio mínimo en que la vendería?",
+REGISTRO DE VIVIENDA Y HOGAR,P5130,"Si tuviera que pagar arriendo por esta vivienda, ¿Cuánto estima que tendría que pagar mensualmente?",
+REGISTRO DE VIVIENDA Y HOGAR,P5140,¿Cuánto pagan mensualmente por arriendo?,
+REGISTRO DE VIVIENDA Y HOGAR,P6008,Total de personas en el hogar,
+REGISTRO DE VIVIENDA Y HOGAR,P5222S1,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Cuenta corriente,1=Cuenta corriente
+REGISTRO DE VIVIENDA Y HOGAR,P5222S2,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Cuenta de ahorros,1=Cuenta de ahorros
+REGISTRO DE VIVIENDA Y HOGAR,P5222S3,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? CDT,1=CDT (Certificado de depósito a término)
+REGISTRO DE VIVIENDA Y HOGAR,P5222S4,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Préstamo para compra de vivienda,1=Préstamo para compra de vivienda
+REGISTRO DE VIVIENDA Y HOGAR,P5222S5,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Préstamo para compra de vehículo,1=Préstamo para compra de vehículo
+REGISTRO DE VIVIENDA Y HOGAR,P5222S6,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Préstamo de libre inversión,1=Préstamo de libre inversión
+REGISTRO DE VIVIENDA Y HOGAR,P5222S7,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Tarjeta de crédito,1=Tarjeta de crédito
+REGISTRO DE VIVIENDA Y HOGAR,P5222S8,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Otro,1=Otro
+REGISTRO DE VIVIENDA Y HOGAR,P5222S8A1,¿Cuál? (Otro),
+REGISTRO DE VIVIENDA Y HOGAR,P5222S9,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Ninguno,1=Ninguno
+REGISTRO DE VIVIENDA Y HOGAR,P5222S10,¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? No sabe,1=No sabe
+REGISTRO DE VIVIENDA Y HOGAR,P5222S11,"¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente? Plataforma móvil (Daviplata, Bancolombia a la mano, Nequi, Movii, entre otros)","1=Plataforma móvil (Daviplata, Bancolombia a la mano, Nequi, Movii, entre otros)"
+REGISTRO DE VIVIENDA Y HOGAR,PERIODO,Periodo de la encuesta,
+REGISTRO DE VIVIENDA Y HOGAR,PER,Año de la encuesta,
+REGISTRO DE VIVIENDA Y HOGAR,MES,Mes de la encuesta,
+REGISTRO DE VIVIENDA Y HOGAR,REGIS,Identificador del tipo de registro,1=Registro de vivienda y hogares
+REGISTRO DE VIVIENDA Y HOGAR,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA; 5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE VIVIENDA Y HOGAR,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE VIVIENDA Y HOGAR,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO DE VIVIENDA Y HOGAR,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO DE CARACTERISTICAS GENERALES,PERIODO,Periodo de la encuesta,
+REGISTRO DE CARACTERISTICAS GENERALES,MES,Mes de la encuesta,
+REGISTRO DE CARACTERISTICAS GENERALES,PER,Año de la encuesta,
+REGISTRO DE CARACTERISTICAS GENERALES,DIRECTORIO,Identificador de la encuesta,
+REGISTRO DE CARACTERISTICAS GENERALES,SECUENCIA_P,Identificador del hogar,
+REGISTRO DE CARACTERISTICAS GENERALES,ORDEN,Orden,
+REGISTRO DE CARACTERISTICAS GENERALES,HOGAR,Número del hogar en la vivienda,
+REGISTRO DE CARACTERISTICAS GENERALES,REGIS,Identificador del tipo de registro,10=Registro de personas
+REGISTRO DE CARACTERISTICAS GENERALES,P3038,¿Usted siente atracción sexual o romántica por?,1=Hombres; 2=Mujeres; 3=Ambos sexos; 4=Otro
+REGISTRO DE CARACTERISTICAS GENERALES,P3039,¿Usted se reconoce como?,"1=Hombre; 2=Mujer; 3=Persona no binaria (ni hombre, ni mujer); 4=Prefiere identicarse de otra forma"
+REGISTRO DE CARACTERISTICAS GENERALES,P6016,Número de orden de la persona que proporciona la información:,
+REGISTRO DE CARACTERISTICAS GENERALES,P3271,Cuál fue su sexo al nacer?,1=Masculino; 2=Femenino
+REGISTRO DE CARACTERISTICAS GENERALES,P6040,¿Cuántos años cumplidos tiene ...?,
+REGISTRO DE CARACTERISTICAS GENERALES,P6030S1,Mes,
+REGISTRO DE CARACTERISTICAS GENERALES,P6030S3,Año,
+REGISTRO DE CARACTERISTICAS GENERALES,P6050,¿Cuál es el parentesco  de … con el jefe o jefa del hogar?,"1=Jefe (a) del hogar; 2=Pareja, esposo(a), cónyuge, compañero(a); 3=Hijo(a), hijastro(a); 4=Padre o madre; 5=Suegro(a); 6=Hermano(a) o hermanastro(a); 7=Yerno o nuera; 8=Nieto(a); 9=Otro  pariente; 10=Empleado(a) del servicio doméstico y sus parientes; 11=Pensionista; 12=Trabajador; 13=Otro no pariente"
+REGISTRO DE CARACTERISTICAS GENERALES,P6083,¿La madre de ... reside en este hogar?,1=Sí; 2=No; 3=Fallecida
+REGISTRO DE CARACTERISTICAS GENERALES,P6083S1,¿La madre de … reside en este hogar? Número de orden de la persona,
+REGISTRO DE CARACTERISTICAS GENERALES,P6081,¿El padre de … reside en este hogar?,1=Sí; 2=No; 3=Fallecido
+REGISTRO DE CARACTERISTICAS GENERALES,P6081S1,¿El padre de … reside en este hogar? Número de orden de la persona,
+REGISTRO DE CARACTERISTICAS GENERALES,P2057,¿Usted se considera campesino(a)?,1=Sí; 2=No; 9=No informa
+REGISTRO DE CARACTERISTICAS GENERALES,P2059,¿Usted considera que alguna vez fue campesino(a)?,1=Sí; 2=No; 9=No informa
+REGISTRO DE CARACTERISTICAS GENERALES,P2061,¿Usted considera que la comunidad en la que vive es campesina?,1=Sí; 2=No; 9=No informa
+REGISTRO DE CARACTERISTICAS GENERALES,P6080,"De acuerdo con su cultura, pueblo o rasgos físicos, ... es o se reconoce como:","1=Indígena; 2=Gitano(a) o Rrom; 3=Raizal del Archipiélago de San Andrés, Providencia y Santa Catalina; 4=Palenquero(a) de San Basilio; 5=Negro(a), mulato(a), afrodescendiente, afrocolombiano(a); 6=Ningún grupo étnico"
+REGISTRO DE CARACTERISTICAS GENERALES,P6080S1,¿A cuál pueblo indígena pertenece  . . . ?,
+REGISTRO DE CARACTERISTICAS GENERALES,P6080S1A1,¿Cuál?,
+REGISTRO DE CARACTERISTICAS GENERALES,P6070,Actualmente:,1=No está casado (a) y vive en pareja  hace  menos de dos años; 2=No está casado (a) y vive en pareja hace dos años o más; 3=Está casado (a); 4=Está separado (a) o divorciado (a); 5=Está viudo (a); 6=Está soltero (a)
+REGISTRO DE CARACTERISTICAS GENERALES,P6071,¿El (la) cónyuge de … reside en este hogar?,1=Si; 2=No
+REGISTRO DE CARACTERISTICAS GENERALES,P6071S1,¿El (la) cónyuge de … reside en este hogar? Número de orden de la persona,
+REGISTRO DE CARACTERISTICAS GENERALES,POB_MAY18,Población mayor 18 años,1=Indicador de fuerza de trabajo
+REGISTRO DE CARACTERISTICAS GENERALES,PT,Población total,1=Indicador de fuerza de trabajo
+REGISTRO DE CARACTERISTICAS GENERALES,P6090,"¿... está afiliado,  es cotizante o es beneficiario de alguna entidad de seguridad social en salud? (Empresa Promotora de Salud - EPS)","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE CARACTERISTICAS GENERALES,P6100,¿A cuál de los siguientes regímenes de seguridad social en salud está afiliado:,"1=Contributivo  (EPS)?; 2=Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas); 3=Subsidiado? (EPS-S); 9=No sabe, no informa"
+REGISTRO DE CARACTERISTICAS GENERALES,P6110,¿Quién paga mensualmente por la afiliación de ...?,"1=..., paga una parte y otra la empresa o patrón; 2=Le descuentan de la pensión; 3=..., paga la totalidad de la afiliación; 4=Paga completamente la empresa o patrón donde trabaja o trabajó; 5=No paga, es beneficiario; 9=No sabe, no informa"
+REGISTRO DE CARACTERISTICAS GENERALES,P6120,¿Cuánto paga o cuánto le descuentan mensualmente?,
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S1,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades: ¿Oír, aun usando audífonos medicados?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S2,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades: ¿Hablar  o conversar?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S3,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades: ¿Ver, aún usando lentes o gafas?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S4,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades: ¿Mover el cuerpo, caminar o subir y bajar escaleras?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S5,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades:  ¿Agarrar o mover objetos con las manos?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S6,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades:  ¿Entender, aprender, recordar o tomar decisiones por si mismo(a)?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S7,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades:  ¿Comer, vestirse o bañarse por sí mismo (a)?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P1906S8,"Dada su condición física y mental, en su vida diaria tiene dificultades para realizar las siguientes actividades:  ¿Relacionarse o interactuar con las demás personas?","1=No puede hacerlo; 2=Sí, con mucha dificultad; 3=Sí, con alguna dificultad; 4=Sin dificultad"
+REGISTRO DE CARACTERISTICAS GENERALES,P6160,¿Sabe leer y escribir?,1=Si; 2=No
+REGISTRO DE CARACTERISTICAS GENERALES,P6170,"¿Actualmente asiste a alguna institución educativa (por ejemplo: jardín, escuela, colegio, universidad)?",1=Si; 2=No
+REGISTRO DE CARACTERISTICAS GENERALES,P3041,La institución a la que asiste es:,1=Pública; 2=Privada
+REGISTRO DE CARACTERISTICAS GENERALES,P3042,¿Cuál es el mayor nivel educativo alcanzado y el último grado o semestre aprobado por ...?,"1=Ninguno; 2=Preescolar; 3=Básica primaria (1o - 5o); 4=Básica secundaria (6o - 9o); 5=Media académica (Bachillerato clásico); 6=Media técnica (Bachillerato técnico); 7=Normalista; 8=Técnica profesional; 9=Tecnológica; 10=Universitaria; 11=Especialización; 12=Maestría; 13=Doctorado; 99=No sabe, no informa"
+REGISTRO DE CARACTERISTICAS GENERALES,P3042S1,¿Cuál es el mayor nivel educativo alcanzado y el último grado o semestre aprobado por …...? Año o Grado,"0=Ninguno; 0=Inicio Preescolar; 1=Grado uno; 0=Inicia Primaria; 1=Primero; 2=Segundo; 3=Tercero; 4=Cuarto; 5=Quinto; 0=Inicia secundaria; 6=Sexto; 7=Septimo; 8=Octavo; 9=Noveno; 10=Decimo; 11=Once; 10=Decimo; 11=Once; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10; 11=11; 12=12; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10; 11=11; 12=12; 13=13; 14=14; 15=15; 16=16; 17=17; 18=18; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10; 11=11; 12=12; 13=13; 14=14; 15=15; 16=16; 17=17; 18=18; 19=19; 20=20; 21=21; 22=22; 23=23; 24=24; 25=25; 26=26; 27=27; 28=28; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 0=0; 1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10; 11=11; 12=12; 13=13; 14=14; 999=No sabe, no informa"
+REGISTRO DE CARACTERISTICAS GENERALES,P3042S2,¿En qué? (mayor nivel educativo alcanzado),
+REGISTRO DE CARACTERISTICAS GENERALES,P3043,¿Cuál es el título o diploma  de mayor nivel educativo que ha recibido ...?,"1=Ninguno; 2=Media académica (Bachillerato clásico); 3=Media técnica (Bachillerato técnico); 4=Normalista; 5=Técnica profesional; 6=Tecnológica; 7=Universitaria; 8=Especialización; 9=Maestría; 10=Doctorado; 99=No sabe, no informa"
+REGISTRO DE CARACTERISTICAS GENERALES,P3043S1,¿En qué? (título o diploma de mayor nivel educativo),
+REGISTRO DE CARACTERISTICAS GENERALES,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE CARACTERISTICAS GENERALES,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO DE CARACTERISTICAS GENERALES,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO DE CARACTERISTICAS GENERALES,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
+REGISTRO DE FUERZA DE TRABAJO,PERIODO,Periodo de la encuesta,
+REGISTRO DE FUERZA DE TRABAJO,MES,Mes de la encuesta,
+REGISTRO DE FUERZA DE TRABAJO,PER,Año de la encuesta,
+REGISTRO DE FUERZA DE TRABAJO,DIRECTORIO,Identificador de la encuesta,
+REGISTRO DE FUERZA DE TRABAJO,SECUENCIA_P,Secuencia padre,
+REGISTRO DE FUERZA DE TRABAJO,ORDEN,Orden,
+REGISTRO DE FUERZA DE TRABAJO,HOGAR,Número del hogar en la vivienda,
+REGISTRO DE FUERZA DE TRABAJO,REGIS,Identificador del tipo de registro,10=Registro de personas
+REGISTRO DE FUERZA DE TRABAJO,P6240,¿En que actividad ocupó … la mayor parte del tiempo la semana pasada?,1=Trabajando; 2=Buscando trabajo; 3=Estudiando; 4=Oficios del hogar; 5=Incapacitado permanente para trabajar; 6=Otra actividad
+REGISTRO DE FUERZA DE TRABAJO,P6240S1,¿cuál? (Otra actividad),
+REGISTRO DE FUERZA DE TRABAJO,P6240S2,¿... recibió remuneración en dinero o en especie a cambio de este trabajo?,1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6250,"Además de lo anterior, ¿… realizó la semana pasada alguna actividad paga en dinero o en especie por una hora o más?",1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6260,"Aunque ...  no trabajó la semana pasada, por una hora o más en forma remunerada, ¿tenía durante esa semana algún trabajo o negocio por el que recibe ingresos en dinero o en especie?",1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6260S1,¿Por qué razón no trabajó la semana pasada?,"1=Enfermedad, permiso o licencia; 2=Festivos; 3=Vacaciones; 4=Capacitación; 5=Suspensión temporal del trabajo; 6=Reducción de la actividad económica o cierre de la empresa; 7=Razones climáticas o catástrofes naturales; 8=Otro"
+REGISTRO DE FUERZA DE TRABAJO,P6260S1A1,¿cuál? (Otro),
+REGISTRO DE FUERZA DE TRABAJO,P6260S2,¿Cuánto tiempo estará ausente del trabajo (desde que dejó de trabajar hasta que regrese)?,"1=Hasta 4 meses; 2=Más de 4 meses; 9=No sabe, no informa"
+REGISTRO DE FUERZA DE TRABAJO,P6270,¿...  trabajó o ayudó la semana pasada por UNA HORA O MÁS sin que le pagaran en la empresa o negocio de algún miembro de su familia u hogar?,1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6280,En las ÚLTIMAS 4 SEMANAS ¿… hizo alguna diligencia para conseguir un trabajo o instalar un negocio?,1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P3362S1,"¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Pidió ayuda a familiares, amigos, colegas","1=Pidió ayuda a familiares, amigos, colegas"
+REGISTRO DE FUERZA DE TRABAJO,P3362S2,"¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Visitó, llevó o envió hojas de vida a empresas o empleadores","1=Visitó, llevó o envió hojas de vida a empresas o empleadores."
+REGISTRO DE FUERZA DE TRABAJO,P3362S3,"¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Hizo uso de los servicios de agencias o bolsas de empleo, Cajas de Compensación Familiar, SENA, Entes Territoriales (Servicio Público de Empleo - SPE)","1=Hizo uso de los servicios de agencias o bolsas de empleo, Cajas de Compensación Familiar, SENA, Entes Territoriales (Servicio Público de Empleo - SPE)"
+REGISTRO DE FUERZA DE TRABAJO,P3362S4,¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Puso o consultó avisos clasificados,1=Puso o consultó avisos clasificados.
+REGISTRO DE FUERZA DE TRABAJO,P3362S5,¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Se presentó a convocatorias,1=Se presentó a convocatorias.
+REGISTRO DE FUERZA DE TRABAJO,P3362S6,¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Hizo preparativos para iniciar un negocio,1=Hizo preparativos para iniciar un negocio
+REGISTRO DE FUERZA DE TRABAJO,P3362S7,¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? Otro medio,1=Otro medio
+REGISTRO DE FUERZA DE TRABAJO,P3362S8,"¿Qué hizo ... en las ÚLTIMAS CUATRO SEMANAS para conseguir un trabajo o instalar un negocio? No sabe, no informa","1=No sabe, no informa."
+REGISTRO DE FUERZA DE TRABAJO,P3362S7A1,¿cuál? (Otro medio),
+REGISTRO DE FUERZA DE TRABAJO,P6300,¿... desea conseguir un trabajo remunerado o instalar un negocio?,1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6310,"Aunque ... desea trabajar,  ¿por qué motivo  principal no hizo diligencias para buscar un trabajo o instalar un negocio en las ÚLTIMAS 4 SEMANAS?",1=Ya encontró trabajo; 2=No hay trabajo disponible en la ciudad o región / No encuentra trabajo en su oficio o profesión; 3=Está esperando que lo llamen o esperando temporada alta; 4=No sabe como buscarlo; 5=Está cansado de buscar; 6=Carece de la experiencia necesaria; 7=No tiene recursos para instalar un negocio; 8=Los empleadores lo consideran muy joven o muy viejo; 9=Usted se considera muy joven o muy viejo; 10=Responsabilidades familiares; 11=Problemas de salud; 12=Está estudiando; 13=Otro
+REGISTRO DE FUERZA DE TRABAJO,P6310S1,¿cuál? (Otro),
+REGISTRO DE FUERZA DE TRABAJO,P6320,Durante los últimos 12 meses ¿... trabajó por lo menos 2 semanas consecutivas?,1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6330,"Después de su último empleo, ¿... ha hecho alguna diligencia para conseguir trabajo o instalar un negocio?",1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6340,Durante los últimos 12 meses ¿...  ha hecho alguna diligencia para conseguir trabajo o instalar un negocio?,1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,P6350,¿Cuántos meses hace que ...  dejó de buscar trabajo por última vez?,
+REGISTRO DE FUERZA DE TRABAJO,P6351,"Si le hubiera resultado algún trabajo a ..., ¿estaba disponible la semana pasada para empezar a trabajar?",1=Si; 2=No
+REGISTRO DE FUERZA DE TRABAJO,FT,Indicador de fuerza de trabajo,1=Indicador de fuerza de trabajo
+REGISTRO DE FUERZA DE TRABAJO,FFT,Indicador de fuera de la fuerza de trabajo,1=Indicador de fuerza de trabajo
+REGISTRO DE FUERZA DE TRABAJO,PET,Indicador de población en edad de trabajar,1=Indicador de población en edad de trabajar
+REGISTRO DE FUERZA DE TRABAJO,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE FUERZA DE TRABAJO,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO DE FUERZA DE TRABAJO,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO DE FUERZA DE TRABAJO,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
+REGISTRO DE LOS OCUPADOS,PERIODO,Periodo de la encuesta,
+REGISTRO DE LOS OCUPADOS,PER,Año de la encuesta,
+REGISTRO DE LOS OCUPADOS,MES,Mes de la encuesta,
+REGISTRO DE LOS OCUPADOS,DIRECTORIO,Identificador de la encuesta,
+REGISTRO DE LOS OCUPADOS,SECUENCIA_P,Secuencia padre,
+REGISTRO DE LOS OCUPADOS,ORDEN,Orden,
+REGISTRO DE LOS OCUPADOS,HOGAR,Número del hogar en la vivienda,
+REGISTRO DE LOS OCUPADOS,REGIS,Identificador del tipo de registro,70=Registro de los no ocupados
+REGISTRO DE LOS OCUPADOS,P3044S2,Ramas,
+REGISTRO DE LOS OCUPADOS,P6440,¿Para realizar este trabajo tiene ... algún tipo de contrato? (verbal o escrito),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6450,¿El contrato es verbal o escrito?,"1=Verbal; 2=Escrito; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6460,¿El contrato de trabajo es a término indefinido o a término fijo?,"1=A término Indefinido; 2=A término fijo; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6460S1,Número Meses,
+REGISTRO DE LOS OCUPADOS,P6400,"La empresa o persona que contrató a ..., ¿es la misma empresa donde trabaja o  presta sus servicios?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6410,La empresa que contrato a … es:,1=Una empresa de servicios temporales; 2=Una cooperativa de trabajo asociado; 3=Una empresa asociativa de trabajo; 4=Otra
+REGISTRO DE LOS OCUPADOS,P6420S2,Ramas,
+REGISTRO DE LOS OCUPADOS,P6422,"¿Esta … conforme con el tipo de contrato que tiene? (De trabajo, por prestación de servicios etc.)",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6424S1,"¿Por su contrato actual, recibe o tiene derecho a: Vacaciones con sueldo?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6424S2,"¿Por su contrato actual, recibe o tiene derecho a: Prima de navidad?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6424S3,"¿Por su contrato actual, recibe o tiene derecho a: Cesantías?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6424S5,"¿Por su contrato actual, recibe o tiene derecho a: Licencia por enfermedad pagada",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6426,"¿Cuánto tiempo lleva ... trabajando en esta empresa, negocio, industria, oficina,  firma o finca de manera continua?  (meses)",
+REGISTRO DE LOS OCUPADOS,P6430,En este trabajo … es:,1=Obrero o empleado de empresa particular; 2=Obrero o empleado del gobierno; 3=Empleado doméstico; 4=Trabajador por cuenta propia; 5=Patrón o empleador; 6=Trabajador familiar sin remuneración; 7=Jornalero o Peón; 8=Otro
+REGISTRO DE LOS OCUPADOS,P6430S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P3045S1,"La empresa, negocio o institución en la que … trabaja ¿está registrada o tiene: Cámara de comercio","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3045S2,"La empresa, negocio o institución en la que … trabaja ¿está registrada o tiene: RUT","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3045S3,"La empresa, negocio o institución en la que … trabaja ¿está registrada o tiene: Personería Jurídica","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3046,La empresa o negocio en la que ... trabaja tiene una oficina de contabilidad o cuenta con los servicios de un contador?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3363,"¿Por qué medio principal, ... consiguió su empleo actual?","1=Pidió ayuda a familiares, amigos, colegas; 2=Visitó, llevó o envió hojas de vida a empresas o empleadores; 3=Hizo uso de los servicios de agencias o bolsas de empleo, Cajas de Compensación Familiar, SENA, Entes Territoriales (Servicio Público de Empleo - SPE); 4=Puso o consultó avisos clasificados; 5=Se presentó a convocatorias; 6=Otro medio; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3363S1,¿Cuál? (Otro medio),
+REGISTRO DE LOS OCUPADOS,P9440,¿Su empleo actual lo obtuvo a través de páginas de internet?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6500,"Antes de descuentos, ¿cuánto ganó ... el mes pasado en este empleo? (Incluya propinas y comisiones y excluya viáticos y pagos en especie)",
+REGISTRO DE LOS OCUPADOS,P3364,¿Le descontaron retención en la fuente a lo que ganó el mes pasado en este empleo?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3364S1,Valor,
+REGISTRO DE LOS OCUPADOS,P6510,¿El mes pasado recibió ingresos por concepto de horas extras?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6510S1,¿Cuánto recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P6510S2,¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6590,"Además del salario en dinero, ¿el mes pasado recibió alimentos como parte de pago por su trabajo?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6590S1,¿En cuánto estima lo que recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P6600,"Además del salario en dinero, ¿el mes pasado recibió vivienda como parte de pago por su trabajo?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6600S1,¿En cuánto estima lo que recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P6610,¿Normalmente … utiliza transporte de la empresa para desplazarse a su trabajo (bus o automóvil)?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6610S1,¿En cuánto estima lo que recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P6620,"Además del salario en dinero, ¿el mes pasado … recibió otros ingresos en especie por su trabajo (electrodomésticos, ropa, productos diferentes a alimentos o bonos tipo Sodexho)?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6620S1,¿En cuánto estima lo que recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P6585S1,¿Cuál  o cuáles de los siguientes subsidios recibió … el  mes pasado:  Auxilio o subsidio de alimentación?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6585S1A1,¿Cuánto? (Auxilio o subsidio de alimentación),
+REGISTRO DE LOS OCUPADOS,P6585S1A2,¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente? (Auxilio o subsidio de alimentación),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6585S2,¿Cuál  o cuáles de los siguientes subsidios recibió … el  mes pasado: Auxilio o subsidio de transporte?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6585S2A1,¿Cuánto? (Auxilio o subsidio de transporte),
+REGISTRO DE LOS OCUPADOS,P6585S2A2,¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente? (Auxilio o subsidio de transporte),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6585S3,¿Cuál  o cuáles de los siguientes subsidios recibió … el  mes pasado: Subsidio Familiar?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6585S3A1,¿Cuánto? (Subsidio Familiar),
+REGISTRO DE LOS OCUPADOS,P6585S3A2,¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente? (Subsidio Familiar),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6585S4,¿Cuál  o cuáles de los siguientes subsidios recibió … el  mes pasado: Subsidio Educativo?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6585S4A1,¿Cuánto? (Subsidio Educativo),
+REGISTRO DE LOS OCUPADOS,P6585S4A2,¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente? (Subsidio Educativo),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6545,"¿El  mes pasado recibió ...: Primas? (Técnica, de antiguedad, clima, orden público, otras. etc.)","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6545S1,"¿Cuánto? (Primas (Técnica, de antiguedad, clima, orden público, otras. etc.))",
+REGISTRO DE LOS OCUPADOS,P6545S2,"¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente? (Primas (Técnica, de antiguedad, clima, orden público, otras. etc.))",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6580,¿El  mes pasado recibió ...: Algún tipo de bonificación de carácter mensual?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6580S1,¿Cuánto? (Algún tipo de bonificación de carácter mensual),
+REGISTRO DE LOS OCUPADOS,P6580S2,¿Incluyó este valor en los ingresos del mes pasado que me declaró anteriormente? (Algún tipo de bonificación de carácter mensual),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6630S1,¿En los últimos 12 meses recibió: Prima de servicios?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6630S1A1,¿Cuánto recibió ($)? (Prima de servicios),
+REGISTRO DE LOS OCUPADOS,P6630S2,¿En los últimos 12 meses recibió: Prima de navidad?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6630S2A1,¿Cuánto recibió ($)? (Prima de navidad),
+REGISTRO DE LOS OCUPADOS,P6630S3,¿En los últimos 12 meses recibió: Prima de vacaciones?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6630S3A1,¿Cuánto recibió ($)? (Prima de vacaciones),
+REGISTRO DE LOS OCUPADOS,P6630S4,¿En los últimos 12 meses recibió: Viáticos permanentes y/o Bonificaciones anuales?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6630S4A1,¿Cuánto recibió ($)? (Viáticos permanentes y/o Bonificaciones anuales),
+REGISTRO DE LOS OCUPADOS,P6630S6,¿En los últimos 12 meses recibió: Pagos por accidentes de trabajo?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6630S6A1,¿Cuánto recibió ($)? (Pagos por accidentes de trabajo),
+REGISTRO DE LOS OCUPADOS,P6640,¿La semana pasada  trabajó horas extras remuneradas?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6640S1,¿Cuántas?,
+REGISTRO DE LOS OCUPADOS,P1800,"En ese trabajo, ¿tiene empleados o personas que le ayudan en su negocio o actividad?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P1800S1,¿cuántos?,
+REGISTRO DE LOS OCUPADOS,P1801S1,"De las personas que ocupa o le ayudan en su negocio o actividad, cuántos son: Trabajadores que reciben un pago",
+REGISTRO DE LOS OCUPADOS,P1801S2,"De las personas que ocupa o le ayudan en su negocio o actividad, cuántos son: Socios",
+REGISTRO DE LOS OCUPADOS,P1801S3,"De las personas que ocupa o le ayudan en su negocio o actividad, cuántos son: Trabajadores o familiares sin remuneración",
+REGISTRO DE LOS OCUPADOS,P1802,… ofrece sus servicios o productos:,"1=A una sola empresa, negocio, hogar o intermediario; 2=A varias empresas, negocios, hogares o intermediarios; 3=Directamente al público; 4=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3047,"En su trabajo, ¿quién decide sobre su horario de trabajo?",1=Usted; 2=Usted y sus socios; 3=Quien lo contrató; 4=Su cliente o proveedor principal
+REGISTRO DE LOS OCUPADOS,P3048,"En su trabajo, ¿quién decide sobre qué producir o vender?",1=Usted; 2=Usted y sus socios; 3=Quien lo contrató; 4=Su cliente o proveedor principal
+REGISTRO DE LOS OCUPADOS,P3049,"En su trabajo, ¿quién decide sobre el precio de los bienes, productos o servicios prestados?",1=Usted; 2=Usted y sus socios; 3=Quien lo contrató; 4=Su cliente o proveedor principal
+REGISTRO DE LOS OCUPADOS,P6765,"En la semana pasada, ¿cuál de las siguientes formas de trabajo realizó:","1=Trabajó por honorarios o prestación de servicios?; 2=Trabajó por obra?; 3=Trabajó por piezas o a destajo? (Satelite, maquila, etc); 4=Trabajó por comisión únicamente?; 5=Trabajó vendiendo por catálogo?; 6=Trabajó en su oficio? (plomero, taxista, doméstica por días, etc); 7=Tiene un negocio de industria, comercio, servicios o una finca?; 8=Otro?"
+REGISTRO DE LOS OCUPADOS,P6765S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P3051,"Antes de descuentos, ¿Cuánto recibió ... el mes pasado por concepto de honorarios profesionales?  Honorarios profesionales en el mes pasado",
+REGISTRO DE LOS OCUPADOS,P3052,"Antes de descuentos, ¿Cuánto recibió ... el mes pasado por concepto de ingresos o comisiones?  Ingresos o comisiones en el mes pasado",
+REGISTRO DE LOS OCUPADOS,P3053,¿A cuántos meses corresponde lo que recibió?,
+REGISTRO DE LOS OCUPADOS,P3365,¿Le descontaron retención en la fuente a lo que ganó el mes pasado en este empleo?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3365S1,Valor,
+REGISTRO DE LOS OCUPADOS,P3054,"Además de ingresos en dinero, ¿el mes pasado recibió alimentos como parte de pago por su trabajo?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3054S1,¿En cuánto estima lo que recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P3055,"Además de ingresos en dinero, ¿el mes pasado recibió vivienda como parte de pago por su trabajo?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3055S1,¿En cuánto estima lo que recibió ($)?,
+REGISTRO DE LOS OCUPADOS,P3056,"La semana pasada, ¿qué tipo de actividad realizó en su negocio?","1=Producción, compra y venta de mercancías o prestación de servicios; 2=Producción / extracción (agricultura, pesca, minas, etc.) de bienes agropecuarios"
+REGISTRO DE LOS OCUPADOS,P3057,"¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio, el mes pasado? Ventas o ingresos totales en el mes pasado",
+REGISTRO DE LOS OCUPADOS,P6760,¿A cuántos meses corresponde lo que recibió?,
+REGISTRO DE LOS OCUPADOS,P3058S1,"¿Cuánto pagó durante el mes anterior, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Salarios u honorarios",
+REGISTRO DE LOS OCUPADOS,P3058S2,"¿Cuánto pagó durante el mes anterior, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Insumos para la producción y/o compra de mercancías",
+REGISTRO DE LOS OCUPADOS,P3058S3,"¿Cuánto pagó durante el mes anterior, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Arrendamiento o alquiler de edificio, local, bodega o sitio para realizar su actividad",
+REGISTRO DE LOS OCUPADOS,P3058S4,"¿Cuánto pagó durante el mes anterior, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Servicios básicos como agua, alcantarillado, gas natural, gas propano en pipeta, luz, teléfono o internet",
+REGISTRO DE LOS OCUPADOS,P3058S5,"¿Cuánto pagó durante el mes anterior, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Transporte, combustible, mantenimiento, reparaciones, alquileres de bienes inmuebles, maquinarias y/o equipos",
+REGISTRO DE LOS OCUPADOS,P3059,"¿Cuál fue el valor de las ventas o ingresos totales de productos agrícolas, ganaderos, pesqueros o actividades mineras, en los últimos 12 meses? Digite el valor de las ventas o ingresos totales en los últimos 12 meses.",
+REGISTRO DE LOS OCUPADOS,P3061,¿ A cuántos meses corresponde lo que recibió?,
+REGISTRO DE LOS OCUPADOS,P3062S1,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Pago a trabajadores (salarios, honorarios, jornales, destajo, otros)",
+REGISTRO DE LOS OCUPADOS,P3062S2,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Servicios profesionales (agrónomo, veterinario, zootecnista, biólogo, etc.)",
+REGISTRO DE LOS OCUPADOS,P3062S3,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Transporte y alquiler de maquinaria y equipos",
+REGISTRO DE LOS OCUPADOS,P3062S4,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Combustibles, lubricantes y mantenimiento de maquinaria y equipo",
+REGISTRO DE LOS OCUPADOS,P3062S5,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Abono, fertilizante, herbicidas, insecticidas, funguicidas, semillas y riego",
+REGISTRO DE LOS OCUPADOS,P3062S6,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Vacunas y productos veterinarios",
+REGISTRO DE LOS OCUPADOS,P3062S7,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Compra de animales o reproductores",
+REGISTRO DE LOS OCUPADOS,P3062S8,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Alimentos y suplementos para animales",
+REGISTRO DE LOS OCUPADOS,P3062S9,"¿Cuánto pagó en los últimos 12 meses, para el funcionamiento del negocio o actividad, por los siguientes conceptos? Arrendamiento de tierras",
+REGISTRO DE LOS OCUPADOS,P3063,"¿En el mes anterior, usted o algún miembro del hogar tomó algo de lo que cultivó, produjo o extrajo para consumo del hogar?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3063S1,¿Cuánto tendría que pagar si tuviera que comprar este(os) artículo(s)?,
+REGISTRO DE LOS OCUPADOS,P3064,"¿Usted es propietario de la totalidad o parte de la tierra, terreno o granja donde realiza su actividad productiva?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3064S1,"Si tuviera que pagar arriendo por ese terreno, tierra o granja; ¿cuánto estima que tendría que pagar mensualmente?",
+REGISTRO DE LOS OCUPADOS,P3065,La empresa o negocio en la que ... realiza su trabajo ¿está registrada ante la cámara de comercio? (¿tiene registro mercantil?),"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3066,La empresa o negocio en la que ... trabaja tiene una oficina de contabilidad o cuenta con los servicios de un contador?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3560,La empresa o negocio en la que ...  trabaja ¿está registrada o tiene: RUT?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3561,La empresa o negocio en la que ...  trabaja ¿está registrada o tiene: Personería Jurídica?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3067,¿... ha registrado el negocio ante ante la cámara de comercio? (¿tiene registro mercantil?),1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P3067S1,¿... ha renovado ese registro?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P3067S2,¿Cuál fue el último año en el que renovó este registro?,
+REGISTRO DE LOS OCUPADOS,P6775,"¿El negocio o actividad de ... lleva contabilidad (realiza anualmente balance general y estado de perdidas y ganancias), o libro de registro diario de operaciones?",1=Si; 2=No; 3=No aplica; 9=No sabe
+REGISTRO DE LOS OCUPADOS,P3068,¿A través de la contabilidad se pueden separar los gastos del negocio de los gastos del hogar?,"1=Si; 2=No; 3=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3562,El negocio o actividad de ... ¿está registrado o tiene:? a. RUT,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P3563,El negocio o actividad de ... ¿está registrado o tiene:? b. Personería Jurídica,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P6750,"¿Cuál fue la ganancia neta o los honorarios netos de ... en esa actividad, negocio, profesión o finca, el mes pasado ?",
+REGISTRO DE LOS OCUPADOS,P3073,¿A cuántos meses corresponde lo que recibió?,
+REGISTRO DE LOS OCUPADOS,P550,¿Cuál fue la ganancia neta del negocio o de la cosecha durante los últimos doce meses?,
+REGISTRO DE LOS OCUPADOS,P6780,Este trabajo es:,"1=Ocasional  (De vez en cuando)?; 2=Estacional ? (En ciertas epocas del año, cosechas, temporadas); 3=Permanente?; 4=Otro?"
+REGISTRO DE LOS OCUPADOS,P6780S1,Especifique (Otro),
+REGISTRO DE LOS OCUPADOS,P1879,¿Cuál es la razón principal por la que trabaja en forma independiente en lugar de trabajar para un empleador o patrono ?,1=No encontró trabajo como asalariado; 2=Por despido; 3=Más independencia; 4=Horario de trabajo más flexible; 5=Se considera muy joven o muy viejo; 6=Empezó su empresa o negocio; 7=Trabaja en un negocio familiar; 8=Mayor nivel de ingreso; 9=Por tradición familiar; 10=Considera que no tiene los estudios necesarios; 11=Otro
+REGISTRO DE LOS OCUPADOS,P1879S1,¿Cuál?,
+REGISTRO DE LOS OCUPADOS,P1805,"Si le ofrecieran un empleo como asalariado, en el cuál ganara lo mismo que obtiene actualmente pero con prestaciones, ¿aceptaría?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P6790,¿Cuántos meses trabajó en los últimos 12 meses?,
+REGISTRO DE LOS OCUPADOS,P6800,¿Cuántas horas a la semana trabaja normalmente ... en este trabajo?,
+REGISTRO DE LOS OCUPADOS,P6810,¿Cuál es la razón por la que trabaja normalmente menos de 40 horas a la semana?,1=Es lo único que ha conseguido pero quiere trabajar más horas; 2=Es la jornada que se ajusta a sus necesidades; 3=Otra razón
+REGISTRO DE LOS OCUPADOS,P6810S1,¿Cuál? (Otra razón),
+REGISTRO DE LOS OCUPADOS,P6850,¿Cuántas horas trabajó durante la semana pasada en este trabajo?,
+REGISTRO DE LOS OCUPADOS,P6830,"¿Por qué razón, de las horas que normalmente trabaja,  hubo algunas que no trabajó la semana pasada?","1=Enfermedad, permiso o licencia; 2=Festivos; 3=Vacaciones; 4=Capacitación; 5=Suspensión o terminación del empleo; 6=Reducción de la actividad económica de la empresa; 7=Otro"
+REGISTRO DE LOS OCUPADOS,P6830S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P3069,"¿Cuántas personas en total tiene la empresa, negocio, industria, oficina, firma, finca o sitio donde ... trabaja?",1=Trabaja solo; 2=2 a 3 personas; 3=4 a 5 personas; 4=6 a 10 personas; 5=11 a 19 personas; 6=20 a 30 personas; 7=31 a 50 personas; 8=51 a 100 personas; 9=101 a 200 personas; 10=201 o más personas
+REGISTRO DE LOS OCUPADOS,P6880,Dónde realiza principalmente su trabajo:,"1=En esta vivienda; 2=En otras viviendas; 3=En kiosco - caseta; 4=En un vehículo; 5=De puerta en puerta; 6=Sitio al descubierto en la calle (ambulante y estacionario); 7=Local fijo, oficina, fábrica, etc.; 8=En el campo o área rural, mar o río.; 9=En una obra en construcción; 10=En una mina o cantera; 11=Otro"
+REGISTRO DE LOS OCUPADOS,P6880S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P6915,En caso de enfermedad ¿cómo cubriría los costos  médicos y los medicamentos?,1=Es afiliado como cotizante a un régimen contributivo de salud (EPS); 2=Es afiliado a un régimen subsidiado de salud; 3=Es beneficiario de un afiliado; 4=Con ahorros personales; 5=Con ayudas de los hijos o familiares; 6=Con otro tipo de seguro o cubrimiento; 7=Pidiendo dinero prestado; 8=Vendería su vivienda o bienes del hogar; 9=Empeñaría bienes del hogar; 10=No lo ha considerado; 11=No tiene recursos; 12=Otro medio
+REGISTRO DE LOS OCUPADOS,P6915S1,¿Cuál? (Otro medio),
+REGISTRO DE LOS OCUPADOS,P6920,¿Está … cotizando actualmente a un fondo de pensiones?,1=Si; 2=No; 3=Ya es pensionado
+REGISTRO DE LOS OCUPADOS,P6930,¿A cuál de los siguientes fondos cotiza actualmente:,"1=Fondo privado?; 2=Colpensiones?; 3=Régimenes especiales ?  (FFMM, Ecopetrol, etc.); 4=Fondo Subsidiado (Prosperar, etc.)?"
+REGISTRO DE LOS OCUPADOS,P6940,¿ Quién paga mensualmente por la afiliación al fondo de pensiones de ...?,"1=..., paga una parte y otra la empresa o patrón; 2=..., paga la totalidad de la afiliación; 3=Paga completamente la empresa o patrón; 4=No paga"
+REGISTRO DE LOS OCUPADOS,P6960,¿Cuántos años lleva cotizando al fondo de pensiones?,
+REGISTRO DE LOS OCUPADOS,P6990,"¿Está afiliado por una empresa o individualmente a una Aseguradora de Riesgos Laborales (ARL) (por accidentes de trabajo, enfermedad profesional etc)?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P9450,¿Está afiliado a una caja de compensación familiar?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P7020,"Antes del actual trabajo,  ¿… tuvo otro trabajo?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P760,¿Cuántos meses estuvo sin empleo o trabajo … entre el trabajo actual y el anterior?,
+REGISTRO DE LOS OCUPADOS,P7026,¿Cuánto tiempo duró en su empleo anterior?,
+REGISTRO DE LOS OCUPADOS,P7028,¿En su empleo anterior … era:,1=Obrero o empleado de empresa particular; 2=Obrero o empleado del gobierno; 3=Empleado doméstico; 4=Trabajador por cuenta propia; 5=Patrón o empleador; 6=Trabajador familiar sin remuneración; 7=Jornalero o Peón; 8=Otro
+REGISTRO DE LOS OCUPADOS,P7028S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P1880,¿Cuál fue la razón principal por la que ... dejó su empleo anterior?,"1=Terminó su contrato; 2=Por quiebra o cierre de la empresa; 3=Condiciones laborales insatisfactorias; 4=Porque se jubiló; 5=Lo despidieron; 6=Por su edad; 7=Reducción de personal; 8=Renunció porque deseaba un empleo con mejores ingresos; 9=Renunció por razones personales (matrimonio, embarazo, responsabilidades familiares); 10=Renunció para empezar su propio negocio; 11=Renunció por motivos de salud; 12=Renunció para estudiar; 13=Otra"
+REGISTRO DE LOS OCUPADOS,P1880S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P7040,"Además de la ocupación principal,  ¿… tenía la semana  pasada otro trabajo o negocio?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7045,¿Cuántas horas trabajó … la semana pasada en ese segundo trabajo?,
+REGISTRO DE LOS OCUPADOS,P3071S3,Ramas,
+REGISTRO DE LOS OCUPADOS,P3072S2,Ramas,
+REGISTRO DE LOS OCUPADOS,P7050,En ese segundo trabajo … es:,1=Obrero o empleado de empresa particular; 2=Obrero o empleado del gobierno; 3=Empleado doméstico; 4=Trabajador por cuenta propia; 5=Patrón o empleador; 6=Trabajador familiar sin remuneración; 7=Jornalero o Peón; 8=Otro
+REGISTRO DE LOS OCUPADOS,P7070,¿Cuánto recibió o ganó … el mes pasado en ese segundo trabajo o negocio?,
+REGISTRO DE LOS OCUPADOS,P7075,"¿Cuántas personas en total tiene la empresa, negocio o finca donde … trabaja?",1=Trabaja solo; 2=2 a 5 personas; 3=6 a 10 personas; 4=11 y más personas
+REGISTRO DE LOS OCUPADOS,P7077,Dónde realiza principalmente … su trabajo:,"1=En su vivienda; 2=En otras viviendas; 3=En kiosko - caseta; 4=En un vehículo; 5=De puerta en puerta; 6=Sitio al descubierto en la calle; 7=Local fijo, oficina, fábrica, etc.; 8=En el campo o área rural"
+REGISTRO DE LOS OCUPADOS,P7090,Además de las horas que trabaja actualmente  ¿… quiere  trabajar más horas?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7100,¿Cuántas horas adicionales puede trabajar … a la semana?,
+REGISTRO DE LOS OCUPADOS,P7110,"Durante las ÚLTIMAS 4 SEMANAS, ¿… hizo diligencias para trabajar más horas?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7120,Si la semana pasada le hubiera resultado la posibilidad de trabajar más horas ¿estaba … disponible para hacerlo?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7130,¿… desea cambiar el trabajo que tiene actualmente?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S1,¿Por que motivos ... desea cambiar de trabajo o empleo: Para mejorar la utilización de sus capacidades o formación?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S2,¿Por que motivos ... desea cambiar de trabajo o empleo: Desea mejorar sus ingresos?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S3,¿Por que motivos ... desea cambiar de trabajo o empleo: Desea trabajar menos horas?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S4,¿Por que motivos ... desea cambiar de trabajo o empleo: Porque el trabajo actual es temporal?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S5,¿Por que motivos ... desea cambiar de trabajo o empleo: Problemas en el trabajo?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S6,¿Por que motivos ... desea cambiar de trabajo o empleo: No le gusta su trabajo actual?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S7,¿Por que motivos ... desea cambiar de trabajo o empleo: Su trabajo actual exige mucho esfuerzo físico o mental?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S8,"¿Por que motivos ... desea cambiar de trabajo o empleo: Problemas ambientales (aire, olores, ruidos, temperatura, etc.)",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S9,¿Por que motivos ... desea cambiar de trabajo o empleo: Otro motivo,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7140S9A1,¿Cuál? (Otro motivo),
+REGISTRO DE LOS OCUPADOS,P7150,"Durante las ÚLTIMAS CUATRO SEMANAS,   ¿... hizo diligencias para  cambiar de trabajo?",1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7160,Si le resultara un nuevo trabajo o empleo a ... ¿podría  empezar a desempeñarlo antes de un mes?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS OCUPADOS,P7170S1,¿Está ... satisfecho: Con su trabajo actual?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7170S5,¿Está ... satisfecho: Con los beneficios y prestaciones que recibe?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7170S6,¿Está ... satisfecho: Con su jornada laboral actual?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P7180,¿Está afiliado o hace parte de una asociación gremial o sindical?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P514,¿Considera que su empleo o trabajo actual es estable?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P515,¿Su horario de trabajo y sus responsabilidades familiares son compatibles?,1=Si; 2=No
+REGISTRO DE LOS OCUPADOS,P1881,¿Qué medio de transporte utiliza principalmente para desplazarse a su sitio de trabajo?,"1=Bus intermunicipal; 2=Bus urbano; 3=A pie; 4=Metro; 5=Transporte articulado (Transmilenio, MIO y otros); 6=Taxi; 7=Transporte de la empresa; 8=Automóvil de uso particular; 9=Lancha, planchón, canoa; 10=Caballo; 11=Moto; 12=Mototaxi; 13=Bicicleta; 14=No se desplaza; 15=Otro"
+REGISTRO DE LOS OCUPADOS,P1881S1,¿Cuál? (Otro),
+REGISTRO DE LOS OCUPADOS,P1882,¿Cuánto tiempo se demora regularmente ... en su desplazamiento hacia el trabajo? Incluya tiempo de espera del medio de transporte (Minutos),
+REGISTRO DE LOS OCUPADOS,P7240,"¿En caso de no tener trabajo, de donde obtendría principalmente los recursos para sus gastos y/o los de su hogar:",1=Cesantías?; 2=Ahorros personales?; 3=Ayudas de hijos o  familiares?; 4=Indemnización o similar?; 5=No lo ha considerado?; 6=Vendería su vivienda o bienes del hogar?; 7=Empeñaría bienes del hogar?; 8=No tendría recursos?; 9=Solicitaría dinero prestado?; 10=Otros
+REGISTRO DE LOS OCUPADOS,P7240S1,¿Cuáles? (Otros),
+REGISTRO DE LOS OCUPADOS,OCI,Indicador de ocupados,
+REGISTRO DE LOS OCUPADOS,INGLABO,Ingreso laborales,
+REGISTRO DE LOS OCUPADOS,RAMA4D_R4,Rama de actividad empleo principal,
+REGISTRO DE LOS OCUPADOS,RAMA2D_R4,Rama de actividad empleo principal,
+REGISTRO DE LOS OCUPADOS,OFICIO_C8,Oficio,
+REGISTRO DE LOS OCUPADOS,FT,Indicador de fuerza de trabajo,1=Indicador de fuerza de trabajo
+REGISTRO DE LOS OCUPADOS,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE LOS OCUPADOS,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO DE LOS OCUPADOS,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO DE LOS OCUPADOS,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
+REGISTRO DE LOS NO OCUPADOS,PERIODO,Periodo de la encuesta,
+REGISTRO DE LOS NO OCUPADOS,PER,Año de la encuesta,
+REGISTRO DE LOS NO OCUPADOS,MES,Mes de la encuesta,
+REGISTRO DE LOS NO OCUPADOS,DIRECTORIO,Identificador de la encuesta,
+REGISTRO DE LOS NO OCUPADOS,SECUENCIA_P,Secuencia padre,
+REGISTRO DE LOS NO OCUPADOS,ORDEN,Orden,
+REGISTRO DE LOS NO OCUPADOS,HOGAR,Número del hogar en la vivienda,
+REGISTRO DE LOS NO OCUPADOS,REGIS,Identificador del tipo de registro,70=Registro de los no ocupados
+REGISTRO DE LOS NO OCUPADOS,P7250,¿Durante cuántas semanas ha estado o estuvo … buscando trabajo?,
+REGISTRO DE LOS NO OCUPADOS,P7280,Ha buscado trabajo como:,1=Obrero o empleado de empresa particular; 2=Obrero o empleado del gobierno; 3=Empleado doméstico; 4=Trabajador por cuenta propia; 5=Patrón o empleador; 6=Trabajador familiar sin remuneración; 7=Jornalero o Peón; 8=Otro
+REGISTRO DE LOS NO OCUPADOS,P7280S1,¿Cuál? (Otro),
+REGISTRO DE LOS NO OCUPADOS,P744,Si le hubiera resultado algún trabajo a … ¿estaba disponible la semana pasada para empezar a trabajar?,1=Si; 2=No
+REGISTRO DE LOS NO OCUPADOS,P3074,"Si le resultara algún trabajo, cuándo estaría … disponible para trabajar?",1=Esta semana; 2=En los próximos 15 días; 3=Dentro del próximo mes; 4=Dentro de los próximos 3 meses; 5=No antes de 3 meses
+REGISTRO DE LOS NO OCUPADOS,P7260,"Si le hubiera resultado un trabajo la semana pasada, ¿ cuántas horas a la semana estaba disponible para trabajar?",
+REGISTRO DE LOS NO OCUPADOS,P1806,En caso de que le ofrecieran un empleo a … ¿Cuál sería el sueldo o el salario mensual más bajo por el que aceptaría?,
+REGISTRO DE LOS NO OCUPADOS,P7430,¿Ha trabajado alguna vez por lo menos durante dos semanas consecutivas?,1=Si; 2=No
+REGISTRO DE LOS NO OCUPADOS,P7440S1,¿Cuánto tiempo hace que … trabajó por última vez? Meses,
+REGISTRO DE LOS NO OCUPADOS,P7440S2,¿Cuánto tiempo hace que … trabajó por última vez? Semanas,
+REGISTRO DE LOS NO OCUPADOS,P7450,¿Por qué motivo o razón principal ... dejó ese trabajo?,1=Por despido; 2=Para dedicarse a estudiar; 3=Responsabilidades familiares; 4=Enfermedad o accidente; 5=Jubilación o retiro; 6=Condiciones de trabajo insatisfactorias; 7=Cierre o dificultades de la empresa; 8=Trabajo temporal terminado; 9=Otra
+REGISTRO DE LOS NO OCUPADOS,P7350,En este último  trabajo era:,1=Obrero o empleado de empresa particular; 2=Obrero o empleado del gobierno; 3=Empleado doméstico; 4=Trabajador por cuenta propia; 5=Patrón o empleador; 6=Trabajador familiar sin remuneración; 7=Jornalero o Peón; 9=Otro
+REGISTRO DE LOS NO OCUPADOS,P7360,"¿Cuántas personas en total tenía la empresa, negocio o finca, donde .... trabajaba?",1=Trabaja solo; 2=2 a 3 personas; 3=4 a 5 personas; 4=6 a 10 personas; 5=11 a 19 personas; 6=20 a 30 personas; 7=31 a 50 personas; 8=51 a 100 personas; 9=101 a 200 personas; 10=201 o más personas
+REGISTRO DE LOS NO OCUPADOS,P9460,¿Actualmente recibe subsidio de desempleo?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO DE LOS NO OCUPADOS,P1519,¿Está ... cotizando actualmente a un fondo de pensiones?,1=Si; 2=No; 3=Ya es pensionado
+REGISTRO DE LOS NO OCUPADOS,P1883,¿A cuál fondo:,"1=Fondo privado ?; 2=Colpensiones?; 3=Regímenes especiales ? ( Fuerzas militares, ecopetrol,etc ); 4=Fondo subsidiado ? (Prosperar, etc)"
+REGISTRO DE LOS NO OCUPADOS,P7422,¿Recibió o ganó el mes pasado ingresos por concepto de trabajo?,1=Si; 2=No
+REGISTRO DE LOS NO OCUPADOS,P7422S1,¿Cuánto?,
+REGISTRO DE LOS NO OCUPADOS,DSI,Indicador de no ocupados,
+REGISTRO DE LOS NO OCUPADOS,OFICIO1_C8,"¿En qué ocupación, oficio o labor ha buscado trabajo?",
+REGISTRO DE LOS NO OCUPADOS,OFICIO2_C8,"¿Qué ocupación, oficio o labor realizó … la última vez que trabajó?",
+REGISTRO DE LOS NO OCUPADOS,RAMA4D_D_R4,"¿A qué actividad se dedicaba principalmente la empresa negocio, industria, oficina,  firma o finca en la que … trabajó por última vez?",
+REGISTRO DE LOS NO OCUPADOS,RAMA2D_D_R4,"¿A qué actividad se dedicaba principalmente la empresa negocio, industria, oficina,  firma o finca en la que … trabajó por última vez?",
+REGISTRO DE LOS NO OCUPADOS,FFT,Indicador de la Población fuera de la fuerza laboral,1=Indicador de fuerza de trabajo
+REGISTRO DE LOS NO OCUPADOS,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE LOS NO OCUPADOS,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO DE LOS NO OCUPADOS,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO DE LOS NO OCUPADOS,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
+REGISTRO DE OTRAS FORMAS DE TRABAJO,PERIODO,Periodo de la encuesta,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,MES,Mes de la encuesta,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,PER,Año de la encuesta,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,DIRECTORIO,Identificador de la encuesta,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,SECUENCIA_P,Secuencia padre,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,ORDEN,Orden,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,HOGAR,Número del hogar en la vivienda,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,REGIS,Identificador del tipo de registro,80=Registro de otras formas de trabajo
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S1,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cocinar, lavar los platos, poner la mesa en: Su hogar?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S1A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S1A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S2,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cocinar, lavar los platos, poner la mesa en: Hogares de personas familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S2A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S2A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S3,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cocinar, lavar los platos, poner la mesa en: Hogares de personas no familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S3A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3076S3A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S1,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Lavar, colgar, planchar la ropa, reparar ropa en: Su hogar?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S1A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S1A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S2,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Lavar, colgar, planchar la ropa, reparar ropa en: Hogares de personas familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S2A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S2A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S3,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Lavar, colgar, planchar la ropa, reparar ropa en: Hogares de personas no familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S3A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3077S3A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S1,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Limpiar o arreglar la casa, tender las camas, barrer trapear, sacar la basura en: Su hogar?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S1A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S1A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S2,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Limpiar o arreglar la casa, tender las camas, barrer trapear, sacar la basura en: Hogares de personas familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S2A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S2A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S3,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Limpiar o arreglar la casa, tender las camas, barrer trapear, sacar la basura en: Hogares de personas no familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S3A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3078S3A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S1,¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cuidar niñas o niños menores de 5 años que no estén enfermos ni en condición de discapacidad en: Su hogar?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S1A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S1A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S2,¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cuidar niñas o niños menores de 5 años que no estén enfermos ni en condición de discapacidad en: Hogares de personas familiares?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S2A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S2A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S3,¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cuidar niñas o niños menores de 5 años que no estén enfermos ni en condición de discapacidad en: Hogares de personas no familiares?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S3A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3079S3A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S1,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cuidar personas enfermas, en condición de discapacidad o adultos mayores en: Su hogar?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S1A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S1A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S2,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cuidar personas enfermas, en condición de discapacidad o adultos mayores en: Hogares de personas familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S2A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S2A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S3,"¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Cuidar personas enfermas, en condición de discapacidad o adultos mayores en: Hogares de personas no familiares?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S3A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3081S3A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S1,¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Ayudar a personas con tareas o trabajos escolares en: Su hogar?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S1A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S1A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S2,¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Ayudar a personas con tareas o trabajos escolares en: Hogares de personas familiares?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S2A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S2A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S3,¿La semana pasada ... realizó sin que le pagaran alguna de las siguientes actividades: Ayudar a personas con tareas o trabajos escolares en: Hogares de personas no familiares?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S3A1,Dias,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3082S3A2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3083,¿En las últimas 4 semanas… realizó pasantías o practicas laborales?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3083S1,Horas a la semana,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3084S2,¿A qué actividad se dedica principalmente la empresa o negocio en el que ¿ realiza sus prácticas o pasantías?,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3085,¿Para realizar esta labor... tiene un contrato de aprendizaje?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3086,La institución educativa con la cual realiza la pasantía o práctica es:,1=El SENA; 2=Una universidad; 3=Un colegio; 4=Otra institución educativa
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3086S1,¿Cuál? (Otra institución educativa),
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3087,Recibe algún ingreso por esta práctica o pasantía?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3087S1,Valor mensual,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3088,¿Es un requisito para poder graduarse?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3089,"¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Preparar conservas, quesos o embutidos para ser consumidas por usted o las personas del hogar?",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3089S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3089S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3089S3,¿Cuánto tendría que pagar si tuviera que comprar este(os) artículo(s)?,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3091,¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Elaborar prendas de vestir para las personas de este hogar?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3091S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3091S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3092,¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Traer agua para el uso de este hogar? (sólo para centros poblados y rural disperso),1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3092S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3092S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3093,¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Construir o ampliar una vivienda propiedad del hogar?,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3093S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3093S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3094,"¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Plantar, regar, abonar, deshierbar o cosechar en una huerta casera o cultivo destinado solo para el consumo de este hogar.",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3094S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3094S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3094S3,¿Cuánto tendría que pagar si tuviera que comprar este(os) artículo(s)?,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3095,"¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Criar animales para el consumo de este hogar tales como: gallinas, cerdos, patos, conejos, etc., cazar o pescar animales para el consumo de este hogar.",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3095S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3095S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3095S3,¿Cuánto tendría que pagar si tuviera que comprar este(os) artículo(s)?,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3096,"¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Extraer minerales como: carbón, sal, etc, para consumo de este hogar",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3096S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3096S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3096S3,¿Cuánto tendría que pagar si tuviera que comprar este(os) artículo(s)?,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3097,¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Recoger leña para el uso de este hogar. (sólo para centros poblados y rural disperso),1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3097S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3097S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3098,"¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Hacer de manera voluntaria, reparaciones, labores de limpieza o algún trabajo en beneficio de su barrio, vereda, centro poblado o comunidad.",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3098S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3098S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3099,¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Realizar actividades de voluntariado (sin que le pagaran)  a través de una institución sin ánimo de lucro,1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3099S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3099S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3101,"¿Durante las últimas 4 semanas ... realizó sin que le pagaran alguna de las siguientes actividades? Participar en reuniones de asociaciones de padres, sindicatos, partidos politicos, juntas de acción comunal",1=Si; 2=No
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3101S1,Días,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,P3101S2,Horas día,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO DE OTRAS FORMAS DE TRABAJO,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO DE OTRAS FORMAS DE TRABAJO,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO DE OTRAS FORMAS DE TRABAJO,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
+REGISTRO OTROS INGRESOS E IMPUESTOS,PERIODO,Periodo de la encuesta,
+REGISTRO OTROS INGRESOS E IMPUESTOS,PER,Año de la encuesta,
+REGISTRO OTROS INGRESOS E IMPUESTOS,MES,Mes de la encuesta,
+REGISTRO OTROS INGRESOS E IMPUESTOS,DIRECTORIO,Identificador de la encuesta,
+REGISTRO OTROS INGRESOS E IMPUESTOS,SECUENCIA_P,Secuencia padre,
+REGISTRO OTROS INGRESOS E IMPUESTOS,ORDEN,Orden,
+REGISTRO OTROS INGRESOS E IMPUESTOS,HOGAR,Número del hogar en la vivienda,
+REGISTRO OTROS INGRESOS E IMPUESTOS,REGIS,Identificador del tipo de registro,90=Registro de otros ingresos e impuestos
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7495,"El mes pasado,  ¿recibió pagos por concepto de arriendos y/o pensiones?",1=Si; 2=No
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7500S1,"¿El mes pasado, recibió pagos por: Arriendos de casas, apartamentos, fincas, lotes, vehículos, equipos, etc.","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7500S1A1,Valor mes pasado,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7500S2,"¿El mes pasado, recibió pagos por: Pensiones o jubilaciones por vejez, invalidez o sustitución pensional.","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7500S2A1,Valor mes pasado,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7500S3,"¿El mes pasado, recibió pagos por: Pensión alimenticia por paternidad, divorcio o separación.","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7500S3A1,Valor mes pasado,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7505,"Durante los últimos doce meses, ¿recibió dinero de otros hogares, personas o instituciones; dinero por intereses, dividendos, utilidades o por  cesantias?",1=Si; 2=No
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S1,Durante los últimos doce meses recibió: Dinero de otros hogares o personas residentes en el país?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S1A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S2,Durante los últimos doce meses recibió: Dinero de otros hogares o personas residentes fuera del país?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S2A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S3,Durante los últimos doce meses recibió: Ayudas en dinero de instituciones del país o fuera del pais?,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S3A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S1,Las ayudas en dinero fueron de: Entidades privadas Nacionales,1=nan
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S1A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S2,Las ayudas en dinero fueron de: Entidades del gobierno,1=nan
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S2A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S5,Las ayudas en dinero fueron de: Entidades del gobierno: Renta ciudadana,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S5A1,Valor (Renta ciudadana),
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S6,Las ayudas en dinero fueron de: Entidades del gobierno: Renta joven,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S6A1,Valor (Renta joven),
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S3,Las ayudas en dinero fueron de: Entidades del gobierno: Colombia Mayor,1=nan
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S3A1,Valor (Colombia Mayor),
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S4,Las ayudas en dinero fueron de: Entidades del gobierno: Otro,1=nan
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S4A1,¿Cuál? (Otro),
+REGISTRO OTROS INGRESOS E IMPUESTOS,P1661S4A2,Valor (Otro),
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S3,Las ayudas en dinero fueron de: Entidades fuera del pais,1=nan
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S3A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P750S4,"No sabe, no informa","1=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S5,"Durante los últimos doce meses recibió: Dinero por intereses de prestamos o por CDT's,  depósitos de ahorro, utilidades ganancias o dividendos por inversiones?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S5A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S6,Durante los últimos doce meses recibió: Ingresos por concepto de cesantías y/o intereses a las cesantías,"1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S6A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S7,"Durante los últimos doce meses recibió: Dinero de otras fuentes diferentes a las anteriores? (ingresos por ganancias en juegos de azar, chances, loterías, indemnizaciones, liquidaciones, venta de propiedades, acciones, vehículos, etc.)","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P7510S7A1,Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3367,¿Es propietario de una o varias propiedades inmuebles?,1=Si; 2=No
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3368,"Durante los últimos doce meses, ¿cuánto pagó por impuesto predial de su(s) propiedad(es)?",
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3369,"Durante los últimos doce meses, ¿cuánto pagó por impuesto de valorización de su(s) propiedad(es)?",
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3370,"Durante los últimos doce meses, ¿realizó el pago de impuesto de vehículos?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3370S1,a. Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3371,"Durante los últimos doce meses, ¿realizó el pago de impuestos a la renta y complementarios?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3371S1,a. Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3371S2,b. ¿A cuántos años corresponde el pago?,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3371S3,c. ¿Cuál fue el último año pagado?,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3371S4,d. ¿Cuánto fue el monto del último año pagado?,
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3372,"Durante los últimos doce meses, ¿realizó el pago de impuestos a ganancias en juegos de azar, chances, loterias, indemnizaciones, liquidaciones, venta de propiedades, acciones, vehículos, etc.?","1=Si; 2=No; 9=No sabe, no informa"
+REGISTRO OTROS INGRESOS E IMPUESTOS,P3372S1,a. Valor,
+REGISTRO OTROS INGRESOS E IMPUESTOS,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO OTROS INGRESOS E IMPUESTOS,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO OTROS INGRESOS E IMPUESTOS,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO OTROS INGRESOS E IMPUESTOS,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
+REGISTRO MODULO DE MIGRACION,PERIODO,Periodo de la encuesta,
+REGISTRO MODULO DE MIGRACION,PER,Año de la encuesta,
+REGISTRO MODULO DE MIGRACION,MES,Mes de la encuesta,
+REGISTRO MODULO DE MIGRACION,DIRECTORIO,Identificador de la encuesta,
+REGISTRO MODULO DE MIGRACION,SECUENCIA_P,Secuencia padre,
+REGISTRO MODULO DE MIGRACION,ORDEN,Orden,
+REGISTRO MODULO DE MIGRACION,HOGAR,Número del hogar en la vivienda,
+REGISTRO MODULO DE MIGRACION,REGIS,Identificador del tipo de registro,94=Registro de migración
+REGISTRO MODULO DE MIGRACION,P3373,Dónde nació ...:,1=Aquí en este municipio; 2=En otro Municipio; 3=En otro país:
+REGISTRO MODULO DE MIGRACION,P3373S1,Dónde nació ...: Departamento,
+REGISTRO MODULO DE MIGRACION,P3373S2,Dónde nació ...: Municipio,
+REGISTRO MODULO DE MIGRACION,P3373S3,Dónde nació ...: En otro país:,"4=Afganistán; 8=Albania; 276=Alemania; 20=Andorra; 24=Angola; 660=Anguila; 10=Antártida; 28=Antigua y Barbuda; 682=Arabia Saudita; 12=Argelia; 32=Argentina; 51=Armenia; 533=Aruba; 36=Australia; 40=Austria; 31=Azerbaiyán; 44=Bahamas; 48=Bahrein; 50=Bangladesh; 52=Barbados; 112=Belarús; 56=Bélgica; 84=Belice; 204=Benin; 60=Bermuda; 64=Bhután; 68=Bolivia (Estado Plurinacional de); 535=Bonaire, San Eustaquio y Saba; 70=Bosnia y Herzegovina; 72=Botswana; 76=Brasil; 96=Brunei Darussalam; 100=Bulgaria; 854=Burkina Faso; 108=Burundi; 132=Cabo Verde; 116=Camboya; 120=Camerún; 124=Canadá; 148=Chad; 203=Chequia; 152=Chile; 156=China; 344=China, región administrativa especial de Hong Kong; 446=China, región administrativa especial de Macao; 196=Chipre; 170=Colombia; 174=Comoras; 178=Congo; 188=Costa Rica; 384=Côte d’Ivoire (Antiguo Costa de Marfil); 191=Croacia; 192=Cuba; 531=Curazao; 208=Dinamarca; 262=Djibouti; 212=Dominica; 218=Ecuador; 818=Egipto; 222=El Salvador; 784=Emiratos Árabes Unidos; 232=Eritrea; 703=Eslovaquia; 705=Eslovenia; 724=España; 275=Estado de Palestina; 840=Estados Unidos de América; 233=Estonia; 748=Eswatini; 231=Etiopía; 643=Federación de Rusia; 242=Fiji; 608=Filipinas; 246=Finlandia; 250=Francia; 266=Gabón; 270=Gambia; 268=Georgia; 239=Georgia del Sur y las Islas Sandwich del Sur; 288=Ghana; 292=Gibraltar; 308=Granada; 300=Grecia; 304=Groenlandia; 312=Guadalupe; 316=Guam; 320=Guatemala; 254=Guayana Francesa; 831=Guernsey; 324=Guinea; 226=Guinea Ecuatorial; 624=Guinea-Bissau; 328=Guyana; 332=Haití; 340=Honduras; 348=Hungría; 356=India; 360=Indonesia; 364=Irán (República Islámica del); 368=Iraq; 372=Irlanda; 74=Isla Bouvet; 162=Isla Christmas; 833=Isla de Man; 574=Isla Norfolk; 352=Islandia; 248=Islas Åland; 136=Islas Caimán; 166=Islas Cocos (Keeling); 184=Islas Cook; 234=Islas Feroe; 334=Islas Heard y McDonald; 238=Islas Malvinas (Falkland); 580=Islas Marianas Septentrionales; 584=Islas Marshall; 581=Islas menores alejadas de Estados Unidos; 90=Islas Salomón; 744=Islas Svalbard y Jan Mayen; 796=Islas Turcas y Caicos; 92=Islas Vírgenes Británicas; 850=Islas Vírgenes de los Estados Unidos; 876=Islas Wallis y Futuna; 376=Israel; 380=Italia; 388=Jamaica; 392=Japón; 832=Jersey; 400=Jordania; 398=Kazajstán; 404=Kenya; 417=Kirguistán; 296=Kiribati; 414=Kuwait; 426=Lesotho; 428=Letonia; 422=Líbano; 430=Liberia; 434=Libia; 438=Liechtenstein; 440=Lituania; 442=Luxemburgo; 807=Macedonia del Norte; 450=Madagascar; 458=Malasia; 454=Malawi; 462=Maldivas; 466=Malí; 470=Malta; 504=Marruecos; 474=Martinica; 480=Mauricio; 478=Mauritania; 175=Mayotte; 484=México; 583=Micronesia (Estados Federados de); 492=Mónaco; 496=Mongolia; 499=Montenegro; 500=Montserrat; 508=Mozambique; 104=Myanmar; 516=Namibia; 520=Nauru; 524=Nepal; 558=Nicaragua; 562=Níger; 566=Nigeria; 570=Niue; 578=Noruega; 540=Nueva Caledonia; 554=Nueva Zelandia; 512=Omán; 528=Países Bajos (Reino de los); 586=Pakistán; 585=Palau; 591=Panamá; 598=Papua Nueva Guinea; 600=Paraguay; 604=Perú; 612=Pitcairn; 258=Polinesia Francesa; 616=Polonia; 620=Portugal; 630=Puerto Rico; 634=Qatar; 826=Reino Unido de Gran Bretaña e Irlanda del Norte; 760=República Árabe Siria; 140=República Centroafricana; 410=República de Corea; 498=República de Moldova; 180=República Democrática del Congo; 418=República Democrática Popular Lao; 214=República Dominicana; 408=República Popular Democrática de Corea; 834=República Unida de Tanzanía; 638=Reunión; 642=Rumania; 646=Rwanda; 732=Sáhara Occidental; 659=Saint Kitts y Nevis; 882=Samoa; 16=Samoa Americana; 652=San Barthélemy; 674=San Marino; 663=San Martín (parte francesa); 534=San Martín (parte Holandesa); 666=San Pedro y Miquelón; 670=San Vicente y las Granadinas; 654=Santa Elena; 662=Santa Lucía; 336=Santa Sede; 678=Santo Tomé y Príncipe; 686=Senegal; 688=Serbia; 690=Seychelles; 694=Sierra Leona; 702=Singapur; 706=Somalia; 144=Sri Lanka; 710=Sudáfrica; 729=Sudán; 728=Sudán del Sur; 752=Suecia; 756=Suiza; 740=Suriname; 764=Tailandia; 762=Tayikistán; 86=Territorio Británico del Océano Índico; 260=Territorio de las Tierras Australes Francesas; 626=Timor-Leste; 768=Togo; 772=Tokelau; 776=Tonga; 780=Trinidad y Tabago; 788=Túnez; 795=Turkmenistán; 792=Türkiye (Turquía); 798=Tuvalu; 804=Ucrania; 800=Uganda; 858=Uruguay; 860=Uzbekistán; 548=Vanuatu; 862=Venezuela (República Bolivariana de); 704=Viet Nam; 887=Yemen; 894=Zambia; 716=Zimbabwe; 8=Albania; 276=Alemania; 20=Andorra; 24=Angola; 660=Anguila; 10=Antártida; 28=Antigua y Barbuda; 682=Arabia Saudita; 12=Argelia; 32=Argentina; 51=Armenia; 533=Aruba; 36=Australia; 40=Austria; 31=Azerbaiyán; 44=Bahamas; 48=Bahrein; 50=Bangladesh; 52=Barbados; 112=Belarús; 56=Bélgica; 84=Belice; 204=Benin; 60=Bermuda; 64=Bhután; 68=Bolivia (Estado Plurinacional de); 535=Bonaire, San Eustaquio y Saba; 70=Bosnia y Herzegovina; 72=Botswana; 76=Brasil; 96=Brunei Darussalam; 100=Bulgaria; 854=Burkina Faso; 108=Burundi; 132=Cabo Verde; 116=Camboya; 120=Camerún; 124=Canadá; 148=Chad; 203=Chequia; 152=Chile; 156=China; 344=China, región administrativa especial de Hong Kong; 446=China, región administrativa especial de Macao; 196=Chipre; 170=Colombia; 174=Comoras; 178=Congo; 188=Costa Rica; 384=Côte d’Ivoire (Antiguo Costa de Marfil); 191=Croacia; 192=Cuba; 531=Curazao; 208=Dinamarca; 262=Djibouti; 212=Dominica; 218=Ecuador; 818=Egipto; 222=El Salvador; 784=Emiratos Árabes Unidos; 232=Eritrea; 703=Eslovaquia; 705=Eslovenia; 724=España; 275=Estado de Palestina; 840=Estados Unidos de América; 233=Estonia; 748=Eswatini; 231=Etiopía; 643=Federación de Rusia; 242=Fiji; 608=Filipinas; 246=Finlandia; 250=Francia; 266=Gabón; 270=Gambia; 268=Georgia; 239=Georgia del Sur y las Islas Sandwich del Sur; 288=Ghana; 292=Gibraltar; 308=Granada; 300=Grecia; 304=Groenlandia; 312=Guadalupe; 316=Guam; 320=Guatemala; 254=Guayana Francesa; 831=Guernsey; 324=Guinea; 226=Guinea Ecuatorial; 624=Guinea-Bissau; 328=Guyana; 332=Haití; 340=Honduras; 348=Hungría; 356=India; 360=Indonesia; 364=Irán (República Islámica del); 368=Iraq; 372=Irlanda; 74=Isla Bouvet; 162=Isla Christmas; 833=Isla de Man; 574=Isla Norfolk; 352=Islandia; 248=Islas Åland; 136=Islas Caimán; 166=Islas Cocos (Keeling); 184=Islas Cook; 234=Islas Feroe; 334=Islas Heard y McDonald; 238=Islas Malvinas (Falkland); 580=Islas Marianas Septentrionales; 584=Islas Marshall; 581=Islas menores alejadas de Estados Unidos; 90=Islas Salomón; 744=Islas Svalbard y Jan Mayen; 796=Islas Turcas y Caicos; 92=Islas Vírgenes Británicas; 850=Islas Vírgenes de los Estados Unidos; 876=Islas Wallis y Futuna; 376=Israel; 380=Italia; 388=Jamaica; 392=Japón; 832=Jersey; 400=Jordania; 398=Kazajstán; 404=Kenya; 417=Kirguistán; 296=Kiribati; 414=Kuwait; 426=Lesotho; 428=Letonia; 422=Líbano; 430=Liberia; 434=Libia; 438=Liechtenstein; 440=Lituania; 442=Luxemburgo; 807=Macedonia del Norte; 450=Madagascar; 458=Malasia; 454=Malawi; 462=Maldivas; 466=Malí; 470=Malta; 504=Marruecos; 474=Martinica; 480=Mauricio; 478=Mauritania; 175=Mayotte; 484=México; 583=Micronesia (Estados Federados de); 492=Mónaco; 496=Mongolia; 499=Montenegro; 500=Montserrat; 508=Mozambique; 104=Myanmar; 516=Namibia; 520=Nauru; 524=Nepal; 558=Nicaragua; 562=Níger; 566=Nigeria; 570=Niue; 578=Noruega; 540=Nueva Caledonia; 554=Nueva Zelandia; 512=Omán; 528=Países Bajos (Reino de los); 586=Pakistán; 585=Palau; 591=Panamá; 598=Papua Nueva Guinea; 600=Paraguay; 604=Perú; 612=Pitcairn; 258=Polinesia Francesa; 616=Polonia; 620=Portugal; 630=Puerto Rico; 634=Qatar; 826=Reino Unido de Gran Bretaña e Irlanda del Norte; 760=República Árabe Siria; 140=República Centroafricana; 410=República de Corea; 498=República de Moldova; 180=República Democrática del Congo; 418=República Democrática Popular Lao; 214=República Dominicana; 408=República Popular Democrática de Corea; 834=República Unida de Tanzanía; 638=Reunión; 642=Rumania; 646=Rwanda; 732=Sáhara Occidental; 659=Saint Kitts y Nevis; 882=Samoa; 16=Samoa Americana; 652=San Barthélemy; 674=San Marino; 663=San Martín (parte francesa); 534=San Martín (parte Holandesa); 666=San Pedro y Miquelón; 670=San Vicente y las Granadinas; 654=Santa Elena; 662=Santa Lucía; 336=Santa Sede; 678=Santo Tomé y Príncipe; 686=Senegal; 688=Serbia; 690=Seychelles; 694=Sierra Leona; 702=Singapur; 706=Somalia; 144=Sri Lanka; 710=Sudáfrica; 729=Sudán; 728=Sudán del Sur; 752=Suecia; 756=Suiza; 740=Suriname; 764=Tailandia; 762=Tayikistán; 86=Territorio Británico del Océano Índico; 260=Territorio de las Tierras Australes Francesas; 626=Timor-Leste; 768=Togo; 772=Tokelau; 776=Tonga; 780=Trinidad y Tabago; 788=Túnez; 795=Turkmenistán; 792=Türkiye (Turquía); 798=Tuvalu; 804=Ucrania; 800=Uganda; 858=Uruguay; 860=Uzbekistán; 548=Vanuatu; 862=Venezuela (República Bolivariana de); 704=Viet Nam; 887=Yemen; 894=Zambia; 716=Zimbabwe; 8=Albania; 276=Alemania; 20=Andorra; 24=Angola; 660=Anguila; 10=Antártida; 28=Antigua y Barbuda; 682=Arabia Saudita; 12=Argelia; 32=Argentina; 51=Armenia; 533=Aruba; 36=Australia; 40=Austria; 31=Azerbaiyán; 44=Bahamas; 48=Bahrein; 50=Bangladesh; 52=Barbados; 112=Belarús; 56=Bélgica; 84=Belice; 204=Benin; 60=Bermuda; 64=Bhután; 68=Bolivia (Estado Plurinacional de); 535=Bonaire, San Eustaquio y Saba; 70=Bosnia y Herzegovina; 72=Botswana; 76=Brasil; 96=Brunei Darussalam; 100=Bulgaria; 854=Burkina Faso; 108=Burundi; 132=Cabo Verde; 116=Camboya; 120=Camerún; 124=Canadá; 148=Chad; 203=Chequia; 152=Chile; 156=China; 344=China, región administrativa especial de Hong Kong; 446=China, región administrativa especial de Macao; 196=Chipre; 170=Colombia; 174=Comoras; 178=Congo; 188=Costa Rica; 384=Côte d’Ivoire (Antiguo Costa de Marfil); 191=Croacia; 192=Cuba; 531=Curazao; 208=Dinamarca; 262=Djibouti; 212=Dominica; 218=Ecuador; 818=Egipto; 222=El Salvador; 784=Emiratos Árabes Unidos; 232=Eritrea; 703=Eslovaquia; 705=Eslovenia; 724=España; 275=Estado de Palestina; 840=Estados Unidos de América; 233=Estonia; 748=Eswatini; 231=Etiopía; 643=Federación de Rusia; 242=Fiji; 608=Filipinas; 246=Finlandia; 250=Francia; 266=Gabón; 270=Gambia; 268=Georgia; 239=Georgia del Sur y las Islas Sandwich del Sur; 288=Ghana; 292=Gibraltar; 308=Granada; 300=Grecia; 304=Groenlandia; 312=Guadalupe; 316=Guam; 320=Guatemala; 254=Guayana Francesa; 831=Guernsey; 324=Guinea; 226=Guinea Ecuatorial; 624=Guinea-Bissau; 328=Guyana; 332=Haití; 340=Honduras; 348=Hungría; 356=India; 360=Indonesia; 364=Irán (República Islámica del); 368=Iraq; 372=Irlanda; 74=Isla Bouvet; 162=Isla Christmas; 833=Isla de Man; 574=Isla Norfolk; 352=Islandia; 248=Islas Åland; 136=Islas Caimán; 166=Islas Cocos (Keeling); 184=Islas Cook; 234=Islas Feroe; 334=Islas Heard y McDonald; 238=Islas Malvinas (Falkland); 580=Islas Marianas Septentrionales; 584=Islas Marshall; 581=Islas menores alejadas de Estados Unidos; 90=Islas Salomón; 744=Islas Svalbard y Jan Mayen; 796=Islas Turcas y Caicos; 92=Islas Vírgenes Británicas; 850=Islas Vírgenes de los Estados Unidos; 876=Islas Wallis y Futuna; 376=Israel; 380=Italia; 388=Jamaica; 392=Japón; 832=Jersey; 400=Jordania; 398=Kazajstán; 404=Kenya; 417=Kirguistán; 296=Kiribati; 414=Kuwait; 426=Lesotho; 428=Letonia; 422=Líbano; 430=Liberia; 434=Libia; 438=Liechtenstein; 440=Lituania; 442=Luxemburgo; 807=Macedonia del Norte; 450=Madagascar; 458=Malasia; 454=Malawi; 462=Maldivas; 466=Malí; 470=Malta; 504=Marruecos; 474=Martinica; 480=Mauricio; 478=Mauritania; 175=Mayotte; 484=México; 583=Micronesia (Estados Federados de); 492=Mónaco; 496=Mongolia; 499=Montenegro; 500=Montserrat; 508=Mozambique; 104=Myanmar; 516=Namibia; 520=Nauru; 524=Nepal; 558=Nicaragua; 562=Níger; 566=Nigeria; 570=Niue; 578=Noruega; 540=Nueva Caledonia; 554=Nueva Zelandia; 512=Omán; 528=Países Bajos (Reino de los); 586=Pakistán; 585=Palau; 591=Panamá; 598=Papua Nueva Guinea; 600=Paraguay; 604=Perú; 612=Pitcairn; 258=Polinesia Francesa; 616=Polonia; 620=Portugal; 630=Puerto Rico; 634=Qatar; 826=Reino Unido de Gran Bretaña e Irlanda del Norte; 760=República Árabe Siria; 140=República Centroafricana; 410=República de Corea; 498=República de Moldova; 180=República Democrática del Congo; 418=República Democrática Popular Lao; 214=República Dominicana; 408=República Popular Democrática de Corea; 834=República Unida de Tanzanía; 638=Reunión; 642=Rumania; 646=Rwanda; 732=Sáhara Occidental; 659=Saint Kitts y Nevis; 882=Samoa; 16=Samoa Americana; 652=San Barthélemy; 674=San Marino; 663=San Martín (parte francesa); 534=San Martín (parte Holandesa); 666=San Pedro y Miquelón; 670=San Vicente y las Granadinas; 654=Santa Elena; 662=Santa Lucía; 336=Santa Sede; 678=Santo Tomé y Príncipe; 686=Senegal; 688=Serbia; 690=Seychelles; 694=Sierra Leona; 702=Singapur; 706=Somalia; 144=Sri Lanka; 710=Sudáfrica; 729=Sudán; 728=Sudán del Sur; 752=Suecia; 756=Suiza; 740=Suriname; 764=Tailandia; 762=Tayikistán; 86=Territorio Británico del Océano Índico; 260=Territorio de las Tierras Australes Francesas; 626=Timor-Leste; 768=Togo; 772=Tokelau; 776=Tonga; 780=Trinidad y Tabago; 788=Túnez; 795=Turkmenistán; 792=Türkiye (Turquía); 798=Tuvalu; 804=Ucrania; 800=Uganda; 858=Uruguay; 860=Uzbekistán; 548=Vanuatu; 862=Venezuela (República Bolivariana de); 704=Viet Nam; 887=Yemen; 894=Zambia; 716=Zimbabwe"
+REGISTRO MODULO DE MIGRACION,P3373S3A1,"En qué año y mes llegó a vivir a Colombia por útima vez
+Año",
+REGISTRO MODULO DE MIGRACION,P3373S3A2,"En qué año y mes llegó a vivir a Colombia por útima vez
+Mes",
+REGISTRO MODULO DE MIGRACION,P3374,¿Qué nacionalidad tiene?,1=Colombiana; 2=Colombiana y otra(s). Cúal(es); 3=No tiene nacionalidad Colombiana.
+REGISTRO MODULO DE MIGRACION,P3374S1 - P3374S2 - P3374S3,País o países de nacionalidad:,4=Afganistán
+REGISTRO MODULO DE MIGRACION,P3375,¿... tiene la intención de quedarse a vivir en Colombia?,"1=Sí; 2=No; 3=Siempre ha vivido en este país; 9=No sabe, no informa"
+REGISTRO MODULO DE MIGRACION,P3375S1,¿Cuánto tiempo? Meses,
+REGISTRO MODULO DE MIGRACION,P3376,¿Alguna vez ha vivido en otro(s) país(es) durante más de 6 meses?  Solo para personas de 15 años y más,1=Sí; 2=No
+REGISTRO MODULO DE MIGRACION,P3377,"¿Mientras estuvo viviendo en el exterior ..., trabajó?  Solo para personas de 15 años y más",1=Sí; 2=No
+REGISTRO MODULO DE MIGRACION,P3378,¿A qué país viajó por última vez a trabajar?  Solo para personas de 15 años y más,4=Afganistán
+REGISTRO MODULO DE MIGRACION,P3378S1,¿Durante cuánto tiempo estuvo trabajando en ese país? Meses  Solo para personas de 15 años y más,
+REGISTRO MODULO DE MIGRACION,P3379,¿... en qué año viajó a ese país?  Solo para personas de 15 años y más,
+REGISTRO MODULO DE MIGRACION,P3380,¿... en qué año salió de ese país?  Solo para personas de 15 años y más,
+REGISTRO MODULO DE MIGRACION,P3381,¿… en qué año volvió a vivir en Colombia? Solo para personas de 15 años y más,
+REGISTRO MODULO DE MIGRACION,P3382,"¿Dónde vivía …, hace 5 años?",1=No había nacido; 2=En este municipio; 3=En otro Municipio; 4=En otro país
+REGISTRO MODULO DE MIGRACION,P3382S1,Departamento,
+REGISTRO MODULO DE MIGRACION,P3382S2,Municipio,
+REGISTRO MODULO DE MIGRACION,P3382S3,En otro país:,"4=Afganistán; 8=Albania; 276=Alemania; 20=Andorra; 24=Angola; 660=Anguila; 10=Antártida; 28=Antigua y Barbuda; 682=Arabia Saudita; 12=Argelia; 32=Argentina; 51=Armenia; 533=Aruba; 36=Australia; 40=Austria; 31=Azerbaiyán; 44=Bahamas; 48=Bahrein; 50=Bangladesh; 52=Barbados; 112=Belarús; 56=Bélgica; 84=Belice; 204=Benin; 60=Bermuda; 64=Bhután; 68=Bolivia (Estado Plurinacional de); 535=Bonaire, San Eustaquio y Saba; 70=Bosnia y Herzegovina; 72=Botswana; 76=Brasil; 96=Brunei Darussalam; 100=Bulgaria; 854=Burkina Faso; 108=Burundi; 132=Cabo Verde; 116=Camboya; 120=Camerún; 124=Canadá; 148=Chad; 203=Chequia; 152=Chile; 156=China; 344=China, región administrativa especial de Hong Kong; 446=China, región administrativa especial de Macao; 196=Chipre; 170=Colombia; 174=Comoras; 178=Congo; 188=Costa Rica; 384=Côte d’Ivoire (Antiguo Costa de Marfil); 191=Croacia; 192=Cuba; 531=Curazao; 208=Dinamarca; 262=Djibouti; 212=Dominica; 218=Ecuador; 818=Egipto; 222=El Salvador; 784=Emiratos Árabes Unidos; 232=Eritrea; 703=Eslovaquia; 705=Eslovenia; 724=España; 275=Estado de Palestina; 840=Estados Unidos de América; 233=Estonia; 748=Eswatini; 231=Etiopía; 643=Federación de Rusia; 242=Fiji; 608=Filipinas; 246=Finlandia; 250=Francia; 266=Gabón; 270=Gambia; 268=Georgia; 239=Georgia del Sur y las Islas Sandwich del Sur; 288=Ghana; 292=Gibraltar; 308=Granada; 300=Grecia; 304=Groenlandia; 312=Guadalupe; 316=Guam; 320=Guatemala; 254=Guayana Francesa; 831=Guernsey; 324=Guinea; 226=Guinea Ecuatorial; 624=Guinea-Bissau; 328=Guyana; 332=Haití; 340=Honduras; 348=Hungría; 356=India; 360=Indonesia; 364=Irán (República Islámica del); 368=Iraq; 372=Irlanda; 74=Isla Bouvet; 162=Isla Christmas; 833=Isla de Man; 574=Isla Norfolk; 352=Islandia; 248=Islas Åland; 136=Islas Caimán; 166=Islas Cocos (Keeling); 184=Islas Cook; 234=Islas Feroe; 334=Islas Heard y McDonald; 238=Islas Malvinas (Falkland); 580=Islas Marianas Septentrionales; 584=Islas Marshall; 581=Islas menores alejadas de Estados Unidos; 90=Islas Salomón; 744=Islas Svalbard y Jan Mayen; 796=Islas Turcas y Caicos; 92=Islas Vírgenes Británicas; 850=Islas Vírgenes de los Estados Unidos; 876=Islas Wallis y Futuna; 376=Israel; 380=Italia; 388=Jamaica; 392=Japón; 832=Jersey; 400=Jordania; 398=Kazajstán; 404=Kenya; 417=Kirguistán; 296=Kiribati; 414=Kuwait; 426=Lesotho; 428=Letonia; 422=Líbano; 430=Liberia; 434=Libia; 438=Liechtenstein; 440=Lituania; 442=Luxemburgo; 807=Macedonia del Norte; 450=Madagascar; 458=Malasia; 454=Malawi; 462=Maldivas; 466=Malí; 470=Malta; 504=Marruecos; 474=Martinica; 480=Mauricio; 478=Mauritania; 175=Mayotte; 484=México; 583=Micronesia (Estados Federados de); 492=Mónaco; 496=Mongolia; 499=Montenegro; 500=Montserrat; 508=Mozambique; 104=Myanmar; 516=Namibia; 520=Nauru; 524=Nepal; 558=Nicaragua; 562=Níger; 566=Nigeria; 570=Niue; 578=Noruega; 540=Nueva Caledonia; 554=Nueva Zelandia; 512=Omán; 528=Países Bajos (Reino de los); 586=Pakistán; 585=Palau; 591=Panamá; 598=Papua Nueva Guinea; 600=Paraguay; 604=Perú; 612=Pitcairn; 258=Polinesia Francesa; 616=Polonia; 620=Portugal; 630=Puerto Rico; 634=Qatar; 826=Reino Unido de Gran Bretaña e Irlanda del Norte; 760=República Árabe Siria; 140=República Centroafricana; 410=República de Corea; 498=República de Moldova; 180=República Democrática del Congo; 418=República Democrática Popular Lao; 214=República Dominicana; 408=República Popular Democrática de Corea; 834=República Unida de Tanzanía; 638=Reunión; 642=Rumania; 646=Rwanda; 732=Sáhara Occidental; 659=Saint Kitts y Nevis; 882=Samoa; 16=Samoa Americana; 652=San Barthélemy; 674=San Marino; 663=San Martín (parte francesa); 534=San Martín (parte Holandesa); 666=San Pedro y Miquelón; 670=San Vicente y las Granadinas; 654=Santa Elena; 662=Santa Lucía; 336=Santa Sede; 678=Santo Tomé y Príncipe; 686=Senegal; 688=Serbia; 690=Seychelles; 694=Sierra Leona; 702=Singapur; 706=Somalia; 144=Sri Lanka; 710=Sudáfrica; 729=Sudán; 728=Sudán del Sur; 752=Suecia; 756=Suiza; 740=Suriname; 764=Tailandia; 762=Tayikistán; 86=Territorio Británico del Océano Índico; 260=Territorio de las Tierras Australes Francesas; 626=Timor-Leste; 768=Togo; 772=Tokelau; 776=Tonga; 780=Trinidad y Tabago; 788=Túnez; 795=Turkmenistán; 792=Türkiye (Turquía); 798=Tuvalu; 804=Ucrania; 800=Uganda; 858=Uruguay; 860=Uzbekistán; 548=Vanuatu; 862=Venezuela (República Bolivariana de); 704=Viet Nam; 887=Yemen; 894=Zambia; 716=Zimbabwe"
+REGISTRO MODULO DE MIGRACION,P3383,El lugar donde vivía hace 5 años era:,"1=¿La cabecera municipal (donde está la alcaldía)?; 2=¿Parte rural (centro poblado, corregimiento, inspección, caserío, vereda, campo?"
+REGISTRO MODULO DE MIGRACION,P3384,"¿Dónde vivía ..., hace 12 meses?",1=No había nacido; 2=En este municipio; 3=En otro Municipio; 4=En otro país
+REGISTRO MODULO DE MIGRACION,P3384S1,Departamento,
+REGISTRO MODULO DE MIGRACION,P3384S2,Municipio,
+REGISTRO MODULO DE MIGRACION,P3384S3,En otro país:,"4=Afganistán; 8=Albania; 276=Alemania; 20=Andorra; 24=Angola; 660=Anguila; 10=Antártida; 28=Antigua y Barbuda; 682=Arabia Saudita; 12=Argelia; 32=Argentina; 51=Armenia; 533=Aruba; 36=Australia; 40=Austria; 31=Azerbaiyán; 44=Bahamas; 48=Bahrein; 50=Bangladesh; 52=Barbados; 112=Belarús; 56=Bélgica; 84=Belice; 204=Benin; 60=Bermuda; 64=Bhután; 68=Bolivia (Estado Plurinacional de); 535=Bonaire, San Eustaquio y Saba; 70=Bosnia y Herzegovina; 72=Botswana; 76=Brasil; 96=Brunei Darussalam; 100=Bulgaria; 854=Burkina Faso; 108=Burundi; 132=Cabo Verde; 116=Camboya; 120=Camerún; 124=Canadá; 148=Chad; 203=Chequia; 152=Chile; 156=China; 344=China, región administrativa especial de Hong Kong; 446=China, región administrativa especial de Macao; 196=Chipre; 170=Colombia; 174=Comoras; 178=Congo; 188=Costa Rica; 384=Côte d’Ivoire (Antiguo Costa de Marfil); 191=Croacia; 192=Cuba; 531=Curazao; 208=Dinamarca; 262=Djibouti; 212=Dominica; 218=Ecuador; 818=Egipto; 222=El Salvador; 784=Emiratos Árabes Unidos; 232=Eritrea; 703=Eslovaquia; 705=Eslovenia; 724=España; 275=Estado de Palestina; 840=Estados Unidos de América; 233=Estonia; 748=Eswatini; 231=Etiopía; 643=Federación de Rusia; 242=Fiji; 608=Filipinas; 246=Finlandia; 250=Francia; 266=Gabón; 270=Gambia; 268=Georgia; 239=Georgia del Sur y las Islas Sandwich del Sur; 288=Ghana; 292=Gibraltar; 308=Granada; 300=Grecia; 304=Groenlandia; 312=Guadalupe; 316=Guam; 320=Guatemala; 254=Guayana Francesa; 831=Guernsey; 324=Guinea; 226=Guinea Ecuatorial; 624=Guinea-Bissau; 328=Guyana; 332=Haití; 340=Honduras; 348=Hungría; 356=India; 360=Indonesia; 364=Irán (República Islámica del); 368=Iraq; 372=Irlanda; 74=Isla Bouvet; 162=Isla Christmas; 833=Isla de Man; 574=Isla Norfolk; 352=Islandia; 248=Islas Åland; 136=Islas Caimán; 166=Islas Cocos (Keeling); 184=Islas Cook; 234=Islas Feroe; 334=Islas Heard y McDonald; 238=Islas Malvinas (Falkland); 580=Islas Marianas Septentrionales; 584=Islas Marshall; 581=Islas menores alejadas de Estados Unidos; 90=Islas Salomón; 744=Islas Svalbard y Jan Mayen; 796=Islas Turcas y Caicos; 92=Islas Vírgenes Británicas; 850=Islas Vírgenes de los Estados Unidos; 876=Islas Wallis y Futuna; 376=Israel; 380=Italia; 388=Jamaica; 392=Japón; 832=Jersey; 400=Jordania; 398=Kazajstán; 404=Kenya; 417=Kirguistán; 296=Kiribati; 414=Kuwait; 426=Lesotho; 428=Letonia; 422=Líbano; 430=Liberia; 434=Libia; 438=Liechtenstein; 440=Lituania; 442=Luxemburgo; 807=Macedonia del Norte; 450=Madagascar; 458=Malasia; 454=Malawi; 462=Maldivas; 466=Malí; 470=Malta; 504=Marruecos; 474=Martinica; 480=Mauricio; 478=Mauritania; 175=Mayotte; 484=México; 583=Micronesia (Estados Federados de); 492=Mónaco; 496=Mongolia; 499=Montenegro; 500=Montserrat; 508=Mozambique; 104=Myanmar; 516=Namibia; 520=Nauru; 524=Nepal; 558=Nicaragua; 562=Níger; 566=Nigeria; 570=Niue; 578=Noruega; 540=Nueva Caledonia; 554=Nueva Zelandia; 512=Omán; 528=Países Bajos (Reino de los); 586=Pakistán; 585=Palau; 591=Panamá; 598=Papua Nueva Guinea; 600=Paraguay; 604=Perú; 612=Pitcairn; 258=Polinesia Francesa; 616=Polonia; 620=Portugal; 630=Puerto Rico; 634=Qatar; 826=Reino Unido de Gran Bretaña e Irlanda del Norte; 760=República Árabe Siria; 140=República Centroafricana; 410=República de Corea; 498=República de Moldova; 180=República Democrática del Congo; 418=República Democrática Popular Lao; 214=República Dominicana; 408=República Popular Democrática de Corea; 834=República Unida de Tanzanía; 638=Reunión; 642=Rumania; 646=Rwanda; 732=Sáhara Occidental; 659=Saint Kitts y Nevis; 882=Samoa; 16=Samoa Americana; 652=San Barthélemy; 674=San Marino; 663=San Martín (parte francesa); 534=San Martín (parte Holandesa); 666=San Pedro y Miquelón; 670=San Vicente y las Granadinas; 654=Santa Elena; 662=Santa Lucía; 336=Santa Sede; 678=Santo Tomé y Príncipe; 686=Senegal; 688=Serbia; 690=Seychelles; 694=Sierra Leona; 702=Singapur; 706=Somalia; 144=Sri Lanka; 710=Sudáfrica; 729=Sudán; 728=Sudán del Sur; 752=Suecia; 756=Suiza; 740=Suriname; 764=Tailandia; 762=Tayikistán; 86=Territorio Británico del Océano Índico; 260=Territorio de las Tierras Australes Francesas; 626=Timor-Leste; 768=Togo; 772=Tokelau; 776=Tonga; 780=Trinidad y Tabago; 788=Túnez; 795=Turkmenistán; 792=Türkiye (Turquía); 798=Tuvalu; 804=Ucrania; 800=Uganda; 858=Uruguay; 860=Uzbekistán; 548=Vanuatu; 862=Venezuela (República Bolivariana de); 704=Viet Nam; 887=Yemen; 894=Zambia; 716=Zimbabwe"
+REGISTRO MODULO DE MIGRACION,P3385,El lugar donde vivía … hace 12 meses era:,"1=¿La cabecera municipal (donde está la alcaldía)?; 2=¿Parte rural (centro poblado, corregimiento, inspección, caserío, vereda, campo?"
+REGISTRO MODULO DE MIGRACION,P3386,¿Cuál fue el principal motivo por el que ... cambió el lugar donde residia hace 12 meses?,"1=Trabajo; 2=Estudio; 3=Salud; 4=Amenaza o riesgo para su vida o integridad física ocasionada por conflicto armado o grupos armados; 5=Amenaza o riesgo para su vida o integridad física por violencia NO asociada al conflicto armado (inseguridad, delincuencia común); 6=Emergencias causadas por inundaciones, deslizamientos, desabastecimiento de agua u otras detonadas por amenazas de origen natural.; 7=Conformación de un nuevo hogar; 8=Acompañar a otros miembros del hogar; 9=Motivos culturales asociados a grupos étnicos; 10=Adquisición de vivienda propia; 11=Otro"
+REGISTRO MODULO DE MIGRACION,P3386S1,¿Cuál? (Otro),
+REGISTRO MODULO DE MIGRACION,AREA,Identificador de las area metropolitana,5=MEDELLIN A.M.; 8=BARRANQUILLA A.M.; 11=BOGOTA; 13=CARTAGENA; 15=TUNJA; 17=MANIZALEZ A.M.; 18=FLORENCIA; 19=POPAYAN; 20=VALLEDUPAR; 23=MONTERIA; 27=QUIBDO; 41=NEIVA; 44=RIOACHA; 47=SANTA MARTA; 50=VILLAVICENCIO; 52=PASTO; 54=CUCUTA A.M.; 63=ARMENIA; 66=PEREIRA A.M.; 68=BUCARAMANGA A.M.; 70=SINCELEJO; 73=IBAGUE; 76=CALI  A.M.; 88=SAN ANDRES
+REGISTRO MODULO DE MIGRACION,CLASE,Identificador de dominio,1=Cabecera; 2=Resto
+REGISTRO MODULO DE MIGRACION,FEX_C18,Factor de expansión de personas y Hogares,
+REGISTRO MODULO DE MIGRACION,DPTO,Identificador de departamento,5=ANTIOQUIA; 8=ATLANTICO; 11=BOGOTA; 13=BOLIVAR; 15=BOYACA; 17=CALDAS; 18=CAQUETA; 19=CAUCA; 20=CESAR; 23=CORDOBA; 25=CUNDINAMARCA; 27=CHOCO; 41=HUILA; 44=LA GUAJIRA; 47=MAGDALENA; 50=META; 52=NARIÑO; 54=NORTE DE SANTANDER; 63=QUINDIO; 66=RISALRALDA; 68=SANTANDER; 70=SUCRE; 73=TOLIMA; 76=VALLE; 81=ARAUCA; 85=CASANARE; 86=PUTUMAYO; 88=SAN ANDRES; 91=AMAZONAS; 94=GUAINIA; 95=GUAVIARE; 97=VAUPES; 99=VICHADA
