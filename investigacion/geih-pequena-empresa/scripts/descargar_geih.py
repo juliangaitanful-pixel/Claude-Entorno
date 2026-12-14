@@ -25,7 +25,7 @@ MESES = {
     "2026-10": "900/download/24901",
 }
 MODULOS = {"ocupados": "OCUPADOS.CSV", "caracteristicas": "CARACTER", "hogar": "DATOS DEL HOGAR",
-           "otros_ingresos": "OTROS INGRESOS", "migracion": "MIGRACI"}
+           "otros_ingresos": "OTROS INGRESOS", "migracion": "MIGRACI", "otras_formas": "OTRAS FORMAS"}
 
 
 def main():
