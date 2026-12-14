@@ -101,27 +101,44 @@ def main():
     f["ganancia_anual_uvt"] = f["ganancia_anual"] / UVT_2026
     f["ingreso_anual_estimado"] = f["ganancia_anual"] / args.margen
 
+    # Ventas reales: solo se preguntan a quien "tiene un negocio" (P6765 = 7).
+    # P3057: ventas o ingresos totales del mes pasado (negocios no agropecuarios), x 12.
+    # P3059: ventas de los últimos 12 meses (agropecuarios y mineros).
+    p3057 = f["P3057"].where(~f["P3057"].isin(NO_SABE))
+    p3059 = f["P3059"].where(~f["P3059"].isin(NO_SABE))
+    f["ventas_anuales"] = (p3057 * 12).fillna(p3059)
+    f["ventas_anuales_uvt"] = f["ventas_anuales"] / UVT_2026
+    costos_mes = f[["P3058S1", "P3058S2", "P3058S3", "P3058S4", "P3058S5"]].where(lambda d: ~d.isin(NO_SABE)).sum(axis=1, min_count=1)
+    costos_ano = f[[f"P3062S{i}" for i in range(1, 10)]].where(lambda d: ~d.isin(NO_SABE)).sum(axis=1, min_count=1)
+    f["costos_anuales"] = (costos_mes * 12).where(p3057.notna(), costos_ano)
+    f["margen_observado"] = (f["ventas_anuales"] - f["costos_anuales"]) / f["ventas_anuales"].where(f["ventas_anuales"] > 0)
+
     f["posicion"] = f["P6430"].map(POSICION)
     f["personas_empresa"] = f["P3069"].map(PERSONAS)
     f["sector_decreto_957"] = f["RAMA2D_R4"].map(sector)
     f["tamano_uvt"] = [tamano(i, s) for i, s in zip(f["ingreso_anual_estimado"], f["sector_decreto_957"])]
     f["tamano_personas"] = f["P3069"].map(tamano_por_personas)
+    f["tamano_ventas"] = [tamano(v, s) for v, s in zip(f["ventas_anuales"], f["sector_decreto_957"])]
 
     cols = [
         "DIRECTORIO", "SECUENCIA_P", "ORDEN", "HOGAR", "MES", "DPTO", "AREA", "CLASE", "FEX_C18",
         "P3271", "P6040", "P3042", "P6430", "posicion", "RAMA2D_R4", "RAMA4D_R4",
         "sector_decreto_957", "P3069", "personas_empresa", "P6765", "P6880", "P3045S1",
-        "P3045S2", "P3046", "P6775", "P6750", "P6760", "P550", "INGLABO", "ganancia_mensual",
-        "ganancia_anual", "ganancia_anual_uvt", "ingreso_anual_estimado", "tamano_uvt",
+        "P3045S2", "P3046", "P3067", "P3562", "P6775", "P1800", "P1801S1", "P1801S2", "P1801S3", "P3056", "P3057",
+        "P3058S1", "P3058S2", "P3058S3", "P3058S4", "P3058S5", "P3059", "P6750", "P6760", "P550", "INGLABO", "ganancia_mensual",
+        "ganancia_anual", "ganancia_anual_uvt", "ingreso_anual_estimado", "ventas_anuales", "ventas_anuales_uvt", "costos_anuales",
+        "margen_observado", "tamano_ventas", "tamano_uvt",
         "tamano_personas",
     ]
     f = f[[c for c in cols if c in f.columns]]
 
     SALIDA.mkdir(exist_ok=True)
     sufijo = "" if args.margen == 1.0 else f"_margen{int(args.margen * 100)}"
-    f.to_csv(SALIDA / f"autoempleados_y_duenos{sufijo}.csv", index=False)
+    f.to_csv(SALIDA / "autoempleados_y_duenos.csv", index=False)
     peq = f[f["tamano_uvt"] == "pequeña"]
-    peq.to_csv(SALIDA / f"pequena_empresa_uvt{sufijo}.csv", index=False)
+    if args.margen != 1.0:
+        peq.to_csv(SALIDA / f"pequena_empresa_uvt{sufijo}.csv", index=False)
+    f[f["tamano_ventas"] == "pequeña"].to_csv(SALIDA / "pequena_empresa_ventas.csv", index=False)
     f[f["tamano_personas"] == "pequeña"].to_csv(SALIDA / "pequena_empresa_personas.csv", index=False)
 
     def resumen(col):
@@ -130,6 +147,7 @@ def main():
 
     print(f"Margen supuesto: {args.margen:.0%} | UVT 2026: ${UVT_2026:,}")
     print(f"Autoempleados y dueños: {len(f):,} casos ({f['FEX_C18'].sum():,.0f} personas expandidas)")
+    print("\nTamaño por VENTAS reales (P3057/P3059, solo quien tiene negocio):\n", resumen("tamano_ventas").to_string())
     print("\nTamaño por ingresos (UVT, Decreto 957):\n", resumen("tamano_uvt").to_string())
     print("\nTamaño por personas (criterio Ley 905):\n", resumen("tamano_personas").to_string())
     print(f"\nPequeña empresa por UVT: {len(peq):,} casos")

@@ -12,10 +12,10 @@ Filtro sobre la **Gran Encuesta Integrada de Hogares (GEIH)** del DANE, en su me
 | `datos/geih-2026-10/` | Los 8 módulos de octubre 2026 en CSV (separador `;`, UTF-8; el original del DANE viene en Latin-1) |
 | `scripts/filtrar.py` | Filtro y clasificación |
 | `resultados/autoempleados_y_duenos.csv` | Filtro 1: cuenta propia + patrón o empleador, con tamaño calculado |
-| `resultados/pequena_empresa_uvt_margen20.csv`, `..._margen10.csv` | Filtro 2 por UVT, con supuesto de margen (ver abajo) |
+| `resultados/pequena_empresa_ventas.csv` | Filtro 2: pequeña empresa por UVT según las ventas reales (recomendado) |
 | `resultados/pequena_empresa_personas.csv` | Filtro 2 por número de personas (11 a 50) |
 
-Para volver a correrlo, desde la raíz del repo: `python3 investigacion/geih-pequena-empresa/scripts/filtrar.py [--margen 0.10]` (necesita pandas).
+Para volver a correrlo, desde la raíz del repo: `python3 investigacion/geih-pequena-empresa/scripts/filtrar.py` (necesita pandas).
 
 ## Filtro 1: quién es autoempleado o dueño
 
@@ -38,28 +38,32 @@ UVT 2026 = **$52.374** (Resolución DIAN 000238 de 2025). Los rangos se aplican 
 
 El sector sale de la rama CIIU Rev. 4 (`RAMA2D_R4`): comercio es la sección G (45–47); servicios, las secciones H a U (49–99); y las secciones A a F, que incluyen agro, minas, energía y construcción, usan los rangos de manufactura. Esa es la regla de la Resolución conjunta 2225 de 2019 para las actividades que no son exclusivamente de servicios o comercio. El anexo oficial asigna sector clase por clase (4 dígitos) y no se pudo descargar, así que aquí la asignación es por sección.
 
-### El problema: la GEIH mide ganancia, no ventas
+### Cómo se mide: con las ventas que reporta la propia GEIH
 
-El Decreto 957 clasifica por **ingresos (ventas)**, pero la GEIH solo pregunta por la **ganancia neta**:
+El Decreto 957 clasifica por **ventas (ingresos por actividades ordinarias)**. La GEIH 2026 sí pregunta por ellas, pero solo a quien responde que **tiene un negocio de industria, comercio, servicios o una finca** (`P6765 = 7`). Son 1.843 de los 12.979 casos, y a los demás (honorarios, oficios, destajo) solo se les pregunta la ganancia.
 
-- `P550`: ganancia neta del negocio en los últimos 12 meses (la medida principal aquí)
-- `P6750` / `P6760`: ganancia del mes pasado y a cuántos meses corresponde (se usa si falta `P550`)
+- `P3057`: ventas o ingresos totales del negocio el mes pasado (se anualiza × 12)
+- `P3059`: ventas de los últimos 12 meses, para negocios agropecuarios o mineros (`P3056 = 2`)
+- `P3058S1–S5` (mes) y `P3062S1–S9` (12 meses): costos (salarios, insumos, arriendo, servicios, transporte…)
+- `P1800`, `P1801S1–S3`: si tiene empleados y cuántos (pagados, socios, familiares)
+- `P6750` / `P550`: ganancia neta del mes y de 12 meses
 
-Si se compara la ganancia directamente con los rangos, **nadie llega a pequeña empresa**. La ganancia anual más alta de la muestra es de $1.200 millones (≈ 22.900 UVT): son dos patrones que reportan 100 millones al mes, una cifra redonda que puede ser un tope de la base anonimizada. Aun así quedan por debajo del piso más bajo de pequeña, 23.563 UVT. La mediana es de unas 250 UVT al año (≈ $13 millones). Por eso el script ofrece dos lentes adicionales:
+Con las ventas reales (columna `tamano_ventas`), en octubre de 2026 quedan **21 casos en pequeña empresa ≈ 15.000 personas**: 20 patrones y 1 por cuenta propia. Están en `resultados/pequena_empresa_ventas.csv`. Hay un caso más que ya pasa a mediana y se excluye. Las ventas de los 21 van de $1.291 a $8.400 millones al año, y casi todos tienen entre 3 y 70 trabajadores pagados y llevan contabilidad. Dos de los registros son dos socios de la misma empresa: son personas, no empresas.
+
+Margen observado (ventas − costos) ÷ ventas entre quienes reportan ventas, en mediana: comercio 35 %, servicios 46 %, manufactura 55 %. Ya no se usa un margen supuesto. El script conserva la opción `--margen` y las columnas `ingreso_anual_estimado` y `tamano_uvt`, solo como referencia para quienes no reportan ventas.
 
 | Criterio | Pequeña: casos | Pequeña: personas expandidas |
 |---|---|---|
-| Ganancia = ingresos (margen 100 %) | 0 | 0 |
-| Ingresos ≈ ganancia ÷ 20 % de margen | 19 (15 patrones, 4 cuenta propia) | ≈ 14.000 |
-| Ingresos ≈ ganancia ÷ 10 % de margen | 64 (39 patrones, 25 cuenta propia) | ≈ 57.000 |
-| 11 a 50 personas en la empresa (`P3069`, criterio Ley 905 de 2004) | 475 (52 patrones, 423 cuenta propia) | ≈ 308.000 |
+| **Ventas reales (`P3057`/`P3059`), recomendado** | **21** | **≈ 15.000** |
+| Ganancia comparada directamente con las UVT | 0 | 0 |
+| 11 a 50 personas en la empresa (`P3069`, criterio Ley 905 de 2004) | 475 | ≈ 308.000 |
 
-En los filtros por UVT se excluyen los casos que ya pasan a mediana empresa. El margen es un supuesto y conviene escogerlo por sector. Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuántas personas hay "donde trabaja", así que un vendedor de una plaza de mercado o un conductor de plataforma puede quedar marcado como empresa grande. Para cuenta propia, ese criterio es poco confiable.
+Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuántas personas hay "donde trabaja", así que un vendedor de una plaza de mercado o un conductor de plataforma puede quedar marcado como empresa grande. Para cuenta propia, ese criterio no es confiable.
 
 ## Advertencias
 
 - Es **un solo mes**: las cifras expandidas son del mes. Para tener más casos (sobre todo de pequeña empresa) conviene unir varios meses de 2026; están en el mismo catálogo, de enero a octubre.
-- Con 19 o 64 casos en la muestra, cualquier desagregación (por departamento o sector) es muy imprecisa.
+- Con 21 casos en la muestra, cualquier desagregación (por departamento o sector) es muy imprecisa.
 - Las ganancias con código 98/99 (no sabe, no informa) se dejan sin dato.
 
-Variables clave de la salida: `posicion`, `sector_decreto_957`, `ganancia_anual`, `ganancia_anual_uvt`, `ingreso_anual_estimado`, `tamano_uvt` y `tamano_personas`. Además, para caracterizar el negocio: `P3271` (sexo), `P6040` (edad), `P3042` (nivel educativo), `P3045S1`/`S2` (registro en Cámara de Comercio/RUT), `P6775` (lleva contabilidad), `P6880` (lugar de trabajo) y `DPTO`.
+Variables clave de la salida: `posicion`, `sector_decreto_957`, `ventas_anuales`, `ventas_anuales_uvt`, `costos_anuales`, `margen_observado`, `tamano_ventas`, `ganancia_anual`, `ganancia_anual_uvt`, `ingreso_anual_estimado`, `tamano_uvt` y `tamano_personas`. Además, para caracterizar el negocio: `P3271` (sexo), `P6040` (edad), `P3042` (nivel educativo), `P3067`/`P3562` (registro en Cámara de Comercio/RUT del negocio propio), `P6775` (lleva contabilidad), `P6880` (lugar de trabajo) y `DPTO`.
