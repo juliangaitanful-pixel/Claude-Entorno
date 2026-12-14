@@ -1,0 +1,13 @@
+cell,estimado,error_est,cv_%,ic95_inf,ic95_sup
+Autónomo ingresos de pequeña|comercio,648.0,353.0,54.5,124.0,1453.0
+Autónomo ingresos de pequeña|manufactura,279.0,165.0,59.1,0.0,641.0
+Autónomo ingresos de pequeña|servicios,2797.0,922.0,33.0,1217.0,4727.0
+Pequeña por ventas|comercio,1962.0,416.0,21.2,1227.0,2843.0
+Pequeña por ventas|manufactura,6412.0,1471.0,22.9,3862.0,9466.0
+Pequeña por ventas|servicios,3144.0,829.0,26.4,1663.0,4919.0
+Pequeña por ventas|TOTAL,11517.0,1741.0,15.1,8260.0,14839.0
+Autónomo ingresos de pequeña|TOTAL,3724.0,1007.0,27.0,1946.0,5880.0
+TOTAL|manufactura,6690.0,1481.0,22.1,4131.0,9744.0
+TOTAL|servicios,5941.0,1224.0,20.6,3647.0,8457.0
+TOTAL|comercio,2610.0,546.0,20.9,1646.0,3799.0
+TOTAL|TOTAL,15242.0,2043.0,13.4,11411.0,19305.0

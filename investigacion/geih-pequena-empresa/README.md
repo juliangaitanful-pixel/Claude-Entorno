@@ -63,6 +63,40 @@ Margen observado (ventas − costos) ÷ ventas entre quienes reportan ventas, en
 
 Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuántas personas hay "donde trabaja", así que un vendedor de una plaza de mercado o un conductor de plataforma puede quedar marcado como empresa grande. Para cuenta propia, ese criterio no es confiable.
 
+## Segmentación MECE de la pequeña empresa (2025)
+
+Universo: **15.242 personas al mes** (192 casos de la muestra de 2025) = pequeña empresa por ventas (11.517) + cuentapropistas autónomos con ingresos de pequeña (3.724). Script: `scripts/segmentar_pequena.py`. Resultados: `resultados/segmentos_pequena_2025.csv` (tamaño y margen de error), `resultados/perfil_segmentos_pequena_2025.csv` (perfil) y `resultados/segmentos_pequena_2025_personas.csv` (una fila por persona). Margen de error total en `resultados/margen_error_pequena_2025.csv`.
+
+**Variables que definen los segmentos (GEIH):**
+
+| Paso | Variable | Regla |
+|---|---|---|
+| Entra al universo | `P6430` | 4 (cuenta propia) o 5 (patrón o empleador) |
+| | `P3057` × 12 o `P3059` + `RAMA2D_R4` | ventas anuales dentro del rango de pequeña del Decreto 957 para su sector, **o** |
+| | `P550` o `P6750`/`P6760` + `P3047` + `P3049` | cuenta propia sin ventas, con ganancia anual sobre el piso de una pequeña, que decide su horario (`P3047` = 1 o 2) y su precio (`P3049` = 1 o 2) |
+| Nivel 1 | `P6430`, `P1801S1` | **Empresa con empleados** si `P6430` = 5 o `P1801S1` > 0; si no, **unipersonal** |
+| Nivel 2, empresas | `RAMA2D_R4` | comercio 45-47, construcción 41-43, industria 10-33, agro o minería 01-09, servicios el resto |
+| Nivel 2, unipersonales | `P6765` | 1 = por honorarios; el resto (6 = su oficio, 7 = negocio) = oficio o comercio |
+
+**Tamaño (promedio mensual 2025, con intervalo de confianza del 95 %):**
+
+| Segmento | Casos | Personas | IC 95 % | CV |
+|---|---|---|---|---|
+| **Empresas con empleados** | 144 | **11.035** | 8.010 – 14.408 | 15 % |
+| 1. Empresa comercial | 46 | 1.744 | 1.050 – 2.549 | 23 % |
+| 2. Empresa de construcción | 24 | 1.592 | 520 – 3.006 | 41 % |
+| 3. Empresa industrial | 33 | 4.263 | 2.066 – 6.910 | 30 % |
+| 4. Empresa agropecuaria o minera | 6 | 495 | 35 – 1.329 | 77 % |
+| 5. Empresa de servicios | 35 | 2.940 | 1.573 – 4.765 | 28 % |
+| **Unipersonales** | 48 | **4.207** | 2.357 – 6.427 | 25 % |
+| 6. Profesional independiente por honorarios | 22 | 2.348 | 973 – 4.055 | 36 % |
+| 7. Independiente de oficio o comercio | 26 | 1.859 | 856 – 3.078 | 31 % |
+| **Total** | 192 | **15.242** | 11.620 – 19.401 | 13 % |
+
+El DANE considera precisa una estimación con CV de hasta 15 %; con un CV de 15 % a 30 % se usa con cautela, y por encima de 30 % es solo referencial. El segmento 4 tiene 6 casos: no es confiable.
+
+**Perfil de cada segmento:** lo describen variables que no se usaron para definirlo (ventas, ganancia, trabajadores, lugar de trabajo, registro mercantil, contabilidad, pensión, educación, sexo, edad, motivo para ser independiente, antigüedad y horas). Ver `resultados/perfil_segmentos_pequena_2025.csv`.
+
 ## Línea base 2025 y comparación con 2026
 
 La GEIH encuesta **hogares distintos cada mes**: no sigue a las mismas personas. Por eso no se puede sumar lo que ganó una persona en el año, ni saber qué empresa concreta cerró. Lo que se hace es: (1) usar la ganancia de los últimos 12 meses (`P550`) cuando la encuesta la pregunta y, si no, la del mes × 12; (2) promediar periodos completos; y (3) comparar enero-octubre de 2026 contra enero-octubre de 2025. Las cifras de personas son el **promedio mensual** del periodo. Cada mes se compara con la UVT de su año (2025: $49.799; 2026: $52.374).
