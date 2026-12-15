@@ -291,7 +291,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <li><b>Margen de error.</b> El DANE mide la precisión con el coeficiente de variación: menos de 5 % es precisa, de 5 % a 10 % aceptable, de 10 % a 15 % hay que usarla con cautela y más de 15 % no es confiable. El total de <span class="tt"></span> tiene <span id="cvt"></span>; el tamaño de cada grupo pasa del 15 %, así que es solo un orden de magnitud. Es una aproximación nuestra: la base pública no trae todos los datos del diseño de la encuesta, y el margen real puede ser algo mayor.</li>
 <li><b>Mediana.</b> Es el valor del medio: la mitad del grupo está por encima y la otra mitad por debajo.</li>
 <li><b>Actividad y ocupación.</b> Son las categorías (CIIU para la actividad de la empresa, CIUO para el oficio) en que el DANE clasifica lo que la persona describió que hace.</li>
-<li><b>Ciudades.</b> Las 23 ciudades principales son las capitales y áreas metropolitanas donde la encuesta tiene muestra propia; el resto aparece como "otras ciudades y zonas rurales".</li>
+<li><b>Dónde vive.</b> La encuesta identifica 23 ciudades con su área metropolitana (por ejemplo, Medellín incluye Bello e Itagüí) y otras 9 capitales de departamento. Para el resto del país no dice el municipio, pero sí si la vivienda está en el casco urbano o en zona rural (centros poblados y campo), y en qué departamento.</li>
 </ul></details>
 </div></header>
 
@@ -485,10 +485,10 @@ const tarjetas=(g,i)=>{
  {t:'Cómo vive',a:`<span class="lbl">Su casa y su ciudad</span>${front([
    {p:tip.filas[0].pct,s:`vive en ${tip.filas[0].cat.toLowerCase()}`},
    {p:est.filas[0].pct,s:`vive en ${est.filas[0].cat.toLowerCase()}`,sub:est.dominante||!est.filas[1]?'':`otro ${n(est.filas[1].pct)} % en ${esc(est.filas[1].cat.toLowerCase())}`},
-   {p:ciu.pct,s:`vive en ${ciu.cat.startsWith('Otras')?'otras ciudades o zonas rurales':ciu.cat}`,sub:frag(ciu.casos)}],
+   {p:ciu.pct,s:`vive en ${ciu.cat.startsWith('Otro municipio, en zona rural')?'zona rural':ciu.cat.startsWith('Otro municipio')?'otro municipio, en el casco':ciu.cat}`,sub:frag(ciu.casos)}],
   g.extras.arriendo?`<div><b>Su vivienda vale unos ${mill(g.extras.arriendo.mediana)} al mes en arriendo</b></div>`:'',tenStk(ten))}`,
   b:`<h3>Cómo vive</h3>${key}${ord([
-  [kv({filas:g.ciudad}),`<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
+  [kv({filas:g.ciudad}),`<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda. Si vive en otro municipio, si es en el casco urbano o en zona rural.</p>${g.ciudad.slice(0,6).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
   ...[['Edad',5],['Sexo',2],['Nivel educativo',5],['Estado civil',4],['Parentesco',3],['Personas en el hogar',5],['Tenencia',4],['Tipo de vivienda',2],['Estrato',5],['Dónde nació',3],['Impuesto de vehículo',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
   [kv(X(g,'cuartos')),preguntaX(X(g,'cuartos'),5)],[kv(X(g,'dormitorios')),preguntaX(X(g,'dormitorios'),4)],
   [kv({filas:g.nopago}),`<div class="q"><h4>Trabajo sin pago</h4><p>La semana pasada, ¿hizo alguna de estas tareas sin que le pagaran? Cada barra es el porcentaje del grupo que dijo sí.</p>${g.nopago.map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
@@ -567,7 +567,7 @@ const tablero=(g,i)=>{
  <div class="t3">
   <div class="pn"><span class="lbl2">Su casa y su ciudad</span>${LB(2)}
    ${dStack('Tenencia de la vivienda',ten&&ten.filas)}
-   <div class="c2"><div>${dStack('Tipo de vivienda',tip&&tip.filas)}${dBars('Estrato',null,est&&est.filas,4)}</div><div>${dBars('Dónde vive','Ciudad o área metropolitana',g.ciudad.map(r=>({...r,cat:r.cat.startsWith('Otras')?'Otras ciudades o zonas rurales':r.cat})),5)}</div></div>
+   <div class="c2"><div>${dStack('Tipo de vivienda',tip&&tip.filas)}${dBars('Estrato',null,est&&est.filas,4)}</div><div>${dBars('Dónde vive','Ciudad, o si es otro municipio, casco urbano o zona rural',g.ciudad,6)}</div></div>
    ${g.extras.arriendo?`<p style="font-size:14px;margin-top:14px;max-width:none"><b>Su vivienda vale unos ${mill(g.extras.arriendo.mediana)} al mes en arriendo</b> · ${n(g.extras.cuartos.mediana)} cuartos, ${n(g.extras.dormitorios.mediana)} para dormir (medianas)</p>`:''}</div>
   <div class="pn"><span class="lbl2">Su negocio</span>${LB(3)}
    <div class="c2"><div>${dBars('Empleados',null,emp&&emp.filas,5)}</div><div>${dBars('Actividad de la empresa','Clasificación CIIU del DANE',g.actividad.map(r=>({...r,cat:r.cat.split(' · ')[1],tot:null})),5)}</div></div>

@@ -15,7 +15,7 @@
 
 ## Grupo 1. Del campo y de la obra
 
-**2.073.120 personas al mes · 27917 casos · 28,7 % del total.** Hombres de pueblo y de zona rural que trabajan solos en el campo o en obras de construcción. Tienen poco estudio, viven en casa, en estrato 1, y casi todos están en salud subsidiada.
+**2.073.120 personas al mes · 27917 casos · 28,7 % del total.** Hombres de zona rural y de pueblo que trabajan solos en el campo o en obras de construcción. Tienen poco estudio, viven en casa, en estrato 1, y casi todos están en salud subsidiada.
 
 Entran por lo que vende su empresa (Decreto 957): 33 % (676.242 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 67 % (1.396.878 personas, 20656 casos).
 
@@ -25,7 +25,7 @@ Entran por lo que vende su empresa (Decreto 957): 33 % (676.242 personas). Entra
 - Estudió hasta primaria (42 %); el 9 % no tiene ningún estudio.
 - Trabaja en el campo (48 %): agricultura y ganadería (42 %), con oficios como obrero agrícola o agricultor. También en construcción de edificios (12 %), como albañil u obrero.
 - Trabaja solo (92 %), en su oficio (64 %), sin registro mercantil (solo el 8 % lo tiene). Lleva entre 11 y 20 años (23 %) en lo mismo.
-- Vive fuera de las 23 ciudades principales (74 %), en el municipio donde nació (66 %), en casa (79 %) y en estrato 1 (52 %).
+- Vive en zona rural (49 %) o en el casco urbano de otros municipios (25 %), en el municipio donde nació (66 %), en casa (79 %) y en estrato 1 (52 %).
 - La casa es propia y pagada (33 %), prestada (26 %) o sin título (13 %).
 - Le quedan unos 800 mil pesos al mes; 8 de cada 10 están entre 200 mil y 2 millones.
 - Salud subsidiada (77 %); no cotiza a pensión (91 %).
@@ -98,16 +98,18 @@ Margen de ganancia sobre ventas (7241 casos con ambos datos): mediana 58,3 %, la
 | 7112 · Albañil | 3,8 % | 1444 |
 | 6121 · Criador de ganado | 3,6 % | 734 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 74,4 % | 13498 |
+| Otro municipio, en zona rural (centro poblado o campo) | 49,2 % | 8827 |
+| Otro municipio, en el casco urbano | 25,2 % | 4671 |
 | Bogotá | 7,2 % | 486 |
 | Medellín y área metropolitana | 3,2 % | 528 |
 | Barranquilla y área metropolitana | 2,1 % | 607 |
 | Cali y área metropolitana | 1,7 % | 403 |
 | Cúcuta y área metropolitana | 1,5 % | 746 |
+| Cartagena | 1,2 % | 730 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -138,7 +140,7 @@ Tiene un segundo trabajo (P7040): 7,6 %.
 
 ### Lo que todavía no me convence
 
-- Junta dos oficios distintos, el campo y la construcción, porque se parecen en todo lo demás: hombres, en zona rural, con primaria y salud subsidiada.
+- Junta dos oficios distintos, el campo y la construcción, porque se parecen en todo lo demás: hombres, la mitad en zona rural, con primaria y salud subsidiada.
 - Solo el 33 % entra por lo que vende. El resto no reporta ventas y entra por lo que gana.
 - Lo que gana el agricultor depende de la cosecha: lo del mes pasado puede no ser lo de un mes típico.
 - Que el 26 % viva en una casa prestada (usufructo) puede ser vivienda de la finca donde trabaja.
@@ -228,16 +230,18 @@ Margen de ganancia sobre ventas (2971 casos con ambos datos): mediana 40,0 %, la
 | 9111 · Personal doméstico | 4,4 % | 1030 |
 | 5223 · Vendedor de almacén | 3,5 % | 647 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 29,9 % | 3103 |
+| Otro municipio, en el casco urbano | 24,2 % | 2460 |
 | Bogotá | 23,1 % | 927 |
 | Medellín y área metropolitana | 14,3 % | 1522 |
 | Cali y área metropolitana | 5,6 % | 800 |
+| Otro municipio, en zona rural (centro poblado o campo) | 5,6 % | 643 |
 | Bucaramanga y área metropolitana | 4,0 % | 1166 |
 | Barranquilla y área metropolitana | 3,5 % | 640 |
+| Cartagena | 2,4 % | 905 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -357,16 +361,18 @@ Margen de ganancia sobre ventas (2056 casos con ambos datos): mediana 40,0 %, la
 | 8324 · Conductor de taxi | 4,0 % | 1040 |
 | 5223 · Vendedor de almacén | 3,5 % | 677 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 44,3 % | 4418 |
+| Otro municipio, en el casco urbano | 30,7 % | 3003 |
+| Otro municipio, en zona rural (centro poblado o campo) | 13,5 % | 1415 |
 | Bogotá | 11,9 % | 456 |
 | Barranquilla y área metropolitana | 7,7 % | 1161 |
 | Medellín y área metropolitana | 7,0 % | 650 |
 | Cartagena | 4,1 % | 1423 |
 | Cali y área metropolitana | 4,0 % | 567 |
+| Bucaramanga y área metropolitana | 3,0 % | 682 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -485,16 +491,18 @@ Margen de ganancia sobre ventas (3042 casos con ambos datos): mediana 41,2 %, la
 | 5120 · Cocinero | 4,3 % | 765 |
 | 5212 · Vendedor ambulante de comida preparada | 4,2 % | 683 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 29,1 % | 2482 |
+| Otro municipio, en el casco urbano | 24,2 % | 1924 |
 | Bogotá | 21,7 % | 660 |
 | Medellín y área metropolitana | 16,1 % | 1129 |
 | Cali y área metropolitana | 6,4 % | 739 |
 | Bucaramanga y área metropolitana | 4,9 % | 908 |
+| Otro municipio, en zona rural (centro poblado o campo) | 4,8 % | 558 |
 | Barranquilla y área metropolitana | 3,9 % | 487 |
+| Villavicencio | 1,9 % | 821 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -539,7 +547,7 @@ Entran por lo que vende su empresa (Decreto 957): 27 % (240.223 personas). Entra
 
 - Mujer (66 %) de 50 a 69 años (45 %), separada (42 %), soltera (32 %) o viuda (15 %). Es jefa de su hogar (66 %) y el 20 % vive sola.
 - Estudió hasta primaria (38 %); el 11 % no tiene ningún estudio.
-- Vive en casa (81 %) propia y pagada (77 %), en estrato 1 (56 %), fuera de las 23 ciudades principales (71 %), en el pueblo donde nació (70 %).
+- Vive en casa (81 %) propia y pagada (77 %), en estrato 1 (56 %), en zona rural (44 %) o en el casco urbano de otros municipios (26 %), donde nació (70 %).
 - Es dueña de inmuebles (36 %), casi el doble que en el total.
 - Trabaja en el campo (32 %) o en su casa (27 %): agricultura (31 %), comercio (14 %), comida (9 %); también hay personal doméstico y modistas.
 - Trabaja 40 horas a la semana o menos (67 %). Casi ninguna tiene registro mercantil (4 %).
@@ -614,16 +622,18 @@ Margen de ganancia sobre ventas (2553 casos con ambos datos): mediana 60,0 %, la
 | 7531 · Sastre o modista | 3,8 % | 777 |
 | 6121 · Criador de ganado | 3,8 % | 302 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 70,9 % | 5758 |
+| Otro municipio, en zona rural (centro poblado o campo) | 44,5 % | 3420 |
+| Otro municipio, en el casco urbano | 26,5 % | 2338 |
 | Bogotá | 7,8 % | 242 |
 | Medellín y área metropolitana | 3,8 % | 267 |
 | Barranquilla y área metropolitana | 2,7 % | 354 |
 | Cali y área metropolitana | 2,1 % | 228 |
 | Cúcuta y área metropolitana | 1,6 % | 366 |
+| Cartagena | 1,5 % | 411 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -670,7 +680,7 @@ Entran por lo que vende su empresa (Decreto 957): 28 % (228.985 personas). Entra
 - Comerciante (76 %): comercio al por menor (67 %), sobre todo tienda de barrio (17 %), venta por catálogo y ventas en puestos. Es vendedora (21 %), comerciante de tienda (16 %) o se declara gerente de su comercio (11 %).
 - Trabaja en su vivienda (65 %); el 6 % vende por catálogo.
 - El 38 % empezó hace menos de 3 años, y el 32 % trabaja menos de 30 horas a la semana.
-- Vive en casa (75 %), en estrato 1 (48 %) o 2 (32 %); el 61 % fuera de las 23 ciudades principales.
+- Vive en casa (75 %), en estrato 1 (48 %) o 2 (32 %); el 34 % en el casco urbano de otros municipios y el 27 % en zona rural.
 - Le quedan unos 500 mil pesos al mes; el 48 % se queda con menos de medio millón.
 - Salud subsidiada (74 %); no cotiza a pensión (94 %).
 
@@ -742,16 +752,18 @@ Margen de ganancia sobre ventas (3406 casos con ambos datos): mediana 37,5 %, la
 | 9520 · Vendedor ambulante (no comida) | 4,0 % | 683 |
 | 7231 · Mecánico de vehículos | 4,0 % | 575 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 60,9 % | 4549 |
+| Otro municipio, en el casco urbano | 33,9 % | 2465 |
+| Otro municipio, en zona rural (centro poblado o campo) | 27,0 % | 2084 |
 | Bogotá | 7,9 % | 221 |
 | Barranquilla y área metropolitana | 4,9 % | 578 |
 | Medellín y área metropolitana | 3,8 % | 271 |
 | Cali y área metropolitana | 2,9 % | 289 |
 | Cúcuta y área metropolitana | 2,6 % | 520 |
+| Cartagena | 2,0 % | 503 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 

@@ -62,7 +62,7 @@ PORTADA = {
 GRUPOS = {
     1: {
         "nombre": "Del campo y de la obra",
-        "resumen": "Hombres de pueblo y de zona rural que trabajan solos en el campo o en obras de construcción. Tienen poco estudio, viven en casa, en estrato 1, y casi todos están en salud subsidiada.",
+        "resumen": "Hombres de zona rural y de pueblo que trabajan solos en el campo o en obras de construcción. Tienen poco estudio, viven en casa, en estrato 1, y casi todos están en salud subsidiada.",
         "persona_nombre": "José",
         "gancho": "Trabaja su parcela o sale a pegar ladrillo, solo y por su cuenta, en el pueblo donde nació.",
         "persona": [
@@ -70,13 +70,13 @@ GRUPOS = {
             "Estudió hasta primaria (42 %); el 9 % no tiene ningún estudio.",
             "Trabaja en el campo (48 %): agricultura y ganadería (42 %), con oficios como obrero agrícola o agricultor. También en construcción de edificios (12 %), como albañil u obrero.",
             "Trabaja solo (92 %), en su oficio (64 %), sin registro mercantil (solo el 8 % lo tiene). Lleva entre 11 y 20 años (23 %) en lo mismo.",
-            "Vive fuera de las 23 ciudades principales (74 %), en el municipio donde nació (66 %), en casa (79 %) y en estrato 1 (52 %).",
+            "Vive en zona rural (49 %) o en el casco urbano de otros municipios (25 %), en el municipio donde nació (66 %), en casa (79 %) y en estrato 1 (52 %).",
             "La casa es propia y pagada (33 %), prestada (26 %) o sin título (13 %).",
             "Le quedan unos 800 mil pesos al mes; 8 de cada 10 están entre 200 mil y 2 millones.",
             "Salud subsidiada (77 %); no cotiza a pensión (91 %).",
         ],
         "advertencias": [
-            "Junta dos oficios distintos, el campo y la construcción, porque se parecen en todo lo demás: hombres, en zona rural, con primaria y salud subsidiada.",
+            "Junta dos oficios distintos, el campo y la construcción, porque se parecen en todo lo demás: hombres, la mitad en zona rural, con primaria y salud subsidiada.",
             "Solo el 33 % entra por lo que vende. El resto no reporta ventas y entra por lo que gana.",
             "Lo que gana el agricultor depende de la cosecha: lo del mes pasado puede no ser lo de un mes típico.",
             "Que el 26 % viva en una casa prestada (usufructo) puede ser vivienda de la finca donde trabaja.",
@@ -152,7 +152,7 @@ GRUPOS = {
         "persona": [
             "Mujer (66 %) de 50 a 69 años (45 %), separada (42 %), soltera (32 %) o viuda (15 %). Es jefa de su hogar (66 %) y el 20 % vive sola.",
             "Estudió hasta primaria (38 %); el 11 % no tiene ningún estudio.",
-            "Vive en casa (81 %) propia y pagada (77 %), en estrato 1 (56 %), fuera de las 23 ciudades principales (71 %), en el pueblo donde nació (70 %).",
+            "Vive en casa (81 %) propia y pagada (77 %), en estrato 1 (56 %), en zona rural (44 %) o en el casco urbano de otros municipios (26 %), donde nació (70 %).",
             "Es dueña de inmuebles (36 %), casi el doble que en el total.",
             "Trabaja en el campo (32 %) o en su casa (27 %): agricultura (31 %), comercio (14 %), comida (9 %); también hay personal doméstico y modistas.",
             "Trabaja 40 horas a la semana o menos (67 %). Casi ninguna tiene registro mercantil (4 %).",
@@ -175,7 +175,7 @@ GRUPOS = {
             "Comerciante (76 %): comercio al por menor (67 %), sobre todo tienda de barrio (17 %), venta por catálogo y ventas en puestos. Es vendedora (21 %), comerciante de tienda (16 %) o se declara gerente de su comercio (11 %).",
             "Trabaja en su vivienda (65 %); el 6 % vende por catálogo.",
             "El 38 % empezó hace menos de 3 años, y el 32 % trabaja menos de 30 horas a la semana.",
-            "Vive en casa (75 %), en estrato 1 (48 %) o 2 (32 %); el 61 % fuera de las 23 ciudades principales.",
+            "Vive en casa (75 %), en estrato 1 (48 %) o 2 (32 %); el 34 % en el casco urbano de otros municipios y el 27 % en zona rural.",
             "Le quedan unos 500 mil pesos al mes; el 48 % se queda con menos de medio millón.",
             "Salud subsidiada (74 %); no cotiza a pensión (94 %).",
         ],

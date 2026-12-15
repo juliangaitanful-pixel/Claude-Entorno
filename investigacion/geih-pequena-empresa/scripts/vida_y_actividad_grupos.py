@@ -27,7 +27,7 @@ def base():
     p["w"] = p["FEX_C18"] / 12
     ex = []
     for mes in p["mes_encuesta"].unique():
-        oc = pd.read_csv(CRUDO / mes / "ocupados.csv", sep=";", usecols=lambda c: c in LLAVE_P + ["AREA", "P7040", "P7050"])
+        oc = pd.read_csv(CRUDO / mes / "ocupados.csv", sep=";", usecols=lambda c: c in LLAVE_P + ["AREA", "CLASE", "P7040", "P7050"]).rename(columns={"CLASE": "CLASE_viv"})
         of = pd.read_csv(CRUDO / mes / "otras_formas.csv", sep=";", low_memory=False)
         cols = [c for c in of if c.startswith(tuple(v[:5] for v in NO_PAGO.values()))]
         x = p[p["mes_encuesta"] == mes][LLAVE_P + ["mes_encuesta"]]
@@ -37,11 +37,14 @@ def base():
 
 def main():
     d = base()
+    # AREA solo trae las 23 ciudades con su área metropolitana y otras 9 capitales (diccionario DANE); vacío = otro
+    # municipio. CLASE dice si la vivienda está en la cabecera (1) o en el resto: centros poblados y rural disperso (2).
+    d["donde_vive"] = d["AREA"].where(d["AREA"].notna(), np.where(d["CLASE_viv"] == 2, 2, 1))
     filas = []
     for g, x in list(d.groupby("grupo")) + [("Total", d)]:
         W = x["w"].sum()
         for var, col in [("Actividad CIIU 4 dígitos", "RAMA4D_R4"), ("Oficio CIUO 4 dígitos", "OFICIO_C8"),
-                         ("Área metropolitana (AREA, 0 = fuera de las 23 ciudades)", "AREA"),
+                         ("Dónde vive (AREA y CLASE)", "donde_vive"),
                          ("Personas en el sitio de trabajo (P3069)", "P3069"), ("Tiene segundo trabajo (P7040)", "P7040"),
                          ("Posición en el segundo trabajo (P7050)", "P7050")]:
             t = x.groupby(x[col].fillna(0)).agg(casos=("w", "size"), personas_mes=("w", "sum"))

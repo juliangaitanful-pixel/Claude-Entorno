@@ -69,7 +69,12 @@ CIUO4 = {
     5223: "Vendedor de almacén", 7314: "Alfarero", 7522: "Ebanista", 7531: "Sastre o modista",
 }
 
-AREA = {0: "Otras ciudades y zonas rurales", 5: "Medellín y área metropolitana", 8: "Barranquilla y área metropolitana",
+# AREA: 23 ciudades y áreas metropolitanas del diccionario, más otras 9 capitales que trae la base (su DPTO es el
+# del departamento). 1 y 2 no son códigos de AREA: los arma vida_y_actividad_grupos.py con CLASE cuando AREA está vacío.
+AREA = {1: "Otro municipio, en el casco urbano", 2: "Otro municipio, en zona rural (centro poblado o campo)",
+        81: "Arauca (capital)", 85: "Yopal (capital de Casanare)", 86: "Mocoa (capital de Putumayo)", 91: "Leticia (capital de Amazonas)",
+        94: "Inírida (capital de Guainía)", 95: "San José del Guaviare (capital)", 97: "Mitú (capital de Vaupés)",
+        99: "Puerto Carreño (capital de Vichada)", 5: "Medellín y área metropolitana", 8: "Barranquilla y área metropolitana",
         11: "Bogotá", 13: "Cartagena", 15: "Tunja", 17: "Manizales", 18: "Florencia", 19: "Popayán", 20: "Valledupar",
         23: "Montería", 27: "Quibdó", 41: "Neiva", 44: "Riohacha", 47: "Santa Marta", 50: "Villavicencio", 52: "Pasto",
         54: "Cúcuta y área metropolitana", 63: "Armenia", 66: "Pereira y área metropolitana",
@@ -177,7 +182,7 @@ GRUPOS = {
             "Comerciante (71 %): mayorista de productos del campo o de materiales de construcción, vendedor de carros usados o de puestos de mercado.",
             "Trabaja solo (80 %) o con 1 a 5 personas; en local (50 %) o de puerta en puerta (24 %).",
             "Se independizó por tener más autonomía (86 %).",
-            "Vive en vivienda propia y pagada (68 %), en estrato 1 o 2 (73 %); casi la mitad (44 %) fuera de las 23 ciudades principales.",
+            "Vive en vivienda propia y pagada (68 %), en estrato 1 o 2 (73 %); casi la mitad (44 %) en otros municipios: 28 % en el casco urbano y 16 % en zona rural.",
             "No pagó renta (88 %), no cotiza a pensión (69 %), no tiene tarjeta ni crédito de vivienda (78 %), y 1 de cada 4 está en salud subsidiada.",
             "El 73 % se lleva entre 10 y 40 millones de pesos al mes.",
         ],
@@ -186,7 +191,7 @@ GRUPOS = {
             "El margen es muy bajo (a la mitad le queda menos de 1 peso de cada 100 que vende): vender mucho y ganar poco por unidad es típico del comercio mayorista.",
             "La actividad más grande (venta de alimentos en puestos móviles, 18 %) sale de un solo encuestado.",
             "El 40 % aparece como pareja del jefe del hogar aunque el 76 % son hombres: en muchos de estos hogares la jefatura la declara la esposa.",
-            "Casi la mitad vive fuera de las 23 ciudades principales, donde la encuesta tiene menos encuestados y cada uno representa a más gente.",
+            "Casi la mitad vive fuera de las 23 ciudades y las capitales, donde la encuesta tiene menos encuestados y cada uno representa a más gente.",
         ],
     },
     6: {

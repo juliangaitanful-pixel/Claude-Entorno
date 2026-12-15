@@ -147,7 +147,7 @@ def main():
             "margen": {"casos": int(m.casos_con_ambas), **{k: float(m[f"margen_{k}"]) for k in ["p25", "mediana", "p75"]}},
             "variables": variables,
             "actividad": division() if os.environ.get("ACTIVIDAD") == "division" else ctx("Actividad CIIU 4 dígitos", CIIU4), "oficio": ctx("Oficio CIUO 4 dígitos", CIUO4, 6),
-            "ciudad": ctx("Área metropolitana (AREA, 0 = fuera de las 23 ciudades)", AREA, 6),
+            "ciudad": ctx("Dónde vive (AREA y CLASE)", AREA, 8),
             "sitio": ctx("Personas en el sitio de trabajo (P3069)", P3069, 6),
             "segundo": float(y[(y.variable == "Tiene segundo trabajo (P7040)") & (y.categoria == "1")].pct_grupo.sum()),
             "nopago": sorted(nopago, key=lambda r: -r["pct"]),
@@ -223,7 +223,7 @@ def markdown(datos):
                 L.append(f"- **{r['nombre']}** · peso {fmt(r['peso'], 2)}. _{r['pregunta']}_ → {txt}")
             L.append("")
         for titulo, clave in [("Qué hacen: actividad (CIIU, 4 dígitos)", "actividad"), ("Qué cargo dicen tener: oficio (CIUO, 4 dígitos)", "oficio"),
-                              ("Dónde están: ciudad (AREA)", "ciudad"), ("Cuántas personas hay en su sitio de trabajo (P3069)", "sitio")]:
+                              ("Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)", "ciudad"), ("Cuántas personas hay en su sitio de trabajo (P3069)", "sitio")]:
             L += [f"### {titulo}", "", "| | % del grupo | Casos |", "|---|---|---|"]
             L += [f"| {r['cat']} | {fmt(r['pct'])} % | {r['casos']} |" for r in g[clave]]
             L.append("")

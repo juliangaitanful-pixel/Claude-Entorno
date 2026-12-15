@@ -101,16 +101,18 @@ Margen de ganancia sobre ventas (60 casos con ambos datos): mediana 5,1 %, la mi
 | 2142 · Ingeniero civil | 7,3 % | 8 |
 | 3313 · Técnico contable | 7,2 % | 1 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
 | Medellín y área metropolitana | 37,7 % | 9 |
 | Bogotá | 25,1 % | 2 |
-| Otras ciudades y zonas rurales | 13,1 % | 15 |
 | Cali y área metropolitana | 12,6 % | 5 |
+| Otro municipio, en el casco urbano | 10,3 % | 10 |
+| Otro municipio, en zona rural (centro poblado o campo) | 2,8 % | 5 |
 | Pereira y área metropolitana | 2,4 % | 5 |
 | Cúcuta y área metropolitana | 2,1 % | 2 |
+| Pasto | 1,2 % | 4 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -229,16 +231,18 @@ Margen de ganancia sobre ventas (37 casos con ambos datos): mediana 10,0 %, la m
 | 5223 · Vendedor de almacén | 9,1 % | 3 |
 | 1120 · Gerente general | 4,7 % | 3 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
 | Medellín y área metropolitana | 27,6 % | 8 |
 | Bogotá | 27,5 % | 3 |
-| Otras ciudades y zonas rurales | 13,4 % | 5 |
+| Otro municipio, en el casco urbano | 13,4 % | 5 |
 | Bucaramanga y área metropolitana | 10,5 % | 4 |
 | Barranquilla y área metropolitana | 4,8 % | 2 |
 | Cali y área metropolitana | 4,4 % | 1 |
+| Pasto | 1,6 % | 3 |
+| Cartagena | 1,6 % | 1 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -359,16 +363,18 @@ Margen de ganancia sobre ventas (2 casos con ambos datos): mediana 6,2 %, la mit
 | 2634 · Psicólogo | 10,0 % | 1 |
 | 2611 · Abogado | 7,3 % | 4 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
 | Bogotá | 41,4 % | 4 |
-| Otras ciudades y zonas rurales | 26,8 % | 5 |
+| Otro municipio, en el casco urbano | 22,0 % | 3 |
 | Medellín y área metropolitana | 18,0 % | 2 |
+| Otro municipio, en zona rural (centro poblado o campo) | 4,8 % | 2 |
 | Villavicencio | 4,6 % | 7 |
 | Bucaramanga y área metropolitana | 3,5 % | 3 |
 | Cali y área metropolitana | 2,2 % | 1 |
+| Manizales | 1,1 % | 2 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -487,7 +493,7 @@ Margen de ganancia sobre ventas (20 casos con ambos datos): mediana 5,5 %, la mi
 | 3322 · Representante comercial | 11,4 % | 1 |
 | 5222 · Supervisor de tienda | 5,8 % | 1 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
@@ -497,6 +503,8 @@ Margen de ganancia sobre ventas (20 casos con ambos datos): mediana 5,5 %, la mi
 | Barranquilla y área metropolitana | 2,9 % | 1 |
 | Cúcuta y área metropolitana | 1,6 % | 1 |
 | Villavicencio | 0,8 % | 1 |
+| Florencia | 0,8 % | 2 |
+| Armenia | 0,6 % | 1 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -541,7 +549,7 @@ Entran por lo que vende su empresa (Decreto 957): 35 % (594 personas). Entran po
 - Comerciante (71 %): mayorista de productos del campo o de materiales de construcción, vendedor de carros usados o de puestos de mercado.
 - Trabaja solo (80 %) o con 1 a 5 personas; en local (50 %) o de puerta en puerta (24 %).
 - Se independizó por tener más autonomía (86 %).
-- Vive en vivienda propia y pagada (68 %), en estrato 1 o 2 (73 %); casi la mitad (44 %) fuera de las 23 ciudades principales.
+- Vive en vivienda propia y pagada (68 %), en estrato 1 o 2 (73 %); casi la mitad (44 %) en otros municipios: 28 % en el casco urbano y 16 % en zona rural.
 - No pagó renta (88 %), no cotiza a pensión (69 %), no tiene tarjeta ni crédito de vivienda (78 %), y 1 de cada 4 está en salud subsidiada.
 - El 73 % se lleva entre 10 y 40 millones de pesos al mes.
 
@@ -616,16 +624,18 @@ Margen de ganancia sobre ventas (14 casos con ambos datos): mediana 0,8 %, la mi
 | 2611 · Abogado | 6,7 % | 2 |
 | 5164 · Cuidador de animales | 4,4 % | 1 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 43,9 % | 9 |
+| Otro municipio, en el casco urbano | 28,3 % | 6 |
 | Bogotá | 18,4 % | 1 |
+| Otro municipio, en zona rural (centro poblado o campo) | 15,6 % | 3 |
 | Barranquilla y área metropolitana | 8,0 % | 2 |
 | Cali y área metropolitana | 6,5 % | 1 |
 | Medellín y área metropolitana | 5,9 % | 1 |
 | Valledupar | 2,7 % | 2 |
+| Villavicencio | 2,7 % | 1 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -655,7 +665,7 @@ Tiene un segundo trabajo (P7040): 0,0 %.
 - El margen es muy bajo (a la mitad le queda menos de 1 peso de cada 100 que vende): vender mucho y ganar poco por unidad es típico del comercio mayorista.
 - La actividad más grande (venta de alimentos en puestos móviles, 18 %) sale de un solo encuestado.
 - El 40 % aparece como pareja del jefe del hogar aunque el 76 % son hombres: en muchos de estos hogares la jefatura la declara la esposa.
-- Casi la mitad vive fuera de las 23 ciudades principales, donde la encuesta tiene menos encuestados y cada uno representa a más gente.
+- Casi la mitad vive fuera de las 23 ciudades y las capitales, donde la encuesta tiene menos encuestados y cada uno representa a más gente.
 
 ## Grupo 6. Mujeres jóvenes que arrancaron negocio con socios
 
@@ -745,16 +755,18 @@ Margen de ganancia sobre ventas (19 casos con ambos datos): mediana 5,0 %, la mi
 | 2163 · Diseñador de productos y de moda | 11,5 % | 1 |
 | 2142 · Ingeniero civil | 4,0 % | 3 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 34,9 % | 1 |
+| Otro municipio, en el casco urbano | 34,9 % | 1 |
 | Medellín y área metropolitana | 24,9 % | 2 |
 | Cali y área metropolitana | 11,2 % | 1 |
 | Bucaramanga y área metropolitana | 6,9 % | 2 |
 | Cúcuta y área metropolitana | 6,6 % | 1 |
 | Pereira y área metropolitana | 4,8 % | 4 |
+| Armenia | 3,2 % | 2 |
+| Pasto | 2,7 % | 3 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
