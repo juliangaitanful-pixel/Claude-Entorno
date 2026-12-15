@@ -236,12 +236,12 @@ o en una obra se parte en construcción (CIIU 41 a 43, o en obra) y servicios en
 
 | Segmento | Persona | Encuestados | Personas al mes | % | Margen de error | Le queda al mes (mediana) |
 |---|---|---|---|---|---|---|
-| 1. Trabaja en su casa | Gloria | 30.589 | 1.826.811 | 25,3 % | 1,0 % | 600 mil |
+| 1. Trabaja en su casa | Gloria | 30.589 | 1.826.811 | 25,3 % | 1,0 % | 550 mil |
 | 2. En el campo (y minas) | Ramiro | 13.041 | 1.352.780 | 18,7 % | 1,3 % | 600 mil |
 | 3. En un local o kiosco | Fabián | 17.753 | 1.124.654 | 15,5 % | 1,4 % | 1,5 millones |
 | 4. En la calle o de puerta en puerta | Édgar | 16.921 | 954.228 | 13,2 % | 1,5 % | 700 mil |
 | 5. En un vehículo | Jhon | 15.902 | 850.976 | 11,8 % | 1,4 % | 1 millón |
-| 6. Servicios en casas de otros | Luz Marina | 12.063 | 638.128 | 8,8 % | 1,6 % | 600 mil |
+| 6. Servicios en casas de otros | Luz Marina | 12.063 | 638.128 | 8,8 % | 1,6 % | 650 mil |
 | 7. Construcción, donde el cliente | Orlando | 8.305 | 486.489 | 6,7 % | 2,0 % | 1,1 millones |
 
 Para regenerar: `python3 scripts/segmentar_micro_v2.py` y luego, con `UNIVERSO=micro_2025_personas.csv PREFIJO=micro_v2`,

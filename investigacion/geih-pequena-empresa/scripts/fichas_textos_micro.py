@@ -94,7 +94,7 @@ GRUPOS = {
             "Trabaja en servicios (78 %): transporte (23 %), peluquería y belleza (11 %) o restaurantes (9 %). Conduce moto (12 %), camioneta o taxi.",
             "Trabaja en un vehículo (26 %) o en un local (24 %). El 36 % empezó hace menos de 3 años.",
             "Es independiente por tener más independencia (54 %).",
-            "Le queda 1,2 millones de pesos al mes: el más alto de los seis. 8 de cada 10 están entre 400 mil y 3 millones.",
+            "Le queda 1,2 millones de pesos al mes: el más alto de los seis. 8 de cada 10 están entre 350 mil y 3 millones.",
             "Más protegido que los demás: el 37 % tiene salud contributiva y el 17 % cotiza a pensión, y el 62 % tiene cuenta de ahorros.",
         ],
         "advertencias": [
@@ -156,7 +156,7 @@ GRUPOS = {
             "Es dueña de inmuebles (36 %), casi el doble que en el total.",
             "Trabaja en el campo (32 %) o en su casa (27 %): agricultura (31 %), comercio (14 %), comida (9 %); también hay personal doméstico y modistas.",
             "Trabaja 40 horas a la semana o menos (67 %). Casi ninguna tiene registro mercantil (4 %).",
-            "Le quedan unos 400 mil pesos al mes: el 51 % se queda con menos de medio millón.",
+            "Le quedan unos 450 mil pesos al mes: el 51 % se queda con menos de medio millón.",
             "Salud subsidiada (84 %); no cotiza a pensión (94 %) y el 96 % no tiene tarjeta ni crédito de vivienda.",
         ],
         "advertencias": [
@@ -197,7 +197,7 @@ CONCLUSIONES = [
 ]
 
 COMPARA = {
-    "ganancia": "Santiago tiene la mediana más alta (1,2 millones) y Rosa la más baja (400 mil).",
+    "ganancia": "Santiago tiene la mediana más alta (1,2 millones) y Rosa la más baja (450 mil).",
     "mujeres": "Tres grupos son de mayoría femenina: Paola, Rosa y Marisol.",
     "necesidad": "Wilson es el único grupo donde la mayoría es independiente porque no encontró empleo.",
     "casa": "Paola y Marisol trabajan sobre todo en su propia vivienda.",

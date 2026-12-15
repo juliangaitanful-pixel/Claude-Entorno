@@ -16,7 +16,7 @@
 
 ## Grupo 1. Trabaja en su casa
 
-**1.826.811 personas al mes · 30589 casos · 25,3 % del total.** El segmento más grande. Sobre todo mujeres que tienen una tienda, cocinan para vender, cosen o arreglan cosas sin salir de su vivienda, muchas por menos de 30 horas a la semana. Con el campo y los servicios en casas de otros, es el que menos gana.
+**1.826.811 personas al mes · 30589 casos · 25,3 % del total.** El segmento más grande. Sobre todo mujeres que tienen una tienda, cocinan para vender, cosen o arreglan cosas sin salir de su vivienda, muchas por menos de 30 horas a la semana. Es el que menos gana de los siete.
 
 Entran por lo que vende su empresa (Decreto 957): 17 % (315.285 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 83 % (1.511.526 personas, 26042 casos).
 
@@ -28,7 +28,7 @@ Entran por lo que vende su empresa (Decreto 957): 17 % (315.285 personas). Entra
 - El 35 % trabaja menos de 30 horas a la semana, casi el doble que en el total (20 %).
 - El 34 % empezó hace menos de 3 años. Es independiente por tener más independencia (37 %) o un horario más flexible (14 %); el 26 %, porque no encontró empleo.
 - Vive en casa (55 %) o apartamento (42 %), en arriendo (37 %) o propia y pagada (34 %); el 28 % en el casco urbano de otros municipios y el 21 % en zona rural.
-- Le quedan unos 600 mil pesos al mes: el 44 % se queda con menos de medio millón. Las que lo escogieron ganan el doble que las que no encontraron empleo (800 mil frente a 400 mil).
+- Le quedan unos 550 mil pesos al mes: el 44 % se queda con menos de medio millón. Las que lo escogieron ganan el doble que las que no encontraron empleo (800 mil frente a 400 mil).
 - Salud subsidiada (62 %) o contributiva (33 %); no cotiza a pensión (86 %).
 
 ### Ingresos (millones de pesos al mes)
@@ -160,7 +160,7 @@ Entran por lo que vende su empresa (Decreto 957): 44 % (594.551 personas). Entra
 - Lleva mucho tiempo: el 37 % entre 11 y 30 años en lo mismo.
 - Por qué es independiente: más independencia (33 %), no encontró empleo (26 %) o tradición familiar (20 %, tres veces más que en el total).
 - Vive en zona rural (80 %) o en el casco urbano de otros municipios (17 %), sobre todo en Nariño, Cauca y Huila, en casa (91 %) propia y pagada (46 %) o prestada (24 %), en estrato 1 (63 %).
-- Le quedan unos 600 mil pesos al mes; 8 de cada 10 están entre 100 mil y 1,5 millones.
+- Le quedan unos 600 mil pesos al mes; 8 de cada 10 están entre 130 mil y 1,5 millones.
 - Salud subsidiada (90 %); no cotiza a pensión (97 %).
 
 ### Ingresos (millones de pesos al mes)
@@ -431,7 +431,7 @@ Entran por lo que vende su empresa (Decreto 957): 10 % (98.070 personas). Entran
 | | Mínimo | 10 % más bajo | Mediana | 10 % más alto | Máximo |
 |---|---|---|---|---|---|
 | Ganancia | 0,0 | 0,2 | 0,7 | 2,0 | 20,0 |
-| Ventas (1028 casos con dato) | 0,0 | | 1,6 | | 120,0 |
+| Ventas (1028 casos con dato) | 0,1 | | 1,6 | | 120,0 |
 
 Margen de ganancia sobre ventas (1027 casos con ambos datos): mediana 50,0 %, la mitad del grupo entre 36,0 % y 66,7 %.
 
@@ -562,7 +562,7 @@ Entran por lo que vende su empresa (Decreto 957): 2 % (17.149 personas). Entran 
 
 | | Mínimo | 10 % más bajo | Mediana | 10 % más alto | Máximo |
 |---|---|---|---|---|---|
-| Ganancia | 0,0 | 0,4 | 1,0 | 2,0 | 80,0 |
+| Ganancia | 0,0 | 0,5 | 1,0 | 2,0 | 80,0 |
 | Ventas (215 casos con dato) | 0,1 | | 4,0 | | 170,0 |
 
 Margen de ganancia sobre ventas (213 casos con ambos datos): mediana 55,0 %, la mitad del grupo entre 30,0 % y 75,0 %.
@@ -686,14 +686,14 @@ Entran por lo que vende su empresa (Decreto 957): 2 % (11.219 personas). Entran 
 - Es independiente porque no encontró empleo (40 %) o por un horario más flexible (14 %).
 - El 32 % cambiaría su trabajo por un empleo que le pagara lo mismo y con prestaciones.
 - Vive en arriendo (48 %), en estrato 1 o 2 (73 %), en Bogotá (16 %) o Antioquia (11 %).
-- Le quedan unos 600 mil pesos al mes; el 68 % se queda con menos de 1 millón.
+- Le quedan unos 650 mil pesos al mes; el 68 % se queda con menos de 1 millón.
 - Salud subsidiada (69 %); no cotiza a pensión (92 %).
 
 ### Ingresos (millones de pesos al mes)
 
 | | Mínimo | 10 % más bajo | Mediana | 10 % más alto | Máximo |
 |---|---|---|---|---|---|
-| Ganancia | 0,0 | 0,2 | 0,6 | 1,8 | 20,0 |
+| Ganancia | 0,0 | 0,2 | 0,7 | 1,8 | 20,0 |
 | Ventas (168 casos con dato) | 0,1 | | 2,0 | | 60,0 |
 
 Margen de ganancia sobre ventas (168 casos con ambos datos): mediana 57,1 %, la mitad del grupo entre 40,0 % y 83,1 %.

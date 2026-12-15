@@ -58,7 +58,7 @@ PORTADA = {
 GRUPOS = {
     1: {
         "nombre": "Trabaja en su casa",
-        "resumen": "El segmento más grande. Sobre todo mujeres que tienen una tienda, cocinan para vender, cosen o arreglan cosas sin salir de su vivienda, muchas por menos de 30 horas a la semana. Con el campo y los servicios en casas de otros, es el que menos gana.",
+        "resumen": "El segmento más grande. Sobre todo mujeres que tienen una tienda, cocinan para vender, cosen o arreglan cosas sin salir de su vivienda, muchas por menos de 30 horas a la semana. Es el que menos gana de los siete.",
         "persona_nombre": "Gloria",
         "gancho": "Atiende la tienda o cocina para vender desde su casa, entre las tareas del hogar.",
         "persona": [
@@ -68,7 +68,7 @@ GRUPOS = {
             "El 35 % trabaja menos de 30 horas a la semana, casi el doble que en el total (20 %).",
             "El 34 % empezó hace menos de 3 años. Es independiente por tener más independencia (37 %) o un horario más flexible (14 %); el 26 %, porque no encontró empleo.",
             "Vive en casa (55 %) o apartamento (42 %), en arriendo (37 %) o propia y pagada (34 %); el 28 % en el casco urbano de otros municipios y el 21 % en zona rural.",
-            "Le quedan unos 600 mil pesos al mes: el 44 % se queda con menos de medio millón. Las que lo escogieron ganan el doble que las que no encontraron empleo (800 mil frente a 400 mil).",
+            "Le quedan unos 550 mil pesos al mes: el 44 % se queda con menos de medio millón. Las que lo escogieron ganan el doble que las que no encontraron empleo (800 mil frente a 400 mil).",
             "Salud subsidiada (62 %) o contributiva (33 %); no cotiza a pensión (86 %).",
         ],
         "advertencias": [
@@ -90,7 +90,7 @@ GRUPOS = {
             "Lleva mucho tiempo: el 37 % entre 11 y 30 años en lo mismo.",
             "Por qué es independiente: más independencia (33 %), no encontró empleo (26 %) o tradición familiar (20 %, tres veces más que en el total).",
             "Vive en zona rural (80 %) o en el casco urbano de otros municipios (17 %), sobre todo en Nariño, Cauca y Huila, en casa (91 %) propia y pagada (46 %) o prestada (24 %), en estrato 1 (63 %).",
-            "Le quedan unos 600 mil pesos al mes; 8 de cada 10 están entre 100 mil y 1,5 millones.",
+            "Le quedan unos 600 mil pesos al mes; 8 de cada 10 están entre 130 mil y 1,5 millones.",
             "Salud subsidiada (90 %); no cotiza a pensión (97 %).",
         ],
         "advertencias": [
@@ -176,7 +176,7 @@ GRUPOS = {
             "Es independiente porque no encontró empleo (40 %) o por un horario más flexible (14 %).",
             "El 32 % cambiaría su trabajo por un empleo que le pagara lo mismo y con prestaciones.",
             "Vive en arriendo (48 %), en estrato 1 o 2 (73 %), en Bogotá (16 %) o Antioquia (11 %).",
-            "Le quedan unos 600 mil pesos al mes; el 68 % se queda con menos de 1 millón.",
+            "Le quedan unos 650 mil pesos al mes; el 68 % se queda con menos de 1 millón.",
             "Salud subsidiada (69 %); no cotiza a pensión (92 %).",
         ],
         "advertencias": [
@@ -217,7 +217,7 @@ CONCLUSIONES = [
 ]
 
 COMPARA = {
-    "ganancia": "Fabián, en su local, tiene la mediana más alta (1,5 millones); Gloria, Ramiro y Luz Marina, las más bajas (600 mil).",
+    "ganancia": "Fabián, en su local, tiene la mediana más alta (1,5 millones); Gloria, en su casa, la más baja (550 mil).",
     "mujeres": "Solo en la casa y en las casas de otros son mayoría las mujeres.",
     "necesidad": "Jhon, en su vehículo, es el que más llegó porque no encontró empleo; Fabián, el que menos.",
     "arriendo": "Casi la mitad vive en arriendo en la calle, en el local y en casas de otros; en el campo, solo el 11 %.",

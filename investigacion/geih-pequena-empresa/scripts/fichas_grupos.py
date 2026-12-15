@@ -87,7 +87,7 @@ def main():
             "ventas_mes_max": ven[okv].max() if okv.any() else np.nan,
             "medoide_fila": medoide,
         })
-    fichas = pd.DataFrame(filas).round(1)
+    fichas = pd.DataFrame(filas).round(3)  # plata en millones con precisión de mil pesos
     pesos = pd.DataFrame(pesos).round(3).sort_values(["grupo", "peso"], ascending=[True, False])
     fichas.to_csv(SALIDA / f"{PREFIJO}_fichas.csv", index=False)
     pesos.to_csv(SALIDA / f"{PREFIJO}_pesos_variables.csv", index=False)
