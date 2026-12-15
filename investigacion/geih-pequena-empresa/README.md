@@ -149,6 +149,8 @@ El detalle por actividad (CIIU) está en `resultados/umbral_ganancia_pequena.csv
 
 Variables clave de la salida: `posicion`, `sector_decreto_957`, `ventas_anuales`, `ventas_anuales_uvt`, `costos_anuales`, `margen_observado`, `tamano_ventas`, `ganancia_anual`, `ganancia_anual_uvt`, `ingreso_anual_estimado`, `tamano_uvt` y `tamano_personas`. Además, para caracterizar el negocio: `P3271` (sexo), `P6040` (edad), `P3042` (nivel educativo), `P3067`/`P3562` (registro en Cámara de Comercio/RUT del negocio propio), `P6775` (lleva contabilidad), `P6880` (lugar de trabajo) y `DPTO`.
 
+Ventas y gastos del negocio en las fichas (`scripts/extras_grupos.py`, clave `gastos`): `P3057` (ventas o ingresos totales del mes pasado) y `P3058S1`–`P3058S5` (lo que pagó el mes anterior para el funcionamiento del negocio: salarios u honorarios; insumos o mercancía; arriendo del local; servicios básicos; transporte, mantenimiento y alquiler de equipos). Según el diccionario del DANE solo se preguntan si `P3056 = 1` (tiene negocio de producción, comercio o servicios, a lo que se llega con `P6765 = 7`); a quien trabaja por honorarios, por obra o en su oficio no se le preguntan, sea patrón o cuenta propia. Se muestran la mediana del gasto mensual, la mediana de gasto por cada 100 pesos de ventas y el reparto del gasto (suma ponderada de cada rubro sobre el gasto total del grupo). Con menos de 5 encuestados con dato no se dan cifras.
+
 ## Agrupación natural de las personas (primera propuesta, 2025)
 
 `scripts/agrupar_pequena.py` agrupa las 202 personas (16.403 al mes) del universo aceptado

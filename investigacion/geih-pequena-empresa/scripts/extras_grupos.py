@@ -7,6 +7,10 @@ diccionario de datos del DANE, GEIH 2025, catálogo 853 de microdatos):
   P6775  el negocio lleva contabilidad o libro de registro diario
   P5000  cuartos del hogar     P5010  cuartos donde duermen
   P5140  arriendo que paga / P5130  arriendo que estima pagaría si la vivienda no es arrendada
+  P3057  ventas o ingresos totales del negocio el mes pasado (solo si P3056 = 1: tiene negocio de
+         producción, comercio o servicios)
+  P3058S1-S5  cuánto pagó el mes anterior para el funcionamiento del negocio: salarios u honorarios;
+         insumos o mercancía; arriendo del local; servicios básicos; transporte, mantenimiento y alquiler de equipos
   P1805  si le ofrecieran un empleo asalariado ganando lo mismo y con prestaciones, ¿aceptaría?
 
 Salida: resultados/{PREFIJO}_extras.json
@@ -23,7 +27,7 @@ PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agrupar_pequena import CRUDO, LLAVE_P, SALIDA  # noqa: E402
 
-COLS = {"caracteristicas": ["P6080"], "ocupados": ["P6990", "P9450", "P6775", "P1805"],
+COLS = {"caracteristicas": ["P6080"], "ocupados": ["P6990", "P9450", "P6775", "P1805", "P3056", "P3057"] + [f"P3058S{i}" for i in range(1, 6)],
         "hogar": ["P5090", "P5000", "P5010", "P5130", "P5140"] + [f"P5222S{i}" for i in range(1, 11)]}
 
 SI_NO = {1: "Sí", 2: "No", 9: "No sabe"}
@@ -57,6 +61,33 @@ def base():
                 x = x.merge(m, on=LLAVE_P, how="left")
         ex.append(x)
     return p.merge(pd.concat(ex), on=LLAVE_P + ["mes_encuesta"], how="left")
+
+
+GASTOS = {1: "Salarios u honorarios", 2: "Insumos o mercancía", 3: "Arriendo del local, bodega o sitio",
+          4: "Agua, luz, gas, teléfono e internet", 5: "Transporte, mantenimiento y alquiler de equipos"}
+
+
+def pesos(v):
+    v = pd.to_numeric(v.astype(str).str.strip().replace({"": None, "nan": None}), errors="coerce")
+    return v.where(~v.isin([98, 99]))
+
+
+def gastos(x):
+    """Ventas y gastos del mes pasado, solo para quien tiene negocio de producción, comercio o servicios (P3056 = 1)."""
+    cols = [f"P3058S{i}" for i in GASTOS]
+    g = pd.DataFrame({c: pesos(x[c]) for c in cols + ["P3057"]}, index=x.index)
+    tot = g[cols].sum(axis=1, min_count=1)
+    ok = tot.notna() & (tot > 0)
+    w = x["w"]
+    W = (tot[ok] * w[ok]).sum()
+    ven = g["P3057"].where(g["P3057"] > 0)
+    return {"nombre": "Cuánto vende y en qué gasta su negocio",
+            "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+            "casos": int(ok.sum()), "casos_ventas": int(ven.notna().sum()),
+            "ventas_mediana": mediana(ven / 1e6, w), "gasto_mediana": mediana(tot.where(ok) / 1e6, w),
+            "gasto_pct_ventas": mediana((tot / ven * 100).where(ok), w),
+            "filas": sorted([{"cat": e, "pct": round(float((g.loc[ok, f"P3058S{i}"].fillna(0) * w[ok]).sum() / W * 100), 1) if W else 0,
+                              "casos": int((g.loc[ok, f"P3058S{i}"] > 0).sum())} for i, e in GASTOS.items()], key=lambda f: -f["pct"])}
 
 
 def mediana(v, w):
@@ -105,6 +136,7 @@ def resumen(x):
                   "mediana": mediana(x[{"cuartos": "P5000", "dormitorios": "P5010"}[k]], x["w"]),
                   "filas": [{"cat": c, "pct": round(r.p / Wc * 100, 1), "casos": int(r.casos)}
                             for c, r in sorted(t.iterrows(), key=lambda kv: orden.get(kv[0], 9))]}
+    out["gastos"] = gastos(x)
     arr = x["P5140"].where(x["P5140"] > 1000).fillna(x["P5130"].where(x["P5130"] > 1000)) / 1e6
     paga = x["P5140"] > 1000
     out["arriendo"] = {"nombre": "Lo que vale su vivienda en arriendo",
@@ -124,6 +156,7 @@ def main():
         r = res[g]
         print(g, "| etnia:", r["etnia"]["filas"][:2], "| arl:", r["arl"]["filas"][0], "| caja:", r["caja"]["filas"][0],
               "| conta:", r["contabilidad"]["filas"][0], r["contabilidad"]["responden"], "| prod:", [(f["cat"][:12], f["pct"]) for f in r["productos"]["filas"][:4]],
+              "| gastos:", r["gastos"]["casos"], r["gastos"]["ventas_mediana"], r["gastos"]["gasto_mediana"], [(f["cat"][:10], f["pct"]) for f in r["gastos"]["filas"]],
               "| cuartos:", r["cuartos"]["mediana"], "dorm:", r["dormitorios"]["mediana"], "| arriendo:", r["arriendo"]["mediana"],
               r["arriendo"]["mediana_paga"], r["arriendo"]["mediana_estima"], "| asal:", r["asalariado"]["filas"][:2])
 

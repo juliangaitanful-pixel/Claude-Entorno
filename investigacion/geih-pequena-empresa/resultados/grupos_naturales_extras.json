@@ -198,6 +198,42 @@
     }
    ]
   },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 59,
+   "casos_ventas": 59,
+   "ventas_mediana": 225.0,
+   "gasto_mediana": 133.5,
+   "gasto_pct_ventas": 81.2,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 49.8,
+     "casos": 54
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 37.9,
+     "casos": 58
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 5.9,
+     "casos": 43
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 4.8,
+     "casos": 42
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 1.6,
+     "casos": 56
+    }
+   ]
+  },
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
@@ -398,6 +434,42 @@
     }
    ]
   },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 37,
+   "casos_ventas": 37,
+   "ventas_mediana": 160.0,
+   "gasto_mediana": 80.7,
+   "gasto_pct_ventas": 50.153000000000006,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 54.2,
+     "casos": 35
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 31.0,
+     "casos": 36
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 7.2,
+     "casos": 21
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 5.0,
+     "casos": 34
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 2.6,
+     "casos": 37
+    }
+   ]
+  },
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
@@ -593,6 +665,42 @@
     }
    ]
   },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 2,
+   "casos_ventas": 2,
+   "ventas_mediana": 160.0,
+   "gasto_mediana": 150.0,
+   "gasto_pct_ventas": 93.75,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 98.5,
+     "casos": 2
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 1.5,
+     "casos": 1
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 0.0,
+     "casos": 1
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 0.0,
+     "casos": 1
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 0.0,
+     "casos": 0
+    }
+   ]
+  },
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
@@ -785,6 +893,42 @@
      "cat": "3",
      "pct": 10.2,
      "casos": 4
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 19,
+   "casos_ventas": 19,
+   "ventas_mediana": 164.0,
+   "gasto_mediana": 110.0,
+   "gasto_pct_ventas": 90.25,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 59.7,
+     "casos": 18
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 26.8,
+     "casos": 18
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 8.3,
+     "casos": 13
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 3.1,
+     "casos": 19
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 2.1,
+     "casos": 17
     }
    ]
   },
@@ -1003,6 +1147,42 @@
     }
    ]
   },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 13,
+   "casos_ventas": 13,
+   "ventas_mediana": 300.0,
+   "gasto_mediana": 234.0,
+   "gasto_pct_ventas": 93.93333333333334,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 92.5,
+     "casos": 13
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 3.9,
+     "casos": 6
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 2.8,
+     "casos": 11
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 0.5,
+     "casos": 6
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 0.3,
+     "casos": 9
+    }
+   ]
+  },
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
@@ -1205,6 +1385,42 @@
      "cat": "4 o más",
      "pct": 11.6,
      "casos": 2
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 19,
+   "casos_ventas": 20,
+   "ventas_mediana": 200.0,
+   "gasto_mediana": 112.0,
+   "gasto_pct_ventas": 81.773,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 54.7,
+     "casos": 18
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 35.4,
+     "casos": 18
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 6.2,
+     "casos": 13
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 2.4,
+     "casos": 16
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 1.2,
+     "casos": 17
     }
    ]
   },
@@ -1420,6 +1636,42 @@
      "cat": "4 o más",
      "pct": 12.3,
      "casos": 23
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 149,
+   "casos_ventas": 150,
+   "ventas_mediana": 190.0,
+   "gasto_mediana": 123.5,
+   "gasto_pct_ventas": 81.773,
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 56.0,
+     "casos": 140
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 31.9,
+     "casos": 142
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 5.3,
+     "casos": 113
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 4.8,
+     "casos": 99
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 1.9,
+     "casos": 139
     }
    ]
   },
