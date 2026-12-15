@@ -7,6 +7,7 @@ import json
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -55,6 +56,14 @@ def limpia(c):
 def pct_total_area(a, col, cat):
     t = a[(a.grupo == "Total") & (a.variable == col) & (a.categoria == str(cat))]
     return float(t.pct_grupo.iloc[0]) if len(t) else None
+
+
+def precision(sub):
+    """Coeficiente de variación del total de personas: aproximación con hogares-mes como conglomerados."""
+    est = sub["w"].sum()
+    y = sub.groupby([sub["mes_encuesta"], sub["DIRECTORIO"]])["w"].sum()
+    cv = float(np.sqrt((y ** 2).sum()) / est)
+    return {"cv": round(cv * 100, 1), "inf": int(round(est * (1 - 1.96 * cv), -2)), "sup": int(round(est * (1 + 1.96 * cv), -2))}
 
 
 def main():
@@ -111,6 +120,7 @@ def main():
             "sitio": ctx("Personas en el sitio de trabajo (P3069)", P3069, 6),
             "segundo": float(y[(y.variable == "Tiene segundo trabajo (P7040)") & (y.categoria == "1")].pct_grupo.sum()),
             "nopago": nopago,
+            "precision": precision(sub),
         })
     ok = pers["ganancia_anual"].notna()
     gan = (pers.loc[ok, "ganancia_anual"] / 12 / 1e6).to_numpy()
@@ -118,7 +128,7 @@ def main():
     acum = pers.loc[ok, "w"].to_numpy()[orden].cumsum()
     datos = {"total": int(round(total)), "casos": int(len(pers)), "umbral": UMBRAL, "grupos": grupos,
              "independientes": TOTAL_INDEPENDIENTES_2025, "ganancia_mediana_total": float(gan[orden][acum.searchsorted(acum[-1] / 2)]),
-             "conclusiones": CONCLUSIONES, "compara": COMPARA}
+             "precision": precision(pers), "conclusiones": CONCLUSIONES, "compara": COMPARA}
     OUT.mkdir(exist_ok=True)
     plantilla = (Path(__file__).resolve().parent / "fichas_detalle_plantilla.html").read_text()
     (OUT / "detalle.html").write_text(plantilla.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))

@@ -168,6 +168,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <li><b>Los grupos.</b> Comparamos a los <span class="cs"></span> entrevistados en 30 preguntas (empleados, sector, vivienda, impuestos, motivo para ser independiente, entre otras) y un programa los juntó según qué tanto se parecen. No hay fronteras tajantes: los seis grupos son la mejor separación que encontramos, pero es una separación débil, y por eso son retratos para entender perfiles, no conteos exactos.</li>
 <li><b>Persona tipo.</b> Hernán, Andrés, Carlos, Jorge, Álvaro y Laura no existen: cada uno es un retrato armado con lo más frecuente en cada pregunta de su grupo. Cuando ninguna respuesta tiene mayoría, damos el porcentaje o decimos "muchos".</li>
 <li><b>Ganancia, ventas y margen.</b> Ganancia es lo que la persona dice que se ganó en el mes, no la utilidad contable de su empresa; muchos dueños reportan lo que retiran para su casa. Ventas es lo que dice que vendió su negocio. Margen: de cada 100 pesos que vende, cuántos le quedan como ganancia. Todo va en millones de pesos al mes.</li>
+<li><b>Margen de error.</b> El DANE mide la precisión con el coeficiente de variación: menos de 5 % es precisa, de 5 % a 10 % aceptable, de 10 % a 15 % hay que usarla con cautela y más de 15 % no es confiable. El total de <span class="tt"></span> tiene <span id="cvt"></span>; el tamaño de cada grupo pasa del 15 %, así que es solo un orden de magnitud. Es una aproximación nuestra: la base pública no trae todos los datos del diseño de la encuesta, y el margen real puede ser algo mayor.</li>
 <li><b>Mediana.</b> Es el valor del medio: la mitad del grupo está por encima y la otra mitad por debajo.</li>
 <li><b>Actividad y ocupación.</b> Son las categorías (CIIU para la actividad de la empresa, CIUO para el oficio) en que el DANE clasifica lo que la persona describió que hace.</li>
 <li><b>Ciudades.</b> Las 23 ciudades principales son las capitales y áreas metropolitanas donde la encuesta tiene muestra propia; el resto aparece como "otras ciudades y zonas rurales".</li>
@@ -208,6 +209,7 @@ document.querySelectorAll('.tt').forEach(e=>e.textContent=n(D.total));
 document.querySelectorAll('.cs').forEach(e=>e.textContent=D.casos);
 $('#lead').textContent='Los contamos con la encuesta de hogares de 2025 y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.';
 $('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>6</b><span>grupos, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>entrevistados de la encuesta de hogares del DANE</span></div></div>`;
+$('#cvt').textContent=`${n(D.precision.cv,1)} % (podrían ser entre ${n(D.precision.inf)} y ${n(D.precision.sup)})`;
 $('#pocos').textContent=`En un mes típico de 2025 había en Colombia unos ${n(D.independientes/1e6,1)} millones de patrones y trabajadores independientes. Solo ${n(D.total)} (el ${n(D.total/D.independientes*100,2)} %) tienen un negocio del tamaño de una pequeña empresa. Los demás venden menos o no reportan ventas.`;
 
 const prop=(i,col)=>[
@@ -240,6 +242,7 @@ const fuerza=p=>p>=.5?'separa mucho':p>=.2?'separa bastante':p>=.1?'separa algo'
 const SECT={'Manufactura, construcción o agro':'industria, construcción o agro','Servicios':'servicios','Comercio':'comercio'};
 const TEN={'Propia y pagada':'vive en vivienda propia y pagada','En arriendo':'vive en arriendo','Propia, la están pagando':'está pagando su vivienda','Usufructo (prestada)':'vive en vivienda prestada'};
 const empFr=c=>c.startsWith('Trabaja solo')?'trabaja solo, sin empleados':c.startsWith('Patrón')?'es patrón sin empleados pagados':'tiene '+c.toLowerCase();
+const nivel=c=>c<5?'precisa según el DANE':c<10?'aceptable según el DANE':c<=15?'el DANE pide usarla con cautela':'el DANE no la considera confiable; tómala como orden de magnitud';
 const caso=k=>k===1?'1 entrevistado':k+' entrevistados';
 const frag=k=>k<=2?`<span class="frag">dato frágil: ${caso(k)}</span>`:'';
 const V=(g,s)=>g.variables.find(v=>v.nombre.startsWith(s));
@@ -286,7 +289,7 @@ const tarjetas=(g,i)=>{
   <div class="q"><h4>Segundo trabajo</h4><p>Además de su negocio, ¿tenía la semana pasada otro trabajo?</p><p class="dom"><b>${n(g.segundo)} %</b> sí tiene otro trabajo</p></div>`},
  {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:23px">Las tres preguntas en que más se diferencia de los otros cinco grupos</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
   b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
- {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p>
+ {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p><div class="facts"><div><b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b><span>Rango probable. Margen de error ${n(g.precision.cv,0)} %: ${nivel(g.precision.cv)}.</span></div></div>
   <div class="facts"><div><b>${n(g.por_ventas)} personas</b><span>están aquí por lo que vende su empresa</span></div><div><b>${n(g.por_ganancia)} personas</b><span>están aquí por lo que ganan, porque no reportaron ventas</span></div></div>`,
   b:`<h3>Cautelas</h3><ul class="warn">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
  ];
