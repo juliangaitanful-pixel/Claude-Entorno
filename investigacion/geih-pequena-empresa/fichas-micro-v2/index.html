@@ -638,7 +638,10 @@ hoja.addEventListener('click',e=>{if(e.target===hoja)cerrar()});
 const mb=$('#mb'),menu=$('#menu');
 const abrir=on=>{menu.classList.toggle('on',on);mb.setAttribute('aria-expanded',on)};
 mb.addEventListener('click',()=>abrir(!menu.classList.contains('on')));
-menu.addEventListener('click',e=>{if(e.target.closest('a')){abrir(false);if(e.target.closest('a').getAttribute('href')==='#metodo')$('#metodo').open=true}});
+menu.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href'),t=h&&h[0]==='#'&&document.querySelector(h);
+ menu.style.transition='none';abrir(false);void menu.offsetHeight;menu.style.transition='';if(!t)return;e.preventDefault();
+ if(h==='#metodo')t.open=true;history.pushState(null,'',h);
+ requestAnimationFrame(()=>t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}))});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){abrir(false);if(hoja.classList.contains('on'))cerrar()}});
 
 const totalDe=(s,cat)=>{for(const g of D.grupos){const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);if(f)return f.tot}return null};
