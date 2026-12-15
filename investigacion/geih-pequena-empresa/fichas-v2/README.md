@@ -14,7 +14,7 @@
 
 **6.350 personas al mes · 63 casos · 41,7 % del total.** Dueños de fábricas, talleres, constructoras y fincas con empleados. Tienen registro mercantil, salud contributiva y la mayoría cotiza a pensión y paga renta, pero son los que menos se llevan al mes de los tres.
 
-Entran por ventas (Decreto 957): 6.350 personas. Entran por ganancia, sin ventas reportadas: 0 (0 casos).
+Todos entran por lo que vende su empresa (Decreto 957); el 100 % son patrones, dueños de la empresa.
 
 ### Persona tipo: Fernando (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -94,16 +94,18 @@ Margen de ganancia sobre ventas (63 casos con ambos datos): mediana 5,0 %, la mi
 | 1323 · Director de empresa de construcción | 6,9 % | 2 |
 | 2142 · Ingeniero civil | 5,7 % | 10 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
 | Bogotá | 40,0 % | 6 |
 | Medellín y área metropolitana | 29,4 % | 13 |
-| Otras ciudades y zonas rurales | 11,5 % | 9 |
+| Otro municipio, en el casco urbano | 9,7 % | 6 |
 | Cali y área metropolitana | 6,4 % | 3 |
 | Bucaramanga y área metropolitana | 4,8 % | 3 |
 | Pereira y área metropolitana | 2,3 % | 8 |
+| Otro municipio, en zona rural (centro poblado o campo) | 1,8 % | 3 |
+| Cúcuta y área metropolitana | 1,5 % | 2 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -123,10 +125,10 @@ Tiene un segundo trabajo (P7040): 5,9 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 57,5 % | 58,9 % | 5,3 |
-| Lavar o planchar ropa | 19,2 % | 20,7 % | 2,7 |
 | Limpiar la casa | 48,4 % | 38,8 % | 4,7 |
-| Cuidar niños menores de 5 | 10,3 % | 14,3 % | 21,8 |
+| Lavar o planchar ropa | 19,2 % | 20,7 % | 2,7 |
 | Ayudar con tareas escolares | 17,5 % | 9,2 % | 6,3 |
+| Cuidar niños menores de 5 | 10,3 % | 14,3 % | 21,8 |
 | Voluntariado | 6,6 % | 2,8 % |  |
 
 ### Lo que todavía no me convence
@@ -140,7 +142,7 @@ Tiene un segundo trabajo (P7040): 5,9 %.
 
 **4.684 personas al mes · 81 casos · 30,7 % del total.** Dueños de almacenes, distribuidoras, restaurantes, colegios y otras empresas de servicios con empleados. Casi la mitad montó su propia empresa, muchos con socios, y es el segmento donde más gente gana más de 40 millones al mes.
 
-Entran por ventas (Decreto 957): 4.684 personas. Entran por ganancia, sin ventas reportadas: 0 (0 casos).
+Todos entran por lo que vende su empresa (Decreto 957); el 100 % son patrones, dueños de la empresa.
 
 ### Persona tipo: Mauricio (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -220,16 +222,18 @@ Margen de ganancia sobre ventas (79 casos con ambos datos): mediana 7,5 %, la mi
 | 5223 · Vendedor de almacén | 6,2 % | 5 |
 | 1221 · Director de ventas | 5,9 % | 3 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
 | Medellín y área metropolitana | 28,6 % | 9 |
-| Otras ciudades y zonas rurales | 20,3 % | 14 |
+| Otro municipio, en el casco urbano | 20,0 % | 12 |
 | Bogotá | 18,7 % | 3 |
 | Cali y área metropolitana | 10,8 % | 4 |
 | Barranquilla y área metropolitana | 3,1 % | 2 |
 | Bucaramanga y área metropolitana | 2,8 % | 4 |
+| Villavicencio | 2,7 % | 4 |
+| Pasto | 2,1 % | 8 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -249,11 +253,11 @@ Tiene un segundo trabajo (P7040): 0,8 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 61,8 % | 58,9 % | 6,9 |
-| Lavar o planchar ropa | 26,8 % | 20,7 % | 3,1 |
 | Limpiar la casa | 34,6 % | 38,8 % | 5,9 |
+| Lavar o planchar ropa | 26,8 % | 20,7 % | 3,1 |
 | Cuidar niños menores de 5 | 17,9 % | 14,3 % | 44,7 |
-| Cuidar enfermos o adultos mayores | 0,1 % | 0,0 % | 14,0 |
 | Ayudar con tareas escolares | 3,7 % | 9,2 % | 5,7 |
+| Cuidar enfermos o adultos mayores | 0,1 % | 0,0 % | 14,0 |
 
 ### Lo que todavía no me convence
 
@@ -265,7 +269,7 @@ Tiene un segundo trabajo (P7040): 0,8 %.
 
 **4.207 personas al mes · 48 casos · 27,6 % del total.** Profesionales que cobran por honorarios y comerciantes o personas de oficio que trabajan sin empleados. Casi ninguno reporta ventas: están aquí porque ganan tanto como el dueño de una pequeña empresa. Son los que más ganan y los que menos pagan renta.
 
-Entran por ventas (Decreto 957): 483 personas. Entran por ganancia, sin ventas reportadas: 3.724 (40 casos).
+Entran por lo que vende su empresa (Decreto 957): 11 % (483 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 89 % (3.724 personas, 40 casos).
 
 ### Persona tipo: Ricardo (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -276,7 +280,7 @@ Entran por ventas (Decreto 957): 483 personas. Entran por ganancia, sin ventas r
 - Lleva de 6 a 10 años (41 %) o de 11 a 20 (34 %) trabajando así.
 - Ganancia mediana de 25 millones de pesos al mes: el 68 % se lleva entre 20 y 40. Casi ninguno dice cuánto vende (8 de 48).
 - No pagó impuesto de renta (69 %) y en su hogar no hay ni tarjeta de crédito ni crédito de vivienda (53 %). Sí paga impuesto de vehículo (76 %).
-- Vive en casa (65 %), muchos en estrato 4 (29 %), fuera de las 23 ciudades principales (33 %) o en Bogotá (25 %).
+- Vive en casa (65 %), muchos en estrato 4 (29 %), en Bogotá (25 %) o en otros municipios (33 %): 23 % en el casco urbano y 10 % en zona rural.
 
 ### Ingresos (millones de pesos al mes)
 
@@ -346,16 +350,18 @@ Margen de ganancia sobre ventas (8 casos con ambos datos): mediana 2,3 %, la mit
 | 5211 · Vendedor de puesto de mercado | 7,4 % | 1 |
 | 1420 · Gerente de comercio | 7,1 % | 5 |
 
-### Dónde están: ciudad (AREA)
+### Dónde vive: ciudad, otro municipio o zona rural (AREA y CLASE)
 
 | | % del grupo | Casos |
 |---|---|---|
-| Otras ciudades y zonas rurales | 33,3 % | 11 |
 | Bogotá | 25,2 % | 3 |
+| Otro municipio, en el casco urbano | 23,1 % | 6 |
 | Medellín y área metropolitana | 18,1 % | 3 |
+| Otro municipio, en zona rural (centro poblado o campo) | 10,2 % | 5 |
 | Cali y área metropolitana | 6,2 % | 3 |
 | Villavicencio | 4,4 % | 8 |
 | Bucaramanga y área metropolitana | 2,9 % | 3 |
+| Cartagena | 2,2 % | 2 |
 
 ### Cuántas personas hay en su sitio de trabajo (P3069)
 
@@ -375,8 +381,8 @@ Tiene un segundo trabajo (P7040): 8,7 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 57,7 % | 58,9 % | 5,5 |
-| Lavar o planchar ropa | 16,3 % | 20,7 % | 3,3 |
 | Limpiar la casa | 29,1 % | 38,8 % | 3,5 |
+| Lavar o planchar ropa | 16,3 % | 20,7 % | 3,3 |
 | Cuidar niños menores de 5 | 16,2 % | 14,3 % | 15,1 |
 | Ayudar con tareas escolares | 2,8 % | 9,2 % | 2,0 |
 | Trabajo comunitario | 0,5 % | 0,1 % |  |

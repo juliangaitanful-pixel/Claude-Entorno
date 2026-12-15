@@ -81,7 +81,7 @@ GRUPOS = {
             "Lleva de 6 a 10 años (41 %) o de 11 a 20 (34 %) trabajando así.",
             "Ganancia mediana de 25 millones de pesos al mes: el 68 % se lleva entre 20 y 40. Casi ninguno dice cuánto vende (8 de 48).",
             "No pagó impuesto de renta (69 %) y en su hogar no hay ni tarjeta de crédito ni crédito de vivienda (53 %). Sí paga impuesto de vehículo (76 %).",
-            "Vive en casa (65 %), muchos en estrato 4 (29 %), fuera de las 23 ciudades principales (33 %) o en Bogotá (25 %).",
+            "Vive en casa (65 %), muchos en estrato 4 (29 %), en Bogotá (25 %) o en otros municipios (33 %): 23 % en el casco urbano y 10 % en zona rural.",
         ],
         "advertencias": [
             "Junta a dos perfiles que en la versión 1 estaban separados: profesionales por honorarios (56 %) y comerciantes o personas de oficio (44 %). Por separado eran muy frágiles.",
