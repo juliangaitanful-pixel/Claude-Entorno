@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Personas de la pequeña empresa</title>
-<meta name="claude:search" content="Seis user personas de dueños de pequeña empresa en Colombia, armadas con la Gran Encuesta Integrada de Hogares 2025. Cada persona tiene un mazo de tarjetas que se voltean con su historia, su negocio, cuánto gana, cómo vive, lo que la distingue y qué tan sólido es el retrato. Incluye explicación del método, comparación de los seis grupos y conclusiones, con menú fijo y vista para celular.">
+<meta name="claude:search" content="Seis user personas de dueños de pequeña empresa en Colombia, armadas con la Gran Encuesta Integrada de Hogares 2025. Cada persona tiene un mazo de tarjetas que se voltean con su historia, su negocio, cuánto le queda al mes, cómo vive, lo que la distingue y qué tan sólido es el retrato. Incluye explicación del método, comparación de los seis grupos y conclusiones, con menú fijo y vista para celular.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -464,11 +464,11 @@ const tarjetas=(g,i)=>{
   [kv({filas:g.oficio}),`<div class="q"><h4>Ocupación que declara</h4><p>Así clasificó el DANE (clasificación CIUO) el oficio que la persona dijo tener.</p>${g.oficio.slice(0,4).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>`],
   ...[['Forma de trabajo',3],['Dónde trabaja',4],['Horas',5],['Quién decide',3],['Por qué es independiente',4],['Años en el negocio',5],['Registro mercantil',3]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
   [kv(X(g,'asalariado')),preguntaX(X(g,'asalariado'),2)],[kv(X(g,'contabilidad')),preguntaX(X(g,'contabilidad'),3)]])}`},
- {t:'Cuánto gana',a:`<span class="lbl">Cuánto gana</span><div class="big sm">${n(G.mediana)} millones</div><p class="say">de pesos al mes se lleva el dueño típico del grupo</p><p class="alt">La mitad del grupo gana más y la otra mitad menos (mediana).</p>
+ {t:'Cuánto le queda al mes',a:`<span class="lbl">Cuánto le queda al mes</span><div class="big sm">${n(G.mediana)} millones</div><p class="say">al mes le quedan al dueño típico (mediana)</p><p class="alt">Lo que le quedó de su negocio o su trabajo, ya pagados los gastos. No son las ventas.</p>
   ${(()=>{const M=Math.max(G.p90*1.15,1),q=x=>Math.min(100,x/M*100);return `<div class="strip" role="img" aria-label="8 de cada 10 ganan entre ${n(G.p10,1)} y ${n(G.p90,1)} millones al mes; la mediana es ${n(G.mediana,1)}"><span class="ax"></span><span class="bd" style="left:${q(G.p10)}%;width:${q(G.p90)-q(G.p10)}%"></span><span class="md" style="left:${q(G.mediana)}%"></span></div><div class="stl"><span>${n(G.p10,G.p10%1?1:0)} M</span><span>8 de cada 10 están aquí</span><span>${n(G.p90,G.p90%1?1:0)} M</span></div>`})()}
-  <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${n(g.ventas.mediana)} millones al mes</b><span>Mediana; dato de ${g.ventas.casos} de los ${g.casos} entrevistados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${g.ventas.casos} de ${g.casos} entrevistados dijeron cuánto venden.</span></div>`}
+  <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${n(g.ventas.mediana)} millones al mes</b><span>Mediana de ${g.ventas.casos} de ${g.casos} entrevistados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${g.ventas.casos} de ${g.casos} entrevistados dijeron cuánto venden.</span></div>`}
   ${conMargen?`<div><b>De cada 100 pesos que vende, le quedan unos ${n(g.margen.mediana)}</b><span>Margen de ganancia mediano.</span></div>`:''}</div>`,
-  b:`<h3>Cuánto gana y qué tiene</h3><p style="font-size:14px">Ganancia de la persona al mes, en millones de pesos. Es lo que dice que se ganó, no la utilidad contable de la empresa.</p>
+  b:`<h3>Cuánto le queda al mes y qué tiene</h3><p style="font-size:14px">En millones de pesos al mes. Lo que dice que le quedó el mes pasado de su negocio o su trabajo, después de pagar los gastos. Si trabaja solo, es lo que le entra. Si es patrón, es la ganancia del negocio que declara como suya. No son las ventas. La mitad del grupo recibe más que la mediana y la otra mitad menos.</p>
   <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
   <div class="rl"><span>El que más gana</span><b>${n(G.max,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>Mediana (el del medio)</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b><span>El que menos gana</span><b>${n(G.min,1)}</b></div>
   ${conVentas?`<p style="font-size:14px">Ventas de la empresa: la que más vende, ${n(g.ventas.max)} millones al mes; la que menos, ${n(g.ventas.min)} (${g.ventas.casos} entrevistados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} entrevistados las reportan; no alcanza para dar una cifra.</p>`}
@@ -516,7 +516,7 @@ const tablero=(g,i)=>{
  </div>
  <div class="kpis">
   <div class="pn kpi"><b>${n(g.personas)}</b><span>personas en un mes típico de 2025; podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</span></div>
-  <div class="pn kpi"><b>${n(G.mediana)} M</b><span>de pesos al mes se lleva el dueño típico (mediana; total: ${n(D.ganancia_mediana_total)} M)</span></div>
+  <div class="pn kpi"><b>${n(G.mediana)} M</b><span>de pesos al mes le quedan al dueño típico (mediana; total: ${n(D.ganancia_mediana_total)} M)</span></div>
   <div class="pn kpi">${conVentas?`<b>${n(g.ventas.mediana)} M</b><span>de pesos al mes vende su empresa (mediana de ${g.ventas.casos} entrevistados)</span>`:`<b>${g.ventas.casos} de ${g.casos}</b><span>entrevistados reportan ventas: casi todos entran por lo que ganan</span>`}</div>
   <div class="pn kpi">${conMargen?`<b>${n(g.margen.mediana)}</b><span>pesos le quedan al dueño de cada 100 que vende (margen mediano)</span>`:`<b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa del país</span>`}</div>
  </div>
@@ -533,8 +533,8 @@ const tablero=(g,i)=>{
     fx('Registro mercantil','Sin dato')[0]<50&&[fx('Registro mercantil','Sí')[0],'tiene registro mercantil',fx('Registro mercantil','Sí')[1]],
     loc&&[loc.pct,'trabaja en un local fijo',loc.tot],
     [pctX(g,'asalariado','No'),'no cambiaría su negocio por un empleo',totX('asalariado','No')]])}</div>
-  <div class="pn"><span class="lbl2">Cuánto gana</span>
-   <div class="gn"><span class="bign">${n(G.mediana)} millones</span><span class="mut">al mes se lleva el dueño típico (mediana)</span></div>
+  <div class="pn"><span class="lbl2">Cuánto le queda al mes</span>
+   <div class="gn"><span class="bign">${n(G.mediana)} millones</span><span class="mut">al mes le quedan al dueño típico (mediana)</span></div><p class="mut" style="font-size:14px;margin:4px 0 0">Lo que dice que le quedó el mes pasado de su negocio o su trabajo, después de pagar los gastos. Si trabaja solo, es lo que le entra. Si es patrón, es la ganancia del negocio que declara como suya. No son las ventas.</p>
    <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
    <div class="rl" style="max-width:480px"><span>El que más gana</span><b>${n(G.max,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>Mediana</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b></div>
    ${dBars('Cuánto se lleva al mes','Ganancia declarada, millones de pesos',gan&&gan.filas,5)}
@@ -590,7 +590,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){abrir(false);if(hoj
 
 const totalDe=(s,cat)=>{for(const g of D.grupos){const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);if(f)return f.tot}return null};
 const M=[
- ['Ganancia mediana al mes','Millones de pesos que se lleva el dueño típico.',g=>g.ganancia.mediana,D.ganancia_mediana_total,v=>`${n(v)} M`,'ganancia'],
+ ['Cuánto le queda al mes (mediana)','Millones de pesos que le quedan al dueño típico, ya pagados los gastos del negocio.',g=>g.ganancia.mediana,D.ganancia_mediana_total,v=>`${n(v)} M`,'ganancia'],
  ['Trabaja solo, sin empleados','% del grupo.',g=>fila(g,'Posición','Trabaja solo, sin empleados'),totalDe('Posición','Trabaja solo, sin empleados'),v=>`${n(v)} %`,'solo'],
  ['Son mujeres','% del grupo.',g=>fila(g,'Sexo','Mujer'),totalDe('Sexo','Mujer'),v=>`${n(v)} %`,'mujeres'],
  ['Pagó impuesto de renta en el último año','% del grupo.',g=>fila(g,'Impuesto de renta','Sí'),totalDe('Impuesto de renta','Sí'),v=>`${n(v)} %`,'renta'],
