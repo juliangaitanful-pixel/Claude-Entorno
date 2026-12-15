@@ -98,6 +98,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const n=(x,d=0)=>x==null?'':x.toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
 $('#umb').textContent=D.umbral;
 $('#lead').textContent=`${n(D.total)} personas al mes (${D.casos} casos de la encuesta) que son dueñas de una pequeña empresa según la GEIH 2025, agrupadas por cómo trabajan y cómo viven. Elija un grupo para ver su ficha.`;
+D.grupos.sort((a,b)=>b.personas-a.personas);
 $('#mos').innerHTML=D.grupos.map(g=>`<button id="b${g.id}" style="flex:${g.personas} 1 0" aria-pressed="false" title="${esc(g.nombre)}: ${n(g.personas)} personas al mes"><b>${g.id}</b><span>${esc(g.nombre)}<br>${n(g.personas)} · ${n(g.pct,1)} %</span></button>`).join('');
 const row=(r,max=100,extra='')=>`<div class="row" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}, ${r.casos} casos"><span>${esc(r.cat)}</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct/max*100)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot/max*100)}% - 1px)"></span>`:''}</span><span class="v">${n(r.pct,0)} %${extra}</span></div>`;
 const variable=r=>{

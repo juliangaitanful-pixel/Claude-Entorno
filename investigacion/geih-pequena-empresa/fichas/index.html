@@ -325,6 +325,8 @@ const D={"total": 16403, "casos": 202, "umbral": 65, "grupos": [{"id": 1, "nombr
 
 const C=[{c:'#257de0',on:'#fff',c2:'#1a62b5'},{c:'#f47230',on:'#141414',c2:'#c2501a'},{c:'#00b894',on:'#0c1f1a',c2:'#008a6f'},{c:'#f2a600',on:'#1d1600',c2:'#a87300'},{c:'#ee7fac',on:'#2a0c18',c2:'#c2457a'},{c:'#6a4ce2',on:'#fff',c2:'#5638c8'}];
 const LOOK=[{f:0,skin:'#c98e66',hair:'#2b211c',g:'h'},{f:0,skin:'#e0b08b',hair:'#3a2a20',g:'j'},{f:0,skin:'#b57a52',hair:'#1f1a17',g:'g'},{f:0,skin:'#d9a27c',hair:'#c9c4bd',g:'v'},{f:0,skin:'#a86c45',hair:'#221a14',g:'c'},{f:1,skin:'#e2b48f',hair:'#4a2c1c',g:'m'}];
+/* Personas de la más grande a la más pequeña (por personas); el color y el retrato siguen a cada persona */
+{const o=D.grupos.map((g,j)=>j).sort((a,b)=>D.grupos[b].personas-D.grupos[a].personas);const re=a=>{const c=o.map(j=>a[j]);a.splice(0,a.length,...c)};re(D.grupos);re(C);re(LOOK);}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=(x,d=0)=>x==null?'':Number(x).toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
