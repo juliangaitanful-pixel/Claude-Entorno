@@ -123,6 +123,17 @@ details ul{padding-left:20px;max-width:75ch}details li{margin:8px 0}
 .rg svg{width:58px;height:58px;display:block;margin:0 auto 2px}
 .rg b{display:block;font-size:18px;line-height:1.1}
 .rg span{display:block;font-size:12px;line-height:1.25}
+.vgt{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 4px}
+.vgt th,.vgt td{padding:5px 6px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:tabular-nums}
+.vgt th:first-child,.vgt td:first-child{text-align:left}
+.vgt thead th{font-size:12px;font-weight:600;color:var(--mut);vertical-align:bottom}
+.vgt tr.md td{font-weight:700}
+.vgs{display:grid;grid-template-columns:56px 1fr;gap:4px 10px;align-items:center;margin:10px 0 2px;font-size:13px}
+.vgs .ln{position:relative;height:22px}
+.vgs .ln i{position:absolute;top:10px;height:2px;background:var(--c);opacity:.5}
+.vgs .ln b{position:absolute;top:4px;height:14px;background:var(--c);opacity:.45;border-radius:4px}
+.vgs .ln u{position:absolute;top:0;width:4px;height:22px;background:var(--c2);border-radius:2px;transform:translateX(-2px)}
+.vgs .vsc{grid-column:2;display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
 @media(max-width:370px){.fr{padding:18px}.fr .facts b{font-size:19px}.fr .facts{gap:8px}}
 .facts span.frag,.frag{display:inline-block;width:auto;font-size:12px;font-weight:600;border:1.5px solid currentColor;border-radius:999px;padding:0 8px;margin-left:4px;vertical-align:2px}
 .bk ul{margin:4px 0;padding-left:18px}.bk li{margin:6px 0}
@@ -426,8 +437,14 @@ const preguntaX=(e,max=5)=>e?`<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e
 const multiX=e=>e?`<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}</p>${e.filas.filter(x=>x.pct>0).map(x=>bar(x)).join('')}${base(e)}</div>`:'';
 /* Ventas y gastos del negocio (P3057 y P3058S1-S5): solo responde quien tiene negocio de producción, comercio o servicios */
 const GQ=g=>{const e=g.extras&&g.extras.gastos;return e&&e.casos>=5?e:null};
+const mM=v=>v==null?'—':n(v,v<10&&v%1?1:0);
+const vgTabla=e=>{const F=[['Máximo','max'],['10 % más alto','p90'],['25 % más alto','p75'],['Mediana','mediana'],['25 % más bajo','p25'],['10 % más bajo','p10'],['Mínimo','min']];
+ return `<table class="vgt"><thead><tr><th></th><th>Vende al mes (millones)</th><th>Gasta al mes (millones)</th><th>Gasta de cada 100 que vende</th></tr></thead><tbody>${F.map(([l,k])=>`<tr${k==='mediana'?' class="md"':''}><td>${l}</td><td>${mM(e.ventas&&e.ventas[k])}</td><td>${mM(e.gasto&&e.gasto[k])}</td><td>${mM(e.gasto_ventas&&e.gasto_ventas[k])}</td></tr>`).join('')}</tbody></table><p style="font-size:12px;color:var(--mut);margin:2px 0 0">Las filas de 10 % y 25 % marcan dónde empieza ese grupo: por ejemplo, el 10 % que más vende vende más de esa cifra. Cada columna se ordena por separado: el negocio que más vende no tiene por qué ser el que más gasta. Ventas de ${caso(e.ventas?e.ventas.casos:0)}; gastos de ${caso(e.casos)}.</p>`};
+const vgFranjas=e=>{if(!e.ventas||!e.gasto)return'';const M=Math.max(e.ventas.p90,e.gasto.p90)*1.1,q=x=>Math.min(100,x/M*100);
+ const fr=(l,r)=>`<span>${l}</span><span class="ln" title="${l}: la mitad entre ${mM(r.p25)} y ${mM(r.p75)} millones; 8 de cada 10 entre ${mM(r.p10)} y ${mM(r.p90)}; mediana ${mM(r.mediana)}"><i style="left:${q(r.p10)}%;width:${q(r.p90)-q(r.p10)}%"></i><b style="left:${q(r.p25)}%;width:${q(r.p75)-q(r.p25)}%"></b><u style="left:${q(r.mediana)}%"></u></span>`;
+ return `<div class="vgs" role="img" aria-label="Vende: la mitad entre ${mM(e.ventas.p25)} y ${mM(e.ventas.p75)} millones al mes. Gasta: la mitad entre ${mM(e.gasto.p25)} y ${mM(e.gasto.p75)}.">${fr('Vende',e.ventas)}${fr('Gasta',e.gasto)}<span class="vsc"><span>0</span><span>${mM(M/2)} M</span><span>${mM(M)} M</span></span></div><p style="font-size:13px;margin:4px 0 0">La barra gruesa es la mitad del medio del grupo; la línea, 8 de cada 10; la marca, la mediana. La mitad vende entre ${mM(e.ventas.p25)} y ${mM(e.ventas.p75)} millones al mes y gasta entre ${mM(e.gasto.p25)} y ${mM(e.gasto.p75)}.</p>`};
 const gastosQ=g=>{const e=g.extras&&g.extras.gastos;if(!e)return'';if(e.casos<5)return `<div class="q"><h4>${esc(e.nombre)}</h4><p>Solo se pregunta a quien tiene un negocio de producción, comercio o servicios. En este grupo lo responden ${caso(e.casos)}: no alcanza para dar cifras.</p></div>`;
- return `<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}</p><div class="rl"><span>Gasta al mes en el negocio (mediana)</span><b>${n(e.gasto_mediana)} M</b><span>De cada 100 pesos que vende, se van en gastos (mediana)</span><b>${n(e.gasto_pct_ventas)}</b></div><p style="margin-top:10px">En qué se van los gastos: de cada 100 pesos que gasta el negocio del grupo, cuántos van a cada cosa.</p>${e.filas.filter(f=>f.pct>=0.5).map(f=>bar({cat:f.cat,pct:f.pct,tot:f.tot,casos:null})).join('')}<p style="font-size:12px;color:var(--mut);margin:2px 0 0">Responden ${caso(e.casos)}. La rayita es el total de dueños.</p></div>`};
+ return `<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}</p>${vgFranjas(e)}${vgTabla(e)}<p style="margin-top:10px">En qué se van los gastos: de cada 100 pesos que gasta el negocio del grupo, cuántos van a cada cosa.</p>${e.filas.filter(f=>f.pct>=0.5).map(f=>bar({cat:f.cat,pct:f.pct,tot:f.tot,casos:null})).join('')}<p style="font-size:12px;color:var(--mut);margin:2px 0 0">Responden ${caso(e.casos)}. La rayita es el total de dueños.</p></div>`};
 const mill=v=>v==null?'':`${n(v,v<10?1:0)} millones`;
 /* En cada reverso, primero la pregunta con la respuesta más contundente y al final las más repartidas */
 const kv=v=>v&&v.filas&&v.filas.length?Math.max(...v.filas.map(f=>f.pct)):-1;
@@ -537,7 +554,7 @@ const tablero=(g,i)=>{
   <div class="pn"><span class="lbl2">Su negocio</span>${LB(3)}
    <div class="c2"><div>${dBars('Empleados',null,emp&&emp.filas,5)}</div><div>${dBars('Actividad de la empresa','Clasificación CIIU del DANE',g.actividad.map(r=>({...r,cat:r.cat.split(' · ')[1],tot:null})),5)}</div></div>
    ${dStack('Sector',sec&&sec.filas,c=>{const t=SECT[c]||c;return t.charAt(0).toUpperCase()+t.slice(1)})}
-   ${GQ(g)?`<div class="c2"><div>${dBars('En qué gasta su negocio','De cada 100 pesos que gasta, cuántos van a cada cosa.',GQ(g).filas.filter(f=>f.pct>=0.5),5)}</div><div class="dq"><h4>Cuánto vende y cuánto gasta</h4><div class="rl"><span>Vende al mes (mediana)</span><b>${conVentas?n(g.ventas.mediana)+' M':'—'}</b><span>Gasta al mes en el negocio (mediana)</span><b>${n(GQ(g).gasto_mediana)} M</b><span>De cada 100 que vende, se van en gastos</span><b>${n(GQ(g).gasto_pct_ventas)}</b><span>Le quedan al dueño al mes (mediana)</span><b>${n(G.mediana)} M</b></div><p style="font-size:13px;color:var(--mut)">Responden ${caso(GQ(g).casos)} con negocio. Cada mediana se calcula por separado, así que no tienen que cuadrar entre sí.</p></div></div>`:(g.extras.gastos?`<p style="font-size:14px;max-width:none">Ventas y gastos: solo se preguntan a quien tiene negocio de producción, comercio o servicios; en este grupo responden ${caso(g.extras.gastos.casos)}, no alcanza para dar cifras.</p>`:'')}
+   ${GQ(g)?`<div class="c2"><div>${dBars('En qué gasta su negocio','De cada 100 pesos que gasta, cuántos van a cada cosa.',GQ(g).filas.filter(f=>f.pct>=0.5),5)}</div><div class="dq"><h4>Cuánto vende y cuánto gasta</h4>${vgFranjas(GQ(g))}</div></div><div class="dq">${vgTabla(GQ(g))}<p style="font-size:13px;color:var(--mut)">Al dueño le quedan al mes unos ${n(G.mediana)} M (mediana). Ventas, gastos y ganancia no tienen que cuadrar: cada cifra se ordena por separado y la encuesta no pregunta por impuestos ni intereses.</p></div>`:(g.extras.gastos?`<p style="font-size:14px;max-width:none">Ventas y gastos: solo se preguntan a quien tiene negocio de producción, comercio o servicios; en este grupo responden ${caso(g.extras.gastos.casos)}, no alcanza para dar cifras.</p>`:'')}
    ${dRings([
     X(g,'contabilidad')&&X(g,'contabilidad').responden>=5&&[pctX(g,'contabilidad','Sí'),'lleva contabilidad',totX('contabilidad','Sí')],
     fx('Registro mercantil','Sin dato')[0]<50&&[fx('Registro mercantil','Sí')[0],'tiene registro mercantil',fx('Registro mercantil','Sí')[1]],

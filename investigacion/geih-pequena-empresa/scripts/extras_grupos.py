@@ -46,7 +46,7 @@ PRODUCTOS = {1: "Cuenta corriente", 2: "Cuenta de ahorros", 3: "CDT", 4: "Prést
 
 
 def base():
-    p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv", usecols=LLAVE_P + ["mes_encuesta", "FEX_C18"])
+    p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv", usecols=LLAVE_P + ["mes_encuesta", "FEX_C18", "ventas_anuales"])
     p["grupo"] = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].values
     p["w"] = p["FEX_C18"] / 12
     ex = []
@@ -81,13 +81,35 @@ def gastos(x):
     w = x["w"]
     W = (tot[ok] * w[ok]).sum()
     ven = g["P3057"].where(g["P3057"] > 0)
+    ven_mes = (x["ventas_anuales"] / 12).where(x["ventas_anuales"] > 0)  # la misma cifra de ventas del resto de la ficha
     return {"nombre": "Cuánto vende y en qué gasta su negocio",
             "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
             "casos": int(ok.sum()), "casos_ventas": int(ven.notna().sum()),
             "ventas_mediana": mediana(ven / 1e6, w), "gasto_mediana": mediana(tot.where(ok) / 1e6, w),
             "gasto_pct_ventas": mediana((tot / ven * 100).where(ok), w),
+            "ventas": reparto_num(ven_mes / 1e6, w), "gasto": reparto_num(tot.where(ok) / 1e6, w),
+            "gasto_ventas": reparto_num((tot / ven * 100).where(ok), w),
             "filas": sorted([{"cat": e, "pct": round(float((g.loc[ok, f"P3058S{i}"].fillna(0) * w[ok]).sum() / W * 100), 1) if W else 0,
                               "casos": int((g.loc[ok, f"P3058S{i}"] > 0).sum())} for i, e in GASTOS.items()], key=lambda f: -f["pct"])}
+
+
+def cuantil(v, w, q):
+    ok = v.notna()
+    if not ok.any():
+        return None
+    v, w = v[ok].to_numpy(float), w[ok].to_numpy()
+    o = v.argsort()
+    acum = w[o].cumsum()
+    return float(v[o][acum.searchsorted(acum[-1] * q)])
+
+
+def reparto_num(v, w):
+    """Máximo, 10 % de arriba, cuartiles, mediana, 10 % de abajo y mínimo (ponderados)."""
+    ok = v.notna()
+    if not ok.any():
+        return None
+    out = {k: cuantil(v, w, q) for k, q in [("p90", .9), ("p75", .75), ("mediana", .5), ("p25", .25), ("p10", .1)]}
+    return {"casos": int(ok.sum()), "max": float(v[ok].max()), **out, "min": float(v[ok].min())}
 
 
 def mediana(v, w):
