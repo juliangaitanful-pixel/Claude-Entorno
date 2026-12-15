@@ -192,3 +192,36 @@ regenerar: `python3 scripts/segmentar_v2.py` y luego, con `PREFIJO=segmentos_v2`
 `fichas_grupos.py`, `margen_grupos.py`, `distribucion_grupos.py` y `vida_y_actividad_grupos.py`; al final
 `PREFIJO=segmentos_v2 TEXTOS=fichas_textos_v2 FICHAS_DIR=fichas-v2 ACTIVIDAD=division python3 scripts/fichas_html.py`.
 Sale en `fichas-v2/`. La versión 1 (`fichas/`) no cambia.
+
+## Microempresa: las mismas fichas, del lado de abajo (2025)
+
+`fichas-micro/` repite las fichas con el universo de la **microempresa**, con la misma definición de UVT
+(Decreto 957 de 2019, UVT 2025 = 49.799) y la misma lógica que la pequeña (`scripts/segmentar_micro.py`):
+
+- **A. Por ventas:** patrones o cuenta propia (P6430 = 4 o 5) con ventas mayores que cero y por debajo del tope
+  de microempresa de su sector (industria 23.563 UVT, servicios 32.988, comercio 44.769), con la tolerancia del 5 %.
+- **C. Por ganancia:** cuenta propia sin ventas reportadas, que deciden su horario y su precio (P3047 y P3049 = 1 o 2),
+  con ganancia mayor que cero y por debajo del piso de ganancia de la pequeña (EAM, EAS y EAC 2024, con la misma tolerancia).
+  Nadie cae a la vez en la micro y en la pequeña.
+
+| | Encuestados | Personas al mes |
+|---|---|---|
+| A. Por ventas | 21.327 | 1.781.588 |
+| C. Por ganancia | 93.247 | 5.452.478 |
+| Total | 114.574 | 7.234.066 (69 % de los patrones e independientes) |
+
+Con 114.574 encuestados, la agrupación usa CLARA (k-medoides sobre 5 muestras ponderadas de 2.500 encuestados,
+`MAX_PAM` en `agrupar_pequena.py`) y los pesos de cada pregunta se calculan con hasta 400 encuestados por grupo.
+Se dejaron 6 grupos para comparar con la pequeña; la silueta es baja en todos los k (0,08 a 0,12): los grupos
+se parecen entre sí. El margen de error del tamaño de cada grupo es de 1 % a 1,5 %.
+
+Para regenerar (con `UNIVERSO=micro_2025_personas.csv PREFIJO=micro` en el entorno): `segmentar_micro.py`,
+`agrupar_pequena.py`, `fichas_grupos.py`, `margen_grupos.py`, `distribucion_grupos.py`, `vida_y_actividad_grupos.py`,
+`extras_grupos.py` y al final `TEXTOS=fichas_textos_micro FICHAS_DIR=fichas-micro ACTIVIDAD=division python3 scripts/fichas_html.py`.
+`micro_2025_personas.csv` y `micro_personas.csv` (unos 30 MB cada uno) no se suben: salen de los datos crudos.
+Los nombres de actividad y oficio vienen de la CIIU Rev. 4 A.C. 2022 y la CIUO-08 A.C. del DANE.
+
+**Ventas y gastos.** Desde esta versión, las tres columnas de la tabla «Cuánto vende y en qué gasta» (vende, gasta,
+gasta de cada 100 que vende) salen de las mismas personas: las que reportan ventas y gastos. En la micro, comparar a
+todos los que venden (incluidas las fincas, que reportan ventas del año en P3059) con solo los que gastan hacía ver
+gastos mayores que las ventas. En la pequeña la tabla pierde 5 encuestados (de 154 a 149).

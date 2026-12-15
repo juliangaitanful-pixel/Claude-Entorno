@@ -99,7 +99,10 @@ def categorias(d, lab):
     c["antig"] = rangos(d["P6426"] / 12, [0, 3, 6, 11, 21, 31, 200], ["Menos de 3 años", "3 a 5", "6 a 10", "11 a 20", "21 a 30", "Más de 30"])
     c["horas"] = rangos(d["P6800"], [0, 30, 41, 49, 61, 200], ["Menos de 30", "30 a 40", "41 a 48", "49 a 60", "Más de 60"])
     g = d["ganancia_anual"] / 12 / 1e6
-    c["gan"] = rangos(g, [-1e9, 5, 10, 20, 40, 1e9], ["Menos de 5 millones", "5 a 10 millones", "10 a 20 millones", "20 a 40 millones", "40 millones o más"])
+    if PREFIJO == "micro":  # en la microempresa casi todos ganan menos de 5 millones: rangos más finos
+        c["gan"] = rangos(g, [-1e9, 0.5, 1, 2, 3, 5, 1e9], ["Menos de medio millón", "0,5 a 1 millón", "1 a 2 millones", "2 a 3 millones", "3 a 5 millones", "5 millones o más"])
+    else:
+        c["gan"] = rangos(g, [-1e9, 5, 10, 20, 40, 1e9], ["Menos de 5 millones", "5 a 10 millones", "10 a 20 millones", "20 a 40 millones", "40 millones o más"])
     c["edad"] = rangos(d["P6040"], [0, 30, 40, 50, 60, 70, 200], ["Menos de 30", "30 a 39", "40 a 49", "50 a 59", "60 a 69", "70 o más"])
     c["hogar"] = d["P6008"].clip(upper=5).map(lambda v: "5 o más" if v == 5 else (f"{int(v)}" if pd.notna(v) else np.nan))
     c["P4005"] = d["P4005"].map(P4005)

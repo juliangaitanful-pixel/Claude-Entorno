@@ -23,6 +23,13 @@ CRUDO = BASE / "datos" / "geih-crudo"
 SALIDA = BASE / "resultados"
 LLAVE_P = ["DIRECTORIO", "SECUENCIA_P", "ORDEN"]
 MIN_CASOS = 15
+# UNIVERSO y PREFIJO en el entorno permiten correr lo mismo sobre otro universo (por ejemplo, la
+# microempresa: UNIVERSO=micro_2025_personas.csv PREFIJO=micro) sin tocar los archivos de la pequeña.
+UNIVERSO = os.environ.get("UNIVERSO", "segmentos_pequena_2025_personas.csv")
+PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
+# Con más de MAX_PAM casos la matriz completa de distancias no cabe en memoria: se usa CLARA
+# (k-medoides sobre muestras, y cada persona va al medoide más cercano).
+MAX_PAM = 4000
 
 
 def leer(mes, modulo, cols):
@@ -32,7 +39,7 @@ def leer(mes, modulo, cols):
 
 
 def armar_base():
-    p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv")
+    p = pd.read_csv(SALIDA / UNIVERSO)
     extra = []
     for mes in sorted(p["mes_encuesta"].unique()):
         ca = leer(mes, "caracteristicas", LLAVE_P + ["P6050", "P6070", "P6100"])
@@ -104,24 +111,47 @@ def variables(d):
     return num, binv
 
 
-def gower(num, binv):
-    n = len(num)
-    tot = np.zeros((n, n))
-    cnt = np.zeros((n, n))
+def gower(num, binv, filas=None, cols=None, rangos=None):
+    """Distancia de Gower entre las filas `filas` y las filas `cols` (por defecto, todas contra todas).
+    Los rangos de las variables numéricas salen de toda la base, para que las distancias sean comparables."""
+    filas = np.arange(len(num)) if filas is None else np.asarray(filas)
+    cols = filas if cols is None else np.asarray(cols)
+    tot = np.zeros((len(filas), len(cols)))
+    cnt = np.zeros((len(filas), len(cols)))
     for c in num:
         v = num[c].to_numpy(float)
-        rango = np.nanmax(v) - np.nanmin(v) or 1
-        dif = np.abs(v[:, None] - v[None, :]) / rango
+        rango = (rangos or {}).get(c) or (np.nanmax(v) - np.nanmin(v)) or 1
+        dif = np.abs(v[filas][:, None] - v[cols][None, :]) / rango
         ok = ~np.isnan(dif)
         tot += np.where(ok, dif, 0)
         cnt += ok
     for c in binv:
         v = binv[c].to_numpy(float)
-        dif = (v[:, None] != v[None, :]).astype(float)
-        ok = ~(np.isnan(v)[:, None] | np.isnan(v)[None, :])
+        a, b = v[filas], v[cols]
+        dif = (a[:, None] != b[None, :]).astype(float)
+        ok = ~(np.isnan(a)[:, None] | np.isnan(b)[None, :])
         tot += np.where(ok, dif, 0)
         cnt += ok
     return tot / np.maximum(cnt, 1)
+
+
+def clara(num, binv, w, k, muestras=5, tam=2500, semilla=0):
+    """k-medoides para bases grandes: PAM sobre muestras (con probabilidad proporcional al factor de
+    expansión) y cada persona al medoide más cercano. Se queda con la solución de menor costo ponderado."""
+    rng = np.random.default_rng(semilla)
+    p = w / w.sum()
+    mejor = None
+    for m in range(muestras):
+        idx = rng.choice(len(num), tam, replace=False, p=p)
+        Dm = gower(num, binv, idx)
+        lab_m, _ = min((pam(Dm, k, s) for s in range(8)), key=lambda r: r[1])
+        meds = np.array([idx[np.where(lab_m == j)[0][Dm[np.ix_(lab_m == j, lab_m == j)].sum(1).argmin()]] for j in range(k)])
+        Dall = np.vstack([gower(num, binv, ch, meds) for ch in np.array_split(np.arange(len(num)), 20)])
+        lab = Dall.argmin(1)
+        costo = (Dall.min(1) * w).sum()
+        if mejor is None or costo < mejor[1]:
+            mejor = (lab, costo, meds)
+    return mejor
 
 
 def pam(D, k, semilla):
@@ -141,15 +171,28 @@ def main():
     d = armar_base()
     d["w"] = d["FEX_C18"] / 12
     num, binv = variables(d)
-    D = gower(num, binv)
-
+    grande = len(d) > MAX_PAM
     mejores = {}
-    for k in range(3, 9):
-        lab, costo = min((pam(D, k, s) for s in range(30)), key=lambda r: r[1])
-        tam = np.bincount(lab)
-        sil = silhouette_score(D, lab, metric="precomputed")
-        mejores[k] = (lab, sil, tam.min())
-        print(f"k={k}: silueta {sil:.3f}, grupo más chico {tam.min()} casos")
+    if grande:
+        # Silueta sobre una submuestra fija de 3.000 personas (la silueta completa no cabe en memoria)
+        sub = np.random.default_rng(1).choice(len(d), 3000, replace=False)
+        Ds = gower(num, binv, sub)
+        for k in range(3, 9):
+            lab, costo, meds = clara(num, binv, d["w"].to_numpy(), k)
+            tam = np.bincount(lab, minlength=k)
+            sil = silhouette_score(Ds, lab[sub], metric="precomputed")
+            mejores[k] = (lab, sil, tam.min())
+            pes = pd.Series(d["w"].values).groupby(lab).sum()
+            print(f"k={k}: silueta {sil:.3f}, grupo más chico {tam.min()} casos, "
+                  f"personas por grupo {sorted((pes / 1e3).round().astype(int).tolist(), reverse=True)} mil", flush=True)
+    else:
+        D = gower(num, binv)
+        for k in range(3, 9):
+            lab, costo = min((pam(D, k, s) for s in range(30)), key=lambda r: r[1])
+            tam = np.bincount(lab)
+            sil = silhouette_score(D, lab, metric="precomputed")
+            mejores[k] = (lab, sil, tam.min())
+            print(f"k={k}: silueta {sil:.3f}, grupo más chico {tam.min()} casos")
     validos = {k: v for k, v in mejores.items() if v[2] >= MIN_CASOS}
     # Las siluetas de k=3..8 salen casi empatadas (0,10-0,12): no hay una k "verdadera".
     # Se propone k=6 (silueta 0,110 frente a 0,117 de k=3, todos los grupos con 18+ casos)
@@ -159,7 +202,7 @@ def main():
         print(f"Aviso: con k={k} hay un grupo con menos de {MIN_CASOS} casos")
     lab = mejores[k][0]
     base = SALIDA / "grupos_naturales_base192.csv"
-    if base.exists() and not os.environ.get("REAGRUPAR"):
+    if PREFIJO == "grupos_naturales" and base.exists() and not os.environ.get("REAGRUPAR"):
         # Grupos fijos: los 6 grupos se definieron con los 192 casos del universo original.
         # Al sumar a quienes quedaban hasta 5 % por debajo del piso (tolerancia por redondeo,
         # ver analisis_anual.py), un k-medoides desde cero reordena los grupos aunque solo
@@ -213,10 +256,10 @@ def main():
         mediana(gan[d["grupo_natural"] == int(c.split()[1])], d["w"][d["grupo_natural"] == int(c.split()[1])])
         if c != "Total" else mediana(gan, d["w"]) for c in perfil.columns]
     perfil = perfil.round(1)
-    perfil.to_csv(SALIDA / "grupos_naturales_perfil.csv")
+    perfil.to_csv(SALIDA / f"{PREFIJO}_perfil.csv")
 
     tam = d.groupby("grupo_natural").agg(casos=("w", "size"), personas_mes=("w", "sum")).round(0)
-    tam.to_csv(SALIDA / "grupos_naturales_tamano.csv")
+    tam.to_csv(SALIDA / f"{PREFIJO}_tamano.csv")
     print(tam.to_string(), "\n")
     print(perfil.to_string())
 
@@ -230,7 +273,7 @@ def main():
         print(dif.head(5).to_string())
 
     cols = ["mes_encuesta"] + LLAVE_P + ["FEX_C18", "grupo_natural", "segmento"]
-    pd.concat([d[cols], X], axis=1).to_csv(SALIDA / "grupos_naturales_personas.csv", index=False)
+    pd.concat([d[cols], X], axis=1).to_csv(SALIDA / f"{PREFIJO}_personas.csv", index=False)
 
 
 if __name__ == "__main__":

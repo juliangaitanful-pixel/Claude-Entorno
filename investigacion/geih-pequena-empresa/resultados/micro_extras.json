@@ -1,0 +1,2668 @@
+{
+ "1": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 27917,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 77.4,
+     "casos": 22522
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 12.7,
+     "casos": 3109
+    },
+    {
+     "cat": "Indígena",
+     "pct": 9.8,
+     "casos": 2226
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.0,
+     "casos": 13
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 43
+    },
+    {
+     "cat": "Gitano (Rom)",
+     "pct": 0.0,
+     "casos": 4
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 27917,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 95.1,
+     "casos": 26345
+    },
+    {
+     "cat": "Sí",
+     "pct": 4.8,
+     "casos": 1559
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 13
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 27917,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 97.7,
+     "casos": 27418
+    },
+    {
+     "cat": "Sí",
+     "pct": 2.2,
+     "casos": 468
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 31
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 7284,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 84.7,
+     "casos": 5587
+    },
+    {
+     "cat": "Sí",
+     "pct": 14.7,
+     "casos": 1609
+    },
+    {
+     "cat": "No aplica",
+     "pct": 0.6,
+     "casos": 86
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 2
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 27917,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 75.1,
+     "casos": 20575
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 11.7,
+     "casos": 3662
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 6.7,
+     "casos": 2034
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 2.6,
+     "casos": 558
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 1.0,
+     "casos": 296
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 1.0,
+     "casos": 298
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 1.0,
+     "casos": 294
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.4,
+     "casos": 122
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.2,
+     "casos": 43
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 12
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.1,
+     "casos": 8
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.0,
+     "casos": 15
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 27917,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 77.0,
+     "casos": 21697
+    },
+    {
+     "cat": "Sí",
+     "pct": 23.0,
+     "casos": 6220
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 27917,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 35.1,
+     "casos": 11454
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 6.9,
+     "casos": 1623
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 4.4,
+     "casos": 1269
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 1.7,
+     "casos": 486
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 0.6,
+     "casos": 198
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 0.5,
+     "casos": 145
+    },
+    {
+     "cat": "CDT",
+     "pct": 0.3,
+     "casos": 91
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 27
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 35.4,
+     "casos": 8135
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 27917,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 22.0,
+     "casos": 5654
+    },
+    {
+     "cat": "3",
+     "pct": 40.8,
+     "casos": 11323
+    },
+    {
+     "cat": "4",
+     "pct": 28.6,
+     "casos": 8286
+    },
+    {
+     "cat": "5",
+     "pct": 6.7,
+     "casos": 2025
+    },
+    {
+     "cat": "6 o más",
+     "pct": 2.0,
+     "casos": 629
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 27917,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 34.5,
+     "casos": 9832
+    },
+    {
+     "cat": "2",
+     "pct": 42.4,
+     "casos": 11536
+    },
+    {
+     "cat": "3",
+     "pct": 19.3,
+     "casos": 5451
+    },
+    {
+     "cat": "4 o más",
+     "pct": 3.8,
+     "casos": 1098
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 3226,
+   "casos_ventas": 3297,
+   "ventas_mediana": 4.6,
+   "gasto_mediana": 2.95,
+   "gasto_pct_ventas": 62.5,
+   "ventas": {
+    "casos": 3217,
+    "max": 160.0,
+    "p90": 30.0,
+    "p75": 11.4,
+    "mediana": 5.0,
+    "p25": 2.3,
+    "p10": 1.2,
+    "min": 0.03
+   },
+   "gasto": {
+    "casos": 3217,
+    "max": 600.0,
+    "p90": 21.6,
+    "p75": 8.0,
+    "mediana": 3.0,
+    "p25": 1.06,
+    "p10": 0.4,
+    "min": 0.01
+   },
+   "gasto_ventas": {
+    "casos": 3217,
+    "max": 2400.0,
+    "p90": 94.0,
+    "p75": 79.6875,
+    "mediana": 62.5,
+    "p25": 42.66666666666667,
+    "p10": 26.25,
+    "min": 0.27499999999999997
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 56.8,
+     "casos": 2815
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 25.0,
+     "casos": 1520
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 9.2,
+     "casos": 1716
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 4.7,
+     "casos": 1029
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 4.3,
+     "casos": 2337
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 27652,
+   "mediana": 0.3,
+   "mediana_paga": 0.45,
+   "casos_paga": 6597,
+   "mediana_estima": 0.3,
+   "casos_estima": 21055
+  }
+ },
+ "2": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 21515,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 91.5,
+     "casos": 19481
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 6.5,
+     "casos": 1387
+    },
+    {
+     "cat": "Indígena",
+     "pct": 1.9,
+     "casos": 584
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 54
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.0,
+     "casos": 7
+    },
+    {
+     "cat": "Gitano (Rom)",
+     "pct": 0.0,
+     "casos": 2
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 21515,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 87.6,
+     "casos": 19146
+    },
+    {
+     "cat": "Sí",
+     "pct": 12.3,
+     "casos": 2363
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 6
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 21515,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 94.7,
+     "casos": 20818
+    },
+    {
+     "cat": "Sí",
+     "pct": 5.2,
+     "casos": 666
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 31
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 2996,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 65.1,
+     "casos": 1833
+    },
+    {
+     "cat": "Sí",
+     "pct": 33.1,
+     "casos": 1113
+    },
+    {
+     "cat": "No aplica",
+     "pct": 1.8,
+     "casos": 50
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 21515,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 50.3,
+     "casos": 12695
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 23.6,
+     "casos": 4402
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 12.9,
+     "casos": 2178
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 5.5,
+     "casos": 823
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 2.3,
+     "casos": 442
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 2.2,
+     "casos": 385
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 1.5,
+     "casos": 380
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.8,
+     "casos": 124
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.6,
+     "casos": 62
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.2,
+     "casos": 14
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.1,
+     "casos": 8
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.0,
+     "casos": 2
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 21515,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 78.5,
+     "casos": 16837
+    },
+    {
+     "cat": "Sí",
+     "pct": 21.5,
+     "casos": 4678
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 21515,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 61.8,
+     "casos": 12721
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 11.6,
+     "casos": 1788
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 5.7,
+     "casos": 1025
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 2.8,
+     "casos": 378
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 1.3,
+     "casos": 174
+    },
+    {
+     "cat": "CDT",
+     "pct": 1.1,
+     "casos": 152
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 1.0,
+     "casos": 231
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.0,
+     "casos": 19
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 12.2,
+     "casos": 2762
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 21515,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 16.6,
+     "casos": 3850
+    },
+    {
+     "cat": "3",
+     "pct": 39.6,
+     "casos": 8468
+    },
+    {
+     "cat": "4",
+     "pct": 33.4,
+     "casos": 6825
+    },
+    {
+     "cat": "5",
+     "pct": 8.1,
+     "casos": 1808
+    },
+    {
+     "cat": "6 o más",
+     "pct": 2.3,
+     "casos": 564
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 21515,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 27.3,
+     "casos": 5952
+    },
+    {
+     "cat": "2",
+     "pct": 43.0,
+     "casos": 9247
+    },
+    {
+     "cat": "3",
+     "pct": 24.9,
+     "casos": 5221
+    },
+    {
+     "cat": "4 o más",
+     "pct": 4.8,
+     "casos": 1095
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 2869,
+   "casos_ventas": 2935,
+   "ventas_mediana": 4.5,
+   "gasto_mediana": 2.6,
+   "gasto_pct_ventas": 59.183673469387756,
+   "ventas": {
+    "casos": 2857,
+    "max": 150.0,
+    "p90": 22.0,
+    "p75": 10.0,
+    "mediana": 4.8,
+    "p25": 2.0,
+    "p10": 1.0,
+    "min": 0.08
+   },
+   "gasto": {
+    "casos": 2857,
+    "max": 361.0,
+    "p90": 17.2,
+    "p75": 6.9,
+    "mediana": 2.6,
+    "p25": 1.0,
+    "p10": 0.4,
+    "min": 0.02
+   },
+   "gasto_ventas": {
+    "casos": 2857,
+    "max": 1582.52427184466,
+    "p90": 93.72727272727272,
+    "p75": 78.57142857142857,
+    "mediana": 59.183673469387756,
+    "p25": 40.0,
+    "p10": 23.36,
+    "min": 0.6666666666666667
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 51.1,
+     "casos": 2392
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 27.8,
+     "casos": 1148
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 13.7,
+     "casos": 1960
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 4.7,
+     "casos": 2005
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 2.7,
+     "casos": 677
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 21443,
+   "mediana": 0.65,
+   "mediana_paga": 0.6,
+   "casos_paga": 13662,
+   "mediana_estima": 0.7,
+   "casos_estima": 7781
+  }
+ },
+ "3": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 21909,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 84.9,
+     "casos": 18544
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 9.9,
+     "casos": 2229
+    },
+    {
+     "cat": "Indígena",
+     "pct": 5.0,
+     "casos": 1100
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.1,
+     "casos": 19
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 13
+    },
+    {
+     "cat": "Gitano (Rom)",
+     "pct": 0.0,
+     "casos": 4
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 21909,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 93.3,
+     "casos": 20693
+    },
+    {
+     "cat": "Sí",
+     "pct": 6.7,
+     "casos": 1214
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 2
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 21909,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 97.2,
+     "casos": 21514
+    },
+    {
+     "cat": "Sí",
+     "pct": 2.7,
+     "casos": 371
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 24
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 2077,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 69.4,
+     "casos": 1335
+    },
+    {
+     "cat": "Sí",
+     "pct": 28.9,
+     "casos": 716
+    },
+    {
+     "cat": "No aplica",
+     "pct": 1.7,
+     "casos": 26
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 21909,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 71.5,
+     "casos": 16894
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 13.1,
+     "casos": 2302
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 7.8,
+     "casos": 1369
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 2.3,
+     "casos": 346
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 1.7,
+     "casos": 298
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 1.5,
+     "casos": 255
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 1.3,
+     "casos": 292
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.5,
+     "casos": 90
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.3,
+     "casos": 48
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.0,
+     "casos": 6
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.0,
+     "casos": 6
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.0,
+     "casos": 3
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 21909,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 55.0,
+     "casos": 11837
+    },
+    {
+     "cat": "Sí",
+     "pct": 45.0,
+     "casos": 10072
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 21909,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 45.9,
+     "casos": 9893
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 6.9,
+     "casos": 1071
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 4.7,
+     "casos": 885
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 3.3,
+     "casos": 499
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 1.1,
+     "casos": 124
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 0.7,
+     "casos": 142
+    },
+    {
+     "cat": "CDT",
+     "pct": 0.6,
+     "casos": 81
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 18
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 18.8,
+     "casos": 4035
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 21909,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 19.6,
+     "casos": 4107
+    },
+    {
+     "cat": "3",
+     "pct": 43.9,
+     "casos": 9665
+    },
+    {
+     "cat": "4",
+     "pct": 29.4,
+     "casos": 6369
+    },
+    {
+     "cat": "5",
+     "pct": 5.9,
+     "casos": 1423
+    },
+    {
+     "cat": "6 o más",
+     "pct": 1.2,
+     "casos": 345
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 21909,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 31.6,
+     "casos": 6864
+    },
+    {
+     "cat": "2",
+     "pct": 44.7,
+     "casos": 9697
+    },
+    {
+     "cat": "3",
+     "pct": 20.3,
+     "casos": 4548
+    },
+    {
+     "cat": "4 o más",
+     "pct": 3.4,
+     "casos": 800
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 2014,
+   "casos_ventas": 2056,
+   "ventas_mediana": 4.0,
+   "gasto_mediana": 2.2,
+   "gasto_pct_ventas": 60.0,
+   "ventas": {
+    "casos": 2006,
+    "max": 130.0,
+    "p90": 22.0,
+    "p75": 10.0,
+    "mediana": 4.0,
+    "p25": 1.7,
+    "p10": 0.8,
+    "min": 0.07
+   },
+   "gasto": {
+    "casos": 2006,
+    "max": 167.0,
+    "p90": 15.8435,
+    "p75": 6.0,
+    "mediana": 2.25,
+    "p25": 0.8,
+    "p10": 0.3,
+    "min": 0.015
+   },
+   "gasto_ventas": {
+    "casos": 2006,
+    "max": 1125.0,
+    "p90": 92.14659685863874,
+    "p75": 78.57142857142857,
+    "mediana": 60.0,
+    "p25": 40.0,
+    "p10": 21.5,
+    "min": 1.5
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 54.5,
+     "casos": 1703
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 26.3,
+     "casos": 808
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 10.5,
+     "casos": 1152
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 5.6,
+     "casos": 1416
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 3.1,
+     "casos": 533
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 21805,
+   "mediana": 0.5,
+   "mediana_paga": 0.5,
+   "casos_paga": 7905,
+   "mediana_estima": 0.5,
+   "casos_estima": 13900
+  }
+ },
+ "4": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 15559,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 92.1,
+     "casos": 14169
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 6.0,
+     "casos": 1014
+    },
+    {
+     "cat": "Indígena",
+     "pct": 1.9,
+     "casos": 356
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 13
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.0,
+     "casos": 4
+    },
+    {
+     "cat": "Gitano (Rom)",
+     "pct": 0.0,
+     "casos": 3
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 15559,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 86.8,
+     "casos": 13806
+    },
+    {
+     "cat": "Sí",
+     "pct": 13.2,
+     "casos": 1746
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 7
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 15559,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 92.8,
+     "casos": 14937
+    },
+    {
+     "cat": "Sí",
+     "pct": 7.2,
+     "casos": 609
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 13
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 3061,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 67.4,
+     "casos": 1986
+    },
+    {
+     "cat": "Sí",
+     "pct": 30.6,
+     "casos": 1019
+    },
+    {
+     "cat": "No aplica",
+     "pct": 1.9,
+     "casos": 55
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 1
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 15559,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 41.8,
+     "casos": 7762
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 29.3,
+     "casos": 3883
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 22.0,
+     "casos": 3053
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 3.0,
+     "casos": 330
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 1.4,
+     "casos": 176
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 0.8,
+     "casos": 164
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.8,
+     "casos": 51
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 0.6,
+     "casos": 92
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.3,
+     "casos": 35
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 4
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.0,
+     "casos": 5
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.0,
+     "casos": 4
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 15559,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 83.8,
+     "casos": 13158
+    },
+    {
+     "cat": "Sí",
+     "pct": 16.2,
+     "casos": 2401
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 15559,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 67.7,
+     "casos": 10073
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 16.1,
+     "casos": 1904
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 7.6,
+     "casos": 1055
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 4.3,
+     "casos": 390
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 2.0,
+     "casos": 170
+    },
+    {
+     "cat": "CDT",
+     "pct": 1.6,
+     "casos": 138
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 1.3,
+     "casos": 188
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 15
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 8.9,
+     "casos": 1530
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 15559,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 13.2,
+     "casos": 2125
+    },
+    {
+     "cat": "3",
+     "pct": 40.5,
+     "casos": 6660
+    },
+    {
+     "cat": "4",
+     "pct": 37.3,
+     "casos": 5358
+    },
+    {
+     "cat": "5",
+     "pct": 7.0,
+     "casos": 1118
+    },
+    {
+     "cat": "6 o más",
+     "pct": 1.9,
+     "casos": 298
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 15559,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 31.1,
+     "casos": 5046
+    },
+    {
+     "cat": "2",
+     "pct": 44.8,
+     "casos": 7008
+    },
+    {
+     "cat": "3",
+     "pct": 21.3,
+     "casos": 3082
+    },
+    {
+     "cat": "4 o más",
+     "pct": 2.8,
+     "casos": 423
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 2909,
+   "casos_ventas": 3028,
+   "ventas_mediana": 4.0,
+   "gasto_mediana": 2.0,
+   "gasto_pct_ventas": 58.82352941176471,
+   "ventas": {
+    "casos": 2901,
+    "max": 150.0,
+    "p90": 22.0,
+    "p75": 9.0,
+    "mediana": 4.0,
+    "p25": 1.619,
+    "p10": 0.8,
+    "min": 0.025
+   },
+   "gasto": {
+    "casos": 2901,
+    "max": 128.0,
+    "p90": 16.0,
+    "p75": 6.0,
+    "mediana": 2.0,
+    "p25": 0.7,
+    "p10": 0.3,
+    "min": 0.01
+   },
+   "gasto_ventas": {
+    "casos": 2901,
+    "max": 2590.0,
+    "p90": 92.03187250996015,
+    "p75": 75.86206896551724,
+    "mediana": 58.82352941176471,
+    "p25": 39.39393939393939,
+    "p10": 21.666666666666668,
+    "min": 0.9821428571428571
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 61.1,
+     "casos": 2590
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 21.8,
+     "casos": 1108
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 9.4,
+     "casos": 1466
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 5.0,
+     "casos": 1930
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 2.6,
+     "casos": 578
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 15522,
+   "mediana": 0.7,
+   "mediana_paga": 0.7,
+   "casos_paga": 11228,
+   "mediana_estima": 0.8,
+   "casos_estima": 4294
+  }
+ },
+ "5": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 13324,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 78.3,
+     "casos": 10647
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 11.0,
+     "casos": 1495
+    },
+    {
+     "cat": "Indígena",
+     "pct": 10.6,
+     "casos": 1161
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.0,
+     "casos": 9
+    },
+    {
+     "cat": "Gitano (Rom)",
+     "pct": 0.0,
+     "casos": 3
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 9
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 13324,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 98.1,
+     "casos": 13012
+    },
+    {
+     "cat": "Sí",
+     "pct": 1.9,
+     "casos": 311
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 1
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 13324,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 98.9,
+     "casos": 13213
+    },
+    {
+     "cat": "Sí",
+     "pct": 1.0,
+     "casos": 99
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 12
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 2566,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 91.6,
+     "casos": 2202
+    },
+    {
+     "cat": "Sí",
+     "pct": 7.3,
+     "casos": 325
+    },
+    {
+     "cat": "No aplica",
+     "pct": 1.0,
+     "casos": 36
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 3
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 13324,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 81.8,
+     "casos": 10917
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 8.3,
+     "casos": 1176
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 4.8,
+     "casos": 678
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 1.5,
+     "casos": 146
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 1.3,
+     "casos": 161
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 0.9,
+     "casos": 101
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 0.8,
+     "casos": 93
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.2,
+     "casos": 26
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 6
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.1,
+     "casos": 17
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.0,
+     "casos": 1
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.0,
+     "casos": 2
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 13324,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 75.9,
+     "casos": 10079
+    },
+    {
+     "cat": "Sí",
+     "pct": 24.1,
+     "casos": 3245
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 13324,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 33.5,
+     "casos": 4979
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 5.0,
+     "casos": 561
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 3.6,
+     "casos": 435
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 0.7,
+     "casos": 88
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 0.5,
+     "casos": 73
+    },
+    {
+     "cat": "CDT",
+     "pct": 0.4,
+     "casos": 52
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 0.2,
+     "casos": 26
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.2,
+     "casos": 13
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 37.2,
+     "casos": 4110
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 13324,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 19.9,
+     "casos": 2356
+    },
+    {
+     "cat": "3",
+     "pct": 39.5,
+     "casos": 5318
+    },
+    {
+     "cat": "4",
+     "pct": 30.3,
+     "casos": 4046
+    },
+    {
+     "cat": "5",
+     "pct": 7.5,
+     "casos": 1154
+    },
+    {
+     "cat": "6 o más",
+     "pct": 2.8,
+     "casos": 450
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 13324,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 31.5,
+     "casos": 4031
+    },
+    {
+     "cat": "2",
+     "pct": 41.7,
+     "casos": 5608
+    },
+    {
+     "cat": "3",
+     "pct": 22.0,
+     "casos": 2957
+    },
+    {
+     "cat": "4 o más",
+     "pct": 4.8,
+     "casos": 728
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 1265,
+   "casos_ventas": 1311,
+   "ventas_mediana": 2.0,
+   "gasto_mediana": 1.0,
+   "gasto_pct_ventas": 56.896551724137936,
+   "ventas": {
+    "casos": 1264,
+    "max": 170.0,
+    "p90": 10.0,
+    "p75": 5.0,
+    "mediana": 2.0,
+    "p25": 0.8,
+    "p10": 0.38,
+    "min": 0.04
+   },
+   "gasto": {
+    "casos": 1264,
+    "max": 616.0,
+    "p90": 7.4,
+    "p75": 3.08,
+    "mediana": 1.0,
+    "p25": 0.4,
+    "p10": 0.15,
+    "min": 0.01
+   },
+   "gasto_ventas": {
+    "casos": 1264,
+    "max": 8800.0,
+    "p90": 100.0,
+    "p75": 79.16666666666666,
+    "mediana": 56.896551724137936,
+    "p25": 40.0,
+    "p10": 25.0,
+    "min": 1.8529166666666665
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 62.5,
+     "casos": 1168
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 18.3,
+     "casos": 373
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 12.7,
+     "casos": 483
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 5.2,
+     "casos": 766
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 1.4,
+     "casos": 252
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 13170,
+   "mediana": 0.3,
+   "mediana_paga": 0.35,
+   "casos_paga": 932,
+   "mediana_estima": 0.3,
+   "casos_estima": 12238
+  }
+ },
+ "6": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 14350,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 82.1,
+     "casos": 12181
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 10.6,
+     "casos": 1359
+    },
+    {
+     "cat": "Indígena",
+     "pct": 7.2,
+     "casos": 785
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.0,
+     "casos": 6
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 19
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 14350,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 97.6,
+     "casos": 13977
+    },
+    {
+     "cat": "Sí",
+     "pct": 2.3,
+     "casos": 366
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 7
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 14350,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 98.2,
+     "casos": 14165
+    },
+    {
+     "cat": "Sí",
+     "pct": 1.7,
+     "casos": 169
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 16
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 3418,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 77.8,
+     "casos": 2525
+    },
+    {
+     "cat": "Sí",
+     "pct": 21.0,
+     "casos": 848
+    },
+    {
+     "cat": "No aplica",
+     "pct": 1.1,
+     "casos": 41
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 4
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 14350,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 72.5,
+     "casos": 10538
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 12.7,
+     "casos": 1811
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 8.8,
+     "casos": 1300
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 2.1,
+     "casos": 208
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 1.3,
+     "casos": 170
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 1.0,
+     "casos": 147
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 0.6,
+     "casos": 95
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.5,
+     "casos": 50
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.2,
+     "casos": 23
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.0,
+     "casos": 3
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.0,
+     "casos": 4
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.0,
+     "casos": 1
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 14350,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 82.3,
+     "casos": 12032
+    },
+    {
+     "cat": "Sí",
+     "pct": 17.7,
+     "casos": 2318
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 14350,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 46.1,
+     "casos": 7187
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 7.1,
+     "casos": 837
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 6.5,
+     "casos": 840
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 3.2,
+     "casos": 380
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 0.7,
+     "casos": 89
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 0.6,
+     "casos": 106
+    },
+    {
+     "cat": "CDT",
+     "pct": 0.5,
+     "casos": 55
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.2,
+     "casos": 13
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 21.6,
+     "casos": 2486
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 14350,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 16.0,
+     "casos": 1927
+    },
+    {
+     "cat": "3",
+     "pct": 41.4,
+     "casos": 6005
+    },
+    {
+     "cat": "4",
+     "pct": 32.6,
+     "casos": 4829
+    },
+    {
+     "cat": "5",
+     "pct": 7.8,
+     "casos": 1172
+    },
+    {
+     "cat": "6 o más",
+     "pct": 2.3,
+     "casos": 417
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 14350,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 26.2,
+     "casos": 3679
+    },
+    {
+     "cat": "2",
+     "pct": 46.8,
+     "casos": 6480
+    },
+    {
+     "cat": "3",
+     "pct": 22.5,
+     "casos": 3464
+    },
+    {
+     "cat": "4 o más",
+     "pct": 4.5,
+     "casos": 727
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 3281,
+   "casos_ventas": 3375,
+   "ventas_mediana": 2.0,
+   "gasto_mediana": 1.3,
+   "gasto_pct_ventas": 60.0,
+   "ventas": {
+    "casos": 3275,
+    "max": 150.0,
+    "p90": 10.0,
+    "p75": 5.0,
+    "mediana": 2.1,
+    "p25": 1.0,
+    "p10": 0.5,
+    "min": 0.012
+   },
+   "gasto": {
+    "casos": 3275,
+    "max": 323.6,
+    "p90": 8.5,
+    "p75": 3.3,
+    "mediana": 1.3,
+    "p25": 0.545,
+    "p10": 0.2,
+    "min": 0.005
+   },
+   "gasto_ventas": {
+    "casos": 3275,
+    "max": 1230.769230769231,
+    "p90": 97.3,
+    "p75": 77.77777777777779,
+    "mediana": 60.0,
+    "p25": 46.25,
+    "p10": 30.0,
+    "min": 2.0
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 74.1,
+     "casos": 3101
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 10.3,
+     "casos": 1149
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 9.5,
+     "casos": 627
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 4.2,
+     "casos": 1921
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 1.9,
+     "casos": 633
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 14269,
+   "mediana": 0.45,
+   "mediana_paga": 0.5,
+   "casos_paga": 3627,
+   "mediana_estima": 0.4,
+   "casos_estima": 10642
+  }
+ },
+ "Total": {
+  "etnia": {
+   "nombre": "Cómo se reconoce",
+   "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
+   "responden": 114574,
+   "filas": [
+    {
+     "cat": "Ninguno de esos grupos",
+     "pct": 83.8,
+     "casos": 97544
+    },
+    {
+     "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
+     "pct": 9.8,
+     "casos": 10593
+    },
+    {
+     "cat": "Indígena",
+     "pct": 6.4,
+     "casos": 6212
+    },
+    {
+     "cat": "Palenquero",
+     "pct": 0.0,
+     "casos": 58
+    },
+    {
+     "cat": "Raizal",
+     "pct": 0.0,
+     "casos": 151
+    },
+    {
+     "cat": "Gitano (Rom)",
+     "pct": 0.0,
+     "casos": 16
+    }
+   ]
+  },
+  "arl": {
+   "nombre": "Riesgos laborales (ARL)",
+   "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
+   "responden": 114574,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 93.0,
+     "casos": 106979
+    },
+    {
+     "cat": "Sí",
+     "pct": 7.0,
+     "casos": 7559
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 36
+    }
+   ]
+  },
+  "caja": {
+   "nombre": "Caja de compensación familiar",
+   "pregunta": "¿Está afiliado a una caja de compensación familiar?",
+   "responden": 114574,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 96.6,
+     "casos": 112065
+    },
+    {
+     "cat": "Sí",
+     "pct": 3.3,
+     "casos": 2382
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.1,
+     "casos": 127
+    }
+   ]
+  },
+  "contabilidad": {
+   "nombre": "Lleva contabilidad",
+   "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
+   "responden": 21402,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 78.4,
+     "casos": 15468
+    },
+    {
+     "cat": "Sí",
+     "pct": 20.4,
+     "casos": 5630
+    },
+    {
+     "cat": "No aplica",
+     "pct": 1.2,
+     "casos": 294
+    },
+    {
+     "cat": "No sabe",
+     "pct": 0.0,
+     "casos": 10
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 114574,
+   "filas": [
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 66.2,
+     "casos": 79381
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 15.7,
+     "casos": 16725
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 10.5,
+     "casos": 11123
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 2.9,
+     "casos": 2411
+    },
+    {
+     "cat": "Con ayuda de hijos o familiares",
+     "pct": 1.4,
+     "casos": 1443
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 1.3,
+     "casos": 1444
+    },
+    {
+     "cat": "No tiene recursos",
+     "pct": 1.1,
+     "casos": 1252
+    },
+    {
+     "cat": "Pidiendo prestado",
+     "pct": 0.5,
+     "casos": 447
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 0.3,
+     "casos": 244
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 45
+    },
+    {
+     "cat": "Empeñando bienes del hogar",
+     "pct": 0.0,
+     "casos": 39
+    },
+    {
+     "cat": "Vendiendo su vivienda o bienes",
+     "pct": 0.0,
+     "casos": 20
+    }
+   ]
+  },
+  "asalariado": {
+   "nombre": "Cambiaría su negocio por un empleo",
+   "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
+   "responden": 114574,
+   "filas": [
+    {
+     "cat": "No",
+     "pct": 75.0,
+     "casos": 85640
+    },
+    {
+     "cat": "Sí",
+     "pct": 25.0,
+     "casos": 28934
+    }
+   ]
+  },
+  "productos": {
+   "nombre": "Productos financieros del hogar",
+   "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
+   "responden": 114574,
+   "filas": [
+    {
+     "cat": "Cuenta de ahorros",
+     "pct": 47.0,
+     "casos": 56307
+    },
+    {
+     "cat": "Tarjeta de crédito",
+     "pct": 7.8,
+     "casos": 7307
+    },
+    {
+     "cat": "Préstamo de libre inversión",
+     "pct": 6.2,
+     "casos": 5986
+    },
+    {
+     "cat": "Préstamo para compra de vivienda",
+     "pct": 2.5,
+     "casos": 2206
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 0.9,
+     "casos": 728
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 0.8,
+     "casos": 953
+    },
+    {
+     "cat": "CDT",
+     "pct": 0.7,
+     "casos": 569
+    },
+    {
+     "cat": "Otro",
+     "pct": 0.1,
+     "casos": 105
+    },
+    {
+     "cat": "Ninguno",
+     "pct": 23.6,
+     "casos": 23058
+    }
+   ]
+  },
+  "cuartos": {
+   "nombre": "Cuartos de la vivienda",
+   "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
+   "responden": 114574,
+   "mediana": 3.0,
+   "filas": [
+    {
+     "cat": "1 o 2",
+     "pct": 18.5,
+     "casos": 20019
+    },
+    {
+     "cat": "3",
+     "pct": 41.0,
+     "casos": 47439
+    },
+    {
+     "cat": "4",
+     "pct": 31.4,
+     "casos": 35713
+    },
+    {
+     "cat": "5",
+     "pct": 7.1,
+     "casos": 8700
+    },
+    {
+     "cat": "6 o más",
+     "pct": 2.0,
+     "casos": 2703
+    }
+   ]
+  },
+  "dormitorios": {
+   "nombre": "Cuartos para dormir",
+   "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
+   "responden": 114574,
+   "mediana": 2.0,
+   "filas": [
+    {
+     "cat": "1",
+     "pct": 31.0,
+     "casos": 35404
+    },
+    {
+     "cat": "2",
+     "pct": 43.6,
+     "casos": 49576
+    },
+    {
+     "cat": "3",
+     "pct": 21.4,
+     "casos": 24723
+    },
+    {
+     "cat": "4 o más",
+     "pct": 4.0,
+     "casos": 4871
+    }
+   ]
+  },
+  "gastos": {
+   "nombre": "Cuánto vende y en qué gasta su negocio",
+   "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
+   "casos": 15564,
+   "casos_ventas": 16002,
+   "ventas_mediana": 3.5,
+   "gasto_mediana": 2.0,
+   "gasto_pct_ventas": 60.0,
+   "ventas": {
+    "casos": 15520,
+    "max": 170.0,
+    "p90": 20.0,
+    "p75": 9.0,
+    "mediana": 3.8,
+    "p25": 1.55,
+    "p10": 0.7,
+    "min": 0.012
+   },
+   "gasto": {
+    "casos": 15520,
+    "max": 616.0,
+    "p90": 14.96,
+    "p75": 5.65,
+    "mediana": 2.0,
+    "p25": 0.745,
+    "p10": 0.3,
+    "min": 0.005
+   },
+   "gasto_ventas": {
+    "casos": 15520,
+    "max": 8800.0,
+    "p90": 94.0,
+    "p75": 78.13793103448276,
+    "mediana": 60.0,
+    "p25": 41.235,
+    "p10": 25.0,
+    "min": 0.27499999999999997
+   },
+   "filas": [
+    {
+     "cat": "Insumos o mercancía",
+     "pct": 58.2,
+     "casos": 13769
+    },
+    {
+     "cat": "Salarios u honorarios",
+     "pct": 23.2,
+     "casos": 5584
+    },
+    {
+     "cat": "Arriendo del local, bodega o sitio",
+     "pct": 10.8,
+     "casos": 7926
+    },
+    {
+     "cat": "Agua, luz, gas, teléfono e internet",
+     "pct": 4.7,
+     "casos": 10375
+    },
+    {
+     "cat": "Transporte, mantenimiento y alquiler de equipos",
+     "pct": 3.1,
+     "casos": 3702
+    }
+   ]
+  },
+  "arriendo": {
+   "nombre": "Lo que vale su vivienda en arriendo",
+   "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
+   "responden": 113861,
+   "mediana": 0.5,
+   "mediana_paga": 0.6,
+   "casos_paga": 43951,
+   "mediana_estima": 0.4,
+   "casos_estima": 69910
+  }
+ }
+}

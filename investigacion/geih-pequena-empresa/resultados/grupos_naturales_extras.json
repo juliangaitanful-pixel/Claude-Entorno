@@ -234,11 +234,11 @@
    "gasto_mediana": 133.5,
    "gasto_pct_ventas": 81.2,
    "ventas": {
-    "casos": 61,
+    "casos": 59,
     "max": 1000.0,
     "p90": 500.0,
     "p75": 300.0,
-    "mediana": 206.0,
+    "mediana": 225.0,
     "p25": 150.0,
     "p10": 150.0,
     "min": 104.5
@@ -1098,11 +1098,11 @@
    "gasto_mediana": 110.0,
    "gasto_pct_ventas": 90.25,
    "ventas": {
-    "casos": 20,
+    "casos": 19,
     "max": 1001.020311,
-    "p90": 300.0,
-    "p75": 200.0,
-    "mediana": 137.6,
+    "p90": 500.0,
+    "p75": 300.0,
+    "mediana": 164.0,
     "p25": 120.0,
     "p10": 120.0,
     "min": 95.0
@@ -1411,14 +1411,14 @@
    "gasto_mediana": 234.0,
    "gasto_pct_ventas": 93.93333333333334,
    "ventas": {
-    "casos": 14,
+    "casos": 13,
     "max": 1400.0,
     "p90": 720.0,
     "p75": 480.0,
     "mediana": 300.0,
     "p25": 259.15,
-    "p10": 240.0,
-    "min": 100.0
+    "p10": 250.0,
+    "min": 216.0
    },
    "gasto": {
     "casos": 13,
@@ -1704,11 +1704,11 @@
    "gasto_mediana": 112.0,
    "gasto_pct_ventas": 81.773,
    "ventas": {
-    "casos": 20,
+    "casos": 19,
     "max": 500.0,
     "p90": 500.0,
     "p75": 470.0,
-    "mediana": 200.0,
+    "mediana": 150.0,
     "p25": 100.0,
     "p10": 100.0,
     "min": 100.0
@@ -2022,12 +2022,12 @@
    "gasto_mediana": 123.5,
    "gasto_pct_ventas": 81.773,
    "ventas": {
-    "casos": 154,
+    "casos": 149,
     "max": 1400.0,
     "p90": 500.0,
     "p75": 300.0,
-    "mediana": 187.4,
-    "p25": 149.0,
+    "mediana": 190.0,
+    "p25": 150.0,
     "p10": 120.0,
     "min": 95.0
    },

@@ -22,7 +22,7 @@ NO_PAGO = {"Cocinar en su hogar (P3076S1)": "P3076S1", "Lavar o planchar ropa (P
 
 
 def base():
-    p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv")
+    p = pd.read_csv(SALIDA / os.environ.get("UNIVERSO", "segmentos_pequena_2025_personas.csv"))
     p["grupo"] = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].values
     p["w"] = p["FEX_C18"] / 12
     ex = []

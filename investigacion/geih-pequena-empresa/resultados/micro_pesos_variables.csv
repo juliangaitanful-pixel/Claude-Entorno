@@ -1,0 +1,247 @@
+grupo,variable,dist_dentro,dist_al_resto,peso
+1,Sector servicios (RAMA2D_R4),0.099,0.547,0.448
+1,"Sector manufactura, construcción o agro (RAMA2D_R4)",0.282,0.72,0.438
+1,Mujer (P3271=2),0.108,0.532,0.423
+1,Trabaja en su vivienda (P6880=1),0.139,0.37,0.231
+1,"Vive en pareja (P6070=1,2,3)",0.265,0.495,0.23
+1,Vive en apartamento (P4005=2),0.314,0.482,0.168
+1,Vive en arriendo (P5090=3),0.314,0.44,0.126
+1,Sector comercio (RAMA2D_R4),0.207,0.332,0.125
+1,Jefe(a) de hogar (P6050=1),0.38,0.475,0.095
+1,Negocio con registro mercantil (P3067=1),0.414,0.467,0.053
+1,Vive en Bogotá (DPTO=11),0.172,0.221,0.049
+1,Nivel educativo (P3042),0.173,0.22,0.046
+1,Nació en otro municipio (P3373=2),0.428,0.468,0.041
+1,Salud régimen contributivo (P6100=1),0.346,0.386,0.039
+1,Cobra por honorarios (P6765=1),0.01,0.048,0.038
+1,Hogar con tarjeta de crédito (P5222S7),0.095,0.132,0.037
+1,Horas a la semana (P6800),0.102,0.134,0.032
+1,"Independiente por autonomía o flexibilidad (P1879=3,4)",0.474,0.5,0.026
+1,Estrato de la vivienda (P4030S1A1),0.171,0.196,0.025
+1,Nació en otro país (P3373=3),0.044,0.067,0.023
+1,"Independiente por necesidad (P1879=1,2)",0.385,0.404,0.019
+1,Trabaja en local fijo u oficina (P6880=7),0.251,0.265,0.014
+1,Edad (P6040),0.187,0.198,0.011
+1,Hogar con crédito de vivienda (P5222S4),0.034,0.045,0.01
+1,Recibe arriendos (P7500S1=1),0.063,0.073,0.01
+1,Vivienda propia pagando (P5090=2),0.053,0.061,0.008
+1,Recibe pensión (P7500S2=1),0.049,0.054,0.005
+1,Hogar con CDT (P5222S3),0.005,0.009,0.004
+1,"Ganancia mensual, log (P6750/P550)",0.074,0.076,0.002
+1,Recibe intereses o dividendos (P7510S5=1),0.005,0.006,0.001
+1,Personas en el hogar (P6008),0.112,0.112,-0.0
+1,Cotiza a pensión (P6920=1),0.184,0.183,-0.001
+1,Decide qué vender con socios (P3048=2),0.068,0.065,-0.002
+1,Pagó impuesto de vehículo (P3370=1),0.16,0.157,-0.002
+1,Vivienda propia pagada (P5090=1),0.478,0.47,-0.008
+1,Pagó impuesto de renta (P3371=1),0.063,0.054,-0.009
+1,"Trabajadores pagados, log (P1801S1)",0.041,0.031,-0.01
+1,Antigüedad en años (P6426),0.185,0.174,-0.011
+1,"Independiente porque empezó su negocio (P1879=6,7)",0.147,0.123,-0.024
+1,Es propietario de inmuebles (P3367=1),0.38,0.347,-0.033
+1,"Unipersonal, sin empleados (P6430/P1801S1)",0.176,0.142,-0.034
+2,Sector servicios (RAMA2D_R4),0.332,0.555,0.223
+2,"Sector manufactura, construcción o agro (RAMA2D_R4)",0.122,0.343,0.222
+2,Trabaja en su vivienda (P6880=1),0.188,0.374,0.186
+2,"Independiente por necesidad (P1879=1,2)",0.211,0.37,0.158
+2,Nació en otro municipio (P3373=2),0.32,0.463,0.143
+2,Vivienda propia pagada (P5090=1),0.308,0.438,0.13
+2,Es propietario de inmuebles (P3367=1),0.134,0.264,0.129
+2,"Independiente por autonomía o flexibilidad (P1879=3,4)",0.401,0.53,0.129
+2,Mujer (P3271=2),0.372,0.499,0.127
+2,Vive en apartamento (P4005=2),0.433,0.547,0.113
+2,Vive en arriendo (P5090=3),0.449,0.561,0.112
+2,Sector comercio (RAMA2D_R4),0.248,0.34,0.092
+2,Jefe(a) de hogar (P6050=1),0.471,0.53,0.059
+2,"Vive en pareja (P6070=1,2,3)",0.469,0.525,0.056
+2,"Ganancia mensual, log (P6750/P550)",0.055,0.073,0.018
+2,Antigüedad en años (P6426),0.114,0.132,0.018
+2,Estrato de la vivienda (P4030S1A1),0.203,0.219,0.016
+2,Recibe arriendos (P7500S1=1),0.053,0.07,0.016
+2,Edad (P6040),0.191,0.203,0.013
+2,Recibe pensión (P7500S2=1),0.039,0.05,0.011
+2,"Independiente porque empezó su negocio (P1879=6,7)",0.09,0.1,0.01
+2,Nivel educativo (P3042),0.225,0.233,0.008
+2,Horas a la semana (P6800),0.142,0.146,0.005
+2,Personas en el hogar (P6008),0.105,0.109,0.004
+2,Recibe intereses o dividendos (P7510S5=1),0.0,0.004,0.004
+2,Vivienda propia pagando (P5090=2),0.063,0.065,0.002
+2,Pagó impuesto de renta (P3371=1),0.044,0.046,0.002
+2,Negocio con registro mercantil (P3067=1),0.5,0.497,-0.002
+2,"Trabajadores pagados, log (P1801S1)",0.031,0.026,-0.004
+2,Decide qué vender con socios (P3048=2),0.077,0.069,-0.008
+2,Hogar con crédito de vivienda (P5222S4),0.077,0.062,-0.015
+2,Hogar con CDT (P5222S3),0.039,0.023,-0.016
+2,"Unipersonal, sin empleados (P6430/P1801S1)",0.147,0.13,-0.018
+2,Salud régimen contributivo (P6100=1),0.469,0.441,-0.028
+2,Cobra por honorarios (P6765=1),0.122,0.092,-0.03
+2,Pagó impuesto de vehículo (P3370=1),0.23,0.188,-0.042
+2,Cotiza a pensión (P6920=1),0.265,0.219,-0.046
+2,Hogar con tarjeta de crédito (P5222S7),0.241,0.193,-0.048
+2,Trabaja en local fijo u oficina (P6880=7),0.39,0.332,-0.057
+2,Vive en Bogotá (DPTO=11),0.387,0.32,-0.067
+2,Nació en otro país (P3373=3),0.207,0.139,-0.068
+3,"Independiente por autonomía o flexibilidad (P1879=3,4)",0.16,0.549,0.389
+3,"Independiente por necesidad (P1879=1,2)",0.351,0.665,0.313
+3,Sector servicios (RAMA2D_R4),0.285,0.567,0.282
+3,"Sector manufactura, construcción o agro (RAMA2D_R4)",0.058,0.337,0.279
+3,Trabaja en su vivienda (P6880=1),0.184,0.374,0.19
+3,Mujer (P3271=2),0.349,0.501,0.153
+3,Sector comercio (RAMA2D_R4),0.244,0.339,0.095
+3,"Vive en pareja (P6070=1,2,3)",0.392,0.487,0.095
+3,Salud régimen contributivo (P6100=1),0.322,0.379,0.057
+3,Jefe(a) de hogar (P6050=1),0.437,0.477,0.04
+3,Vivienda propia pagada (P5090=1),0.422,0.451,0.029
+3,Estrato de la vivienda (P4030S1A1),0.175,0.194,0.02
+3,Vive en arriendo (P5090=3),0.44,0.457,0.017
+3,Negocio con registro mercantil (P3067=1),0.496,0.512,0.016
+3,Cotiza a pensión (P6920=1),0.156,0.172,0.016
+3,Antigüedad en años (P6426),0.118,0.133,0.015
+3,Nació en otro municipio (P3373=2),0.496,0.511,0.015
+3,Nivel educativo (P3042),0.206,0.218,0.012
+3,Hogar con tarjeta de crédito (P5222S7),0.134,0.146,0.012
+3,"Independiente porque empezó su negocio (P1879=6,7)",0.086,0.098,0.012
+3,"Ganancia mensual, log (P6750/P550)",0.06,0.071,0.011
+3,Recibe pensión (P7500S2=1),0.039,0.05,0.011
+3,Edad (P6040),0.185,0.193,0.008
+3,Vive en apartamento (P4005=2),0.499,0.505,0.006
+3,Nació en otro país (P3373=3),0.072,0.078,0.006
+3,Horas a la semana (P6800),0.14,0.145,0.005
+3,Hogar con CDT (P5222S3),0.005,0.009,0.004
+3,"Trabajadores pagados, log (P1801S1)",0.02,0.022,0.002
+3,Cobra por honorarios (P6765=1),0.068,0.069,0.002
+3,Es propietario de inmuebles (P3367=1),0.314,0.316,0.002
+3,Recibe intereses o dividendos (P7510S5=1),0.005,0.006,0.001
+3,"Unipersonal, sin empleados (P6430/P1801S1)",0.117,0.117,0.0
+3,Pagó impuesto de renta (P3371=1),0.049,0.048,-0.0
+3,Vive en Bogotá (DPTO=11),0.248,0.248,0.0
+3,Personas en el hogar (P6008),0.112,0.112,-0.001
+3,Decide qué vender con socios (P3048=2),0.068,0.065,-0.002
+3,Recibe arriendos (P7500S1=1),0.09,0.084,-0.006
+3,Trabaja en local fijo u oficina (P6880=7),0.289,0.28,-0.009
+3,Hogar con crédito de vivienda (P5222S4),0.072,0.06,-0.012
+3,Vivienda propia pagando (P5090=2),0.099,0.08,-0.02
+3,Pagó impuesto de vehículo (P3370=1),0.196,0.172,-0.023
+4,Mujer (P3271=2),0.349,0.559,0.21
+4,"Sector manufactura, construcción o agro (RAMA2D_R4)",0.139,0.345,0.207
+4,Nació en otro municipio (P3373=2),0.377,0.584,0.207
+4,Vive en apartamento (P4005=2),0.38,0.569,0.189
+4,Vivienda propia pagada (P5090=1),0.248,0.435,0.187
+4,Vive en arriendo (P5090=3),0.42,0.58,0.16
+4,Sector servicios (RAMA2D_R4),0.385,0.541,0.156
+4,"Independiente por necesidad (P1879=1,2)",0.219,0.371,0.152
+4,Jefe(a) de hogar (P6050=1),0.354,0.475,0.121
+4,"Independiente por autonomía o flexibilidad (P1879=3,4)",0.408,0.529,0.121
+4,Trabaja en su vivienda (P6880=1),0.465,0.57,0.105
+4,Sector comercio (RAMA2D_R4),0.302,0.353,0.052
+4,Es propietario de inmuebles (P3367=1),0.262,0.298,0.036
+4,Salud régimen contributivo (P6100=1),0.495,0.527,0.032
+4,Trabaja en local fijo u oficina (P6880=7),0.241,0.261,0.021
+4,Antigüedad en años (P6426),0.116,0.132,0.016
+4,Estrato de la vivienda (P4030S1A1),0.23,0.243,0.014
+4,Personas en el hogar (P6008),0.095,0.105,0.01
+4,Nació en otro país (P3373=3),0.068,0.076,0.009
+4,Edad (P6040),0.185,0.193,0.008
+4,Negocio con registro mercantil (P3067=1),0.499,0.505,0.006
+4,Decide qué vender con socios (P3048=2),0.058,0.061,0.003
+4,"Vive en pareja (P6070=1,2,3)",0.487,0.49,0.003
+4,"Ganancia mensual, log (P6750/P550)",0.078,0.08,0.002
+4,"Trabajadores pagados, log (P1801S1)",0.023,0.023,-0.0
+4,Nivel educativo (P3042),0.247,0.246,-0.001
+4,Hogar con CDT (P5222S3),0.015,0.013,-0.001
+4,Vivienda propia pagando (P5090=2),0.072,0.068,-0.004
+4,"Independiente porque empezó su negocio (P1879=6,7)",0.117,0.111,-0.007
+4,"Unipersonal, sin empleados (P6430/P1801S1)",0.13,0.122,-0.008
+4,Recibe intereses o dividendos (P7510S5=1),0.02,0.012,-0.008
+4,Horas a la semana (P6800),0.168,0.157,-0.011
+4,Recibe arriendos (P7500S1=1),0.104,0.09,-0.014
+4,Hogar con crédito de vivienda (P5222S4),0.077,0.062,-0.015
+4,Pagó impuesto de renta (P3371=1),0.086,0.064,-0.022
+4,Recibe pensión (P7500S2=1),0.104,0.076,-0.028
+4,Pagó impuesto de vehículo (P3370=1),0.204,0.176,-0.028
+4,Vive en Bogotá (DPTO=11),0.329,0.285,-0.044
+4,Cobra por honorarios (P6765=1),0.16,0.109,-0.05
+4,Hogar con tarjeta de crédito (P5222S7),0.251,0.198,-0.054
+4,Cotiza a pensión (P6920=1),0.289,0.231,-0.058
+5,"Vive en pareja (P6070=1,2,3)",0.192,0.621,0.429
+5,Vive en arriendo (P5090=3),0.081,0.438,0.357
+5,Vivienda propia pagada (P5090=1),0.329,0.629,0.3
+5,Negocio con registro mercantil (P3067=1),0.201,0.457,0.256
+5,Vive en apartamento (P4005=2),0.276,0.484,0.208
+5,Salud régimen contributivo (P6100=1),0.196,0.357,0.162
+5,"Independiente por autonomía o flexibilidad (P1879=3,4)",0.39,0.511,0.121
+5,Sector servicios (RAMA2D_R4),0.387,0.505,0.118
+5,Cotiza a pensión (P6920=1),0.058,0.139,0.08
+5,Trabaja en local fijo u oficina (P6880=7),0.156,0.234,0.078
+5,Sector comercio (RAMA2D_R4),0.272,0.346,0.074
+5,Vive en Bogotá (DPTO=11),0.139,0.211,0.072
+5,Pagó impuesto de vehículo (P3370=1),0.049,0.117,0.068
+5,Mujer (P3271=2),0.462,0.522,0.06
+5,Nació en otro municipio (P3373=2),0.408,0.466,0.059
+5,Estrato de la vivienda (P4030S1A1),0.133,0.191,0.058
+5,"Sector manufactura, construcción o agro (RAMA2D_R4)",0.489,0.542,0.054
+5,Hogar con tarjeta de crédito (P5222S7),0.077,0.126,0.049
+5,Nació en otro país (P3373=3),0.01,0.055,0.045
+5,"Unipersonal, sin empleados (P6430/P1801S1)",0.049,0.092,0.043
+5,Vivienda propia pagando (P5090=2),0.005,0.043,0.038
+5,Nivel educativo (P3042),0.193,0.227,0.034
+5,Trabaja en su vivienda (P6880=1),0.375,0.406,0.031
+5,Hogar con crédito de vivienda (P5222S4),0.005,0.033,0.028
+5,Cobra por honorarios (P6765=1),0.034,0.057,0.022
+5,Pagó impuesto de renta (P3371=1),0.015,0.035,0.02
+5,Jefe(a) de hogar (P6050=1),0.464,0.48,0.017
+5,Horas a la semana (P6800),0.13,0.144,0.015
+5,Decide qué vender con socios (P3048=2),0.039,0.054,0.015
+5,"Trabajadores pagados, log (P1801S1)",0.009,0.018,0.009
+5,"Ganancia mensual, log (P6750/P550)",0.08,0.084,0.005
+5,Hogar con CDT (P5222S3),0.005,0.009,0.004
+5,Recibe pensión (P7500S2=1),0.053,0.055,0.002
+5,Recibe intereses o dividendos (P7510S5=1),0.005,0.006,0.001
+5,Edad (P6040),0.213,0.213,-0.0
+5,"Independiente porque empezó su negocio (P1879=6,7)",0.113,0.109,-0.004
+5,Personas en el hogar (P6008),0.123,0.118,-0.005
+5,Recibe arriendos (P7500S1=1),0.099,0.088,-0.012
+5,"Independiente por necesidad (P1879=1,2)",0.439,0.426,-0.013
+5,Antigüedad en años (P6426),0.172,0.157,-0.016
+5,Es propietario de inmuebles (P3367=1),0.458,0.403,-0.055
+6,Sector comercio (RAMA2D_R4),0.357,0.687,0.33
+6,Sector servicios (RAMA2D_R4),0.244,0.525,0.28
+6,Mujer (P3271=2),0.326,0.566,0.24
+6,"Sector manufactura, construcción o agro (RAMA2D_R4)",0.164,0.348,0.185
+6,Jefe(a) de hogar (P6050=1),0.416,0.558,0.142
+6,Vive en apartamento (P4005=2),0.357,0.48,0.123
+6,Trabaja en su vivienda (P6880=1),0.458,0.577,0.119
+6,"Independiente por autonomía o flexibilidad (P1879=3,4)",0.414,0.527,0.113
+6,"Independiente por necesidad (P1879=1,2)",0.269,0.378,0.109
+6,"Vive en pareja (P6070=1,2,3)",0.385,0.487,0.102
+6,Vive en Bogotá (DPTO=11),0.16,0.217,0.057
+6,Pagó impuesto de vehículo (P3370=1),0.077,0.126,0.05
+6,Cotiza a pensión (P6920=1),0.108,0.155,0.046
+6,Vive en arriendo (P5090=3),0.403,0.449,0.046
+6,Nació en otro municipio (P3373=2),0.428,0.468,0.041
+6,Es propietario de inmuebles (P3367=1),0.265,0.299,0.034
+6,Antigüedad en años (P6426),0.094,0.127,0.032
+6,Cobra por honorarios (P6765=1),0.02,0.051,0.031
+6,Hogar con tarjeta de crédito (P5222S7),0.104,0.135,0.031
+6,Salud régimen contributivo (P6100=1),0.362,0.39,0.028
+6,Estrato de la vivienda (P4030S1A1),0.166,0.191,0.026
+6,"Unipersonal, sin empleados (P6430/P1801S1)",0.077,0.102,0.025
+6,"Independiente porque empezó su negocio (P1879=6,7)",0.081,0.096,0.015
+6,Edad (P6040),0.183,0.194,0.011
+6,Pagó impuesto de renta (P3371=1),0.03,0.041,0.011
+6,Nivel educativo (P3042),0.21,0.22,0.01
+6,Hogar con crédito de vivienda (P5222S4),0.039,0.046,0.007
+6,Recibe arriendos (P7500S1=1),0.068,0.075,0.007
+6,"Trabajadores pagados, log (P1801S1)",0.014,0.02,0.006
+6,Personas en el hogar (P6008),0.103,0.11,0.006
+6,Hogar con CDT (P5222S3),0.005,0.009,0.004
+6,Nació en otro país (P3373=3),0.077,0.08,0.003
+6,Recibe pensión (P7500S2=1),0.054,0.055,0.002
+6,Vivienda propia pagada (P5090=1),0.462,0.463,0.001
+6,Recibe intereses o dividendos (P7510S5=1),0.005,0.006,0.001
+6,"Ganancia mensual, log (P6750/P550)",0.09,0.086,-0.003
+6,Negocio con registro mercantil (P3067=1),0.5,0.497,-0.003
+6,Trabaja en local fijo u oficina (P6880=7),0.282,0.277,-0.005
+6,Decide qué vender con socios (P3048=2),0.072,0.067,-0.005
+6,Horas a la semana (P6800),0.164,0.156,-0.008
+6,Vivienda propia pagando (P5090=2),0.099,0.08,-0.02

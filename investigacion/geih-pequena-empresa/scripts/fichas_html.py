@@ -22,6 +22,7 @@ from fichas_textos import AREA, CIIU4, CIUO4, P3069, PREGUNTAS  # noqa: E402
 _t = importlib.import_module(os.environ.get("TEXTOS", "fichas_textos"))
 COMPARA, CONCLUSIONES, GRUPOS = _t.COMPARA, _t.CONCLUSIONES, _t.GRUPOS
 PORTADA = getattr(_t, "PORTADA", None)
+CIUO4 = getattr(_t, "CIUO4", CIUO4)  # la micro trae oficios que la pequeña no tiene
 
 BASE = Path(__file__).resolve().parents[1]
 RES = BASE / "resultados"
@@ -81,7 +82,7 @@ def main():
     vida = pd.read_csv(RES / f"{PREFIJO}_actividad_y_vida.csv", dtype={"grupo": str, "categoria": str})
     fichas = pd.read_csv(RES / f"{PREFIJO}_fichas.csv").set_index("grupo")
     margen = pd.read_csv(RES / f"{PREFIJO}_margen.csv", dtype={"grupo": str}).set_index("grupo")
-    pers = pd.read_csv(RES / "segmentos_pequena_2025_personas.csv")
+    pers = pd.read_csv(RES / os.environ.get("UNIVERSO", "segmentos_pequena_2025_personas.csv"))
     pers["g"] = pd.read_csv(RES / f"{PREFIJO}_personas.csv")["grupo_natural"].values
     pers["w"] = pers["FEX_C18"] / 12
     total = pers["w"].sum()
@@ -185,7 +186,7 @@ def fmt(x, d=1):
 
 
 def markdown(datos):
-    L = ["# Fichas tipo persona de la pequeña empresa (GEIH 2025)", "",
+    L = [f"# {PORTADA['titulo'] if PORTADA and 'look' in PORTADA else 'Fichas tipo persona de la pequeña empresa'} (GEIH 2025)", "",
          f"{fmt(datos['total'], 0)} personas al mes ({datos['casos']} casos de la encuesta), agrupadas en 6 grupos por cómo trabajan y cómo viven. "
          "Fuente: GEIH 2025 (DANE), promedio mensual con el factor de expansión FEX_C18. La versión con gráficas está en `index.html` de esta carpeta.", "",
          f"**Cómo leer las preguntas:** si una respuesta reúne el {datos['umbral']} % o más del grupo, se dice esa sola. Si no, se muestran las 5 respuestas principales. "

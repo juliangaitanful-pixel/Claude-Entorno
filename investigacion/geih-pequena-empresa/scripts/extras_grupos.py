@@ -26,7 +26,7 @@ import pandas as pd
 
 PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from agrupar_pequena import CRUDO, LLAVE_P, SALIDA  # noqa: E402
+from agrupar_pequena import CRUDO, LLAVE_P, SALIDA, UNIVERSO  # noqa: E402
 
 COLS = {"caracteristicas": ["P6080"], "ocupados": ["P6990", "P9450", "P6775", "P1805", "P6915", "P3056", "P3057"] + [f"P3058S{i}" for i in range(1, 6)],
         "hogar": ["P5090", "P5000", "P5010", "P5130", "P5140"] + [f"P5222S{i}" for i in range(1, 11)]}
@@ -51,7 +51,7 @@ PRODUCTOS = {1: "Cuenta corriente", 2: "Cuenta de ahorros", 3: "CDT", 4: "Prést
 
 
 def base():
-    p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv", usecols=LLAVE_P + ["mes_encuesta", "FEX_C18", "ventas_anuales"])
+    p = pd.read_csv(SALIDA / UNIVERSO, usecols=LLAVE_P + ["mes_encuesta", "FEX_C18", "ventas_anuales"])
     p["grupo"] = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].values
     p["w"] = p["FEX_C18"] / 12
     ex = []
@@ -87,13 +87,16 @@ def gastos(x):
     W = (tot[ok] * w[ok]).sum()
     ven = g["P3057"].where(g["P3057"] > 0)
     ven_mes = (x["ventas_anuales"] / 12).where(x["ventas_anuales"] > 0)  # la misma cifra de ventas del resto de la ficha
+    # Las tres columnas de la tabla (vende, gasta, gasta de cada 100) salen de las mismas personas: las que reportan
+    # ventas y gastos. Si no, en la micro se comparaba a todos los que venden (incluidas fincas, P3059) con solo los que gastan.
+    ambos = ok & ven_mes.notna()
     return {"nombre": "Cuánto vende y en qué gasta su negocio",
             "pregunta": "¿Cuál fue el valor de las ventas o ingresos totales de su actividad o negocio el mes pasado? ¿Cuánto pagó el mes anterior para el funcionamiento del negocio en salarios u honorarios, insumos o mercancía, arriendo del local, servicios básicos y transporte o mantenimiento? Solo se pregunta a quien tiene un negocio de producción, comercio o servicios.",
             "casos": int(ok.sum()), "casos_ventas": int(ven.notna().sum()),
             "ventas_mediana": mediana(ven / 1e6, w), "gasto_mediana": mediana(tot.where(ok) / 1e6, w),
             "gasto_pct_ventas": mediana((tot / ven * 100).where(ok), w),
-            "ventas": reparto_num(ven_mes / 1e6, w), "gasto": reparto_num(tot.where(ok) / 1e6, w),
-            "gasto_ventas": reparto_num((tot / ven * 100).where(ok), w),
+            "ventas": reparto_num(ven_mes.where(ambos) / 1e6, w), "gasto": reparto_num(tot.where(ambos) / 1e6, w),
+            "gasto_ventas": reparto_num((tot / ven_mes * 100).where(ambos), w),
             "filas": sorted([{"cat": e, "pct": round(float((g.loc[ok, f"P3058S{i}"].fillna(0) * w[ok]).sum() / W * 100), 1) if W else 0,
                               "casos": int((g.loc[ok, f"P3058S{i}"] > 0).sum())} for i, e in GASTOS.items()], key=lambda f: -f["pct"])}
 

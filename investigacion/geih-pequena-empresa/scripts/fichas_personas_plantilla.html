@@ -257,6 +257,7 @@ body{padding-bottom:96px}
 }
 @media(min-width:1100px) and (prefers-reduced-motion:reduce){#dock a svg{transition:none}}
 footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
+.sg{font-style:normal}
 </style>
 </head>
 <body>
@@ -326,17 +327,20 @@ const D=/*DATOS*/null;
 const C=[{c:'#257de0',on:'#fff',c2:'#1a62b5'},{c:'#f47230',on:'#141414',c2:'#c2501a'},{c:'#00b894',on:'#0c1f1a',c2:'#008a6f'},{c:'#f2a600',on:'#1d1600',c2:'#a87300'},{c:'#ee7fac',on:'#2a0c18',c2:'#c2457a'},{c:'#6a4ce2',on:'#fff',c2:'#5638c8'}];
 const LOOK=[{f:0,skin:'#c98e66',hair:'#2b211c',g:'h'},{f:0,skin:'#e0b08b',hair:'#3a2a20',g:'j'},{f:0,skin:'#b57a52',hair:'#1f1a17',g:'g'},{f:0,skin:'#d9a27c',hair:'#c9c4bd',g:'v'},{f:0,skin:'#a86c45',hair:'#221a14',g:'c'},{f:1,skin:'#e2b48f',hair:'#4a2c1c',g:'m'}];
 /* Personas de la más grande a la más pequeña (por personas); el color y el retrato siguen a cada persona */
+((D.portada&&D.portada.look)||[]).forEach((l,j)=>{LOOK[j]=l});LOOK.forEach((L,j)=>{if(L.p==null)L.p=j});
 {const o=D.grupos.map((g,j)=>j).sort((a,b)=>D.grupos[b].personas-D.grupos[a].personas);const re=a=>{const c=o.map(j=>a[j]);a.splice(0,a.length,...c)};re(D.grupos);re(C);re(LOOK);}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=(x,d=0)=>x==null?'':Number(x).toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
 const PO=D.portada||{};
+const FINO=D.grupos.some(g=>g.ganancia.mediana<3);
+const mon=(v,c)=>v==null?'':FINO&&v<1?(v<0.01?`${n(v*1e6)} pesos`:`${n(Math.round(v*100)*10)} mil`):`${n(v,FINO&&v<10&&v%1?1:0)} ${c?'M':FINO&&v===1?'millón':'millones'}`;
 if(PO.titulo){$('#tit').textContent=PO.titulo;$('#ent').textContent=PO.entrada;$('#grp').innerHTML=PO.metodo;$('#cmpT').textContent=PO.cara;$('#cmpS').textContent=PO.cara_sub;$('#conT').textContent=PO.conclusiones;document.title=PO.titulo}
 document.querySelectorAll('.umb').forEach(e=>e.textContent=D.umbral);
 document.querySelectorAll('.tt').forEach(e=>e.textContent=n(D.total));
-document.querySelectorAll('.cs').forEach(e=>e.textContent=D.casos);
+document.querySelectorAll('.cs').forEach(e=>e.textContent=n(D.casos));
 $('#lead').textContent='Los contamos con la encuesta de hogares de 2025 y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.';
-$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>${D.grupos.length}</b><span>${PO.unidad||'grupos'}, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>encuestados de la encuesta de hogares del DANE</span></div></div>${D.extras_total&&D.extras_total.asalariado?`<p class="quote">Solo el <b>${n(D.extras_total.asalariado.filas.find(f=>f.cat==='Sí').pct)} %</b> cambiaría su negocio por un empleo que le pagara lo mismo y con prestaciones.</p>`:''}`;
+$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>${D.grupos.length}</b><span>${PO.unidad||'grupos'}, cada uno con su persona tipo</span></div><div><b>${n(D.casos)}</b><span>encuestados de la encuesta de hogares del DANE</span></div></div>${D.extras_total&&D.extras_total.asalariado?`<p class="quote">Solo el <b>${n(D.extras_total.asalariado.filas.find(f=>f.cat==='Sí').pct)} %</b> cambiaría su negocio por un empleo que le pagara lo mismo y con prestaciones.</p>`:''}`;
 $('#cvt').textContent=`${n(D.precision.cv,1)} % (podrían ser entre ${n(D.precision.inf)} y ${n(D.precision.sup)})`;
 $('#pocos').textContent=`En un mes típico de 2025 había en Colombia unos ${n(D.independientes/1e6,1)} millones de patrones y trabajadores independientes. Solo ${n(D.total)} (el ${n(D.total/D.independientes*100,2)} %) tienen un negocio del tamaño de una pequeña empresa. Los demás venden menos o no reportan ventas.`;
 
@@ -346,13 +350,17 @@ const prop=(i,col)=>[
  `<g fill="${col}"><rect x="134" y="122" width="44" height="30" rx="3"/><path d="M126 156h60l-6 8h-48z"/></g><rect x="139" y="127" width="34" height="20" fill="#fff" opacity=".75"/>`,
  `<g fill="${col}"><path d="M130 136l24-22 24 22v30h-48z"/></g><rect x="148" y="146" width="12" height="20" fill="#fff" opacity=".8"/>`,
  `<g fill="${col}"><rect x="128" y="140" width="54" height="26"/><path d="M124 124h62l-4 14h-54z"/></g><g fill="#fff" opacity=".8"><rect x="134" y="124" width="8" height="14"/><rect x="150" y="124" width="8" height="14"/><rect x="166" y="124" width="8" height="14"/></g>`,
- `<g stroke="${col}" stroke-width="5" fill="none" stroke-linecap="round"><path d="M150 166V100h36"/><path d="M150 112l18-12"/><path d="M182 100v22"/></g><rect x="176" y="122" width="12" height="9" fill="${col}"/>`][i];
+ `<g stroke="${col}" stroke-width="5" fill="none" stroke-linecap="round"><path d="M150 166V100h36"/><path d="M150 112l18-12"/><path d="M182 100v22"/></g><rect x="176" y="122" width="12" height="9" fill="${col}"/>`,
+ `<g fill="none" stroke="${col}" stroke-width="5"><circle cx="136" cy="156" r="10"/><circle cx="180" cy="156" r="10"/></g><g fill="${col}"><path d="M136 156l14-22h20l10 22h-8l-7-13h-13l-8 13z"/><rect x="164" y="124" width="14" height="5" rx="2"/></g>`,
+ `<g fill="${col}"><path d="M122 152l10-20h46l10 20h2v12h-70v-12z"/><circle cx="138" cy="166" r="7"/><circle cx="174" cy="166" r="7"/></g><g fill="#fff" opacity=".8"><rect x="137" y="136" width="16" height="12"/><rect x="157" y="136" width="16" height="12"/></g>`,
+ `<g fill="${col}"><rect x="151" y="118" width="5" height="48"/><path d="M153 142c-18 0-25-12-25-22 14 0 25 8 25 22z"/><path d="M154 128c16 0 23-12 23-20-13 0-23 8-23 20z"/><rect x="122" y="164" width="66" height="6" rx="2"/></g>`,
+ `<g fill="${col}"><path d="M130 140h52v16a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10z"/><rect x="124" y="134" width="64" height="6" rx="3"/><rect x="149" y="126" width="14" height="6" rx="3"/></g><g fill="none" stroke="${col}" stroke-width="3" stroke-linecap="round"><path d="M144 120c-4-6 4-8 0-14"/><path d="M168 120c-4-6 4-8 0-14"/></g>`][i];
 const retrato=(i,ring=true)=>{const L=LOOK[i],k=C[i];
  const hair=L.f?`<path d="M62 92c0-34 22-52 38-52s38 18 38 52c0 26-6 46-6 60h-64c0-14-6-34-6-60z" fill="${L.hair}"/>`
   :L.g==='v'?`<path d="M66 84c0-26 16-40 34-40s34 14 34 40c-6-10-14-16-34-16s-28 6-34 16z" fill="${L.hair}"/>`
   :`<path d="M64 88c0-30 16-46 36-46s36 16 36 46c-4-14-16-22-36-22s-32 8-36 22z" fill="${L.hair}"/>`;
  return `<svg viewBox="0 0 200 200" role="img" aria-label="Retrato ilustrado de ${esc(D.grupos[i].persona_nombre)}"><circle cx="100" cy="100" r="100" fill="${k.c}"/>${ring?`<circle cx="100" cy="100" r="92" fill="#fff" opacity=".18"/>`:''}
- ${prop(i,k.on==='#fff'?'rgba(255,255,255,.55)':'rgba(0,0,0,.28)')}
+ ${prop(L.p,k.on==='#fff'?'rgba(255,255,255,.55)':'rgba(0,0,0,.28)')}
  <path d="M38 200c4-38 28-58 62-58s58 20 62 58z" fill="${k.c2}"/><path d="M84 142h32l-16 22z" fill="#fff" opacity=".85"/>
  <rect x="90" y="118" width="20" height="26" rx="6" fill="${L.skin}"/>${hair}
  <ellipse cx="100" cy="94" rx="30" ry="34" fill="${L.skin}"/>
@@ -371,7 +379,7 @@ const SECT={'Manufactura, construcción o agro':'industria, construcción o agro
 const TEN={'Propia y pagada':'vive en vivienda propia y pagada','En arriendo':'vive en arriendo','Propia, la están pagando':'está pagando su vivienda','Usufructo (prestada)':'vive en vivienda prestada'};
 const empFr=c=>c.startsWith('Trabaja solo')?'trabaja solo, sin empleados':c.startsWith('Patrón')?'es patrón sin empleados pagados':'tiene '+c.toLowerCase();
 const nivel=c=>c<5?'precisa según el DANE':c<10?'aceptable según el DANE':c<=15?'el DANE pide usarla con cautela':'el DANE no la considera confiable; tómala como orden de magnitud';
-const caso=k=>k===1?'1 encuestado':k+' encuestados';
+const caso=k=>k===1?'1 encuestado':n(k)+' encuestados';
 const frag=k=>k<=2?`<span class="frag">dato frágil: ${caso(k)}</span>`:'';
 const V=(g,s)=>g.variables.find(v=>v.nombre.startsWith(s));
 const fila=(g,s,cat,campo='pct')=>{const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);return f?f[campo]:0};
@@ -421,6 +429,9 @@ const frase=(v,c)=>{const r=FR.find(([k])=>v.nombre.startsWith(k));return r?r[1]
 const respuesta=(v,max=5)=>{if(!v)return'';const f=v.filas[0];
  return v.dominante?`<p class="dom"><b>${n(f.pct)} %</b> ${esc(frase(v,f.cat))} <span class="mut">(en el total: ${n(f.tot)} %)</span></p>`
   :v.filas.slice(0,max).map(x=>bar({...x,casos:null})).join('')+(v.otros>=1?bar({cat:'Otras respuestas',pct:v.otros,tot:null}):'');};
+/* Si una tarjeta no cabe en pantallas angostas, se quita la segunda respuesta de cada pregunta */
+const ajusta=()=>document.querySelectorAll('.fr').forEach(f=>{f.querySelectorAll('.sg').forEach(x=>x.style.display='');if(f.scrollHeight-f.clientHeight>1)f.querySelectorAll('.sg').forEach(x=>x.style.display='none')});
+addEventListener('load',ajusta);addEventListener('resize',ajusta);
 const corta=v=>{const f=v.filas[0];return v.dominante?`${n(f.pct)} % ${frase(v,f.cat)}`:v.filas.slice(0,2).map(x=>`${n(x.pct)} % ${frase(v,x.cat)}`).join(' · ')};
 const pregunta=(v,max,conPeso)=>v?`<div class="q"><h4>${esc(nom(v.nombre))}${conPeso?`<span class="str">${fuerza(v.peso)}</span>`:''}</h4><p>${esc(preg(v.pregunta))}</p>${respuesta(v,max)}</div>`:'';
 const key=`<p class="key"><i></i> % del grupo <u></u> % en el total</p>`;
@@ -442,13 +453,13 @@ const multiX=e=>e?`<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}
 const GQ=g=>{const e=g.extras&&g.extras.gastos;return e&&e.casos>=5?e:null};
 const mM=v=>v==null?'—':n(v,v<10&&v%1?1:0);
 const vgTabla=e=>{const F=[['Máximo','max'],['10 % más alto','p90'],['25 % más alto','p75'],['Mediana','mediana'],['25 % más bajo','p25'],['10 % más bajo','p10'],['Mínimo','min']];
- return `<table class="vgt"><thead><tr><th></th><th>Vende al mes (millones)</th><th>Gasta al mes (millones)</th><th>Gasta de cada 100 que vende</th></tr></thead><tbody>${F.map(([l,k])=>`<tr${k==='mediana'?' class="md"':''}><td>${l}</td><td>${mM(e.ventas&&e.ventas[k])}</td><td>${mM(e.gasto&&e.gasto[k])}</td><td>${mM(e.gasto_ventas&&e.gasto_ventas[k])}</td></tr>`).join('')}</tbody></table><p style="font-size:12px;color:var(--mut);margin:2px 0 0">Las filas de 10 % y 25 % marcan dónde empieza ese grupo: por ejemplo, el 10 % que más vende vende más de esa cifra. Cada columna se ordena por separado: el negocio que más vende no tiene por qué ser el que más gasta. Ventas de ${caso(e.ventas?e.ventas.casos:0)}; gastos de ${caso(e.casos)}.</p>`};
+ return `<table class="vgt"><thead><tr><th></th><th>Vende al mes (millones)</th><th>Gasta al mes (millones)</th><th>Gasta de cada 100 que vende</th></tr></thead><tbody>${F.map(([l,k])=>`<tr${k==='mediana'?' class="md"':''}><td>${l}</td><td>${mM(e.ventas&&e.ventas[k])}</td><td>${mM(e.gasto&&e.gasto[k])}</td><td>${mM(e.gasto_ventas&&e.gasto_ventas[k])}</td></tr>`).join('')}</tbody></table><p style="font-size:12px;color:var(--mut);margin:2px 0 0">Las filas de 10 % y 25 % marcan dónde empieza ese grupo: por ejemplo, el 10 % que más vende vende más de esa cifra. Cada columna se ordena por separado: el negocio que más vende no tiene por qué ser el que más gasta. Las tres columnas salen de los mismos ${caso(e.ventas?e.ventas.casos:0)}: los que reportaron ventas y gastos del mes pasado.</p>`};
 const vgFranjas=e=>{if(!e.ventas||!e.gasto)return'';const M=Math.max(e.ventas.p90,e.gasto.p90)*1.1,q=x=>Math.min(100,x/M*100);
  const fr=(l,r)=>`<span>${l}</span><span class="ln" title="${l}: la mitad entre ${mM(r.p25)} y ${mM(r.p75)} millones; 8 de cada 10 entre ${mM(r.p10)} y ${mM(r.p90)}; mediana ${mM(r.mediana)}"><i style="left:${q(r.p10)}%;width:${q(r.p90)-q(r.p10)}%"></i><b style="left:${q(r.p25)}%;width:${q(r.p75)-q(r.p25)}%"></b><u style="left:${q(r.mediana)}%"></u></span>`;
  return `<div class="vgs" role="img" aria-label="Vende: la mitad entre ${mM(e.ventas.p25)} y ${mM(e.ventas.p75)} millones al mes. Gasta: la mitad entre ${mM(e.gasto.p25)} y ${mM(e.gasto.p75)}.">${fr('Vende',e.ventas)}${fr('Gasta',e.gasto)}<span class="vsc"><span>0</span><span>${mM(M/2)} M</span><span>${mM(M)} M</span></span></div><p style="font-size:13px;margin:4px 0 0">La barra gruesa es la mitad del medio del grupo; la línea, 8 de cada 10; la marca, la mediana. La mitad vende entre ${mM(e.ventas.p25)} y ${mM(e.ventas.p75)} millones al mes y gasta entre ${mM(e.gasto.p25)} y ${mM(e.gasto.p75)}.</p>`};
 const gastosQ=g=>{const e=g.extras&&g.extras.gastos;if(!e)return'';if(e.casos<5)return `<div class="q"><h4>${esc(e.nombre)}</h4><p>Solo se pregunta a quien tiene un negocio de producción, comercio o servicios. En este grupo lo responden ${caso(e.casos)}: no alcanza para dar cifras.</p></div>`;
  return `<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}</p>${vgFranjas(e)}${vgTabla(e)}<p style="margin-top:10px">En qué se van los gastos: de cada 100 pesos que gasta el negocio del grupo, cuántos van a cada cosa.</p>${e.filas.filter(f=>f.pct>=0.5).map(f=>bar({cat:f.cat,pct:f.pct,tot:f.tot,casos:null})).join('')}<p style="font-size:12px;color:var(--mut);margin:2px 0 0">Responden ${caso(e.casos)}. La rayita es el total de dueños.</p></div>`};
-const mill=v=>v==null?'':`${n(v,v<10?1:0)} millones`;
+const mill=v=>v==null?'':FINO?mon(v):`${n(v,v<10?1:0)} millones`;
 /* En cada reverso, primero la pregunta con la respuesta más contundente y al final las más repartidas */
 const kv=v=>v&&v.filas&&v.filas.length?Math.max(...v.filas.map(f=>f.pct)):-1;
 const ord=xs=>xs.filter(x=>x[1]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join('');
@@ -468,7 +479,7 @@ const tarjetas=(g,i)=>{
  return [
  {t:'Quién es',a:`<span class="lbl">Persona tipo del grupo ${g.id}</span><div class="pt">${retrato(i,false)}</div><h3>${esc(g.persona_nombre)}</h3><p style="margin:2px 0 0;font-weight:600">${esc(g.nombre)}</p><p class="gch">${esc(g.gancho)}</p>`,
   b:`<h3>Quién es ${esc(g.persona_nombre)}</h3><p class="mut" style="font-size:13px">${esc(g.persona_nombre)} no existe: es un retrato armado con lo más frecuente en cada pregunta de su grupo. Entre paréntesis, qué porcentaje del grupo tiene ese rasgo.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${key}${multiX(X(g,'etnia'))}`},
- {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:18px;line-height:1.25">Las tres preguntas que más lo separan de los demás</h3><div class="facts fd">${top3.slice().sort((a,b)=>b.filas[0].pct-a.filas[0].pct).map(v=>`<div><b>${esc(corta(v))}</b>${mbar(v.filas[0].pct,v.filas[0].tot)}<span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div><p class="flg" style="margin-top:8px;display:block"><i style="background:var(--c);border:2px solid currentColor;width:6px;height:11px;vertical-align:-1px"></i>Raya: el total de dueños</p>`,
+ {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:18px;line-height:1.25">Las tres preguntas que más lo separan de los demás</h3><div class="facts fd">${top3.slice().sort((a,b)=>b.filas[0].pct-a.filas[0].pct).map(v=>`<div><b>${esc(corta(v)).replace(' · ','<i class="sg"> · ')}${!v.dominante&&v.filas.length>1?'</i>':''}</b>${mbar(v.filas[0].pct,v.filas[0].tot)}<span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div><p class="flg" style="margin-top:8px;display:block"><i style="background:var(--c);border:2px solid currentColor;width:6px;height:11px;vertical-align:-1px"></i>Raya: el total de dueños</p>`,
   b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
  {t:'Cómo vive',a:`<span class="lbl">Su casa y su ciudad</span>${front([
    {p:tip.filas[0].pct,s:`vive en ${tip.filas[0].cat.toLowerCase()}`},
@@ -492,14 +503,14 @@ const tarjetas=(g,i)=>{
   [kv({filas:g.oficio}),`<div class="q"><h4>Ocupación que declara</h4><p>Así clasificó el DANE (clasificación CIUO) el oficio que la persona dijo tener.</p>${g.oficio.slice(0,4).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>`],
   ...[['Forma de trabajo',3],['Dónde trabaja',4],['Horas',5],['Quién decide',3],['Por qué es independiente',4],['Años en el negocio',5],['Registro mercantil',3]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
   [kv(X(g,'asalariado')),preguntaX(X(g,'asalariado'),2)],[kv(X(g,'contabilidad')),preguntaX(X(g,'contabilidad'),3)],[GQ(g)?kv(GQ(g)):-1,gastosQ(g)]])}`},
- {t:'Cuánto le queda al mes',a:`<span class="lbl">Cuánto le queda al mes</span><div class="big sm">${n(G.mediana)} millones</div><p class="say">al mes le quedan al dueño típico (mediana)</p><p class="alt">Lo que le quedó de su negocio o su trabajo, ya pagados los gastos. No son las ventas.</p>
-  ${(()=>{const M=Math.max(G.p90*1.15,1),q=x=>Math.min(100,x/M*100);return `<div class="strip" role="img" aria-label="8 de cada 10 ganan entre ${n(G.p10,1)} y ${n(G.p90,1)} millones al mes; la mediana es ${n(G.mediana,1)}"><span class="ax"></span><span class="bd" style="left:${q(G.p10)}%;width:${q(G.p90)-q(G.p10)}%"></span><span class="md" style="left:${q(G.mediana)}%"></span></div><div class="stl"><span>${n(G.p10,G.p10%1?1:0)} M</span><span>8 de cada 10 están aquí</span><span>${n(G.p90,G.p90%1?1:0)} M</span></div>`})()}
-  <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${n(g.ventas.mediana)} millones al mes</b><span>Mediana de ${g.ventas.casos} de ${g.casos} encuestados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${g.ventas.casos} de ${g.casos} encuestados dijeron cuánto venden.</span></div>`}
+ {t:'Cuánto le queda al mes',a:`<span class="lbl">Cuánto le queda al mes</span><div class="big sm">${mon(G.mediana)}</div><p class="say">al mes le quedan al dueño típico (mediana)</p><p class="alt">Lo que le quedó de su negocio o su trabajo, ya pagados los gastos. No son las ventas.</p>
+  ${(()=>{const M=Math.max(G.p90*1.15,1),q=x=>Math.min(100,x/M*100);return `<div class="strip" role="img" aria-label="8 de cada 10 ganan entre ${n(G.p10,1)} y ${n(G.p90,1)} millones al mes; la mediana es ${n(G.mediana,1)}"><span class="ax"></span><span class="bd" style="left:${q(G.p10)}%;width:${q(G.p90)-q(G.p10)}%"></span><span class="md" style="left:${q(G.mediana)}%"></span></div><div class="stl"><span>${FINO?mon(G.p10,1):n(G.p10,G.p10%1?1:0)+' M'}</span><span>8 de cada 10 están aquí</span><span>${FINO?mon(G.p90,1):n(G.p90,G.p90%1?1:0)+' M'}</span></div>`})()}
+  <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${mon(g.ventas.mediana)} al mes</b><span>Mediana de ${n(g.ventas.casos)}<i class="sg"> de ${n(g.casos)}</i> encuestados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${n(g.ventas.casos)} de ${n(g.casos)} encuestados dijeron cuánto venden.</span></div>`}
   ${conMargen?`<div><b>De cada 100 pesos que vende, le quedan unos ${n(g.margen.mediana)}</b><span>Margen de ganancia mediano.</span></div>`:''}</div>`,
   b:`<h3>Cuánto le queda al mes y qué tiene</h3><p style="font-size:14px">En millones de pesos al mes. Lo que dice que le quedó el mes pasado de su negocio o su trabajo, después de pagar los gastos. Si trabaja solo, es lo que le entra. Si es patrón, es la ganancia del negocio que declara como suya. No son las ventas. La mitad del grupo recibe más que la mediana y la otra mitad menos.</p>
   <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
   <div class="rl"><span>El que más gana</span><b>${n(G.max,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>Mediana (el del medio)</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b><span>El que menos gana</span><b>${n(G.min,1)}</b></div>
-  ${conVentas?`<p style="font-size:14px">Ventas de la empresa: la que más vende, ${n(g.ventas.max)} millones al mes; la que menos, ${n(g.ventas.min)} (${g.ventas.casos} encuestados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} encuestados las reportan; no alcanza para dar una cifra.</p>`}
+  ${conVentas?`<p style="font-size:14px">Ventas de la empresa: la que más vende, ${mon(g.ventas.max)} al mes; la que menos, ${mon(g.ventas.min)} (${n(g.ventas.casos)} encuestados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${n(g.ventas.casos)} de ${n(g.casos)} encuestados las reportan; no alcanza para dar una cifra.</p>`}
   ${conMargen?`<p style="font-size:14px">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}
   ${key}${ord([['Impuesto de renta',3],['Propietario',2],['Arriendos',4],['Intereses',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]))}`},
  {t:'Bancos y crédito',a:`<span class="lbl">Bancos y crédito</span>${(()=>{const pr=X(g,'productos');if(!pr)return'';const CT={'Cuenta de ahorros':'cuenta de ahorros','Tarjeta de crédito':'tarjeta de crédito','Cuenta corriente':'cuenta corriente','CDT':'CDT','Préstamo para compra de vivienda':'crédito de vivienda','Préstamo para compra de vehículo':'crédito de vehículo','Préstamo de libre inversión':'crédito de libre inversión'};
@@ -548,8 +559,8 @@ const tablero=(g,i)=>{
  </div>
  <div class="kpis">
   <div class="pn kpi"><b>${n(g.personas)}</b><span>personas en un mes típico de 2025; podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</span></div>
-  <div class="pn kpi"><b>${n(G.mediana)} M</b><span>de pesos al mes le quedan al dueño típico (mediana; total: ${n(D.ganancia_mediana_total)} M)</span></div>
-  <div class="pn kpi">${conVentas?`<b>${n(g.ventas.mediana)} M</b><span>de pesos al mes vende su empresa (mediana de ${g.ventas.casos} encuestados)</span>`:`<b>${g.ventas.casos} de ${g.casos}</b><span>encuestados reportan ventas: casi todos entran por lo que ganan</span>`}</div>
+  <div class="pn kpi"><b>${mon(G.mediana,1)}</b><span>de pesos al mes le quedan al dueño típico (mediana; total: ${mon(D.ganancia_mediana_total,1)})</span></div>
+  <div class="pn kpi">${conVentas?`<b>${mon(g.ventas.mediana,1)}</b><span>de pesos al mes vende su empresa (mediana de ${n(g.ventas.casos)} encuestados)</span>`:`<b>${n(g.ventas.casos)} de ${n(g.casos)}</b><span>encuestados reportan ventas: casi todos entran por lo que ganan</span>`}</div>
   <div class="pn kpi">${conMargen?`<b>${n(g.margen.mediana)}</b><span>pesos le quedan al dueño de cada 100 que vende (margen mediano)</span>`:`<b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa del país</span>`}</div>
  </div>
  <div class="t3">
@@ -560,14 +571,14 @@ const tablero=(g,i)=>{
   <div class="pn"><span class="lbl2">Su negocio</span>${LB(3)}
    <div class="c2"><div>${dBars('Empleados',null,emp&&emp.filas,5)}</div><div>${dBars('Actividad de la empresa','Clasificación CIIU del DANE',g.actividad.map(r=>({...r,cat:r.cat.split(' · ')[1],tot:null})),5)}</div></div>
    ${dStack('Sector',sec&&sec.filas,c=>{const t=SECT[c]||c;return t.charAt(0).toUpperCase()+t.slice(1)})}
-   ${GQ(g)?`<div class="c2"><div>${dBars('En qué gasta su negocio','De cada 100 pesos que gasta, cuántos van a cada cosa.',GQ(g).filas.filter(f=>f.pct>=0.5),5)}</div><div class="dq"><h4>Cuánto vende y cuánto gasta</h4>${vgFranjas(GQ(g))}</div></div><div class="dq">${vgTabla(GQ(g))}<p style="font-size:13px;color:var(--mut)">Al dueño le quedan al mes unos ${n(G.mediana)} M (mediana). Ventas, gastos y ganancia no tienen que cuadrar: cada cifra se ordena por separado y la encuesta no pregunta por impuestos ni intereses.</p></div>`:(g.extras.gastos?`<p style="font-size:14px;max-width:none">Ventas y gastos: solo se preguntan a quien tiene negocio de producción, comercio o servicios; en este grupo responden ${caso(g.extras.gastos.casos)}, no alcanza para dar cifras.</p>`:'')}
+   ${GQ(g)?`<div class="c2"><div>${dBars('En qué gasta su negocio','De cada 100 pesos que gasta, cuántos van a cada cosa.',GQ(g).filas.filter(f=>f.pct>=0.5),5)}</div><div class="dq"><h4>Cuánto vende y cuánto gasta</h4>${vgFranjas(GQ(g))}</div></div><div class="dq">${vgTabla(GQ(g))}<p style="font-size:13px;color:var(--mut)">Al dueño le quedan al mes unos ${mon(G.mediana,1)} (mediana). Ventas, gastos y ganancia no tienen que cuadrar: cada cifra se ordena por separado y la encuesta no pregunta por impuestos ni intereses.</p></div>`:(g.extras.gastos?`<p style="font-size:14px;max-width:none">Ventas y gastos: solo se preguntan a quien tiene negocio de producción, comercio o servicios; en este grupo responden ${caso(g.extras.gastos.casos)}, no alcanza para dar cifras.</p>`:'')}
    ${dRings([
     X(g,'contabilidad')&&X(g,'contabilidad').responden>=5&&[pctX(g,'contabilidad','Sí'),'lleva contabilidad',totX('contabilidad','Sí')],
     fx('Registro mercantil','Sin dato')[0]<50&&[fx('Registro mercantil','Sí')[0],'tiene registro mercantil',fx('Registro mercantil','Sí')[1]],
     loc&&[loc.pct,'trabaja en un local fijo',loc.tot],
     [pctX(g,'asalariado','No'),'no cambiaría su negocio por un empleo',totX('asalariado','No')]])}</div>
   <div class="pn"><span class="lbl2">Cuánto le queda al mes</span>${LB(4)}
-   <div class="gn"><span class="bign">${n(G.mediana)} millones</span><span class="mut">al mes le quedan al dueño típico (mediana)</span></div><p class="mut" style="font-size:14px;margin:4px 0 0">Lo que dice que le quedó el mes pasado de su negocio o su trabajo, después de pagar los gastos. Si trabaja solo, es lo que le entra. Si es patrón, es la ganancia del negocio que declara como suya. No son las ventas.</p>
+   <div class="gn"><span class="bign">${mon(G.mediana)}</span><span class="mut">al mes le quedan al dueño típico (mediana)</span></div><p class="mut" style="font-size:14px;margin:4px 0 0">Lo que dice que le quedó el mes pasado de su negocio o su trabajo, después de pagar los gastos. Si trabaja solo, es lo que le entra. Si es patrón, es la ganancia del negocio que declara como suya. No son las ventas.</p>
    <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
    <div class="rl" style="max-width:480px"><span>El que más gana</span><b>${n(G.max,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>Mediana</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b></div>
    ${dBars('Cuánto se lleva al mes','Ganancia declarada, millones de pesos',gan&&gan.filas,5)}
@@ -588,7 +599,7 @@ const tablero=(g,i)=>{
  </div>`};
 $('#caps').innerHTML=D.grupos.map((g,i)=>`<section class="band ch" id="grupo-${g.id}" style="--c:${C[i].c};--c2:${C[i].c2};--on:${C[i].on}"><div class="w">
  <div class="chh"><div><span class="tag" style="background:${C[i].c};color:${C[i].on}">${PO.unidad1||"Grupo"} ${g.id} de ${D.grupos.length} · ${esc(g.persona_nombre)}</span><h2>${esc(g.nombre)}</h2><p style="font-size:18px;margin-top:12px">${esc(g.resumen)}</p></div>
- <div class="kf"><div><b>${n(g.personas)}</b><span>personas (promedio mensual de 2025)</span></div><div><b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa</span></div><div><b>${g.casos}</b><span>encuestados</span></div></div></div>
+ <div class="kf"><div><b>${n(g.personas)}</b><span>personas (promedio mensual de 2025)</span></div><div><b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa</span></div><div><b>${n(g.casos)}</b><span>encuestados</span></div></div></div>
  <div class="deck" id="d${g.id}" tabindex="-1">${tarjetas(g,i).map((t,j)=>`<div class="card" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(g.persona_nombre)}, ${esc(t.t)}: voltear"><div class="in"><div class="fr" style="background:${C[i].c}">${t.a}<span class="turn">Clic o toque para voltear</span></div><div class="bk" aria-hidden="true"><div class="sc">${t.b}</div><div class="ft"><span>Desliza para ver más</span><button class="lee" data-g="${i}">Leer completo</button></div></div></div></div>`).join('')}</div>
  <div class="nav"><button data-all="${g.id}">Voltear todas</button><span class="mv"><button data-mv="${g.id}" data-d="-1">Anterior</button><span class="pos" id="p${g.id}" aria-live="polite">1 de ${tarjetas(g,i).length}</span><button data-mv="${g.id}" data-d="1">Siguiente</button></span></div>
  ${tablero(g,i)}
@@ -628,12 +639,15 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){abrir(false);if(hoj
 
 const totalDe=(s,cat)=>{for(const g of D.grupos){const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);if(f)return f.tot}return null};
 const M=[
- ['Cuánto le queda al mes (mediana)','Millones de pesos que le quedan al dueño típico, ya pagados los gastos del negocio.',g=>g.ganancia.mediana,D.ganancia_mediana_total,v=>`${n(v)} M`,'ganancia'],
+ ['Cuánto le queda al mes (mediana)','Millones de pesos que le quedan al dueño típico, ya pagados los gastos del negocio.',g=>g.ganancia.mediana,D.ganancia_mediana_total,v=>mon(v,1),'ganancia'],
  ['Trabaja solo, sin empleados','% del grupo.',g=>fila(g,'Posición','Trabaja solo, sin empleados'),totalDe('Posición','Trabaja solo, sin empleados'),v=>`${n(v)} %`,'solo'],
  ['Son mujeres','% del grupo.',g=>fila(g,'Sexo','Mujer'),totalDe('Sexo','Mujer'),v=>`${n(v)} %`,'mujeres'],
  ['Pagó impuesto de renta en el último año','% del grupo.',g=>fila(g,'Impuesto de renta','Sí'),totalDe('Impuesto de renta','Sí'),v=>`${n(v)} %`,'renta'],
  ['Vive en arriendo','% del grupo.',g=>fila(g,'Tenencia','En arriendo'),totalDe('Tenencia','En arriendo'),v=>`${n(v)} %`,'arriendo'],
  ['Cotiza a pensión','% del grupo.',g=>fila(g,'Pensión','Sí'),totalDe('Pensión','Sí'),v=>`${n(v)} %`,'pension'],
+ ['Es independiente porque no encontró empleo','% del grupo que da ese motivo.',g=>fila(g,'Por qué','No encontró trabajo como asalariado'),totalDe('Por qué','No encontró trabajo como asalariado'),v=>`${n(v)} %`,'necesidad'],
+ ['Trabaja en su propia vivienda','% del grupo.',g=>fila(g,'Dónde trabaja','En su vivienda'),totalDe('Dónde trabaja','En su vivienda'),v=>`${n(v)} %`,'casa'],
+ ['Salud subsidiada','% del grupo.',g=>fila(g,'Salud','Subsidiado'),totalDe('Salud','Subsidiado'),v=>`${n(v)} %`,'subsidiado'],
  ['Se independizó para montar su empresa','% del grupo que da ese motivo.',g=>fila(g,'Por qué','Empezó su empresa o negocio'),totalDe('Por qué','Empezó su empresa o negocio'),v=>`${n(v)} %`,'empezo']];
 $('#cmp').innerHTML=M.filter(m=>m[5] in D.compara).map(([t,u,f,tot,fmt,k])=>{const vals=D.grupos.map(f),mx=Math.max(...vals,tot||0,1);
  return `<div><h3>${t}</h3><p class="rd">${esc(D.compara[k]||'')} ${u} Total: ${fmt(tot)}.</p>${D.grupos.map((g,i)=>`<div class="cr" title="${esc(g.nombre)}: ${fmt(vals[i])}"><span>${esc(g.persona_nombre)}</span><span class="t"><span class="f" style="width:${vals[i]/mx*100}%;background:${C[i].c}"></span>${tot!=null?`<span class="k" style="left:calc(${tot/mx*100}% - 1px)"></span>`:''}</span><span class="v">${fmt(vals[i])}</span></div>`).join('')}</div>`}).join('');

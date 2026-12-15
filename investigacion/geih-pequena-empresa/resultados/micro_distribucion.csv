@@ -1,0 +1,757 @@
+grupo,variable,peso_en_agrupacion,categoria,casos,personas_mes,pct_grupo,pct_total
+1,"Posición y empleados (P6430, P1801S1)",-0.044,Sin empleados (trabaja solo),25719,1908404,92.1,93.9
+1,"Posición y empleados (P6430, P1801S1)",-0.044,1 a 5 empleados,1956,148399,7.2,5.5
+1,"Posición y empleados (P6430, P1801S1)",-0.044,6 a 10 empleados,140,9197,0.4,0.3
+1,"Posición y empleados (P6430, P1801S1)",-0.044,11 a 20 empleados,86,6025,0.3,0.2
+1,"Posición y empleados (P6430, P1801S1)",-0.044,21 a 50 empleados,15,1086,0.1,0.0
+1,Sector del Decreto 957 (RAMA2D_R4),1.011,"Manufactura, construcción o agro",21249,1707848,82.4,34.8
+1,Sector del Decreto 957 (RAMA2D_R4),1.011,Comercio,4253,237629,11.5,21.4
+1,Sector del Decreto 957 (RAMA2D_R4),1.011,Servicios,2415,127643,6.2,43.8
+1,"Actividad, división CIIU (RAMA2D_R4)",,1 Agricultura y ganadería,8256,881348,42.5,16.4
+1,"Actividad, división CIIU (RAMA2D_R4)",,41 Construcción de edificios,4360,244987,11.8,4.5
+1,"Actividad, división CIIU (RAMA2D_R4)",,47 Comercio al por menor,3003,169916,8.2,17.6
+1,"Actividad, división CIIU (RAMA2D_R4)",,43 Obras especializadas,1889,111643,5.4,2.1
+1,"Actividad, división CIIU (RAMA2D_R4)",,3 Pesca,826,74213,3.6,1.2
+1,Forma de trabajo (P6765),0.038,"Trabajó en su oficio? (plomero, taxista, doméstica por días, etc)",19559,1330733,64.2,67.7
+1,Forma de trabajo (P6765),0.038,"Tiene un negocio de industria, comercio, servicios o una finca",7284,678691,32.7,24.7
+1,Forma de trabajo (P6765),0.038,Trabajó por obra,508,20813,1.0,0.6
+1,Forma de trabajo (P6765),0.038,"Trabajó por piezas o a destajo? (Satelite, maquila, etc)",180,16810,0.8,0.6
+1,Forma de trabajo (P6765),0.038,Trabajó por honorarios o prestación de servicios,214,14779,0.7,3.8
+1,Dónde trabaja (P6880),0.245,"En el campo o área rural, mar o río.",9426,984458,47.5,18.3
+1,Dónde trabaja (P6880),0.245,En otras viviendas,5561,308817,14.9,13.8
+1,Dónde trabaja (P6880),0.245,"Local fijo, oficina, fábrica, etc.",3961,244145,11.8,15.2
+1,Dónde trabaja (P6880),0.245,En esta vivienda,2803,183425,8.8,25.3
+1,Dónde trabaja (P6880),0.245,Sitio al descubierto en la calle (ambulante y estacionario),2437,121078,5.8,9.2
+1,Registro mercantil (P3067),0.053,Sin dato,20633,1394429,67.3,75.3
+1,Registro mercantil (P3067),0.053,No,4927,523335,25.2,16.1
+1,Registro mercantil (P3067),0.053,Sí,2357,155356,7.5,8.7
+1,Quién decide qué vender (P3048),-0.002,Usted,26191,1941779,93.7,94.2
+1,Quién decide qué vender (P3048),-0.002,Usted y sus socios,985,85004,4.1,3.6
+1,Quién decide qué vender (P3048),-0.002,Quien lo contrató,405,25542,1.2,1.0
+1,Quién decide qué vender (P3048),-0.002,Su cliente o proveedor principal,336,20795,1.0,1.2
+1,Por qué es independiente (P1879),0.021,Más independencia,9743,684902,33.0,35.9
+1,Por qué es independiente (P1879),0.021,No encontró trabajo como asalariado,7129,541732,26.1,30.7
+1,Por qué es independiente (P1879),0.021,Por tradición familiar,2844,276764,13.4,5.7
+1,Por qué es independiente (P1879),0.021,Considera que no tiene los estudios necesarios,2404,157415,7.6,4.7
+1,Por qué es independiente (P1879),0.021,Empezó su empresa o negocio,1950,134033,6.5,5.3
+1,Años en el negocio (P6426),-0.011,11 a 20,6499,470929,22.7,17.3
+1,Años en el negocio (P6426),-0.011,6 a 10,5063,377655,18.2,18.0
+1,Años en el negocio (P6426),-0.011,Menos de 3 años,4545,350077,16.9,28.5
+1,Años en el negocio (P6426),-0.011,3 a 5,4548,332713,16.0,21.7
+1,Años en el negocio (P6426),-0.011,21 a 30,4026,301314,14.5,8.5
+1,Horas a la semana (P6800),0.032,30 a 40,8921,710636,34.3,31.4
+1,Horas a la semana (P6800),0.032,41 a 48,8862,590470,28.5,21.0
+1,Horas a la semana (P6800),0.032,49 a 60,6182,441693,21.3,20.1
+1,Horas a la semana (P6800),0.032,Menos de 30,2571,227531,11.0,19.8
+1,Horas a la semana (P6800),0.032,Más de 60,1381,102791,5.0,7.7
+1,Ganancia al mes (P6750/P550),0.002,"0,5 a 1 millón",8275,627648,30.3,26.6
+1,Ganancia al mes (P6750/P550),0.002,Menos de medio millón,6626,597684,28.8,29.8
+1,Ganancia al mes (P6750/P550),0.002,1 a 2 millones,9018,577142,27.8,27.5
+1,Ganancia al mes (P6750/P550),0.002,2 a 3 millones,2178,146250,7.1,8.2
+1,Ganancia al mes (P6750/P550),0.002,3 a 5 millones,1098,77447,3.7,4.8
+1,Sexo (P3271),0.423,Hombre,26362,1952517,94.2,63.1
+1,Sexo (P3271),0.423,Mujer,1555,120603,5.8,36.9
+1,Edad (P6040),0.011,40 a 49,6068,493238,23.8,23.2
+1,Edad (P6040),0.011,50 a 59,6934,486457,23.5,20.5
+1,Edad (P6040),0.011,60 a 69,5872,379123,18.3,14.3
+1,Edad (P6040),0.011,30 a 39,4203,342182,16.5,20.8
+1,Edad (P6040),0.011,Menos de 30,2320,207496,10.0,15.4
+1,Nivel educativo (P3042),0.046,Básica primaria (1o - 5o),10680,861381,41.5,27.1
+1,Nivel educativo (P3042),0.046,Media académica (Bachillerato clásico),7071,479557,23.1,31.1
+1,Nivel educativo (P3042),0.046,Básica secundaria (6o - 9o),4457,320884,15.5,13.8
+1,Nivel educativo (P3042),0.046,Ninguno,2267,190419,9.2,5.2
+1,Nivel educativo (P3042),0.046,Universitaria,1288,75866,3.7,9.3
+1,Estado civil (P6070),0.23,No está casado (a) y vive en pareja hace dos años o más,13678,1015423,49.0,35.8
+1,Estado civil (P6070),0.23,Está casado (a),8706,635275,30.6,21.5
+1,Estado civil (P6070),0.23,Está soltero (a),2336,180466,8.7,19.5
+1,Estado civil (P6070),0.23,Está separado (a) o divorciado (a),2331,172727,8.3,17.6
+1,Estado civil (P6070),0.23,No está casado (a) y vive en pareja  hace  menos de dos años,501,40495,2.0,2.0
+1,Parentesco con el jefe de hogar (P6050),0.095,Jefe (a) del hogar,20356,1539717,74.3,60.8
+1,Parentesco con el jefe de hogar (P6050),0.095,"Pareja, esposo(a), cónyuge, compañero(a)",4948,345438,16.7,20.5
+1,Parentesco con el jefe de hogar (P6050),0.095,"Hijo(a), hijastro(a)",1444,110918,5.4,12.6
+1,Parentesco con el jefe de hogar (P6050),0.095,Hermano(a) o hermanastro(a),354,24511,1.2,1.7
+1,Parentesco con el jefe de hogar (P6050),0.095,Yerno o nuera,314,19811,1.0,1.0
+1,Personas en el hogar (P6008),0.0,5 o más,6230,497815,24.0,20.1
+1,Personas en el hogar (P6008),0.0,3,6516,477069,23.0,24.8
+1,Personas en el hogar (P6008),0.0,4,5861,447955,21.6,21.6
+1,Personas en el hogar (P6008),0.0,2,6463,424558,20.5,21.9
+1,Personas en el hogar (P6008),0.0,1,2847,225724,10.9,11.7
+1,Departamento (DPTO),0.049,ANTIOQUIA,1012,171933,8.3,11.8
+1,Departamento (DPTO),0.049,BOLIVAR,1438,155402,7.5,5.8
+1,Departamento (DPTO),0.049,BOGOTA,529,149837,7.2,12.9
+1,Departamento (DPTO),0.049,CORDOBA,1194,138019,6.7,5.5
+1,Departamento (DPTO),0.049,NARIÑO,1491,133917,6.5,4.5
+1,Dónde nació (P3373),0.064,Aquí en este municipio,17315,1359234,65.6,55.4
+1,Dónde nació (P3373),0.064,En otro Municipio,9619,660743,31.9,40.5
+1,Dónde nació (P3373),0.064,En otro país:,983,53143,2.6,4.1
+1,Tipo de vivienda (P4005),0.168,Casa,22292,1644781,79.3,57.7
+1,Tipo de vivienda (P4005),0.168,Apartamento,4707,343450,16.6,39.7
+1,Tipo de vivienda (P4005),0.168,Vivienda tradicional étnica,361,45775,2.2,1.2
+1,Tipo de vivienda (P4005),0.168,Cuarto,545,38276,1.8,1.5
+1,Tipo de vivienda (P4005),0.168,Otro,12,838,0.0,0.0
+1,Estrato (P4030S1A1),0.025,Estrato 1,14666,1069706,51.6,40.8
+1,Estrato (P4030S1A1),0.025,Estrato 2,7210,546628,26.4,31.1
+1,Estrato (P4030S1A1),0.025,Estrato 3,2807,174335,8.4,16.3
+1,Estrato (P4030S1A1),0.025,Sin estrato o no sabe,1820,173700,8.4,4.3
+1,Estrato (P4030S1A1),0.025,Sin dato,520,63156,3.0,1.5
+1,Tenencia de la vivienda (P5090),0.126,"Propia, totalmente pagada",9513,693206,33.4,33.4
+1,Tenencia de la vivienda (P5090),0.126,En usufructo,6614,539173,26.0,17.4
+1,Tenencia de la vivienda (P5090),0.126,En arriendo o subarriendo,6605,421678,20.3,36.3
+1,Tenencia de la vivienda (P5090),0.126,Posesión sin título,3194,265121,12.8,6.9
+1,Tenencia de la vivienda (P5090),0.126,Propiedad colectiva,1034,85035,4.1,2.5
+1,Salud (P6100),0.039,Subsidiado? (EPS-S),20989,1594742,76.9,67.7
+1,Salud (P6100),0.039,Contributivo  (EPS),5481,368436,17.8,25.7
+1,Salud (P6100),0.039,Sin dato,1149,88947,4.3,5.5
+1,Salud (P6100),0.039,"Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas)",282,18904,0.9,1.0
+1,Salud (P6100),0.039,"No sabe, no informa",16,2091,0.1,0.1
+1,Pensión (P6920),-0.001,No,25150,1889241,91.1,87.8
+1,Pensión (P6920),-0.001,Si,2030,134265,6.5,9.8
+1,Pensión (P6920),-0.001,Ya es pensionado,737,49615,2.4,2.4
+1,Productos financieros del hogar (P5222S3/S4/S7),0.051,Ninguno de los dos,26331,1958019,94.4,90.7
+1,Productos financieros del hogar (P5222S3/S4/S7),0.051,Solo tarjeta de crédito,1100,79218,3.8,6.8
+1,Productos financieros del hogar (P5222S3/S4/S7),0.051,Solo crédito de vivienda,317,23727,1.1,1.5
+1,Productos financieros del hogar (P5222S3/S4/S7),0.051,Tarjeta de crédito y crédito de vivienda,169,12156,0.6,1.0
+1,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.015,No recibe,26486,1968973,95.0,94.3
+1,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.015,Arriendos,668,52194,2.5,2.9
+1,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.015,Pensión,693,45321,2.2,2.4
+1,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.015,Arriendos y pensión,70,6632,0.3,0.4
+1,"Intereses o dividendos (P7505, P7510S5)",0.001,No,27866,2066749,99.7,99.6
+1,"Intereses o dividendos (P7505, P7510S5)",0.001,Sí,51,6371,0.3,0.4
+1,Propietario de inmuebles (P3367),-0.033,No,21363,1577097,76.1,80.7
+1,Propietario de inmuebles (P3367),-0.033,Sí,6554,496023,23.9,19.3
+1,Impuesto de vehículo (P3370),-0.002,No,25675,1900185,91.7,91.2
+1,Impuesto de vehículo (P3370),-0.002,Sí,2227,171632,8.3,8.7
+1,Impuesto de vehículo (P3370),-0.002,No sabe,15,1303,0.1,0.1
+1,Impuesto de renta (P3371),-0.009,No,27118,2019686,97.4,97.0
+1,Impuesto de renta (P3371),-0.009,Sí,729,47823,2.3,2.7
+1,Impuesto de renta (P3371),-0.009,No sabe,70,5611,0.3,0.3
+2,"Posición y empleados (P6430, P1801S1)",-0.022,Sin empleados (trabaja solo),20405,1197488,93.4,93.9
+2,"Posición y empleados (P6430, P1801S1)",-0.022,1 a 5 empleados,989,76659,6.0,5.5
+2,"Posición y empleados (P6430, P1801S1)",-0.022,6 a 10 empleados,75,4536,0.4,0.3
+2,"Posición y empleados (P6430, P1801S1)",-0.022,11 a 20 empleados,41,3343,0.3,0.2
+2,"Posición y empleados (P6430, P1801S1)",-0.022,21 a 50 empleados,5,610,0.0,0.0
+2,Sector del Decreto 957 (RAMA2D_R4),0.537,Servicios,17305,996617,77.7,43.8
+2,Sector del Decreto 957 (RAMA2D_R4),0.537,Comercio,2997,198692,15.5,21.4
+2,Sector del Decreto 957 (RAMA2D_R4),0.537,"Manufactura, construcción o agro",1213,87327,6.8,34.8
+2,"Actividad, división CIIU (RAMA2D_R4)",,49 Transporte terrestre,5571,297789,23.2,10.6
+2,"Actividad, división CIIU (RAMA2D_R4)",,47 Comercio al por menor,2036,138116,10.8,17.6
+2,"Actividad, división CIIU (RAMA2D_R4)",,96 Otros servicios personales,2282,136562,10.6,5.7
+2,"Actividad, división CIIU (RAMA2D_R4)",,56 Restaurantes,1931,119930,9.4,8.1
+2,"Actividad, división CIIU (RAMA2D_R4)",,81 Servicios a edificios,1259,70908,5.5,4.2
+2,Forma de trabajo (P6765),-0.03,"Trabajó en su oficio? (plomero, taxista, doméstica por días, etc)",16598,901556,70.3,67.7
+2,Forma de trabajo (P6765),-0.03,"Tiene un negocio de industria, comercio, servicios o una finca",2996,247050,19.3,24.7
+2,Forma de trabajo (P6765),-0.03,Trabajó por honorarios o prestación de servicios,1252,90306,7.0,3.8
+2,Forma de trabajo (P6765),-0.03,Trabajó por comisión únicamente,425,30416,2.4,1.3
+2,Forma de trabajo (P6765),-0.03,Trabajó por obra,139,7618,0.6,0.6
+2,Dónde trabaja (P6880),0.129,En un vehículo,6125,335755,26.2,11.8
+2,Dónde trabaja (P6880),0.129,"Local fijo, oficina, fábrica, etc.",4673,305222,23.8,15.2
+2,Dónde trabaja (P6880),0.129,En otras viviendas,3772,217349,16.9,13.8
+2,Dónde trabaja (P6880),0.129,Sitio al descubierto en la calle (ambulante y estacionario),2919,159669,12.4,9.2
+2,Dónde trabaja (P6880),0.129,En esta vivienda,2236,138252,10.8,25.3
+2,Registro mercantil (P3067),-0.002,Sin dato,18519,1035586,80.7,75.3
+2,Registro mercantil (P3067),-0.002,Sí,1727,134078,10.5,8.7
+2,Registro mercantil (P3067),-0.002,No,1269,112972,8.8,16.1
+2,Quién decide qué vender (P3048),-0.008,Usted,20350,1205241,94.0,94.2
+2,Quién decide qué vender (P3048),-0.008,Usted y sus socios,593,42126,3.3,3.6
+2,Quién decide qué vender (P3048),-0.008,Su cliente o proveedor principal,293,19649,1.5,1.2
+2,Quién decide qué vender (P3048),-0.008,Quien lo contrató,279,15620,1.2,1.0
+2,Por qué es independiente (P1879),0.297,Más independencia,12266,694493,54.1,35.9
+2,Por qué es independiente (P1879),0.297,No encontró trabajo como asalariado,3835,209092,16.3,30.7
+2,Por qué es independiente (P1879),0.297,Horario de trabajo más flexible,2665,191496,14.9,9.2
+2,Por qué es independiente (P1879),0.297,Empezó su empresa o negocio,750,49907,3.9,5.3
+2,Por qué es independiente (P1879),0.297,Considera que no tiene los estudios necesarios,764,38454,3.0,4.7
+2,Años en el negocio (P6426),0.018,Menos de 3 años,7430,455947,35.5,28.5
+2,Años en el negocio (P6426),0.018,3 a 5,5595,327005,25.5,21.7
+2,Años en el negocio (P6426),0.018,6 a 10,3799,225155,17.6,18.0
+2,Años en el negocio (P6426),0.018,11 a 20,2978,180982,14.1,17.3
+2,Años en el negocio (P6426),0.018,21 a 30,1143,64949,5.1,8.5
+2,Horas a la semana (P6800),0.005,30 a 40,6478,375201,29.3,31.4
+2,Horas a la semana (P6800),0.005,49 a 60,4938,313545,24.4,20.1
+2,Horas a la semana (P6800),0.005,41 a 48,5447,269339,21.0,21.0
+2,Horas a la semana (P6800),0.005,Menos de 30,2912,187059,14.6,19.8
+2,Horas a la semana (P6800),0.005,Más de 60,1740,137491,10.7,7.7
+2,Ganancia al mes (P6750/P550),0.018,1 a 2 millones,8443,489828,38.2,27.5
+2,Ganancia al mes (P6750/P550),0.018,"0,5 a 1 millón",5484,285260,22.2,26.6
+2,Ganancia al mes (P6750/P550),0.018,Menos de medio millón,3106,183348,14.3,29.8
+2,Ganancia al mes (P6750/P550),0.018,2 a 3 millones,2423,168072,13.1,8.2
+2,Ganancia al mes (P6750/P550),0.018,3 a 5 millones,1344,96874,7.6,4.8
+2,Sexo (P3271),0.127,Hombre,16118,967878,75.5,63.1
+2,Sexo (P3271),0.127,Mujer,5397,314758,24.5,36.9
+2,Edad (P6040),0.013,30 a 39,5562,343194,26.8,20.8
+2,Edad (P6040),0.013,Menos de 30,5681,340003,26.5,15.4
+2,Edad (P6040),0.013,40 a 49,4479,267568,20.9,23.2
+2,Edad (P6040),0.013,50 a 59,3284,194807,15.2,20.5
+2,Edad (P6040),0.013,60 a 69,1973,108372,8.4,14.3
+2,Nivel educativo (P3042),0.008,Media académica (Bachillerato clásico),8302,489589,38.2,31.1
+2,Nivel educativo (P3042),0.008,Universitaria,3412,211320,16.5,9.3
+2,Nivel educativo (P3042),0.008,Básica primaria (1o - 5o),2964,166623,13.0,27.1
+2,Nivel educativo (P3042),0.008,Básica secundaria (6o - 9o),2858,164491,12.8,13.8
+2,Nivel educativo (P3042),0.008,Técnica profesional,1607,97667,7.6,6.1
+2,Estado civil (P6070),0.056,Está soltero (a),9392,552774,43.1,19.5
+2,Estado civil (P6070),0.056,Está separado (a) o divorciado (a),4764,283662,22.1,17.6
+2,Estado civil (P6070),0.056,No está casado (a) y vive en pareja hace dos años o más,4565,263833,20.6,35.8
+2,Estado civil (P6070),0.056,Está casado (a),2017,127878,10.0,21.5
+2,Estado civil (P6070),0.056,Está viudo (a),423,28772,2.2,3.7
+2,Parentesco con el jefe de hogar (P6050),0.059,Jefe (a) del hogar,7828,472457,36.8,60.8
+2,Parentesco con el jefe de hogar (P6050),0.059,"Hijo(a), hijastro(a)",6468,380907,29.7,12.6
+2,Parentesco con el jefe de hogar (P6050),0.059,"Pareja, esposo(a), cónyuge, compañero(a)",4212,257538,20.1,20.5
+2,Parentesco con el jefe de hogar (P6050),0.059,Hermano(a) o hermanastro(a),926,51170,4.0,1.7
+2,Parentesco con el jefe de hogar (P6050),0.059,Otro  pariente,544,31101,2.4,1.0
+2,Personas en el hogar (P6008),0.004,3,5340,325186,25.4,24.8
+2,Personas en el hogar (P6008),0.004,2,4753,284750,22.2,21.9
+2,Personas en el hogar (P6008),0.004,4,4097,258484,20.2,21.6
+2,Personas en el hogar (P6008),0.004,5 o más,4043,221525,17.3,20.1
+2,Personas en el hogar (P6008),0.004,1,3282,192690,15.0,11.7
+2,Departamento (DPTO),-0.067,BOGOTA,936,296245,23.1,12.9
+2,Departamento (DPTO),-0.067,ANTIOQUIA,1824,226755,17.7,11.8
+2,Departamento (DPTO),-0.067,VALLE,1086,127615,9.9,7.5
+2,Departamento (DPTO),-0.067,SANTANDER,1348,66039,5.1,4.8
+2,Departamento (DPTO),-0.067,ATLANTICO,761,60085,4.7,6.1
+2,Dónde nació (P3373),0.075,Aquí en este municipio,15084,861742,67.2,55.4
+2,Dónde nació (P3373),0.075,En otro Municipio,4450,293761,22.9,40.5
+2,Dónde nació (P3373),0.075,En otro país:,1981,127133,9.9,4.1
+2,Tipo de vivienda (P4005),0.113,Apartamento,13061,868384,67.7,39.7
+2,Tipo de vivienda (P4005),0.113,Casa,8013,390848,30.5,57.7
+2,Tipo de vivienda (P4005),0.113,Cuarto,419,21645,1.7,1.5
+2,Tipo de vivienda (P4005),0.113,Vivienda tradicional étnica,22,1758,0.1,1.2
+2,Estrato (P4030S1A1),0.016,Estrato 2,7924,517880,40.4,31.1
+2,Estrato (P4030S1A1),0.016,Estrato 3,5556,359285,28.0,16.3
+2,Estrato (P4030S1A1),0.016,Estrato 1,5814,260756,20.3,40.8
+2,Estrato (P4030S1A1),0.016,Estrato 4,1365,87068,6.8,3.9
+2,Estrato (P4030S1A1),0.016,Estrato 5,455,33299,2.6,1.5
+2,Tenencia de la vivienda (P5090),0.244,En arriendo o subarriendo,13669,820674,64.0,36.3
+2,Tenencia de la vivienda (P5090),0.244,"Propia, totalmente pagada",4176,263482,20.5,33.4
+2,Tenencia de la vivienda (P5090),0.244,En usufructo,2328,125204,9.8,17.4
+2,Tenencia de la vivienda (P5090),0.244,"Propia, la están pagando",428,33481,2.6,3.4
+2,Tenencia de la vivienda (P5090),0.244,Posesión sin título,430,21284,1.7,6.9
+2,Salud (P6100),-0.028,Subsidiado? (EPS-S),13029,664006,51.8,67.7
+2,Salud (P6100),-0.028,Contributivo  (EPS),6473,469055,36.6,25.7
+2,Salud (P6100),-0.028,Sin dato,1808,138493,10.8,5.5
+2,Salud (P6100),-0.028,"Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas)",178,8502,0.7,1.0
+2,Salud (P6100),-0.028,"No sabe, no informa",27,2579,0.2,0.1
+2,Pensión (P6920),-0.046,No,18052,1039417,81.0,87.8
+2,Pensión (P6920),-0.046,Si,3052,218471,17.0,9.8
+2,Pensión (P6920),-0.046,Ya es pensionado,411,24748,1.9,2.4
+2,Productos financieros del hogar (P5222S3/S4/S7),-0.079,Ninguno de los dos,19510,1114665,86.9,90.7
+2,Productos financieros del hogar (P5222S3/S4/S7),-0.079,Solo tarjeta de crédito,1627,132402,10.3,6.8
+2,Productos financieros del hogar (P5222S3/S4/S7),-0.079,Solo crédito de vivienda,217,19825,1.5,1.5
+2,Productos financieros del hogar (P5222S3/S4/S7),-0.079,Tarjeta de crédito y crédito de vivienda,161,15744,1.2,1.0
+2,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.027,No recibe,20693,1224897,95.5,94.3
+2,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.027,Arriendos,348,29457,2.3,2.9
+2,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.027,Pensión,423,25265,2.0,2.4
+2,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.027,Arriendos y pensión,51,3017,0.2,0.4
+2,"Intereses o dividendos (P7505, P7510S5)",0.004,No,21447,1277901,99.6,99.6
+2,"Intereses o dividendos (P7505, P7510S5)",0.004,Sí,67,4647,0.4,0.4
+2,"Intereses o dividendos (P7505, P7510S5)",0.004,No sabe,1,87,0.0,0.0
+2,Propietario de inmuebles (P3367),0.129,No,20249,1183416,92.3,80.7
+2,Propietario de inmuebles (P3367),0.129,Sí,1266,99219,7.7,19.3
+2,Impuesto de vehículo (P3370),-0.042,No,19545,1116807,87.1,91.2
+2,Impuesto de vehículo (P3370),-0.042,Sí,1953,163778,12.8,8.7
+2,Impuesto de vehículo (P3370),-0.042,No sabe,17,2051,0.2,0.1
+2,Impuesto de renta (P3371),0.002,No,20917,1239622,96.6,97.0
+2,Impuesto de renta (P3371),0.002,Sí,553,40278,3.1,2.7
+2,Impuesto de renta (P3371),0.002,No sabe,45,2736,0.2,0.3
+3,"Posición y empleados (P6430, P1801S1)",0.002,Sin empleados (trabaja solo),21152,1147654,95.8,93.9
+3,"Posición y empleados (P6430, P1801S1)",0.002,1 a 5 empleados,660,45113,3.8,5.5
+3,"Posición y empleados (P6430, P1801S1)",0.002,6 a 10 empleados,54,2659,0.2,0.3
+3,"Posición y empleados (P6430, P1801S1)",0.002,11 a 20 empleados,38,2176,0.2,0.2
+3,"Posición y empleados (P6430, P1801S1)",0.002,21 a 50 empleados,4,83,0.0,0.0
+3,Sector del Decreto 957 (RAMA2D_R4),0.656,Servicios,18044,964250,80.5,43.8
+3,Sector del Decreto 957 (RAMA2D_R4),0.656,Comercio,3155,187773,15.7,21.4
+3,Sector del Decreto 957 (RAMA2D_R4),0.656,"Manufactura, construcción o agro",710,45666,3.8,34.8
+3,"Actividad, división CIIU (RAMA2D_R4)",,49 Transporte terrestre,7220,372111,31.1,10.6
+3,"Actividad, división CIIU (RAMA2D_R4)",,47 Comercio al por menor,2465,144096,12.0,17.6
+3,"Actividad, división CIIU (RAMA2D_R4)",,56 Restaurantes,2456,138299,11.5,8.1
+3,"Actividad, división CIIU (RAMA2D_R4)",,81 Servicios a edificios,2143,107794,9.0,4.2
+3,"Actividad, división CIIU (RAMA2D_R4)",,96 Otros servicios personales,1347,76208,6.4,5.7
+3,Forma de trabajo (P6765),0.002,"Trabajó en su oficio? (plomero, taxista, doméstica por días, etc)",18610,966099,80.7,67.7
+3,Forma de trabajo (P6765),0.002,"Tiene un negocio de industria, comercio, servicios o una finca",2077,157849,13.2,24.7
+3,Forma de trabajo (P6765),0.002,Trabajó por honorarios o prestación de servicios,632,43091,3.6,3.8
+3,Forma de trabajo (P6765),0.002,Trabajó por comisión únicamente,322,18211,1.5,1.3
+3,Forma de trabajo (P6765),0.002,Trabajó por obra,96,4885,0.4,0.6
+3,Dónde trabaja (P6880),0.181,En un vehículo,7623,395574,33.0,11.8
+3,Dónde trabaja (P6880),0.181,En otras viviendas,3837,204702,17.1,13.8
+3,Dónde trabaja (P6880),0.181,"Local fijo, oficina, fábrica, etc.",3072,192700,16.1,15.2
+3,Dónde trabaja (P6880),0.181,Sitio al descubierto en la calle (ambulante y estacionario),3470,171163,14.3,9.2
+3,Dónde trabaja (P6880),0.181,En esta vivienda,2494,136917,11.4,25.3
+3,Registro mercantil (P3067),0.016,Sin dato,19832,1039840,86.8,75.3
+3,Registro mercantil (P3067),0.016,Sí,1261,88647,7.4,8.7
+3,Registro mercantil (P3067),0.016,No,816,69202,5.8,16.1
+3,Quién decide qué vender (P3048),-0.002,Usted,20933,1138988,95.1,94.2
+3,Quién decide qué vender (P3048),-0.002,Usted y sus socios,482,30606,2.6,3.6
+3,Quién decide qué vender (P3048),-0.002,Su cliente o proveedor principal,288,18537,1.5,1.2
+3,Quién decide qué vender (P3048),-0.002,Quien lo contrató,206,9558,0.8,1.0
+3,Por qué es independiente (P1879),0.714,No encontró trabajo como asalariado,17657,946365,79.0,30.7
+3,Por qué es independiente (P1879),0.714,Más independencia,1474,77536,6.5,35.9
+3,Por qué es independiente (P1879),0.714,Empezó su empresa o negocio,636,49675,4.1,5.3
+3,Por qué es independiente (P1879),0.714,Se considera muy joven o muy viejo,662,38701,3.2,4.7
+3,Por qué es independiente (P1879),0.714,Considera que no tiene los estudios necesarios,701,27414,2.3,4.7
+3,Años en el negocio (P6426),0.015,Menos de 3 años,6950,399407,33.3,28.5
+3,Años en el negocio (P6426),0.015,3 a 5,5190,280550,23.4,21.7
+3,Años en el negocio (P6426),0.015,6 a 10,4254,223631,18.7,18.0
+3,Años en el negocio (P6426),0.015,11 a 20,3484,188578,15.7,17.3
+3,Años en el negocio (P6426),0.015,21 a 30,1343,68258,5.7,8.5
+3,Horas a la semana (P6800),0.005,30 a 40,6349,340324,28.4,31.4
+3,Horas a la semana (P6800),0.005,49 a 60,5172,287703,24.0,20.1
+3,Horas a la semana (P6800),0.005,41 a 48,5332,254113,21.2,21.0
+3,Horas a la semana (P6800),0.005,Menos de 30,3199,187730,15.7,19.8
+3,Horas a la semana (P6800),0.005,Más de 60,1857,127818,10.7,7.7
+3,Ganancia al mes (P6750/P550),0.011,"0,5 a 1 millón",7579,378236,31.6,26.6
+3,Ganancia al mes (P6750/P550),0.011,1 a 2 millones,7049,375832,31.4,27.5
+3,Ganancia al mes (P6750/P550),0.011,Menos de medio millón,4897,284855,23.8,29.8
+3,Ganancia al mes (P6750/P550),0.011,2 a 3 millones,1340,85207,7.1,8.2
+3,Ganancia al mes (P6750/P550),0.011,3 a 5 millones,676,44703,3.7,4.8
+3,Sexo (P3271),0.153,Hombre,16302,904949,75.6,63.1
+3,Sexo (P3271),0.153,Mujer,5607,292740,24.4,36.9
+3,Edad (P6040),0.008,40 a 49,5304,295064,24.6,23.2
+3,Edad (P6040),0.008,30 a 39,4924,276463,23.1,20.8
+3,Edad (P6040),0.008,50 a 59,4589,249634,20.8,20.5
+3,Edad (P6040),0.008,Menos de 30,3152,177433,14.8,15.4
+3,Edad (P6040),0.008,60 a 69,3024,150974,12.6,14.3
+3,Nivel educativo (P3042),0.012,Media académica (Bachillerato clásico),8015,439906,36.7,31.1
+3,Nivel educativo (P3042),0.012,Básica primaria (1o - 5o),5188,276611,23.1,27.1
+3,Nivel educativo (P3042),0.012,Básica secundaria (6o - 9o),3195,174037,14.5,13.8
+3,Nivel educativo (P3042),0.012,Universitaria,1953,102406,8.6,9.3
+3,Nivel educativo (P3042),0.012,Técnica profesional,1470,83486,7.0,6.1
+3,Estado civil (P6070),0.095,No está casado (a) y vive en pareja hace dos años o más,9605,532545,44.5,35.8
+3,Estado civil (P6070),0.095,Está casado (a),4842,279086,23.3,21.5
+3,Estado civil (P6070),0.095,Está separado (a) o divorciado (a),3219,168286,14.1,17.6
+3,Estado civil (P6070),0.095,Está soltero (a),3314,162182,13.5,19.5
+3,Estado civil (P6070),0.095,No está casado (a) y vive en pareja  hace  menos de dos años,562,32912,2.7,2.0
+3,Parentesco con el jefe de hogar (P6050),0.04,Jefe (a) del hogar,14313,808789,67.5,60.8
+3,Parentesco con el jefe de hogar (P6050),0.04,"Pareja, esposo(a), cónyuge, compañero(a)",4178,221471,18.5,20.5
+3,Parentesco con el jefe de hogar (P6050),0.04,"Hijo(a), hijastro(a)",2147,108063,9.0,12.6
+3,Parentesco con el jefe de hogar (P6050),0.04,Yerno o nuera,418,20210,1.7,1.0
+3,Parentesco con el jefe de hogar (P6050),0.04,Hermano(a) o hermanastro(a),268,12947,1.1,1.7
+3,Personas en el hogar (P6008),-0.001,4,5111,296303,24.7,21.6
+3,Personas en el hogar (P6008),-0.001,3,5305,295126,24.6,24.8
+3,Personas en el hogar (P6008),-0.001,5 o más,4864,257488,21.5,20.1
+3,Personas en el hogar (P6008),-0.001,2,4462,234971,19.6,21.9
+3,Personas en el hogar (P6008),-0.001,1,2167,113801,9.5,11.7
+3,Departamento (DPTO),0.0,BOGOTA,466,142773,11.9,12.9
+3,Departamento (DPTO),0.0,ATLANTICO,1530,131528,11.0,6.1
+3,Departamento (DPTO),0.0,ANTIOQUIA,893,120455,10.1,11.8
+3,Departamento (DPTO),0.0,VALLE,881,94977,7.9,7.5
+3,Departamento (DPTO),0.0,BOLIVAR,1625,91066,7.6,5.8
+3,Dónde nació (P3373),0.021,En otro Municipio,12861,708134,59.1,40.5
+3,Dónde nació (P3373),0.021,Aquí en este municipio,8167,443576,37.0,55.4
+3,Dónde nació (P3373),0.021,En otro país:,881,45979,3.8,4.1
+3,Tipo de vivienda (P4005),0.006,Apartamento,10682,636717,53.2,39.7
+3,Tipo de vivienda (P4005),0.006,Casa,10829,537415,44.9,57.7
+3,Tipo de vivienda (P4005),0.006,Cuarto,322,15356,1.3,1.5
+3,Tipo de vivienda (P4005),0.006,Vivienda tradicional étnica,74,8164,0.7,1.2
+3,Tipo de vivienda (P4005),0.006,Otro,2,37,0.0,0.0
+3,Estrato (P4030S1A1),0.02,Estrato 1,11638,558771,46.7,40.8
+3,Estrato (P4030S1A1),0.02,Estrato 2,5879,366361,30.6,31.1
+3,Estrato (P4030S1A1),0.02,Estrato 3,2882,177553,14.8,16.3
+3,Estrato (P4030S1A1),0.02,Sin estrato o no sabe,655,37039,3.1,4.3
+3,Estrato (P4030S1A1),0.02,Estrato 4,565,33982,2.8,3.9
+3,Tenencia de la vivienda (P5090),0.026,En arriendo o subarriendo,7912,433473,36.2,36.3
+3,Tenencia de la vivienda (P5090),0.026,"Propia, totalmente pagada",6121,328302,27.4,33.4
+3,Tenencia de la vivienda (P5090),0.026,En usufructo,4815,258883,21.6,17.4
+3,Tenencia de la vivienda (P5090),0.026,Posesión sin título,1587,85640,7.2,6.9
+3,Tenencia de la vivienda (P5090),0.026,"Propia, la están pagando",790,60857,5.1,3.4
+3,Salud (P6100),0.057,Subsidiado? (EPS-S),17207,872425,72.8,67.7
+3,Salud (P6100),0.057,Contributivo  (EPS),3454,240312,20.1,25.7
+3,Salud (P6100),0.057,Sin dato,957,69045,5.8,5.5
+3,Salud (P6100),0.057,"Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas)",274,14208,1.2,1.0
+3,Salud (P6100),0.057,"No sabe, no informa",17,1700,0.1,0.1
+3,Pensión (P6920),0.016,No,20066,1073178,89.6,87.8
+3,Pensión (P6920),0.016,Si,1507,103679,8.7,9.8
+3,Pensión (P6920),0.016,Ya es pensionado,336,20832,1.7,2.4
+3,Productos financieros del hogar (P5222S3/S4/S7),0.004,Ninguno de los dos,20483,1089654,91.0,90.7
+3,Productos financieros del hogar (P5222S3/S4/S7),0.004,Solo tarjeta de crédito,927,68429,5.7,6.8
+3,Productos financieros del hogar (P5222S3/S4/S7),0.004,Solo crédito de vivienda,355,25483,2.1,1.5
+3,Productos financieros del hogar (P5222S3/S4/S7),0.004,Tarjeta de crédito y crédito de vivienda,144,14124,1.2,1.0
+3,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.005,No recibe,21022,1134532,94.7,94.3
+3,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.005,Arriendos,523,40505,3.4,2.9
+3,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.005,Pensión,312,19910,1.7,2.4
+3,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.005,Arriendos y pensión,52,2742,0.2,0.4
+3,"Intereses o dividendos (P7505, P7510S5)",0.001,No,21864,1194228,99.7,99.6
+3,"Intereses o dividendos (P7505, P7510S5)",0.001,Sí,45,3461,0.3,0.4
+3,Propietario de inmuebles (P3367),0.002,No,18709,988714,82.6,80.7
+3,Propietario de inmuebles (P3367),0.002,Sí,3200,208975,17.4,19.3
+3,Impuesto de vehículo (P3370),-0.023,No,20305,1079893,90.2,91.2
+3,Impuesto de vehículo (P3370),-0.023,Sí,1587,116235,9.7,8.7
+3,Impuesto de vehículo (P3370),-0.023,No sabe,17,1561,0.1,0.1
+3,Impuesto de renta (P3371),0.0,No,21459,1167280,97.5,97.0
+3,Impuesto de renta (P3371),0.0,Sí,397,25526,2.1,2.7
+3,Impuesto de renta (P3371),0.0,No sabe,53,4883,0.4,0.3
+4,"Posición y empleados (P6430, P1801S1)",-0.008,Sin empleados (trabaja solo),14534,897509,92.3,93.9
+4,"Posición y empleados (P6430, P1801S1)",-0.008,1 a 5 empleados,935,68139,7.0,5.5
+4,"Posición y empleados (P6430, P1801S1)",-0.008,6 a 10 empleados,56,4160,0.4,0.3
+4,"Posición y empleados (P6430, P1801S1)",-0.008,11 a 20 empleados,30,1796,0.2,0.2
+4,"Posición y empleados (P6430, P1801S1)",-0.008,21 a 50 empleados,3,343,0.0,0.0
+4,Sector del Decreto 957 (RAMA2D_R4),0.415,Servicios,12006,733289,75.4,43.8
+4,Sector del Decreto 957 (RAMA2D_R4),0.415,Comercio,2374,158112,16.3,21.4
+4,Sector del Decreto 957 (RAMA2D_R4),0.415,"Manufactura, construcción o agro",1179,80550,8.3,34.8
+4,"Actividad, división CIIU (RAMA2D_R4)",,56 Restaurantes,3135,172380,17.7,8.1
+4,"Actividad, división CIIU (RAMA2D_R4)",,47 Comercio al por menor,2098,139639,14.4,17.6
+4,"Actividad, división CIIU (RAMA2D_R4)",,96 Otros servicios personales,2414,137867,14.2,5.7
+4,"Actividad, división CIIU (RAMA2D_R4)",,69 Jurídicas y contables,938,64184,6.6,1.7
+4,"Actividad, división CIIU (RAMA2D_R4)",,95 Reparación de computadores y enseres,961,55903,5.8,2.6
+4,Forma de trabajo (P6765),-0.05,"Trabajó en su oficio? (plomero, taxista, doméstica por días, etc)",10596,584456,60.1,67.7
+4,Forma de trabajo (P6765),-0.05,"Tiene un negocio de industria, comercio, servicios o una finca",3061,234717,24.1,24.7
+4,Forma de trabajo (P6765),-0.05,Trabajó por honorarios o prestación de servicios,1302,111020,11.4,3.8
+4,Forma de trabajo (P6765),-0.05,Trabajó por comisión únicamente,247,18202,1.9,1.3
+4,Forma de trabajo (P6765),-0.05,Trabajó vendiendo por catálogo,191,11865,1.2,1.2
+4,Dónde trabaja (P6880),0.126,En esta vivienda,9741,594415,61.2,25.3
+4,Dónde trabaja (P6880),0.126,"Local fijo, oficina, fábrica, etc.",2077,144640,14.9,15.2
+4,Dónde trabaja (P6880),0.126,En otras viviendas,1763,103190,10.6,13.8
+4,Dónde trabaja (P6880),0.126,Sitio al descubierto en la calle (ambulante y estacionario),886,55710,5.7,9.2
+4,Dónde trabaja (P6880),0.126,En un vehículo,600,38513,4.0,11.8
+4,Registro mercantil (P3067),0.006,Sin dato,12498,737233,75.9,75.3
+4,Registro mercantil (P3067),0.006,Sí,1732,119252,12.3,8.7
+4,Registro mercantil (P3067),0.006,No,1329,115465,11.9,16.1
+4,Quién decide qué vender (P3048),0.003,Usted,14619,908631,93.5,94.2
+4,Quién decide qué vender (P3048),0.003,Usted y sus socios,530,37220,3.8,3.6
+4,Quién decide qué vender (P3048),0.003,Su cliente o proveedor principal,219,14340,1.5,1.2
+4,Quién decide qué vender (P3048),0.003,Quien lo contrató,191,11760,1.2,1.0
+4,Por qué es independiente (P1879),0.266,Más independencia,8746,520191,53.5,35.9
+4,Por qué es independiente (P1879),0.266,Horario de trabajo más flexible,2683,200446,20.6,9.2
+4,Por qué es independiente (P1879),0.266,No encontró trabajo como asalariado,1743,94116,9.7,30.7
+4,Por qué es independiente (P1879),0.266,Empezó su empresa o negocio,842,50078,5.2,5.3
+4,Por qué es independiente (P1879),0.266,Se considera muy joven o muy viejo,590,38829,4.0,4.7
+4,Años en el negocio (P6426),0.016,Menos de 3 años,4899,323562,33.3,28.5
+4,Años en el negocio (P6426),0.016,3 a 5,3909,247263,25.4,21.7
+4,Años en el negocio (P6426),0.016,6 a 10,2905,182684,18.8,18.0
+4,Años en el negocio (P6426),0.016,11 a 20,2422,142729,14.7,17.3
+4,Años en el negocio (P6426),0.016,21 a 30,926,51548,5.3,8.5
+4,Horas a la semana (P6800),-0.011,30 a 40,5451,321529,33.1,31.4
+4,Horas a la semana (P6800),-0.011,Menos de 30,4109,278610,28.7,19.8
+4,Horas a la semana (P6800),-0.011,49 a 60,2337,158038,16.3,20.1
+4,Horas a la semana (P6800),-0.011,41 a 48,2741,142686,14.7,21.0
+4,Horas a la semana (P6800),-0.011,Más de 60,921,71088,7.3,7.7
+4,Ganancia al mes (P6750/P550),0.002,1 a 2 millones,4254,254072,26.1,27.5
+4,Ganancia al mes (P6750/P550),0.002,Menos de medio millón,4048,236817,24.4,29.8
+4,Ganancia al mes (P6750/P550),0.002,"0,5 a 1 millón",3380,192955,19.9,26.6
+4,Ganancia al mes (P6750/P550),0.002,2 a 3 millones,1770,121644,12.5,8.2
+4,Ganancia al mes (P6750/P550),0.002,3 a 5 millones,1309,93037,9.6,4.8
+4,Sexo (P3271),0.21,Mujer,11733,716950,73.8,36.9
+4,Sexo (P3271),0.21,Hombre,3826,255001,26.2,63.1
+4,Edad (P6040),0.008,40 a 49,3732,248236,25.5,23.2
+4,Edad (P6040),0.008,30 a 39,3642,240900,24.8,20.8
+4,Edad (P6040),0.008,50 a 59,3223,181902,18.7,20.5
+4,Edad (P6040),0.008,Menos de 30,2004,131766,13.6,15.4
+4,Edad (P6040),0.008,60 a 69,2189,124831,12.8,14.3
+4,Nivel educativo (P3042),-0.001,Media académica (Bachillerato clásico),5023,313604,32.3,31.1
+4,Nivel educativo (P3042),-0.001,Universitaria,2758,175221,18.0,9.3
+4,Nivel educativo (P3042),-0.001,Básica primaria (1o - 5o),2499,136403,14.0,27.1
+4,Nivel educativo (P3042),-0.001,Básica secundaria (6o - 9o),1662,105913,10.9,13.8
+4,Nivel educativo (P3042),-0.001,Técnica profesional,1526,93994,9.7,6.1
+4,Estado civil (P6070),0.003,No está casado (a) y vive en pareja hace dos años o más,5383,339942,35.0,35.8
+4,Estado civil (P6070),0.003,Está casado (a),3863,256512,26.4,21.5
+4,Estado civil (P6070),0.003,Está separado (a) o divorciado (a),3183,180625,18.6,17.6
+4,Estado civil (P6070),0.003,Está soltero (a),2073,129126,13.3,19.5
+4,Estado civil (P6070),0.003,Está viudo (a),660,39960,4.1,3.7
+4,Parentesco con el jefe de hogar (P6050),0.121,Jefe (a) del hogar,12107,727225,74.8,60.8
+4,Parentesco con el jefe de hogar (P6050),0.121,"Pareja, esposo(a), cónyuge, compañero(a)",2956,211480,21.8,20.5
+4,Parentesco con el jefe de hogar (P6050),0.121,"Hijo(a), hijastro(a)",248,16662,1.7,12.6
+4,Parentesco con el jefe de hogar (P6050),0.121,Padre o madre,71,5954,0.6,0.7
+4,Parentesco con el jefe de hogar (P6050),0.121,Hermano(a) o hermanastro(a),52,3278,0.3,1.7
+4,Personas en el hogar (P6008),0.01,3,4440,282096,29.0,24.8
+4,Personas en el hogar (P6008),0.01,2,4270,265815,27.3,21.9
+4,Personas en el hogar (P6008),0.01,4,3040,205040,21.1,21.6
+4,Personas en el hogar (P6008),0.01,5 o más,1890,118692,12.2,20.1
+4,Personas en el hogar (P6008),0.01,1,1919,100307,10.3,11.7
+4,Departamento (DPTO),-0.044,BOGOTA,667,211497,21.8,12.9
+4,Departamento (DPTO),-0.044,ANTIOQUIA,1393,185040,19.0,11.8
+4,Departamento (DPTO),-0.044,VALLE,976,105331,10.8,7.5
+4,Departamento (DPTO),-0.044,CUNDINAMARCA,286,65768,6.8,5.2
+4,Departamento (DPTO),-0.044,SANTANDER,1057,59751,6.1,4.8
+4,Dónde nació (P3373),0.216,En otro Municipio,11540,727653,74.9,40.5
+4,Dónde nació (P3373),0.216,Aquí en este municipio,3472,212071,21.8,55.4
+4,Dónde nació (P3373),0.216,En otro país:,547,32227,3.3,4.1
+4,Tipo de vivienda (P4005),0.189,Apartamento,9997,704298,72.5,39.7
+4,Tipo de vivienda (P4005),0.189,Casa,5436,261166,26.9,57.7
+4,Tipo de vivienda (P4005),0.189,Cuarto,124,6457,0.7,1.5
+4,Tipo de vivienda (P4005),0.189,Vivienda tradicional étnica,1,22,0.0,1.2
+4,Tipo de vivienda (P4005),0.189,Otro,1,8,0.0,0.0
+4,Estrato (P4030S1A1),0.014,Estrato 2,4850,322685,33.2,31.1
+4,Estrato (P4030S1A1),0.014,Estrato 3,4724,311591,32.1,16.3
+4,Estrato (P4030S1A1),0.014,Estrato 1,3617,169980,17.5,40.8
+4,Estrato (P4030S1A1),0.014,Estrato 4,1456,100637,10.4,3.9
+4,Estrato (P4030S1A1),0.014,Estrato 5,544,39395,4.1,1.5
+4,Tenencia de la vivienda (P5090),0.343,En arriendo o subarriendo,11242,701095,72.1,36.3
+4,Tenencia de la vivienda (P5090),0.343,"Propia, totalmente pagada",2295,143858,14.8,33.4
+4,Tenencia de la vivienda (P5090),0.343,En usufructo,1239,70259,7.2,17.4
+4,Tenencia de la vivienda (P5090),0.343,"Propia, la están pagando",444,41805,4.3,3.4
+4,Tenencia de la vivienda (P5090),0.343,Posesión sin título,189,9050,0.9,6.9
+4,Salud (P6100),0.032,Contributivo  (EPS),6765,500457,51.5,25.7
+4,Salud (P6100),0.032,Subsidiado? (EPS-S),7931,416956,42.9,67.7
+4,Salud (P6100),0.032,Sin dato,561,42290,4.4,5.5
+4,Salud (P6100),0.032,"Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas)",294,11026,1.1,1.0
+4,Salud (P6100),0.032,"No sabe, no informa",8,1221,0.1,0.1
+4,Pensión (P6920),-0.058,No,12565,743528,76.5,87.8
+4,Pensión (P6920),-0.058,Si,2414,184912,19.0,9.8
+4,Pensión (P6920),-0.058,Ya es pensionado,580,43511,4.5,2.4
+4,Productos financieros del hogar (P5222S3/S4/S7),-0.07,Ninguno de los dos,13455,797054,82.0,90.7
+4,Productos financieros del hogar (P5222S3/S4/S7),-0.07,Solo tarjeta de crédito,1714,132617,13.6,6.8
+4,Productos financieros del hogar (P5222S3/S4/S7),-0.07,Tarjeta de crédito y crédito de vivienda,190,23750,2.4,1.0
+4,Productos financieros del hogar (P5222S3/S4/S7),-0.07,Solo crédito de vivienda,200,18529,1.9,1.5
+4,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.042,No recibe,14266,879285,90.5,94.3
+4,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.042,Pensión,591,43985,4.5,2.4
+4,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.042,Arriendos,592,40451,4.2,2.9
+4,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.042,Arriendos y pensión,110,8229,0.8,0.4
+4,"Intereses o dividendos (P7505, P7510S5)",-0.008,No,15482,963040,99.1,99.6
+4,"Intereses o dividendos (P7505, P7510S5)",-0.008,Sí,76,8901,0.9,0.4
+4,"Intereses o dividendos (P7505, P7510S5)",-0.008,No sabe,1,10,0.0,0.0
+4,Propietario de inmuebles (P3367),0.036,No,13274,809701,83.3,80.7
+4,Propietario de inmuebles (P3367),0.036,Sí,2285,162250,16.7,19.3
+4,Impuesto de vehículo (P3370),-0.028,No,14166,851724,87.6,91.2
+4,Impuesto de vehículo (P3370),-0.028,Sí,1382,119055,12.2,8.7
+4,Impuesto de vehículo (P3370),-0.028,No sabe,11,1172,0.1,0.1
+4,Impuesto de renta (P3371),-0.022,No,14811,910282,93.7,97.0
+4,Impuesto de renta (P3371),-0.022,Sí,709,58919,6.1,2.7
+4,Impuesto de renta (P3371),-0.022,No sabe,39,2749,0.3,0.3
+5,"Posición y empleados (P6430, P1801S1)",0.052,Sin empleados (trabaja solo),12791,848260,96.2,93.9
+5,"Posición y empleados (P6430, P1801S1)",0.052,1 a 5 empleados,495,31461,3.6,5.5
+5,"Posición y empleados (P6430, P1801S1)",0.052,6 a 10 empleados,22,1144,0.1,0.3
+5,"Posición y empleados (P6430, P1801S1)",0.052,11 a 20 empleados,15,623,0.1,0.2
+5,"Posición y empleados (P6430, P1801S1)",0.052,21 a 50 empleados,1,371,0.0,0.0
+5,Sector del Decreto 957 (RAMA2D_R4),0.246,"Manufactura, construcción o agro",6647,524161,59.4,34.8
+5,Sector del Decreto 957 (RAMA2D_R4),0.246,Servicios,4246,218695,24.8,43.8
+5,Sector del Decreto 957 (RAMA2D_R4),0.246,Comercio,2431,139004,15.8,21.4
+5,"Actividad, división CIIU (RAMA2D_R4)",,1 Agricultura y ganadería,2415,272311,30.9,16.4
+5,"Actividad, división CIIU (RAMA2D_R4)",,47 Comercio al por menor,2160,124414,14.1,17.6
+5,"Actividad, división CIIU (RAMA2D_R4)",,56 Restaurantes,1329,77118,8.7,8.1
+5,"Actividad, división CIIU (RAMA2D_R4)",,81 Servicios a edificios,1234,55888,6.3,4.2
+5,"Actividad, división CIIU (RAMA2D_R4)",,14 Confección de prendas,828,42813,4.9,1.7
+5,Forma de trabajo (P6765),0.022,"Trabajó en su oficio? (plomero, taxista, doméstica por días, etc)",9984,596580,67.7,67.7
+5,Forma de trabajo (P6765),0.022,"Tiene un negocio de industria, comercio, servicios o una finca",2566,240793,27.3,24.7
+5,Forma de trabajo (P6765),0.022,Trabajó vendiendo por catálogo,242,12804,1.5,1.2
+5,Forma de trabajo (P6765),0.022,"Trabajó por piezas o a destajo? (Satelite, maquila, etc)",144,10393,1.2,0.6
+5,Forma de trabajo (P6765),0.022,Trabajó por honorarios o prestación de servicios,170,9531,1.1,3.8
+5,Dónde trabaja (P6880),0.109,"En el campo o área rural, mar o río.",2547,277599,31.5,18.3
+5,Dónde trabaja (P6880),0.109,En esta vivienda,3876,237976,27.0,25.3
+5,Dónde trabaja (P6880),0.109,En otras viviendas,2654,129518,14.7,13.8
+5,Dónde trabaja (P6880),0.109,Sitio al descubierto en la calle (ambulante y estacionario),1755,90765,10.3,9.2
+5,Dónde trabaja (P6880),0.109,"Local fijo, oficina, fábrica, etc.",1373,79572,9.0,15.2
+5,Registro mercantil (P3067),0.256,Sin dato,10758,641066,72.7,75.3
+5,Registro mercantil (P3067),0.256,No,2030,209026,23.7,16.1
+5,Registro mercantil (P3067),0.256,Sí,536,31768,3.6,8.7
+5,Quién decide qué vender (P3048),0.015,Usted,12704,836793,94.9,94.2
+5,Quién decide qué vender (P3048),0.015,Usted y sus socios,334,29366,3.3,3.6
+5,Quién decide qué vender (P3048),0.015,Quien lo contrató,143,8603,1.0,1.0
+5,Quién decide qué vender (P3048),0.015,Su cliente o proveedor principal,143,7097,0.8,1.2
+5,Por qué es independiente (P1879),0.104,No encontró trabajo como asalariado,4549,279482,31.7,30.7
+5,Por qué es independiente (P1879),0.104,Más independencia,3142,205944,23.4,35.9
+5,Por qué es independiente (P1879),0.104,Por tradición familiar,1084,98754,11.2,5.7
+5,Por qué es independiente (P1879),0.104,Se considera muy joven o muy viejo,1400,91468,10.4,4.7
+5,Por qué es independiente (P1879),0.104,Considera que no tiene los estudios necesarios,1317,75690,8.6,4.7
+5,Años en el negocio (P6426),-0.016,Menos de 3 años,3251,215882,24.5,28.5
+5,Años en el negocio (P6426),-0.016,3 a 5,2600,171968,19.5,21.7
+5,Años en el negocio (P6426),-0.016,11 a 20,2544,165925,18.8,17.3
+5,Años en el negocio (P6426),-0.016,6 a 10,2313,148458,16.8,18.0
+5,Años en el negocio (P6426),-0.016,21 a 30,1463,96322,10.9,8.5
+5,Horas a la semana (P6800),0.015,30 a 40,4831,310681,35.2,31.4
+5,Horas a la semana (P6800),0.015,Menos de 30,3881,283659,32.2,19.8
+5,Horas a la semana (P6800),0.015,41 a 48,2435,144452,16.4,21.0
+5,Horas a la semana (P6800),0.015,49 a 60,1723,110490,12.5,20.1
+5,Horas a la semana (P6800),0.015,Más de 60,454,32576,3.7,7.7
+5,Ganancia al mes (P6750/P550),0.005,Menos de medio millón,6308,450573,51.1,29.8
+5,Ganancia al mes (P6750/P550),0.005,"0,5 a 1 millón",3914,244888,27.8,26.6
+5,Ganancia al mes (P6750/P550),0.005,1 a 2 millones,2307,138617,15.7,27.5
+5,Ganancia al mes (P6750/P550),0.005,2 a 3 millones,443,26301,3.0,8.2
+5,Ganancia al mes (P6750/P550),0.005,3 a 5 millones,227,12803,1.5,4.8
+5,Sexo (P3271),0.06,Mujer,9286,578320,65.6,36.9
+5,Sexo (P3271),0.06,Hombre,4038,303539,34.4,63.1
+5,Edad (P6040),0.0,50 a 59,3509,220726,25.0,20.5
+5,Edad (P6040),0.0,60 a 69,2993,177049,20.1,14.3
+5,Edad (P6040),0.0,40 a 49,2513,165682,18.8,23.2
+5,Edad (P6040),0.0,Menos de 30,1309,110723,12.6,15.4
+5,Edad (P6040),0.0,30 a 39,1540,108322,12.3,20.8
+5,Nivel educativo (P3042),0.034,Básica primaria (1o - 5o),4866,338168,38.3,27.1
+5,Nivel educativo (P3042),0.034,Media académica (Bachillerato clásico),3372,214050,24.3,31.1
+5,Nivel educativo (P3042),0.034,Básica secundaria (6o - 9o),1927,122296,13.9,13.8
+5,Nivel educativo (P3042),0.034,Ninguno,1208,93546,10.6,5.2
+5,Nivel educativo (P3042),0.034,Universitaria,759,42660,4.8,9.3
+5,Estado civil (P6070),0.429,Está separado (a) o divorciado (a),5737,368415,41.8,17.6
+5,Estado civil (P6070),0.429,Está soltero (a),4254,279756,31.7,19.5
+5,Estado civil (P6070),0.429,Está viudo (a),1890,129530,14.7,3.7
+5,Estado civil (P6070),0.429,No está casado (a) y vive en pareja hace dos años o más,839,62229,7.1,35.8
+5,Estado civil (P6070),0.429,Está casado (a),596,41215,4.7,21.5
+5,Parentesco con el jefe de hogar (P6050),0.017,Jefe (a) del hogar,9038,584858,66.3,60.8
+5,Parentesco con el jefe de hogar (P6050),0.017,"Hijo(a), hijastro(a)",2743,190223,21.6,12.6
+5,Parentesco con el jefe de hogar (P6050),0.017,"Pareja, esposo(a), cónyuge, compañero(a)",584,50137,5.7,20.5
+5,Parentesco con el jefe de hogar (P6050),0.017,Hermano(a) o hermanastro(a),351,20563,2.3,1.7
+5,Parentesco con el jefe de hogar (P6050),0.017,Otro  pariente,169,10339,1.2,1.0
+5,Personas en el hogar (P6008),-0.005,2,3244,206078,23.4,21.9
+5,Personas en el hogar (P6008),-0.005,3,2911,183413,20.8,24.8
+5,Personas en el hogar (P6008),-0.005,1,2620,176404,20.0,11.7
+5,Personas en el hogar (P6008),-0.005,5 o más,2454,163931,18.6,20.1
+5,Personas en el hogar (P6008),-0.005,4,2095,152034,17.2,21.6
+5,Departamento (DPTO),0.072,ANTIOQUIA,494,81188,9.2,11.8
+5,Departamento (DPTO),0.072,CORDOBA,681,72645,8.2,5.5
+5,Departamento (DPTO),0.072,BOGOTA,256,68977,7.8,12.9
+5,Departamento (DPTO),0.072,NARIÑO,976,65081,7.4,4.5
+5,Departamento (DPTO),0.072,CAUCA,581,55489,6.3,3.5
+5,Dónde nació (P3373),0.104,Aquí en este municipio,8748,614185,69.6,55.4
+5,Dónde nació (P3373),0.104,En otro Municipio,4413,260337,29.5,40.5
+5,Dónde nació (P3373),0.104,En otro país:,163,7338,0.8,4.1
+5,Tipo de vivienda (P4005),0.208,Casa,10860,714584,81.0,57.7
+5,Tipo de vivienda (P4005),0.208,Apartamento,2058,131866,15.0,39.7
+5,Tipo de vivienda (P4005),0.208,Vivienda tradicional étnica,200,21203,2.4,1.2
+5,Tipo de vivienda (P4005),0.208,Cuarto,206,14206,1.6,1.5
+5,Estrato (P4030S1A1),0.058,Estrato 1,7413,491933,55.8,40.8
+5,Estrato (P4030S1A1),0.058,Estrato 2,3511,232435,26.4,31.1
+5,Estrato (P4030S1A1),0.058,Estrato 3,1322,69399,7.9,16.3
+5,Estrato (P4030S1A1),0.058,Sin estrato o no sabe,506,44463,5.0,4.3
+5,Estrato (P4030S1A1),0.058,Sin dato,208,22874,2.6,1.5
+5,Tenencia de la vivienda (P5090),0.695,"Propia, totalmente pagada",10103,679037,77.0,33.4
+5,Tenencia de la vivienda (P5090),0.695,En usufructo,1322,85332,9.7,17.4
+5,Tenencia de la vivienda (P5090),0.695,En arriendo o subarriendo,932,50310,5.7,36.3
+5,Tenencia de la vivienda (P5090),0.695,Posesión sin título,594,41613,4.7,6.9
+5,Tenencia de la vivienda (P5090),0.695,Propiedad colectiva,276,20414,2.3,2.5
+5,Salud (P6100),0.162,Subsidiado? (EPS-S),11146,738659,83.8,67.7
+5,Salud (P6100),0.162,Contributivo  (EPS),1712,110099,12.5,25.7
+5,Salud (P6100),0.162,Sin dato,305,24801,2.8,5.5
+5,Salud (P6100),0.162,"Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas)",155,7551,0.9,1.0
+5,Salud (P6100),0.162,"No sabe, no informa",6,748,0.1,0.1
+5,Pensión (P6920),0.08,No,12573,832247,94.4,87.8
+5,Pensión (P6920),0.08,Si,476,28451,3.2,9.8
+5,Pensión (P6920),0.08,Ya es pensionado,275,21161,2.4,2.4
+5,Productos financieros del hogar (P5222S3/S4/S7),0.081,Ninguno de los dos,12830,846049,95.9,90.7
+5,Productos financieros del hogar (P5222S3/S4/S7),0.081,Solo tarjeta de crédito,421,31737,3.6,6.8
+5,Productos financieros del hogar (P5222S3/S4/S7),0.081,Solo crédito de vivienda,59,3817,0.4,1.5
+5,Productos financieros del hogar (P5222S3/S4/S7),0.081,Tarjeta de crédito y crédito de vivienda,14,257,0.0,1.0
+5,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.01,No recibe,12405,821568,93.2,94.3
+5,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.01,Arriendos,488,29970,3.4,2.9
+5,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.01,Pensión,368,24195,2.7,2.4
+5,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",-0.01,Arriendos y pensión,63,6125,0.7,0.4
+5,"Intereses o dividendos (P7505, P7510S5)",0.001,No,13302,879705,99.8,99.6
+5,"Intereses o dividendos (P7505, P7510S5)",0.001,Sí,21,2144,0.2,0.4
+5,"Intereses o dividendos (P7505, P7510S5)",0.001,No sabe,1,10,0.0,0.0
+5,Propietario de inmuebles (P3367),-0.055,No,8716,567643,64.4,80.7
+5,Propietario de inmuebles (P3367),-0.055,Sí,4608,314216,35.6,19.3
+5,Impuesto de vehículo (P3370),0.068,No,12963,855000,97.0,91.2
+5,Impuesto de vehículo (P3370),0.068,Sí,359,26811,3.0,8.7
+5,Impuesto de vehículo (P3370),0.068,No sabe,2,48,0.0,0.1
+5,Impuesto de renta (P3371),0.02,No,13146,870696,98.7,97.0
+5,Impuesto de renta (P3371),0.02,Sí,149,9750,1.1,2.7
+5,Impuesto de renta (P3371),0.02,No sabe,29,1413,0.2,0.3
+6,"Posición y empleados (P6430, P1801S1)",0.031,Sin empleados (trabaja solo),13836,796511,96.3,93.9
+6,"Posición y empleados (P6430, P1801S1)",0.031,1 a 5 empleados,490,29638,3.6,5.5
+6,"Posición y empleados (P6430, P1801S1)",0.031,6 a 10 empleados,14,441,0.1,0.3
+6,"Posición y empleados (P6430, P1801S1)",0.031,11 a 20 empleados,9,194,0.0,0.2
+6,"Posición y empleados (P6430, P1801S1)",0.031,21 a 50 empleados,1,26,0.0,0.0
+6,Sector del Decreto 957 (RAMA2D_R4),0.795,Comercio,11307,627270,75.9,21.4
+6,Sector del Decreto 957 (RAMA2D_R4),0.795,Servicios,2190,130199,15.7,43.8
+6,Sector del Decreto 957 (RAMA2D_R4),0.795,"Manufactura, construcción o agro",853,69342,8.4,34.8
+6,"Actividad, división CIIU (RAMA2D_R4)",,47 Comercio al por menor,10029,555927,67.2,17.6
+6,"Actividad, división CIIU (RAMA2D_R4)",,56 Restaurantes,939,59767,7.2,8.1
+6,"Actividad, división CIIU (RAMA2D_R4)",,45 Comercio y reparación de vehículos,985,53504,6.5,2.9
+6,"Actividad, división CIIU (RAMA2D_R4)",,96 Otros servicios personales,485,31081,3.8,5.7
+6,"Actividad, división CIIU (RAMA2D_R4)",,46 Comercio al por mayor,293,17839,2.2,1.0
+6,Forma de trabajo (P6765),0.031,"Trabajó en su oficio? (plomero, taxista, doméstica por días, etc)",9443,521549,63.1,67.7
+6,Forma de trabajo (P6765),0.031,"Tiene un negocio de industria, comercio, servicios o una finca",3418,229836,27.8,24.7
+6,Forma de trabajo (P6765),0.031,Trabajó vendiendo por catálogo,1047,50955,6.2,1.2
+6,Forma de trabajo (P6765),0.031,Trabajó por comisión únicamente,227,12298,1.5,1.3
+6,Forma de trabajo (P6765),0.031,Trabajó por honorarios o prestación de servicios,115,5834,0.7,3.8
+6,Dónde trabaja (P6880),0.114,En esta vivienda,9439,535826,64.8,25.3
+6,Dónde trabaja (P6880),0.114,"Local fijo, oficina, fábrica, etc.",1987,129698,15.7,15.2
+6,Dónde trabaja (P6880),0.114,Sitio al descubierto en la calle (ambulante y estacionario),1387,69951,8.5,9.2
+6,Dónde trabaja (P6880),0.114,De puerta en puerta,587,41147,5.0,3.7
+6,Dónde trabaja (P6880),0.114,En otras viviendas,658,31508,3.8,13.8
+6,Registro mercantil (P3067),-0.003,Sin dato,10932,596975,72.2,75.3
+6,Registro mercantil (P3067),-0.003,No,1722,132756,16.1,16.1
+6,Registro mercantil (P3067),-0.003,Sí,1696,97080,11.7,8.7
+6,Quién decide qué vender (P3048),-0.005,Usted,13579,781367,94.5,94.2
+6,Quién decide qué vender (P3048),-0.005,Usted y sus socios,556,35306,4.3,3.6
+6,Quién decide qué vender (P3048),-0.005,Su cliente o proveedor principal,159,7122,0.9,1.2
+6,Quién decide qué vender (P3048),-0.005,Quien lo contrató,56,3016,0.4,1.0
+6,Por qué es independiente (P1879),0.237,Más independencia,7591,412531,49.9,35.9
+6,Por qué es independiente (P1879),0.237,No encontró trabajo como asalariado,2690,153082,18.5,30.7
+6,Por qué es independiente (P1879),0.237,Horario de trabajo más flexible,2016,134430,16.3,9.2
+6,Por qué es independiente (P1879),0.237,Empezó su empresa o negocio,819,47121,5.7,5.3
+6,Por qué es independiente (P1879),0.237,Se considera muy joven o muy viejo,415,23931,2.9,4.7
+6,Años en el negocio (P6426),0.032,Menos de 3 años,5137,313619,37.9,28.5
+6,Años en el negocio (P6426),0.032,3 a 5,3665,209547,25.3,21.7
+6,Años en el negocio (P6426),0.032,6 a 10,2553,144933,17.5,18.0
+6,Años en el negocio (P6426),0.032,11 a 20,1952,105127,12.7,17.3
+6,Años en el negocio (P6426),0.032,21 a 30,694,35836,4.3,8.5
+6,Horas a la semana (P6800),-0.008,Menos de 30,4084,265973,32.2,19.8
+6,Horas a la semana (P6800),-0.008,30 a 40,3932,215397,26.1,31.4
+6,Horas a la semana (P6800),-0.008,49 a 60,2488,142874,17.3,20.1
+6,Horas a la semana (P6800),-0.008,41 a 48,2596,120305,14.6,21.0
+6,Horas a la semana (P6800),-0.008,Más de 60,1250,82261,9.9,7.7
+6,Ganancia al mes (P6750/P550),-0.003,Menos de medio millón,6293,401026,48.5,29.8
+6,Ganancia al mes (P6750/P550),-0.003,"0,5 a 1 millón",3531,192876,23.3,26.6
+6,Ganancia al mes (P6750/P550),-0.003,1 a 2 millones,3040,151179,18.3,27.5
+6,Ganancia al mes (P6750/P550),-0.003,2 a 3 millones,868,44962,5.4,8.2
+6,Ganancia al mes (P6750/P550),-0.003,3 a 5 millones,411,23380,2.8,4.8
+6,Sexo (P3271),0.24,Mujer,10944,647246,78.3,36.9
+6,Sexo (P3271),0.24,Hombre,3406,179564,21.7,63.1
+6,Edad (P6040),0.011,40 a 49,3321,205047,24.8,23.2
+6,Edad (P6040),0.011,30 a 39,3156,192091,23.2,20.8
+6,Edad (P6040),0.011,Menos de 30,2264,148704,18.0,15.4
+6,Edad (P6040),0.011,50 a 59,2872,147869,17.9,20.5
+6,Edad (P6040),0.011,60 a 69,1987,96202,11.6,14.3
+6,Nivel educativo (P3042),0.01,Media académica (Bachillerato clásico),5347,313105,37.9,31.1
+6,Nivel educativo (P3042),0.01,Básica primaria (1o - 5o),3126,179679,21.7,27.1
+6,Nivel educativo (P3042),0.01,Básica secundaria (6o - 9o),1893,110257,13.3,13.8
+6,Nivel educativo (P3042),0.01,Universitaria,1371,68345,8.3,9.3
+6,Nivel educativo (P3042),0.01,Técnica profesional,1239,66965,8.1,6.1
+6,Estado civil (P6070),0.102,No está casado (a) y vive en pareja hace dos años o más,5994,372462,45.0,35.8
+6,Estado civil (P6070),0.102,Está casado (a),3653,212740,25.7,21.5
+6,Estado civil (P6070),0.102,Está soltero (a),1989,103837,12.6,19.5
+6,Estado civil (P6070),0.102,Está separado (a) o divorciado (a),2003,99486,12.0,17.6
+6,Estado civil (P6070),0.102,Está viudo (a),466,19984,2.4,3.7
+6,Parentesco con el jefe de hogar (P6050),0.142,"Pareja, esposo(a), cónyuge, compañero(a)",6096,396431,47.9,20.5
+6,Parentesco con el jefe de hogar (P6050),0.142,Jefe (a) del hogar,5236,267632,32.4,60.8
+6,Parentesco con el jefe de hogar (P6050),0.142,"Hijo(a), hijastro(a)",1933,107952,13.1,12.6
+6,Parentesco con el jefe de hogar (P6050),0.142,Yerno o nuera,275,14882,1.8,1.0
+6,Parentesco con el jefe de hogar (P6050),0.142,Hermano(a) o hermanastro(a),258,12924,1.6,1.7
+6,Personas en el hogar (P6008),0.006,3,3771,228291,27.6,24.8
+6,Personas en el hogar (P6008),0.006,4,3372,203751,24.6,21.6
+6,Personas en el hogar (P6008),0.006,5 o más,3308,191408,23.2,20.1
+6,Personas en el hogar (P6008),0.006,2,3116,165258,20.0,21.9
+6,Personas en el hogar (P6008),0.006,1,783,38104,4.6,11.7
+6,Departamento (DPTO),0.057,ANTIOQUIA,448,69201,8.4,11.8
+6,Departamento (DPTO),0.057,CORDOBA,787,68030,8.2,5.5
+6,Departamento (DPTO),0.057,BOGOTA,231,65946,8.0,12.9
+6,Departamento (DPTO),0.057,ATLANTICO,844,64214,7.8,6.1
+6,Departamento (DPTO),0.057,VALLE,539,60269,7.3,7.5
+6,Dónde nació (P3373),0.044,Aquí en este municipio,8660,514384,62.2,55.4
+6,Dónde nació (P3373),0.044,En otro Municipio,5113,280128,33.9,40.5
+6,Dónde nació (P3373),0.044,En otro país:,577,32299,3.9,4.1
+6,Tipo de vivienda (P4005),0.123,Casa,11162,621808,75.2,57.7
+6,Tipo de vivienda (P4005),0.123,Apartamento,2983,185465,22.4,39.7
+6,Tipo de vivienda (P4005),0.123,Vivienda tradicional étnica,73,9875,1.2,1.2
+6,Tipo de vivienda (P4005),0.123,Cuarto,132,9663,1.2,1.5
+6,Estrato (P4030S1A1),0.026,Estrato 1,7025,400244,48.4,40.8
+6,Estrato (P4030S1A1),0.026,Estrato 2,4431,262343,31.7,31.1
+6,Estrato (P4030S1A1),0.026,Estrato 3,1791,89694,10.8,16.3
+6,Estrato (P4030S1A1),0.026,Sin estrato o no sabe,484,37607,4.5,4.3
+6,Estrato (P4030S1A1),0.026,Estrato 4,386,18398,2.2,3.9
+6,Tenencia de la vivienda (P5090),0.027,"Propia, totalmente pagada",5287,304997,36.9,33.4
+6,Tenencia de la vivienda (P5090),0.027,En arriendo o subarriendo,3628,197458,23.9,36.3
+6,Tenencia de la vivienda (P5090),0.027,En usufructo,3091,179112,21.7,17.4
+6,Tenencia de la vivienda (P5090),0.027,Posesión sin título,1254,77551,9.4,6.9
+6,Tenencia de la vivienda (P5090),0.027,"Propia, la están pagando",584,41679,5.0,3.4
+6,Salud (P6100),0.028,Subsidiado? (EPS-S),10740,613501,74.2,67.7
+6,Salud (P6100),0.028,Contributivo  (EPS),2823,167746,20.3,25.7
+6,Salud (P6100),0.028,Sin dato,453,31288,3.8,5.5
+6,Salud (P6100),0.028,"Especial ? (Fuerzas Armadas, Ecopetrol, universidades públicas)",329,13968,1.7,1.0
+6,Salud (P6100),0.028,"No sabe, no informa",5,307,0.0,0.1
+6,Pensión (P6920),0.046,No,13465,774139,93.6,87.8
+6,Pensión (P6920),0.046,Si,660,41046,5.0,9.8
+6,Pensión (P6920),0.046,Ya es pensionado,225,11625,1.4,2.4
+6,Productos financieros del hogar (P5222S3/S4/S7),0.042,Ninguno de los dos,13239,754687,91.3,90.7
+6,Productos financieros del hogar (P5222S3/S4/S7),0.042,Solo tarjeta de crédito,731,45905,5.6,6.8
+6,Productos financieros del hogar (P5222S3/S4/S7),0.042,Solo crédito de vivienda,271,18173,2.2,1.5
+6,Productos financieros del hogar (P5222S3/S4/S7),0.042,Tarjeta de crédito y crédito de vivienda,109,8046,1.0,1.0
+6,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.009,No recibe,13729,792845,95.9,94.3
+6,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.009,Arriendos,332,19840,2.4,2.9
+6,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.009,Pensión,261,11846,1.4,2.4
+6,"Arriendos y pensión recibidos (P7495, P7500S1/S2)",0.009,Arriendos y pensión,28,2279,0.3,0.4
+6,"Intereses o dividendos (P7505, P7510S5)",0.001,No,14325,824499,99.7,99.6
+6,"Intereses o dividendos (P7505, P7510S5)",0.001,Sí,25,2311,0.3,0.4
+6,Propietario de inmuebles (P3367),0.034,No,12347,708962,85.7,80.7
+6,Propietario de inmuebles (P3367),0.034,Sí,2003,117849,14.3,19.3
+6,Impuesto de vehículo (P3370),0.05,No,13862,795915,96.3,91.2
+6,Impuesto de vehículo (P3370),0.05,Sí,480,30005,3.6,8.7
+6,Impuesto de vehículo (P3370),0.05,No sabe,8,890,0.1,0.1
+6,Impuesto de renta (P3371),0.011,No,14094,810397,98.0,97.0
+6,Impuesto de renta (P3371),0.011,Sí,224,14080,1.7,2.7
+6,Impuesto de renta (P3371),0.011,No sabe,32,2333,0.3,0.3

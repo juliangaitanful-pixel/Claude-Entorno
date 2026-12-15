@@ -17,7 +17,7 @@ def pctl(x, w, q):
     return x[o][np.searchsorted(acum, q * acum[-1])]
 
 
-p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv")
+p = pd.read_csv(SALIDA / os.environ.get("UNIVERSO", "segmentos_pequena_2025_personas.csv"))
 p["grupo"] = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].values
 p["w"] = p["FEX_C18"] / 12
 p["margen"] = p["ganancia_anual"] / p["ventas_anuales"] * 100

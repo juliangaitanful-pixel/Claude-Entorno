@@ -97,10 +97,10 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=(x,d=0)=>x==null?'':x.toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
 $('#umb').textContent=D.umbral;
-$('#lead').textContent=`${n(D.total)} personas al mes (${D.casos} casos de la encuesta) que son dueñas de una pequeña empresa según la GEIH 2025, agrupadas por cómo trabajan y cómo viven. Elija un grupo para ver su ficha.`;
+$('#lead').textContent=`${n(D.total)} personas al mes (${n(D.casos)} casos de la encuesta) que son dueñas de una pequeña empresa según la GEIH 2025, agrupadas por cómo trabajan y cómo viven. Elija un grupo para ver su ficha.`;
 D.grupos.sort((a,b)=>b.personas-a.personas);
 $('#mos').innerHTML=D.grupos.map(g=>`<button id="b${g.id}" style="flex:${g.personas} 1 0" aria-pressed="false" title="${esc(g.nombre)}: ${n(g.personas)} personas al mes"><b>${g.id}</b><span>${esc(g.nombre)}<br>${n(g.personas)} · ${n(g.pct,1)} %</span></button>`).join('');
-const row=(r,max=100,extra='')=>`<div class="row" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}, ${r.casos} casos"><span>${esc(r.cat)}</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct/max*100)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot/max*100)}% - 1px)"></span>`:''}</span><span class="v">${n(r.pct,0)} %${extra}</span></div>`;
+const row=(r,max=100,extra='')=>`<div class="row" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}, ${n(r.casos)} casos"><span>${esc(r.cat)}</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct/max*100)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot/max*100)}% - 1px)"></span>`:''}</span><span class="v">${n(r.pct,0)} %${extra}</span></div>`;
 const variable=r=>{
   const f=r.filas[0];
   const cuerpo=r.dominante
@@ -122,13 +122,13 @@ const ficha=g=>{
   const V=g.variables;
   return `<section class="band"><div class="in">
   <p class="small">${(D.portada&&D.portada.unidad1)||"Grupo"} ${g.id} de ${D.grupos.length}</p><h2>${esc(g.nombre)}</h2><p class="lead">${esc(g.resumen)}</p>
-  <div class="figs"><div><b>${n(g.personas)}</b><span>personas al mes · ${n(g.pct,1)} % del total</span></div><div><b>${g.casos}</b><span>casos de la encuesta</span></div><div><b>${n(g.ganancia.mediana,0)} M</b><span>ganancia mediana al mes</span></div><div><b>${n(g.ventas.mediana,0)} M</b><span>ventas medianas al mes (${g.ventas.casos} casos)</span></div><div><b>${n(g.margen.mediana,1)} %</b><span>margen mediano (${g.margen.casos} casos)</span></div></div>
+  <div class="figs"><div><b>${n(g.personas)}</b><span>personas al mes · ${n(g.pct,1)} % del total</span></div><div><b>${n(g.casos)}</b><span>casos de la encuesta</span></div><div><b>${n(g.ganancia.mediana,0)} M</b><span>ganancia mediana al mes</span></div><div><b>${n(g.ventas.mediana,0)} M</b><span>ventas medianas al mes (${n(g.ventas.casos)} casos)</span></div><div><b>${n(g.margen.mediana,1)} %</b><span>margen mediano (${n(g.margen.casos)} casos)</span></div></div>
   <div class="two"><div class="per"><h3>Persona tipo: ${esc(g.persona_nombre)}</h3><p class="small">Armada con la respuesta de la mayoría en cada pregunta. Nombre inventado.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
   <div><h3 style="margin-top:0">Ingresos, millones de pesos al mes</h3>${rango(g)}
   <table class="stack"><thead><tr><th></th><th>Máximo</th><th>Mediana</th><th>Mínimo</th></tr></thead><tbody>
   <tr><td>Ganancia</td><td>${n(g.ganancia.max,1)}</td><td>${n(g.ganancia.mediana,1)}</td><td>${n(g.ganancia.min,1)}</td></tr>
   <tr><td>Ventas</td><td>${n(g.ventas.max,1)}</td><td>${n(g.ventas.mediana,1)}</td><td>${n(g.ventas.min,1)}</td></tr></tbody></table>
-  <p class="small">Margen de ganancia sobre ventas: la mitad del grupo entre ${n(g.margen.p25,1)} % y ${n(g.margen.p75,1)} %. ${g.por_ganancia<1?`Todos entran por lo que vende su empresa (Decreto 957); el ${n(g.por_ventas_patron/g.por_ventas*100)} % son patrones, dueños de la empresa.`:[[g.por_ventas,`${n(g.por_ventas/g.personas*100)} % entra por lo que vende su empresa (Decreto 957)`],[g.por_ganancia,`${n(g.por_ganancia/g.personas*100)} % entra por lo que gana, porque trabaja por su cuenta sin ventas que reportar (${g.casos_por_ganancia} ${g.casos_por_ganancia===1?"caso":"casos"})`]].filter(x=>x[0]>=1).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join('; ')+'.'}</p></div></div>
+  <p class="small">Margen de ganancia sobre ventas: la mitad del grupo entre ${n(g.margen.p25,1)} % y ${n(g.margen.p75,1)} %. ${g.por_ganancia<1?`Todos entran por lo que vende su empresa (Decreto 957); el ${n(g.por_ventas_patron/g.por_ventas*100)} % son patrones, dueños de la empresa.`:[[g.por_ventas,`${n(g.por_ventas/g.personas*100)} % entra por lo que vende su empresa (Decreto 957)`],[g.por_ganancia,`${n(g.por_ganancia/g.personas*100)} % entra por lo que gana, porque trabaja por su cuenta sin ventas que reportar (${n(g.casos_por_ganancia)} ${g.casos_por_ganancia===1?"caso":"casos"})`]].filter(x=>x[0]>=1).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join('; ')+'.'}</p></div></div>
   <p class="key"><span class="sw"></span> % del grupo <span class="tk"></span> % en el total de las ${n(D.total)} personas</p>
   ${bloque('Las preguntas que definen el grupo','Peso 0,10 o más: en estas preguntas los del grupo se parecen mucho entre sí y poco a los demás.',V.filter(r=>r.peso>=.1))}
   ${bloque('Las que acompañan','Peso entre 0 y 0,10: dicen algo del grupo, pero no son las que lo juntan.',V.filter(r=>r.peso>0&&r.peso<.1))}

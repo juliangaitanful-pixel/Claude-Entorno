@@ -11,7 +11,7 @@ import pandas as pd
 PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from agrupar_pequena import SALIDA, armar_base, variables  # noqa: E402
+from agrupar_pequena import MAX_PAM, SALIDA, armar_base, variables  # noqa: E402
 
 
 def dist_variable(v, numerica, rango):
@@ -20,7 +20,7 @@ def dist_variable(v, numerica, rango):
     else:
         dif = (v[:, None] != v[None, :]).astype(float)
     dif[np.isnan(v)[:, None] | np.isnan(v)[None, :]] = np.nan
-    return dif
+    return dif.astype(np.float32)
 
 
 def pctl(x, w, q):
@@ -34,21 +34,37 @@ def main():
     g = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].to_numpy()
     w = (d["FEX_C18"] / 12).to_numpy()
     num, binv = variables(d)
+    # Con un universo grande (microempresa) las distancias se miden en una muestra de hasta 400
+    # personas por grupo, sacada con probabilidad proporcional al factor de expansión.
+    rng = np.random.default_rng(3)
+    if len(d) > MAX_PAM:
+        m = np.concatenate([rng.choice(np.where(g == k)[0], min(400, (g == k).sum()), replace=False,
+                                       p=w[g == k] / w[g == k].sum()) for k in sorted(set(g))])
+    else:
+        m = np.arange(len(d))
+    gm = g[m]
     dists = {}
     for c in num:
         v = num[c].to_numpy(float)
-        dists[c] = dist_variable(v, True, (np.nanmax(v) - np.nanmin(v)) or 1)
+        dists[c] = dist_variable(v[m], True, (np.nanmax(v) - np.nanmin(v)) or 1)
     for c in binv:
-        dists[c] = dist_variable(binv[c].to_numpy(float), False, 1)
-    D = np.nanmean(np.stack(list(dists.values())), axis=0)
+        dists[c] = dist_variable(binv[c].to_numpy(float)[m], False, 1)
+    tot = np.zeros((len(m), len(m)), np.float32)
+    cnt = np.zeros((len(m), len(m)), np.float32)
+    for M in dists.values():
+        ok = ~np.isnan(M)
+        tot += np.where(ok, M, 0)
+        cnt += ok
+    D = tot / np.maximum(cnt, 1)
 
     filas, pesos = [], []
     for k in sorted(set(g)):
         dentro = g == k
         # Peso de la variable: cuánto más lejos están los del grupo de los de afuera que entre ellos
+        dm = gm == k
         for c, M in dists.items():
-            intra = np.nanmean(M[np.ix_(dentro, dentro)])
-            entre = np.nanmean(M[np.ix_(dentro, ~dentro)])
+            intra = np.nanmean(M[np.ix_(dm, dm)])
+            entre = np.nanmean(M[np.ix_(dm, ~dm)])
             pesos.append({"grupo": k, "variable": c, "dist_dentro": intra, "dist_al_resto": entre,
                           "peso": entre - intra})
         gan_t = (d["ganancia_anual"] / 12 / 1e6).to_numpy()[dentro]
@@ -57,8 +73,8 @@ def main():
         ven = (d["ventas_anuales"] / 12 / 1e6).to_numpy()[dentro]
         ww = w[dentro]
         okv = ~np.isnan(ven)
-        idx = np.where(dentro)[0]
-        medoide = idx[D[np.ix_(idx, idx)].sum(1).argmin()]
+        idx = np.where(dm)[0]
+        medoide = m[idx[D[np.ix_(idx, idx)].sum(1).argmin()]]
         filas.append({
             "grupo": k, "casos": dentro.sum(), "personas_mes": round(ww.sum()),
             "casos_con_ganancia": okg.sum(),
