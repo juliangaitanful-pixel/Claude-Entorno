@@ -213,46 +213,46 @@
   "etnia": {
    "nombre": "Cómo se reconoce",
    "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
-   "responden": 40,
+   "responden": 41,
    "filas": [
     {
      "cat": "Ninguno de esos grupos",
      "pct": 100.0,
-     "casos": 40
+     "casos": 41
     }
    ]
   },
   "arl": {
    "nombre": "Riesgos laborales (ARL)",
    "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
-   "responden": 40,
+   "responden": 41,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 80.4,
+     "pct": 78.6,
      "casos": 31
     },
     {
      "cat": "No",
-     "pct": 19.6,
-     "casos": 9
+     "pct": 21.4,
+     "casos": 10
     }
    ]
   },
   "caja": {
    "nombre": "Caja de compensación familiar",
    "pregunta": "¿Está afiliado a una caja de compensación familiar?",
-   "responden": 40,
+   "responden": 41,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 52.7,
+     "pct": 51.5,
      "casos": 23
     },
     {
      "cat": "No",
-     "pct": 47.3,
-     "casos": 17
+     "pct": 48.5,
+     "casos": 18
     }
    ]
   },
@@ -276,12 +276,12 @@
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
-   "responden": 40,
+   "responden": 41,
    "filas": [
     {
      "cat": "No",
      "pct": 99.5,
-     "casos": 39
+     "casos": 40
     },
     {
      "cat": "Sí",
@@ -293,36 +293,36 @@
   "productos": {
    "nombre": "Productos financieros del hogar",
    "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
-   "responden": 40,
+   "responden": 41,
    "filas": [
     {
      "cat": "Cuenta de ahorros",
      "pct": 100.0,
-     "casos": 40
+     "casos": 41
     },
     {
      "cat": "Tarjeta de crédito",
-     "pct": 55.2,
-     "casos": 25
+     "pct": 56.2,
+     "casos": 26
     },
     {
      "cat": "Préstamo de libre inversión",
-     "pct": 8.3,
-     "casos": 6
+     "pct": 10.4,
+     "casos": 7
     },
     {
      "cat": "Cuenta corriente",
-     "pct": 6.1,
+     "pct": 6.0,
      "casos": 4
     },
     {
      "cat": "Préstamo para compra de vehículo",
-     "pct": 6.1,
+     "pct": 6.0,
      "casos": 3
     },
     {
      "cat": "Préstamo para compra de vivienda",
-     "pct": 3.3,
+     "pct": 3.2,
      "casos": 2
     },
     {
@@ -345,27 +345,27 @@
   "cuartos": {
    "nombre": "Cuartos de la vivienda",
    "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
-   "responden": 40,
+   "responden": 41,
    "mediana": 4.0,
    "filas": [
     {
      "cat": "3",
-     "pct": 32.4,
+     "pct": 31.7,
      "casos": 10
     },
     {
      "cat": "4",
-     "pct": 32.9,
+     "pct": 32.1,
      "casos": 15
     },
     {
      "cat": "5",
-     "pct": 29.9,
-     "casos": 10
+     "pct": 31.4,
+     "casos": 11
     },
     {
      "cat": "6 o más",
-     "pct": 4.9,
+     "pct": 4.8,
      "casos": 5
     }
    ]
@@ -373,27 +373,27 @@
   "dormitorios": {
    "nombre": "Cuartos para dormir",
    "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
-   "responden": 40,
+   "responden": 41,
    "mediana": 2.0,
    "filas": [
     {
      "cat": "1",
-     "pct": 27.0,
+     "pct": 26.4,
      "casos": 8
     },
     {
      "cat": "2",
-     "pct": 34.9,
+     "pct": 34.1,
      "casos": 16
     },
     {
      "cat": "3",
-     "pct": 19.1,
-     "casos": 10
+     "pct": 20.9,
+     "casos": 11
     },
     {
      "cat": "4 o más",
-     "pct": 19.0,
+     "pct": 18.5,
      "casos": 6
     }
    ]
@@ -401,10 +401,10 @@
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
-   "responden": 40,
+   "responden": 41,
    "mediana": 2.0,
    "mediana_paga": 2.0,
-   "casos_paga": 32,
+   "casos_paga": 33,
    "mediana_estima": 1.5,
    "casos_estima": 8
   }
@@ -413,28 +413,28 @@
   "etnia": {
    "nombre": "Cómo se reconoce",
    "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
-   "responden": 24,
+   "responden": 28,
    "filas": [
     {
      "cat": "Ninguno de esos grupos",
      "pct": 100.0,
-     "casos": 24
+     "casos": 28
     }
    ]
   },
   "arl": {
    "nombre": "Riesgos laborales (ARL)",
    "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
-   "responden": 24,
+   "responden": 28,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 72.9,
-     "casos": 18
+     "pct": 78.6,
+     "casos": 22
     },
     {
      "cat": "No",
-     "pct": 27.1,
+     "pct": 21.4,
      "casos": 6
     }
    ]
@@ -442,17 +442,17 @@
   "caja": {
    "nombre": "Caja de compensación familiar",
    "pregunta": "¿Está afiliado a una caja de compensación familiar?",
-   "responden": 24,
+   "responden": 28,
    "filas": [
     {
      "cat": "No",
-     "pct": 76.2,
-     "casos": 18
+     "pct": 60.6,
+     "casos": 19
     },
     {
      "cat": "Sí",
-     "pct": 23.8,
-     "casos": 6
+     "pct": 39.4,
+     "casos": 9
     }
    ]
   },
@@ -471,16 +471,16 @@
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
-   "responden": 24,
+   "responden": 28,
    "filas": [
     {
      "cat": "No",
-     "pct": 98.7,
-     "casos": 22
+     "pct": 99.0,
+     "casos": 26
     },
     {
      "cat": "Sí",
-     "pct": 1.3,
+     "pct": 1.0,
      "casos": 2
     }
    ]
@@ -488,42 +488,42 @@
   "productos": {
    "nombre": "Productos financieros del hogar",
    "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
-   "responden": 24,
+   "responden": 28,
    "filas": [
     {
      "cat": "Cuenta de ahorros",
      "pct": 100.0,
-     "casos": 24
+     "casos": 28
     },
     {
      "cat": "Tarjeta de crédito",
-     "pct": 61.6,
-     "casos": 12
+     "pct": 69.6,
+     "casos": 16
     },
     {
      "cat": "Préstamo para compra de vivienda",
-     "pct": 36.0,
-     "casos": 3
+     "pct": 28.8,
+     "casos": 4
     },
     {
      "cat": "Préstamo para compra de vehículo",
-     "pct": 33.2,
-     "casos": 3
+     "pct": 26.6,
+     "casos": 4
     },
     {
      "cat": "Cuenta corriente",
-     "pct": 17.6,
-     "casos": 2
-    },
-    {
-     "cat": "CDT",
-     "pct": 15.2,
-     "casos": 2
+     "pct": 20.1,
+     "casos": 4
     },
     {
      "cat": "Préstamo de libre inversión",
-     "pct": 10.5,
-     "casos": 7
+     "pct": 14.1,
+     "casos": 8
+    },
+    {
+     "cat": "CDT",
+     "pct": 12.0,
+     "casos": 2
     },
     {
      "cat": "Otro",
@@ -540,55 +540,55 @@
   "cuartos": {
    "nombre": "Cuartos de la vivienda",
    "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
-   "responden": 24,
+   "responden": 28,
    "mediana": 5.0,
    "filas": [
     {
      "cat": "3",
-     "pct": 19.8,
+     "pct": 15.6,
      "casos": 5
     },
     {
      "cat": "4",
-     "pct": 15.9,
-     "casos": 5
+     "pct": 13.5,
+     "casos": 6
     },
     {
      "cat": "5",
-     "pct": 24.8,
-     "casos": 8
+     "pct": 25.4,
+     "casos": 9
     },
     {
      "cat": "6 o más",
-     "pct": 39.5,
-     "casos": 6
+     "pct": 45.4,
+     "casos": 8
     }
    ]
   },
   "dormitorios": {
    "nombre": "Cuartos para dormir",
    "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
-   "responden": 24,
+   "responden": 28,
    "mediana": 2.0,
    "filas": [
     {
      "cat": "1",
-     "pct": 26.3,
-     "casos": 6
+     "pct": 34.6,
+     "casos": 7
     },
     {
      "cat": "2",
-     "pct": 53.9,
-     "casos": 11
+     "pct": 43.6,
+     "casos": 12
     },
     {
      "cat": "3",
-     "pct": 18.4,
-     "casos": 6
+     "pct": 20.7,
+     "casos": 8
     },
     {
      "cat": "4 o más",
-     "pct": 1.4,
+     "pct": 1.1,
      "casos": 1
     }
    ]
@@ -596,74 +596,74 @@
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
-   "responden": 24,
+   "responden": 28,
    "mediana": 3.5,
    "mediana_paga": 5.0,
-   "casos_paga": 8,
+   "casos_paga": 9,
    "mediana_estima": 3.5,
-   "casos_estima": 16
+   "casos_estima": 19
   }
  },
  "4": {
   "etnia": {
    "nombre": "Cómo se reconoce",
    "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
-   "responden": 18,
+   "responden": 20,
    "filas": [
     {
      "cat": "Ninguno de esos grupos",
      "pct": 100.0,
-     "casos": 18
+     "casos": 20
     }
    ]
   },
   "arl": {
    "nombre": "Riesgos laborales (ARL)",
    "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
-   "responden": 18,
+   "responden": 20,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 55.3,
-     "casos": 13
+     "pct": 57.3,
+     "casos": 14
     },
     {
      "cat": "No",
-     "pct": 44.7,
-     "casos": 5
+     "pct": 42.7,
+     "casos": 6
     }
    ]
   },
   "caja": {
    "nombre": "Caja de compensación familiar",
    "pregunta": "¿Está afiliado a una caja de compensación familiar?",
-   "responden": 18,
+   "responden": 20,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 53.0,
-     "casos": 8
+     "pct": 55.2,
+     "casos": 9
     },
     {
      "cat": "No",
-     "pct": 47.0,
-     "casos": 10
+     "pct": 44.8,
+     "casos": 11
     }
    ]
   },
   "contabilidad": {
    "nombre": "Lleva contabilidad",
    "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
-   "responden": 18,
+   "responden": 20,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 69.6,
-     "casos": 16
+     "pct": 72.0,
+     "casos": 18
     },
     {
      "cat": "No",
-     "pct": 30.4,
+     "pct": 28.0,
      "casos": 2
     }
    ]
@@ -671,12 +671,12 @@
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
-   "responden": 18,
+   "responden": 20,
    "filas": [
     {
      "cat": "No",
      "pct": 99.8,
-     "casos": 17
+     "casos": 19
     },
     {
      "cat": "Sí",
@@ -688,37 +688,37 @@
   "productos": {
    "nombre": "Productos financieros del hogar",
    "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
-   "responden": 18,
+   "responden": 20,
    "filas": [
     {
      "cat": "Tarjeta de crédito",
-     "pct": 98.9,
-     "casos": 15
-    },
-    {
-     "cat": "Cuenta de ahorros",
-     "pct": 96.9,
+     "pct": 99.0,
      "casos": 17
     },
     {
-     "cat": "Cuenta corriente",
-     "pct": 17.3,
-     "casos": 7
+     "cat": "Cuenta de ahorros",
+     "pct": 97.1,
+     "casos": 19
     },
     {
      "cat": "Préstamo para compra de vehículo",
-     "pct": 12.3,
-     "casos": 2
+     "pct": 17.7,
+     "casos": 3
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 15.9,
+     "casos": 7
     },
     {
      "cat": "CDT",
-     "pct": 12.1,
+     "pct": 11.1,
      "casos": 3
     },
     {
      "cat": "Préstamo de libre inversión",
-     "pct": 5.9,
-     "casos": 1
+     "pct": 7.0,
+     "casos": 2
     },
     {
      "cat": "Préstamo para compra de vivienda",
@@ -740,27 +740,27 @@
   "cuartos": {
    "nombre": "Cuartos de la vivienda",
    "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
-   "responden": 18,
+   "responden": 20,
    "mediana": 4.0,
    "filas": [
     {
      "cat": "3",
-     "pct": 15.5,
-     "casos": 2
+     "pct": 20.6,
+     "casos": 3
     },
     {
      "cat": "4",
-     "pct": 60.3,
-     "casos": 8
+     "pct": 57.1,
+     "casos": 9
     },
     {
      "cat": "5",
-     "pct": 13.5,
+     "pct": 12.4,
      "casos": 3
     },
     {
      "cat": "6 o más",
-     "pct": 10.7,
+     "pct": 9.9,
      "casos": 5
     }
    ]
@@ -768,22 +768,22 @@
   "dormitorios": {
    "nombre": "Cuartos para dormir",
    "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
-   "responden": 18,
+   "responden": 20,
    "mediana": 2.0,
    "filas": [
     {
      "cat": "1",
-     "pct": 38.8,
+     "pct": 35.8,
      "casos": 4
     },
     {
      "cat": "2",
-     "pct": 50.1,
-     "casos": 10
+     "pct": 54.1,
+     "casos": 12
     },
     {
      "cat": "3",
-     "pct": 11.1,
+     "pct": 10.2,
      "casos": 4
     }
    ]
@@ -791,33 +791,33 @@
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
-   "responden": 18,
-   "mediana": 1.9,
+   "responden": 20,
+   "mediana": 2.0,
    "mediana_paga": 4.2,
-   "casos_paga": 3,
+   "casos_paga": 4,
    "mediana_estima": 1.9,
-   "casos_estima": 15
+   "casos_estima": 16
   }
  },
  "5": {
   "etnia": {
    "nombre": "Cómo se reconoce",
    "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
-   "responden": 28,
+   "responden": 31,
    "filas": [
     {
      "cat": "Ninguno de esos grupos",
-     "pct": 79.8,
-     "casos": 25
+     "pct": 82.1,
+     "casos": 28
     },
     {
      "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
-     "pct": 11.7,
+     "pct": 10.4,
      "casos": 2
     },
     {
      "cat": "Indígena",
-     "pct": 8.4,
+     "pct": 7.5,
      "casos": 1
     }
    ]
@@ -825,33 +825,33 @@
   "arl": {
    "nombre": "Riesgos laborales (ARL)",
    "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
-   "responden": 28,
+   "responden": 31,
    "filas": [
     {
      "cat": "No",
-     "pct": 82.1,
-     "casos": 18
+     "pct": 78.2,
+     "casos": 20
     },
     {
      "cat": "Sí",
-     "pct": 17.9,
-     "casos": 10
+     "pct": 21.8,
+     "casos": 11
     }
    ]
   },
   "caja": {
    "nombre": "Caja de compensación familiar",
    "pregunta": "¿Está afiliado a una caja de compensación familiar?",
-   "responden": 28,
+   "responden": 31,
    "filas": [
     {
      "cat": "No",
-     "pct": 98.5,
-     "casos": 26
+     "pct": 98.7,
+     "casos": 29
     },
     {
      "cat": "Sí",
-     "pct": 1.5,
+     "pct": 1.3,
      "casos": 2
     }
    ]
@@ -876,16 +876,16 @@
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
-   "responden": 28,
+   "responden": 31,
    "filas": [
     {
      "cat": "No",
-     "pct": 82.1,
-     "casos": 22
+     "pct": 84.1,
+     "casos": 25
     },
     {
      "cat": "Sí",
-     "pct": 17.9,
+     "pct": 15.9,
      "casos": 6
     }
    ]
@@ -893,26 +893,26 @@
   "productos": {
    "nombre": "Productos financieros del hogar",
    "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
-   "responden": 28,
+   "responden": 31,
    "filas": [
     {
      "cat": "Cuenta de ahorros",
-     "pct": 92.8,
-     "casos": 25
+     "pct": 93.6,
+     "casos": 28
     },
     {
      "cat": "Tarjeta de crédito",
-     "pct": 18.6,
-     "casos": 4
+     "pct": 21.9,
+     "casos": 6
     },
     {
      "cat": "Préstamo de libre inversión",
-     "pct": 8.7,
-     "casos": 2
+     "pct": 11.9,
+     "casos": 3
     },
     {
      "cat": "Cuenta corriente",
-     "pct": 2.3,
+     "pct": 2.0,
      "casos": 2
     },
     {
@@ -937,7 +937,7 @@
     },
     {
      "cat": "Ninguno",
-     "pct": 4.1,
+     "pct": 3.6,
      "casos": 1
     }
    ]
@@ -945,32 +945,32 @@
   "cuartos": {
    "nombre": "Cuartos de la vivienda",
    "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
-   "responden": 28,
+   "responden": 31,
    "mediana": 4.0,
    "filas": [
     {
      "cat": "1 o 2",
-     "pct": 6.2,
+     "pct": 5.5,
      "casos": 3
     },
     {
      "cat": "3",
-     "pct": 24.8,
+     "pct": 22.0,
      "casos": 6
     },
     {
      "cat": "4",
-     "pct": 45.3,
+     "pct": 40.2,
      "casos": 12
     },
     {
      "cat": "5",
-     "pct": 20.3,
-     "casos": 5
+     "pct": 29.2,
+     "casos": 8
     },
     {
      "cat": "6 o más",
-     "pct": 3.3,
+     "pct": 2.9,
      "casos": 2
     }
    ]
@@ -978,27 +978,27 @@
   "dormitorios": {
    "nombre": "Cuartos para dormir",
    "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
-   "responden": 28,
+   "responden": 31,
    "mediana": 2.0,
    "filas": [
     {
      "cat": "1",
-     "pct": 29.8,
+     "pct": 26.4,
      "casos": 10
     },
     {
      "cat": "2",
-     "pct": 31.9,
-     "casos": 12
+     "pct": 34.2,
+     "casos": 13
     },
     {
      "cat": "3",
-     "pct": 29.2,
-     "casos": 3
+     "pct": 31.3,
+     "casos": 5
     },
     {
      "cat": "4 o más",
-     "pct": 9.1,
+     "pct": 8.1,
      "casos": 3
     }
    ]
@@ -1006,12 +1006,12 @@
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
-   "responden": 27,
+   "responden": 30,
    "mediana": 0.6,
-   "mediana_paga": 0.4,
-   "casos_paga": 5,
+   "mediana_paga": 0.8,
+   "casos_paga": 6,
    "mediana_estima": 0.6,
-   "casos_estima": 22
+   "casos_estima": 24
   }
  },
  "6": {
@@ -1223,21 +1223,21 @@
   "etnia": {
    "nombre": "Cómo se reconoce",
    "pregunta": "De acuerdo con su cultura, pueblo o rasgos físicos, ¿cómo se reconoce?",
-   "responden": 192,
+   "responden": 202,
    "filas": [
     {
      "cat": "Ninguno de esos grupos",
-     "pct": 92.2,
-     "casos": 184
+     "pct": 92.7,
+     "casos": 194
     },
     {
      "cat": "Negro, mulato, afrodescendiente o afrocolombiano",
-     "pct": 4.2,
+     "pct": 3.9,
      "casos": 6
     },
     {
      "cat": "Indígena",
-     "pct": 3.6,
+     "pct": 3.3,
      "casos": 2
     }
    ]
@@ -1245,50 +1245,50 @@
   "arl": {
    "nombre": "Riesgos laborales (ARL)",
    "pregunta": "¿Está afiliado, por una empresa o por su cuenta, a una aseguradora de riesgos laborales (accidentes de trabajo, enfermedad profesional)?",
-   "responden": 192,
+   "responden": 202,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 70.4,
-     "casos": 145
+     "pct": 71.3,
+     "casos": 151
     },
     {
      "cat": "No",
-     "pct": 29.6,
-     "casos": 47
+     "pct": 28.7,
+     "casos": 51
     }
    ]
   },
   "caja": {
    "nombre": "Caja de compensación familiar",
    "pregunta": "¿Está afiliado a una caja de compensación familiar?",
-   "responden": 192,
+   "responden": 202,
    "filas": [
     {
      "cat": "No",
-     "pct": 52.1,
-     "casos": 106
+     "pct": 50.3,
+     "casos": 112
     },
     {
      "cat": "Sí",
-     "pct": 47.9,
-     "casos": 86
+     "pct": 49.7,
+     "casos": 90
     }
    ]
   },
   "contabilidad": {
    "nombre": "Lleva contabilidad",
    "pregunta": "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.",
-   "responden": 153,
+   "responden": 155,
    "filas": [
     {
      "cat": "Sí",
-     "pct": 84.3,
-     "casos": 142
+     "pct": 84.6,
+     "casos": 144
     },
     {
      "cat": "No",
-     "pct": 15.7,
+     "pct": 15.4,
      "casos": 11
     }
    ]
@@ -1296,16 +1296,16 @@
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
-   "responden": 192,
+   "responden": 202,
    "filas": [
     {
      "cat": "No",
-     "pct": 97.7,
-     "casos": 180
+     "pct": 97.9,
+     "casos": 190
     },
     {
      "cat": "Sí",
-     "pct": 2.3,
+     "pct": 2.1,
      "casos": 12
     }
    ]
@@ -1313,41 +1313,41 @@
   "productos": {
    "nombre": "Productos financieros del hogar",
    "pregunta": "¿Cuáles de estos productos financieros usa usted o alguien de su hogar? Puede marcar varios.",
-   "responden": 192,
+   "responden": 202,
    "filas": [
     {
      "cat": "Cuenta de ahorros",
-     "pct": 98.4,
-     "casos": 185
+     "pct": 98.6,
+     "casos": 195
     },
     {
      "cat": "Tarjeta de crédito",
-     "pct": 62.5,
-     "casos": 107
+     "pct": 64.6,
+     "casos": 116
     },
     {
      "cat": "Préstamo para compra de vivienda",
-     "pct": 22.2,
-     "casos": 27
-    },
-    {
-     "cat": "Préstamo para compra de vehículo",
-     "pct": 17.7,
-     "casos": 23
-    },
-    {
-     "cat": "Préstamo de libre inversión",
-     "pct": 16.9,
-     "casos": 40
-    },
-    {
-     "cat": "Cuenta corriente",
-     "pct": 12.9,
+     "pct": 20.7,
      "casos": 28
     },
     {
+     "cat": "Préstamo de libre inversión",
+     "pct": 18.0,
+     "casos": 44
+    },
+    {
+     "cat": "Préstamo para compra de vehículo",
+     "pct": 17.4,
+     "casos": 25
+    },
+    {
+     "cat": "Cuenta corriente",
+     "pct": 13.2,
+     "casos": 30
+    },
+    {
      "cat": "CDT",
-     "pct": 5.7,
+     "pct": 5.3,
      "casos": 10
     },
     {
@@ -1365,60 +1365,60 @@
   "cuartos": {
    "nombre": "Cuartos de la vivienda",
    "pregunta": "Contando sala y comedor, ¿de cuántos cuartos en total dispone el hogar?",
-   "responden": 192,
+   "responden": 202,
    "mediana": 4.0,
    "filas": [
     {
      "cat": "1 o 2",
-     "pct": 1.8,
+     "pct": 1.7,
      "casos": 5
     },
     {
      "cat": "3",
-     "pct": 19.8,
-     "casos": 30
+     "pct": 19.3,
+     "casos": 31
     },
     {
      "cat": "4",
-     "pct": 32.7,
-     "casos": 69
+     "pct": 30.8,
+     "casos": 71
     },
     {
      "cat": "5",
-     "pct": 28.7,
-     "casos": 59
+     "pct": 29.5,
+     "casos": 64
     },
     {
      "cat": "6 o más",
-     "pct": 17.0,
-     "casos": 29
+     "pct": 18.8,
+     "casos": 31
     }
    ]
   },
   "dormitorios": {
    "nombre": "Cuartos para dormir",
    "pregunta": "¿En cuántos de esos cuartos duermen las personas del hogar?",
-   "responden": 192,
+   "responden": 202,
    "mediana": 2.0,
    "filas": [
     {
      "cat": "1",
-     "pct": 26.0,
-     "casos": 46
+     "pct": 27.1,
+     "casos": 47
     },
     {
      "cat": "2",
-     "pct": 36.6,
-     "casos": 75
+     "pct": 35.9,
+     "casos": 79
     },
     {
      "cat": "3",
-     "pct": 24.2,
-     "casos": 48
+     "pct": 24.7,
+     "casos": 53
     },
     {
      "cat": "4 o más",
-     "pct": 13.2,
+     "pct": 12.3,
      "casos": 23
     }
    ]
@@ -1426,12 +1426,12 @@
   "arriendo": {
    "nombre": "Lo que vale su vivienda en arriendo",
    "pregunta": "Si vive en arriendo: ¿cuánto paga al mes? Si no: ¿cuánto cree que tendría que pagar al mes si la arrendara? En millones de pesos.",
-   "responden": 190,
-   "mediana": 3.0,
-   "mediana_paga": 2.5,
-   "casos_paga": 64,
-   "mediana_estima": 3.0,
-   "casos_estima": 126
+   "responden": 200,
+   "mediana": 3.1,
+   "mediana_paga": 3.0,
+   "casos_paga": 68,
+   "mediana_estima": 3.5,
+   "casos_estima": 132
   }
  }
 }

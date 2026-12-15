@@ -65,7 +65,9 @@ Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuán
 
 ## Segmentación MECE de la pequeña empresa (2025)
 
-Universo: **15.242 personas al mes** (192 casos de la muestra de 2025) = pequeña empresa por ventas (11.517) + cuentapropistas autónomos con ingresos de pequeña (3.724). Script: `scripts/segmentar_pequena.py`. Resultados: `resultados/segmentos_pequena_2025.csv` (tamaño y margen de error), `resultados/perfil_segmentos_pequena_2025.csv` (perfil) y `resultados/segmentos_pequena_2025_personas.csv` (una fila por persona). Margen de error total en `resultados/margen_error_pequena_2025.csv`.
+Universo: **16.403 personas al mes** (202 casos de la muestra de 2025) = pequeña empresa por ventas (11.697) + cuentapropistas autónomos con ingresos de pequeña (4.705).
+
+**Tolerancia por redondeo (5 %).** La gente declara cifras cerradas: el 79 % de las ventas del universo son múltiplos de 10 millones y el 84 % de las ganancias son millones exactos. Por eso entra también quien queda hasta 5 % por debajo del piso de entrada (ventas de pequeña o ganancia de pequeña); por ejemplo, quien dice 18 millones de ganancia al mes cuando el piso de servicios es 18,5, o 95 millones de ventas cuando el piso de manufactura es 97,8. Suma 10 entrevistados (unas 1.160 personas al mes; antes eran 192 casos y 15.242 personas). Solo cambia el piso, no el techo. Está en `TOLERANCIA` de `scripts/analisis_anual.py`. Script: `scripts/segmentar_pequena.py`. Resultados: `resultados/segmentos_pequena_2025.csv` (tamaño y margen de error), `resultados/perfil_segmentos_pequena_2025.csv` (perfil) y `resultados/segmentos_pequena_2025_personas.csv` (una fila por persona). Margen de error total por celda en `resultados/margen_error_pequena_2025.csv` (calculado antes de la tolerancia por redondeo; el total actualizado está en `segmentos_pequena_2025.csv`).
 
 **Variables que definen los segmentos (GEIH):**
 
@@ -82,16 +84,16 @@ Universo: **15.242 personas al mes** (192 casos de la muestra de 2025) = pequeñ
 
 | Segmento | Casos | Personas | IC 95 % | CV |
 |---|---|---|---|---|
-| **Empresas con empleados** | 144 | **11.035** | 8.010 – 14.408 | 15 % |
-| 1. Empresa comercial | 46 | 1.744 | 1.050 – 2.549 | 23 % |
+| **Empresas con empleados** | 146 | **11.215** | 8.229 – 14.675 | 15 % |
+| 1. Empresa comercial | 47 | 1.779 | 1.082 – 2.593 | 23 % |
 | 2. Empresa de construcción | 24 | 1.592 | 520 – 3.006 | 41 % |
 | 3. Empresa industrial | 33 | 4.263 | 2.066 – 6.910 | 30 % |
 | 4. Empresa agropecuaria o minera | 6 | 495 | 35 – 1.329 | 77 % |
-| 5. Empresa de servicios | 35 | 2.940 | 1.573 – 4.765 | 28 % |
-| **Unipersonales** | 48 | **4.207** | 2.357 – 6.427 | 25 % |
-| 6. Profesional independiente por honorarios | 22 | 2.348 | 973 – 4.055 | 36 % |
-| 7. Independiente de oficio o comercio | 26 | 1.859 | 856 – 3.078 | 31 % |
-| **Total** | 192 | **15.242** | 11.620 – 19.401 | 13 % |
+| 5. Empresa de servicios | 36 | 3.085 | 1.679 – 4.933 | 27 % |
+| **Unipersonales** | 56 | **5.188** | 3.107 – 7.535 | 22 % |
+| 6. Profesional independiente por honorarios | 25 | 3.122 | 1.415 – 5.042 | 31 % |
+| 7. Independiente de oficio o comercio | 31 | 2.066 | 1.045 – 3.387 | 29 % |
+| **Total** | 202 | **16.403** | 12.682 – 20.875 | 13 % |
 
 El DANE considera precisa una estimación con CV de hasta 15 %; con un CV de 15 % a 30 % se usa con cautela, y por encima de 30 % es solo referencial. El segmento 4 tiene 6 casos: no es confiable.
 
@@ -149,14 +151,14 @@ Variables clave de la salida: `posicion`, `sector_decreto_957`, `ventas_anuales`
 
 ## Agrupación natural de las personas (primera propuesta, 2025)
 
-`scripts/agrupar_pequena.py` agrupa las 192 personas (15.242 al mes) del universo aceptado
+`scripts/agrupar_pequena.py` agrupa las 202 personas (16.403 al mes) del universo aceptado
 (pequeña por ventas + cuentapropistas autónomos) por cómo son y cómo viven, no solo por su negocio.
 Une, por persona y mes, los módulos de características (P6050, P6070, P6100), datos del hogar
 (P4005, P4030S1A1, P5090, P6008, P5222S3/S4/S7), otros ingresos e impuestos (P7495, P7500S1/S2,
 P7505, P7510S5, P3367, P3370, P3371) y migración (P3373). Usa distancia de Gower y k-medoides
 (30 arranques). Las siluetas de 3 a 8 grupos salen casi iguales (0,10–0,12): la estructura es débil,
 así que los grupos son una propuesta para discutir, no tipos "naturales" fuertes. Se dejan 6 grupos,
-todos con al menos 18 casos. Las casillas P5222Sx vacías cuentan como "no tiene"; P7500Sx y P7510Sx
+todos con al menos 18 casos. Los grupos se armaron con los 192 casos que había antes de la tolerancia por redondeo y quedaron fijos (`resultados/grupos_naturales_base192.csv`): los 10 casos nuevos van al grupo de la persona tipo más parecida (2 al grupo 4, 4 al 3, 3 al 5 y 1 al 2). Agrupar otra vez desde cero (`REAGRUPAR=1`) reordena los grupos aunque solo entren 10 casos, otra señal de que son frágiles. Las casillas P5222Sx vacías cuentan como "no tiene"; P7500Sx y P7510Sx
 cuentan como "no" cuando la pregunta filtro (P7495, P7505) es "no".
 Salidas: `resultados/grupos_naturales_tamano.csv`, `grupos_naturales_perfil.csv`, `grupos_naturales_personas.csv`.
 
@@ -170,7 +172,7 @@ Se regeneran con `scripts/fichas_html.py` (textos en `scripts/fichas_textos.py`)
 
 ## Versión 2: tres segmentos por reglas
 
-Con 192 entrevistados, el tamaño de los seis grupos naturales tiene un margen de error (coeficiente de
+Con 192 entrevistados (universo antes de la tolerancia por redondeo; la versión 2 no se ha regenerado con ella), el tamaño de los seis grupos naturales tiene un margen de error (coeficiente de
 variación) de 24 % a 42 %. Ni con k-medoides de 2 o 3 grupos baja de 18-28 %, y esas fronteras no se
 explican con una regla. La versión 2 separa a todos con dos preguntas, sin cruces (MECE):
 

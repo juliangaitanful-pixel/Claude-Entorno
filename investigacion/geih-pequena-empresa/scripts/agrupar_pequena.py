@@ -158,9 +158,33 @@ def main():
     if k not in validos:
         print(f"Aviso: con k={k} hay un grupo con menos de {MIN_CASOS} casos")
     lab = mejores[k][0]
+    base = SALIDA / "grupos_naturales_base192.csv"
+    if base.exists() and not os.environ.get("REAGRUPAR"):
+        # Grupos fijos: los 6 grupos se definieron con los 192 casos del universo original.
+        # Al sumar a quienes quedaban hasta 5 % por debajo del piso (tolerancia por redondeo,
+        # ver analisis_anual.py), un k-medoides desde cero reordena los grupos aunque solo
+        # entren 10 casos: señal de que los grupos son frágiles. Para no cambiar los retratos,
+        # los 192 conservan su grupo y cada caso nuevo va al grupo de la persona tipo (medoide)
+        # más parecida. REAGRUPAR=1 en el entorno vuelve a agrupar desde cero.
+        b = pd.read_csv(base)
+        llave = ["mes_encuesta"] + LLAVE_P
+        previo = d[llave].merge(b[llave + ["grupo_natural"]], on=llave, how="left")["grupo_natural"].values
+        conocidos = ~np.isnan(previo)
+        meds = {}
+        for g in np.unique(previo[conocidos]):
+            idx = np.where(previo == g)[0]
+            meds[g] = idx[D[np.ix_(idx, idx)].sum(1).argmin()]
+        gs = np.array(list(meds)); mi = np.array([meds[g] for g in gs])
+        lab = np.where(conocidos, previo, gs[D[:, mi].argmin(1)]).astype(int)
+        print(f"Grupos fijos ({base.name}): {conocidos.sum()} casos conservan su grupo, "
+              f"{(~conocidos).sum()} nuevos asignados al medoide más cercano; "
+              f"silueta {silhouette_score(D, lab, metric='precomputed'):.3f}")
+        print(pd.Series(lab[~conocidos]).value_counts().sort_index().to_string())
+        d["grupo_natural"] = lab
+    else:
+        orden = pd.Series(d["w"].values).groupby(lab).sum().sort_values(ascending=False).index
+        d["grupo_natural"] = pd.Series(lab).map({g: i + 1 for i, g in enumerate(orden)}).values
     # numerar los grupos de mayor a menor tamaño expandido
-    orden = pd.Series(d["w"].values).groupby(lab).sum().sort_values(ascending=False).index
-    d["grupo_natural"] = pd.Series(lab).map({g: i + 1 for i, g in enumerate(orden)}).values
     print(f"\nElegido: {k} grupos\n")
 
     # Perfil: % (o promedio) ponderado de cada variable en el grupo frente al total

@@ -29,6 +29,11 @@ BASE = Path(__file__).resolve().parents[1]
 CRUDO = BASE / "datos" / "geih-crudo"
 SALIDA = BASE / "resultados"
 UVT = {2025: 49_799, 2026: 52_374}
+# Tolerancia por redondeo: la gente declara cifras cerradas (79 % de las ventas en múltiplos de
+# 10 millones, 84 % de las ganancias en millones exactos). Quien queda hasta 5 % por debajo del
+# piso de entrada (ventas de pequeña o ganancia de pequeña) se cuenta adentro: por ejemplo, quien
+# dice 18 millones de ganancia cuando el piso de servicios es 18,5. Solo afecta el piso, no el techo.
+TOLERANCIA = 0.95
 ANIO = ["2025-11", "2025-12"] + [f"2026-{m:02d}" for m in range(1, 11)]
 COLS_CA = ["DIRECTORIO", "SECUENCIA_P", "ORDEN", "P3271", "P6040", "P3042"]
 
@@ -56,7 +61,7 @@ def tamano_uvt(v, sect):
     if pd.isna(v) or sect is None:
         return "sin dato"
     micro, peq, med = RANGOS_UVT[sect]
-    return "micro" if v <= micro else "pequeña" if v <= peq else "mediana" if v <= med else "grande"
+    return "micro" if v < micro * TOLERANCIA else "pequeña" if v <= peq else "mediana" if v <= med else "grande"
 
 
 def clasificar(f, piso_ganancia):
@@ -71,7 +76,7 @@ def clasificar(f, piso_ganancia):
     techo_peq = f["sector_decreto_957"].map({s: r[1] for s, r in RANGOS_UVT.items()})
     sin_ventas = f["ventas_anuales"].isna()
     cp = f["P6430"] == 4
-    sobre_piso_gan = (f["ganancia_anual_uvt"] >= f["piso_ganancia_pequena_uvt"]) & (f["ganancia_anual_uvt"] <= techo_peq)
+    sobre_piso_gan = (f["ganancia_anual_uvt"] >= f["piso_ganancia_pequena_uvt"] * TOLERANCIA) & (f["ganancia_anual_uvt"] <= techo_peq)
 
     f["grupo"] = "resto"
     f.loc[sin_ventas & ~cp & sobre_piso_gan, "grupo"] = "D. Patrón sin ventas, ganancia sobre piso de pequeña"
