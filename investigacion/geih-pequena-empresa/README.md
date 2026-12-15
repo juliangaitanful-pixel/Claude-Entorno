@@ -162,7 +162,7 @@ Salidas: `resultados/grupos_naturales_tamano.csv`, `grupos_naturales_perfil.csv`
 
 ## Fichas tipo persona de los 6 grupos
 
-`fichas/README.md` (para leer en GitHub) y `fichas/index.html` (con gráficas) muestran, por grupo: persona tipo,
+`fichas/index.html` (personas con tarjetas que se voltean y menú fijo), `fichas/detalle.html` (todas las tablas con gráficas) y `fichas/README.md` (texto) muestran, por grupo: persona tipo,
 ingresos (ganancia, ventas y margen), cada pregunta de la agrupación con su peso y qué pregunta la encuesta,
 actividad (CIIU), oficio (CIUO), ciudad, tamaño del sitio de trabajo, segundo trabajo y trabajo sin pago,
 y advertencias. Regla: si una respuesta reúne el 65 % o más del grupo se dice sola; si no, van las 5 principales.

@@ -109,8 +109,10 @@ def main():
         })
     datos = {"total": int(round(total)), "casos": int(len(pers)), "umbral": UMBRAL, "grupos": grupos}
     OUT.mkdir(exist_ok=True)
-    plantilla = (Path(__file__).resolve().parent / "fichas_plantilla.html").read_text()
-    (OUT / "index.html").write_text(plantilla.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))
+    plantilla = (Path(__file__).resolve().parent / "fichas_detalle_plantilla.html").read_text()
+    (OUT / "detalle.html").write_text(plantilla.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))
+    personas = (Path(__file__).resolve().parent / "fichas_personas_plantilla.html").read_text()
+    (OUT / "index.html").write_text(personas.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))
     (OUT / "README.md").write_text(markdown(datos))
     print("listo", OUT)
 
