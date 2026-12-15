@@ -9,7 +9,7 @@ PORTADA = {
     "meta": "Versión 2: tres user personas de dueños",
     "meta_detalle": "Fichas tipo persona de tres segmentos",
     "entrada": "Esta es la versión 2. Separamos a los dueños de pequeña empresa con dos preguntas sencillas: si tienen empleados y, si los tienen, de qué sector es su empresa. Así cada persona cae en un solo segmento, nadie queda por fuera y las cifras de cada uno son más firmes que en la versión de seis grupos.",
-    "metodo": "<b>Los segmentos.</b> Cada persona cae en un solo segmento según dos preguntas de la encuesta: si tiene empleados, y en qué sector está su empresa (industria, construcción o agro; o comercio y servicios). Las reglas no se cruzan y cubren a todos. Preferimos tres segmentos a seis grupos porque, con 192 entrevistados, los grupos pequeños quedaban con márgenes de error de hasta 42 %; aquí quedan entre 20 % y 25 %. Las demás preguntas (30 en total) no deciden el segmento: solo lo describen.",
+    "metodo": "<b>Los segmentos.</b> Cada persona cae en un solo segmento según dos preguntas de la encuesta: si tiene empleados, y en qué sector está su empresa (industria, construcción o agro; o comercio y servicios). Las reglas no se cruzan y cubren a todos. Preferimos tres segmentos a seis grupos porque, con 192 encuestados, los grupos pequeños quedaban con márgenes de error de hasta 42 %; aquí quedan entre 20 % y 25 %. Las demás preguntas (30 en total) no deciden el segmento: solo lo describen.",
     "unidad": "segmentos",
     "unidad1": "Segmento",
     "cara": "Los tres, cara a cara",
@@ -43,9 +43,9 @@ GRUPOS = {
         ],
         "advertencias": [
             "Junta dos mundos: fábricas (sobre todo de confección) y constructoras. La ley los pone en el mismo sector, pero su negocio es distinto.",
-            "La confección, la actividad más grande (25 %), sale de 10 entrevistados.",
+            "La confección, la actividad más grande (25 %), sale de 10 encuestados.",
             "El 10 % que menos gana reporta casi cero. Lo más probable es que el dueño diga lo que retira para su casa, no la utilidad de la empresa; por eso el margen sale bajo (de cada 100 pesos que vende, le quedan unos 5).",
-            "Bogotá pesa el 40 % del segmento, pero sale de solo 6 entrevistados.",
+            "Bogotá pesa el 40 % del segmento, pero sale de solo 6 encuestados.",
         ],
     },
     2: {
@@ -63,9 +63,9 @@ GRUPOS = {
             "Tiene tarjeta de crédito en el hogar (71 %), cotiza a pensión (68 %) y pagó impuesto de renta (61 %).",
         ],
         "advertencias": [
-            "Es el segmento más sólido (81 entrevistados, margen de error de 20 %), pero las actividades al detalle salen de pocos entrevistados.",
+            "Es el segmento más sólido (81 encuestados, margen de error de 20 %), pero las actividades al detalle salen de pocos encuestados.",
             "La ganancia va de casi nada a 100 millones: el 10 % que menos gana se lleva menos de 4 y el 10 % que más, más de 90. La mediana esconde dos realidades.",
-            "Bogotá aparece con el 19 %, pero sale de solo 3 entrevistados.",
+            "Bogotá aparece con el 19 %, pero sale de solo 3 encuestados.",
         ],
     },
     3: {
@@ -86,8 +86,8 @@ GRUPOS = {
         "advertencias": [
             "Junta a dos perfiles que en la versión 1 estaban separados: profesionales por honorarios (56 %) y comerciantes o personas de oficio (44 %). Por separado eran muy frágiles.",
             "Casi todos entran a la pequeña empresa por lo que ganan, no por lo que venden: solo 8 de 48 reportaron ventas.",
-            "Cada actividad al detalle sale de 1 o 2 entrevistados.",
-            "Solo 3 de los 48 entrevistados son mujeres.",
+            "Cada actividad al detalle sale de 1 o 2 encuestados.",
+            "Solo 3 de los 48 encuestados son mujeres.",
         ],
     },
 }

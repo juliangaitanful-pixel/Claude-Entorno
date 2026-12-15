@@ -137,8 +137,8 @@ Tiene un segundo trabajo (P7040): 4,8 %.
 
 ### Lo que todavía no me convence
 
-- Las tres actividades más grandes (confección, artículos deportivos y estructuras metálicas) son el 44 % del grupo y salen de solo 7 entrevistados. Un solo entrevistado de estructuras metálicas representa a 633 personas.
-- Construcción tiene 17 entrevistados, más que cualquier otra actividad, pero cada uno representa a pocas personas; por eso se ve pequeña.
+- Las tres actividades más grandes (confección, artículos deportivos y estructuras metálicas) son el 44 % del grupo y salen de solo 7 encuestados. Un solo encuestado de estructuras metálicas representa a 633 personas.
+- Construcción tiene 17 encuestados, más que cualquier otra actividad, pero cada uno representa a pocas personas; por eso se ve pequeña.
 - La vivienda está partida: 41 % propia pagada y 38 % en arriendo. No hay mayoría.
 - El margen (de cada 100 pesos que vende la empresa, unos 5 le quedan al dueño) es bajo frente a las encuestas del DANE a empresas, donde una pequeña industria deja unos 18. Lo más probable es que el dueño reporte lo que retira para su casa, no la utilidad de la empresa.
 
@@ -266,7 +266,7 @@ Tiene un segundo trabajo (P7040): 2,6 %.
 
 ### Lo que todavía no me convence
 
-- Las actividades están muy repartidas y casi todas las grandes salen de un solo entrevistado (asistencia social, gimnasio, eventos).
+- Las actividades están muy repartidas y casi todas las grandes salen de un solo encuestado (asistencia social, gimnasio, eventos).
 - Lo que más los une es la vivienda (arriendo y apartamento), no el negocio. Puede que el grupo junte gente parecida en cómo vive pero distinta en lo que hace.
 - El margen va de un extremo a otro: a la mitad le quedan menos de 10 pesos de cada 100 que vende y a una cuarta parte más de 50. Puede ser una mezcla de servicios (margen alto) y comercio (margen bajo).
 - El 15 % vive como hijo del jefe del hogar: son empresarios que todavía viven con sus padres.
@@ -394,11 +394,11 @@ Tiene un segundo trabajo (P7040): 23,8 %.
 
 ### Lo que todavía no me convence
 
-- Entran a la pequeña empresa por lo que ganan, no por lo que venden: 26 de los 28 entrevistados no reportan ventas. La ley mide el tamaño de una empresa por sus ventas, así que este grupo es el menos firme en la definición.
-- La actividad más grande (cooperativa financiera, 16 %) sale de un solo entrevistado, igual que investigación privada (13 %) y otras actividades profesionales (12 %).
+- Entran a la pequeña empresa por lo que ganan, no por lo que venden: 26 de los 28 encuestados no reportan ventas. La ley mide el tamaño de una empresa por sus ventas, así que este grupo es el menos firme en la definición.
+- La actividad más grande (cooperativa financiera, 16 %) sale de un solo encuestado, igual que investigación privada (13 %) y otras actividades profesionales (12 %).
 - Como cobran por honorarios y no tienen un negocio, la encuesta no les pregunta por registro mercantil: el 95 % sale sin dato, y eso no quiere decir que no estén registrados.
-- El 92 % son hombres. Puede ser real o efecto de pocos entrevistados que representan a mucha gente.
-- El 14 % con doctorado sale de un solo entrevistado.
+- El 92 % son hombres. Puede ser real o efecto de pocos encuestados que representan a mucha gente.
+- El 14 % con doctorado sale de un solo encuestado.
 
 ## Grupo 4. Fundadores veteranos que se llevan poco de su empresa
 
@@ -523,11 +523,11 @@ Tiene un segundo trabajo (P7040): 5,3 %.
 
 ### Lo que todavía no me convence
 
-- Es, con el de Laura, el grupo con menos entrevistados: 20. Cada número puede moverse mucho.
-- El 61 % en Bogotá sale de solo 4 entrevistados.
+- Es, con el de Laura, el grupo con menos encuestados: 20. Cada número puede moverse mucho.
+- El 61 % en Bogotá sale de solo 4 encuestados.
 - La edad está partida: hay fundadores de 60 a 69 años (29 %) y otros de 30 a 39 (22 %). Puede que sean dos perfiles distintos juntos.
 - Ganan muy poco frente a lo que venden (de cada 100 pesos de ventas, unos 5 le quedan al dueño), como en el grupo de Hernán. Lo más probable es que el dueño reporte lo que retira, no la utilidad de la empresa.
-- Que el 99 % tenga tarjeta de crédito en el hogar es raro: puede deberse a unos pocos entrevistados que representan a mucha gente.
+- Que el 99 % tenga tarjeta de crédito en el hogar es raro: puede deberse a unos pocos encuestados que representan a mucha gente.
 
 ## Grupo 5. Comerciantes que venden mucho sin renta, pensión ni crédito
 
@@ -651,11 +651,11 @@ Tiene un segundo trabajo (P7040): 0,0 %.
 
 ### Lo que todavía no me convence
 
-- Más de la mitad de los entrevistados (17 de 31) entra a la pequeña empresa por lo que gana y no por lo que vende, porque no reportó ventas.
+- Más de la mitad de los encuestados (17 de 31) entra a la pequeña empresa por lo que gana y no por lo que vende, porque no reportó ventas.
 - El margen es muy bajo (a la mitad le queda menos de 1 peso de cada 100 que vende): vender mucho y ganar poco por unidad es típico del comercio mayorista.
-- La actividad más grande (venta de alimentos en puestos móviles, 18 %) sale de un solo entrevistado.
+- La actividad más grande (venta de alimentos en puestos móviles, 18 %) sale de un solo encuestado.
 - El 40 % aparece como pareja del jefe del hogar aunque el 76 % son hombres: en muchos de estos hogares la jefatura la declara la esposa.
-- Casi la mitad vive fuera de las 23 ciudades principales, donde la encuesta tiene menos entrevistados y cada uno representa a más gente.
+- Casi la mitad vive fuera de las 23 ciudades principales, donde la encuesta tiene menos encuestados y cada uno representa a más gente.
 
 ## Grupo 6. Mujeres jóvenes que arrancaron negocio con socios
 
@@ -782,8 +782,8 @@ Tiene un segundo trabajo (P7040): 0,8 %.
 
 ### Lo que todavía no me convence
 
-- Construcción de edificios (37 %) sale de 3 entrevistados.
-- El 35 % que hace voluntariado es un solo entrevistado que representa a mucha gente.
+- Construcción de edificios (37 %) sale de 3 encuestados.
+- El 35 % que hace voluntariado es un solo encuestado que representa a mucha gente.
 - El estrato está partido entre 6 (39 %) y 2 (38 %): no hay un estrato típico.
 - Que sea 'pareja' o 'hija' del jefe del hogar puede querer decir que el negocio es familiar y que quien respondió no es la cabeza del hogar.
 

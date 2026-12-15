@@ -1,6 +1,6 @@
 """Versión 2 de los segmentos: tres segmentos por reglas explícitas, en vez de seis grupos naturales.
 
-Por qué: con 192 entrevistados, los seis grupos naturales tienen un margen de error (coeficiente de
+Por qué: con 192 encuestados, los seis grupos naturales tienen un margen de error (coeficiente de
 variación) de 24 % a 42 % en su tamaño. Con k-medoides, incluso 2 o 3 grupos quedan en 18-28 % y
 sus fronteras no se pueden explicar con una regla. Aquí cada persona cae en un solo segmento según
 dos preguntas de la encuesta, así que son excluyentes y cubren a todos (MECE):

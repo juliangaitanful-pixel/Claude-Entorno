@@ -132,9 +132,9 @@ Tiene un segundo trabajo (P7040): 5,9 %.
 ### Lo que todavía no me convence
 
 - Junta dos mundos: fábricas (sobre todo de confección) y constructoras. La ley los pone en el mismo sector, pero su negocio es distinto.
-- La confección, la actividad más grande (25 %), sale de 10 entrevistados.
+- La confección, la actividad más grande (25 %), sale de 10 encuestados.
 - El 10 % que menos gana reporta casi cero. Lo más probable es que el dueño diga lo que retira para su casa, no la utilidad de la empresa; por eso el margen sale bajo (de cada 100 pesos que vende, le quedan unos 5).
-- Bogotá pesa el 40 % del segmento, pero sale de solo 6 entrevistados.
+- Bogotá pesa el 40 % del segmento, pero sale de solo 6 encuestados.
 
 ## Grupo 2. Con empleados, en comercio o servicios
 
@@ -257,9 +257,9 @@ Tiene un segundo trabajo (P7040): 0,8 %.
 
 ### Lo que todavía no me convence
 
-- Es el segmento más sólido (81 entrevistados, margen de error de 20 %), pero las actividades al detalle salen de pocos entrevistados.
+- Es el segmento más sólido (81 encuestados, margen de error de 20 %), pero las actividades al detalle salen de pocos encuestados.
 - La ganancia va de casi nada a 100 millones: el 10 % que menos gana se lleva menos de 4 y el 10 % que más, más de 90. La mediana esconde dos realidades.
-- Bogotá aparece con el 19 %, pero sale de solo 3 entrevistados.
+- Bogotá aparece con el 19 %, pero sale de solo 3 encuestados.
 
 ## Grupo 3. Trabajan solos, sin empleados
 
@@ -385,8 +385,8 @@ Tiene un segundo trabajo (P7040): 8,7 %.
 
 - Junta a dos perfiles que en la versión 1 estaban separados: profesionales por honorarios (56 %) y comerciantes o personas de oficio (44 %). Por separado eran muy frágiles.
 - Casi todos entran a la pequeña empresa por lo que ganan, no por lo que venden: solo 8 de 48 reportaron ventas.
-- Cada actividad al detalle sale de 1 o 2 entrevistados.
-- Solo 3 de los 48 entrevistados son mujeres.
+- Cada actividad al detalle sale de 1 o 2 encuestados.
+- Solo 3 de los 48 encuestados son mujeres.
 
 ---
 Fuente: GEIH 2025 (DANE), microdatos de enero a diciembre. Cálculos propios. Grupos armados con distancia de Gower y k-medoides sobre 30 preguntas; ver `../README.md` y `../scripts/agrupar_pequena.py`.

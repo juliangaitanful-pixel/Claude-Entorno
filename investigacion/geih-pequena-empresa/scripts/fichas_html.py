@@ -124,7 +124,7 @@ def main():
                     for c, p, k in zip(s.categoria, s.pct_grupo, s.casos)]
 
         def division():
-            """Actividad a dos dígitos de la CIIU: menos detalle, pero con más entrevistados detrás de cada cifra."""
+            """Actividad a dos dígitos de la CIIU: menos detalle, pero con más encuestados detrás de cada cifra."""
             s = x[x.variable.str.startswith("Actividad, división")].sort_values("pct_grupo", ascending=False).head(8)
             return [{"cat": c.replace(" ", " · ", 1), "pct": float(p), "casos": int(k), "tot": float(t)}
                     for c, p, k, t in zip(s.categoria, s.pct_grupo, s.casos, s.pct_total)]

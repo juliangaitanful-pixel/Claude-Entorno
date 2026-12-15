@@ -67,7 +67,7 @@ Ojo con el criterio por personas en los de cuenta propia: `P3069` pregunta cuán
 
 Universo: **16.403 personas al mes** (202 casos de la muestra de 2025) = pequeña empresa por ventas (11.697) + cuentapropistas autónomos con ingresos de pequeña (4.705).
 
-**Tolerancia por redondeo (5 %).** La gente declara cifras cerradas: el 79 % de las ventas del universo son múltiplos de 10 millones y el 84 % de las ganancias son millones exactos. Por eso entra también quien queda hasta 5 % por debajo del piso de entrada (ventas de pequeña o ganancia de pequeña); por ejemplo, quien dice 18 millones de ganancia al mes cuando el piso de servicios es 18,5, o 95 millones de ventas cuando el piso de manufactura es 97,8. Suma 10 entrevistados (unas 1.160 personas al mes; antes eran 192 casos y 15.242 personas). Solo cambia el piso, no el techo. Está en `TOLERANCIA` de `scripts/analisis_anual.py`. Script: `scripts/segmentar_pequena.py`. Resultados: `resultados/segmentos_pequena_2025.csv` (tamaño y margen de error), `resultados/perfil_segmentos_pequena_2025.csv` (perfil) y `resultados/segmentos_pequena_2025_personas.csv` (una fila por persona). Margen de error total por celda en `resultados/margen_error_pequena_2025.csv` (calculado antes de la tolerancia por redondeo; el total actualizado está en `segmentos_pequena_2025.csv`).
+**Tolerancia por redondeo (5 %).** La gente declara cifras cerradas: el 79 % de las ventas del universo son múltiplos de 10 millones y el 84 % de las ganancias son millones exactos. Por eso entra también quien queda hasta 5 % por debajo del piso de entrada (ventas de pequeña o ganancia de pequeña); por ejemplo, quien dice 18 millones de ganancia al mes cuando el piso de servicios es 18,5, o 95 millones de ventas cuando el piso de manufactura es 97,8. Suma 10 encuestados (unas 1.160 personas al mes; antes eran 192 casos y 15.242 personas). Solo cambia el piso, no el techo. Está en `TOLERANCIA` de `scripts/analisis_anual.py`. Script: `scripts/segmentar_pequena.py`. Resultados: `resultados/segmentos_pequena_2025.csv` (tamaño y margen de error), `resultados/perfil_segmentos_pequena_2025.csv` (perfil) y `resultados/segmentos_pequena_2025_personas.csv` (una fila por persona). Margen de error total por celda en `resultados/margen_error_pequena_2025.csv` (calculado antes de la tolerancia por redondeo; el total actualizado está en `segmentos_pequena_2025.csv`).
 
 **Variables que definen los segmentos (GEIH):**
 
@@ -172,18 +172,18 @@ Se regeneran con `scripts/fichas_html.py` (textos en `scripts/fichas_textos.py`)
 
 ## Versión 2: tres segmentos por reglas
 
-Con 192 entrevistados (universo antes de la tolerancia por redondeo; la versión 2 no se ha regenerado con ella), el tamaño de los seis grupos naturales tiene un margen de error (coeficiente de
+Con 192 encuestados (universo antes de la tolerancia por redondeo; la versión 2 no se ha regenerado con ella), el tamaño de los seis grupos naturales tiene un margen de error (coeficiente de
 variación) de 24 % a 42 %. Ni con k-medoides de 2 o 3 grupos baja de 18-28 %, y esas fronteras no se
 explican con una regla. La versión 2 separa a todos con dos preguntas, sin cruces (MECE):
 
-| Segmento | Regla | Entrevistados | Personas al mes | Margen de error |
+| Segmento | Regla | Encuestados | Personas al mes | Margen de error |
 |---|---|---|---|---|
 | 1. Fernando | Con empleados, en industria, construcción o agro | 63 | 6.350 | 23,1 % |
 | 2. Mauricio | Con empleados, en comercio o servicios | 81 | 4.684 | 19,5 % |
 | 3. Ricardo | Trabaja solo, sin empleados | 48 | 4.207 | 24,7 % |
 | Total | | 192 | 15.242 | 13,2 % |
 
-La actividad se muestra a dos dígitos de la CIIU (menos detalle, más entrevistados por cifra). Para
+La actividad se muestra a dos dígitos de la CIIU (menos detalle, más encuestados por cifra). Para
 regenerar: `python3 scripts/segmentar_v2.py` y luego, con `PREFIJO=segmentos_v2`, los scripts
 `fichas_grupos.py`, `margen_grupos.py`, `distribucion_grupos.py` y `vida_y_actividad_grupos.py`; al final
 `PREFIJO=segmentos_v2 TEXTOS=fichas_textos_v2 FICHAS_DIR=fichas-v2 ACTIVIDAD=division python3 scripts/fichas_html.py`.
