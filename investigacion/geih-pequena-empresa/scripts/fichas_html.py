@@ -86,6 +86,19 @@ def main():
     pers["w"] = pers["FEX_C18"] / 12
     total = pers["w"].sum()
 
+    extras = json.loads((RES / f"{PREFIJO}_extras.json").read_text()) if (RES / f"{PREFIJO}_extras.json").exists() else {}
+
+    def con_total(e):
+        """Agrega a cada respuesta del grupo su porcentaje en el total (la rayita de las barras)."""
+        out = {}
+        for k, v in e.items():
+            v = dict(v)
+            if "filas" in v:
+                tot = {f["cat"]: f["pct"] for f in extras["Total"][k]["filas"]}
+                v["filas"] = [{**f, "tot": tot.get(f["cat"])} for f in v["filas"]]
+            out[k] = v
+        return out
+
     grupos = []
     for g in sorted(GRUPOS):
         t = GRUPOS[g]
@@ -137,6 +150,7 @@ def main():
             "segundo": float(y[(y.variable == "Tiene segundo trabajo (P7040)") & (y.categoria == "1")].pct_grupo.sum()),
             "nopago": nopago,
             "precision": precision(sub),
+            "extras": con_total(extras[str(g)]) if extras else {},
         })
     ok = pers["ganancia_anual"].notna()
     gan = (pers.loc[ok, "ganancia_anual"] / 12 / 1e6).to_numpy()
@@ -144,7 +158,7 @@ def main():
     acum = pers.loc[ok, "w"].to_numpy()[orden].cumsum()
     datos = {"total": int(round(total)), "casos": int(len(pers)), "umbral": UMBRAL, "grupos": grupos,
              "independientes": TOTAL_INDEPENDIENTES_2025, "ganancia_mediana_total": float(gan[orden][acum.searchsorted(acum[-1] / 2)]),
-             "precision": precision(pers), "conclusiones": CONCLUSIONES, "portada": PORTADA, "actividad_nivel": os.environ.get("ACTIVIDAD", "clase"), "compara": COMPARA}
+             "precision": precision(pers), "extras_total": extras.get("Total", {}), "conclusiones": CONCLUSIONES, "portada": PORTADA, "actividad_nivel": os.environ.get("ACTIVIDAD", "clase"), "compara": COMPARA}
     OUT.mkdir(exist_ok=True)
     plantilla = (Path(__file__).resolve().parent / "fichas_detalle_plantilla.html").read_text()
     if PORTADA:

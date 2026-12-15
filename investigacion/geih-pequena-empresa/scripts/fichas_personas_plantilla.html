@@ -44,6 +44,8 @@ a{color:inherit}
 .hero .n2{display:flex;gap:16px 36px;flex-wrap:wrap}
 .hero .n2 b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1}
 .hero .n2 span{display:block;font-size:14px;color:var(--mut);max-width:14em;line-height:1.3;margin-top:4px}
+.hero .quote{flex-basis:100%;font-size:clamp(20px,2.4vw,28px);font-weight:600;line-height:1.3;margin:8px 0 0;max-width:34em}
+.hero .quote b{font-size:1.25em}
 .cast{display:flex;align-items:flex-end;gap:clamp(6px,1.5vw,18px);margin-top:28px}
 .cast a{display:flex;flex-direction:column;align-items:center;text-decoration:none;text-align:center;font-size:14px;line-height:1.25}
 .cast svg{width:100%;height:auto;border-radius:50%}
@@ -158,7 +160,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <div><h3>Son muy pocos</h3>
 <p id="pocos"></p>
 <h3 style="margin-top:20px">Cómo leer las tarjetas</h3>
-<p>Cada persona tiene seis tarjetas. Por delante va lo principal; con un clic o un toque se voltea y muestra el detalle. Si el reverso es largo, el botón "Leer completo" lo abre en grande.</p>
+<p>Cada persona tiene siete tarjetas. Por delante va lo principal; con un clic o un toque se voltea y muestra el detalle. Si el reverso es largo, el botón "Leer completo" lo abre en grande.</p>
 <p>Si una respuesta reúne el <span class="umb"></span> % o más del grupo, se dice sola. Si no, se muestran las respuestas principales en barras. La rayita negra de cada barra marca el mismo porcentaje en el total de las <span class="tt"></span> personas, para ver si el grupo está por encima o por debajo.</p></div>
 </div>
 <details id="metodo"><summary>Cómo se hizo, en palabras simples</summary>
@@ -210,7 +212,7 @@ document.querySelectorAll('.umb').forEach(e=>e.textContent=D.umbral);
 document.querySelectorAll('.tt').forEach(e=>e.textContent=n(D.total));
 document.querySelectorAll('.cs').forEach(e=>e.textContent=D.casos);
 $('#lead').textContent='Los contamos con la encuesta de hogares de 2025 y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.';
-$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>${D.grupos.length}</b><span>${PO.unidad||'grupos'}, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>entrevistados de la encuesta de hogares del DANE</span></div></div>`;
+$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>${D.grupos.length}</b><span>${PO.unidad||'grupos'}, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>entrevistados de la encuesta de hogares del DANE</span></div></div>${D.extras_total&&D.extras_total.asalariado?`<p class="quote">Solo el <b>${n(D.extras_total.asalariado.filas.find(f=>f.cat==='Sí').pct)} %</b> cambiaría su negocio por un empleo que le pagara lo mismo y con prestaciones.</p>`:''}`;
 $('#cvt').textContent=`${n(D.precision.cv,1)} % (podrían ser entre ${n(D.precision.inf)} y ${n(D.precision.sup)})`;
 $('#pocos').textContent=`En un mes típico de 2025 había en Colombia unos ${n(D.independientes/1e6,1)} millones de patrones y trabajadores independientes. Solo ${n(D.total)} (el ${n(D.total/D.independientes*100,2)} %) tienen un negocio del tamaño de una pequeña empresa. Los demás venden menos o no reportan ventas.`;
 
@@ -258,6 +260,16 @@ const pregunta=(v,max,conPeso)=>v?`<div class="q"><h4>${esc(nom(v.nombre))}${con
 const key=`<p class="key"><i></i> % del grupo <u></u> % en el total</p>`;
 const alt=(v,fmt=c=>c.toLowerCase())=>v.dominante||!v.filas[1]?'':`<p class="alt">Otro ${n(v.filas[1].pct)} %: ${esc(fmt(v.filas[1].cat))}.</p>`;
 
+/* Preguntas adicionales (diccionario del DANE): mismas reglas de lectura que las demás */
+const X=(g,k)=>{const e=g.extras&&g.extras[k];if(!e||!e.filas||!e.filas.length)return null;return {...e,dominante:e.filas[0].pct>=D.umbral,otros:0,_n:g.casos}};
+const pctX=(g,k,cat)=>{const e=g.extras&&g.extras[k];const f=e&&e.filas.find(x=>x.cat===cat);return f?f.pct:0};
+const base=e=>e.responden>=e._n?'':`<p style="font-size:12px;color:var(--mut);margin:2px 0 0">Responden ${caso(e.responden)}.</p>`;
+const preguntaX=(e,max=5)=>e?`<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}</p>${e.dominante?respuesta(e,max):e.filas.slice(0,max).map(x=>bar(x)).join('')}${base(e)}</div>`:'';
+const multiX=e=>e?`<div class="q"><h4>${esc(e.nombre)}</h4><p>${esc(e.pregunta)}</p>${e.filas.filter(x=>x.pct>0).map(x=>bar(x)).join('')}${base(e)}</div>`:'';
+const mill=v=>v==null?'':`${n(v,v<10?1:0)} millones`;
+/* En cada reverso, primero la pregunta con la respuesta más contundente y al final las más repartidas */
+const kv=v=>v&&v.filas&&v.filas.length?Math.max(...v.filas.map(f=>f.pct)):-1;
+const ord=xs=>xs.filter(x=>x[1]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join('');
 const tarjetas=(g,i)=>{
  const emp=V(g,'Posición'),sec=V(g,'Sector'),ten=V(g,'Tenencia'),tip=V(g,'Tipo de vivienda'),est=V(g,'Estrato'),horas=V(g,'Horas');
  const def=g.variables.filter(v=>v.peso>=.1),top3=g.variables.slice(0,3);
@@ -266,31 +278,42 @@ const tarjetas=(g,i)=>{
  const act=g.actividad[0],ciu=g.ciudad[0];
  return [
  {t:'Quién es',a:`<span class="lbl">Persona tipo del grupo ${g.id}</span><div class="pt">${retrato(i,false)}</div><h3>${esc(g.persona_nombre)}</h3><p style="margin:2px 0 0;font-weight:600">${esc(g.nombre)}</p><p class="gch">${esc(g.gancho)}</p>`,
-  b:`<h3>Quién es ${esc(g.persona_nombre)}</h3><p class="mut" style="font-size:13px">${esc(g.persona_nombre)} no existe: es un retrato armado con lo más frecuente en cada pregunta de su grupo. Entre paréntesis, qué porcentaje del grupo tiene ese rasgo.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`},
+  b:`<h3>Quién es ${esc(g.persona_nombre)}</h3><p class="mut" style="font-size:13px">${esc(g.persona_nombre)} no existe: es un retrato armado con lo más frecuente en cada pregunta de su grupo. Entre paréntesis, qué porcentaje del grupo tiene ese rasgo.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${key}${multiX(X(g,'etnia'))}`},
  {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:23px">Las tres preguntas en que más se diferencia de ${D.grupos.length===6?'los otros cinco grupos':'los otros '+(D.grupos.length===3?'dos segmentos':(D.grupos.length-1)+' grupos')}</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
   b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
  {t:'Su negocio',a:`<span class="lbl">Su negocio</span><div class="big">${n(emp.filas[0].pct)} %</div><p class="say">${esc(empFr(emp.filas[0].cat))}</p>${alt(emp,empFr)}
   <div class="facts"><div><b>${n(sec.filas[0].pct)} % está en ${esc(SECT[sec.filas[0].cat]||sec.filas[0].cat)}</b>${sec.dominante?'':`<span>Otro ${n(sec.filas[1].pct)} % en ${esc(SECT[sec.filas[1].cat]||sec.filas[1].cat)}</span>`}</div>
-  <div><b>${esc(act.cat.split(' · ')[1])}</b><span>es la actividad más común: ${n(act.pct)} % del grupo ${frag(act.casos)}</span></div></div>`,
-  b:`<h3>Qué hace y cómo trabaja</h3>${key}${pregunta(emp,5)}${pregunta(sec,3)}
-  <div class="q"><h4>Actividad de la empresa</h4><p>Así clasificó el DANE (clasificación CIIU) lo que la persona describió que hace su negocio.</p>${g.actividad.slice(0,6).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>
-  <div class="q"><h4>Ocupación que declara</h4><p>Así clasificó el DANE (clasificación CIUO) el oficio que la persona dijo tener.</p>${g.oficio.slice(0,4).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>
-  ${pregunta(V(g,'Forma de trabajo'),3)}${pregunta(V(g,'Dónde trabaja'),4)}${pregunta(horas,5)}${pregunta(V(g,'Quién decide'),3)}${pregunta(V(g,'Por qué es independiente'),4)}${pregunta(V(g,'Años en el negocio'),5)}${pregunta(V(g,'Registro mercantil'),3)}`},
+  <div><b>${esc(act.cat.split(' · ')[1])}</b><span>es la actividad más común: ${n(act.pct)} % del grupo ${frag(act.casos)}</span></div>
+  ${X(g,'contabilidad')?`<div><b>${n(pctX(g,'contabilidad','Sí'))} % lleva contabilidad</b><span>de los que tienen negocio ${frag(X(g,'contabilidad').responden)}</span></div>`:''}</div>`,
+  b:`<h3>Qué hace y cómo trabaja</h3>${key}${ord([[kv(emp),pregunta(emp,5)],[kv(sec),pregunta(sec,3)],
+  [kv({filas:g.actividad}),`<div class="q"><h4>Actividad de la empresa</h4><p>Así clasificó el DANE (clasificación CIIU) lo que la persona describió que hace su negocio.</p>${g.actividad.slice(0,6).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>`],
+  [kv({filas:g.oficio}),`<div class="q"><h4>Ocupación que declara</h4><p>Así clasificó el DANE (clasificación CIUO) el oficio que la persona dijo tener.</p>${g.oficio.slice(0,4).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>`],
+  ...[['Forma de trabajo',3],['Dónde trabaja',4],['Horas',5],['Quién decide',3],['Por qué es independiente',4],['Años en el negocio',5],['Registro mercantil',3]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
+  [kv(X(g,'asalariado')),preguntaX(X(g,'asalariado'),2)],[kv(X(g,'contabilidad')),preguntaX(X(g,'contabilidad'),3)]])}`},
+ {t:'Bancos y protección',a:`<span class="lbl">Bancos y protección</span><div class="big">${n(fila(g,'Pensión','Sí'))} %</div><p class="say">cotiza a pensión</p>${fila(g,'Pensión','Ya es pensionado')>=1?`<p class="alt">Otro ${n(fila(g,'Pensión','Ya es pensionado'))} % ya está pensionado.</p>`:''}
+  <div class="facts"><div><b>${n(pctX(g,'productos','Tarjeta de crédito'))} % tiene tarjeta de crédito en su hogar</b><span>Cuenta de ahorros: ${n(pctX(g,'productos','Cuenta de ahorros'))} %</span></div>
+  <div><b>ARL ${n(pctX(g,'arl','Sí'))} % · Caja ${n(pctX(g,'caja','Sí'))} %</b><span>afiliado a riesgos laborales y a una caja de compensación familiar</span></div></div>`,
+  b:`<h3>Bancos y protección</h3>${key}${ord([[kv(X(g,'productos')),multiX(X(g,'productos'))],[kv(V(g,'Pensión')),pregunta(V(g,'Pensión'),3)],[kv(V(g,'Salud')),pregunta(V(g,'Salud'),3)],[kv(X(g,'arl')),preguntaX(X(g,'arl'),3)],[kv(X(g,'caja')),preguntaX(X(g,'caja'),3)]])}`},
  {t:'Cuánto gana',a:`<span class="lbl">Cuánto gana</span><div class="big sm">${n(G.mediana)} millones</div><p class="say">de pesos al mes se lleva el dueño típico del grupo</p><p class="alt">La mitad del grupo gana más y la otra mitad menos (mediana).</p>
   <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${n(g.ventas.mediana)} millones al mes</b><span>Mediana; dato de ${g.ventas.casos} de los ${g.casos} entrevistados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${g.ventas.casos} de ${g.casos} entrevistados dijeron cuánto venden.</span></div>`}
   ${conMargen?`<div><b>De cada 100 pesos que vende, le quedan unos ${n(g.margen.mediana)}</b><span>Margen de ganancia mediano.</span></div>`:''}</div>`,
-  b:`<h3>Cuánto gana y qué tan protegido está</h3><p style="font-size:14px">Ganancia de la persona al mes, en millones de pesos. Es lo que dice que se ganó, no la utilidad contable de la empresa.</p>
+  b:`<h3>Cuánto gana y qué tiene</h3><p style="font-size:14px">Ganancia de la persona al mes, en millones de pesos. Es lo que dice que se ganó, no la utilidad contable de la empresa.</p>
   <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
   <div class="rl"><span>Mediana (el del medio)</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>El que menos y el que más</span><b>${n(G.min,1)} y ${n(G.max,1)}</b></div>
   ${conVentas?`<p style="font-size:14px">Ventas de la empresa: de ${n(g.ventas.min)} a ${n(g.ventas.max)} millones al mes (${g.ventas.casos} entrevistados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} entrevistados las reportan; no alcanza para dar una cifra.</p>`}
   ${conMargen?`<p style="font-size:14px">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}
-  ${key}${pregunta(V(g,'Impuesto de renta'),3)}${pregunta(V(g,'Pensión'),3)}${pregunta(V(g,'Salud'),3)}${pregunta(V(g,'Propietario'),2)}${pregunta(V(g,'Productos financieros'),4)}${pregunta(V(g,'Arriendos'),4)}${pregunta(V(g,'Intereses'),2)}`},
+  ${key}${ord([['Impuesto de renta',3],['Propietario',2],['Arriendos',4],['Intereses',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]))}`},
  {t:'Cómo vive',a:`<span class="lbl">Su casa y su ciudad</span><div class="big">${n(ten.filas[0].pct)} %</div><p class="say">${esc(TEN[ten.filas[0].cat]||ten.filas[0].cat)}</p>${alt(ten,c=>TEN[c]||c)}
   <div class="facts"><div><b>${n(tip.filas[0].pct)} % vive en ${esc(tip.filas[0].cat.toLowerCase())}</b><span>${n(est.filas[0].pct)} % en ${esc(est.filas[0].cat.toLowerCase())}${est.dominante?'':`; otro ${n(est.filas[1].pct)} % en ${esc(est.filas[1].cat.toLowerCase())}`}</span></div>
-  <div><b>${n(ciu.pct)} % vive en ${esc(ciu.cat)}</b><span>es la zona más común del grupo ${frag(ciu.casos)}</span></div></div>`,
-  b:`<h3>Cómo vive</h3>${key}<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>${pregunta(V(g,'Edad'),5)}${pregunta(V(g,'Sexo'),2)}${pregunta(V(g,'Nivel educativo'),5)}${pregunta(V(g,'Estado civil'),4)}${pregunta(V(g,'Parentesco'),3)}${pregunta(V(g,'Personas en el hogar'),5)}${pregunta(ten,4)}${pregunta(tip,2)}${pregunta(est,5)}${pregunta(V(g,'Dónde nació'),3)}${pregunta(V(g,'Impuesto de vehículo'),2)}
-  <div class="q"><h4>Trabajo sin pago</h4><p>La semana pasada, ¿hizo alguna de estas tareas sin que le pagaran? Cada barra es el porcentaje del grupo que dijo sí.</p>${g.nopago.map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>
-  <div class="q"><h4>Segundo trabajo</h4><p>Además de su negocio, ¿tenía la semana pasada otro trabajo?</p><p class="dom"><b>${n(g.segundo)} %</b> sí tiene otro trabajo</p></div>`},
+  <div><b>${n(ciu.pct)} % vive en ${esc(ciu.cat)}</b><span>es la zona más común del grupo ${frag(ciu.casos)}</span></div>
+  ${g.extras.arriendo?`<div><b>Su vivienda vale unos ${mill(g.extras.arriendo.mediana)} al mes en arriendo</b><span>${n(g.extras.cuartos.mediana)} cuartos, ${n(g.extras.dormitorios.mediana)} para dormir (medianas)</span></div>`:''}</div>`,
+  b:`<h3>Cómo vive</h3>${key}${ord([
+  [kv({filas:g.ciudad}),`<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
+  ...[['Edad',5],['Sexo',2],['Nivel educativo',5],['Estado civil',4],['Parentesco',3],['Personas en el hogar',5],['Tenencia',4],['Tipo de vivienda',2],['Estrato',5],['Dónde nació',3],['Impuesto de vehículo',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
+  [kv(X(g,'cuartos')),preguntaX(X(g,'cuartos'),5)],[kv(X(g,'dormitorios')),preguntaX(X(g,'dormitorios'),4)],
+  [kv({filas:g.nopago}),`<div class="q"><h4>Trabajo sin pago</h4><p>La semana pasada, ¿hizo alguna de estas tareas sin que le pagaran? Cada barra es el porcentaje del grupo que dijo sí.</p>${g.nopago.map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
+  [Math.max(g.segundo,100-g.segundo),`<div class="q"><h4>Segundo trabajo</h4><p>Además de su negocio, ¿tenía la semana pasada otro trabajo?</p><p class="dom">${g.segundo>=50?`<b>${n(g.segundo)} %</b> sí tiene otro trabajo`:`<b>${n(100-g.segundo)} %</b> no tiene otro trabajo`}</p></div>`],
+  [-1,g.extras.arriendo?`<div class="q"><h4>${esc(g.extras.arriendo.nombre)}</h4><p>${esc(g.extras.arriendo.pregunta)}</p><div class="rl"><span>Mediana del grupo</span><b>${n(g.extras.arriendo.mediana,1)}</b>${g.extras.arriendo.casos_paga?`<span>Los que pagan arriendo (${caso(g.extras.arriendo.casos_paga)})</span><b>${n(g.extras.arriendo.mediana_paga,1)}</b>`:''}${g.extras.arriendo.casos_estima?`<span>Los que no pagan, lo que estiman (${caso(g.extras.arriendo.casos_estima)})</span><b>${n(g.extras.arriendo.mediana_estima,1)}</b>`:''}<span>En el total</span><b>${n(D.extras_total.arriendo.mediana,1)}</b></div></div>`:'']])}`},
  {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p><div class="facts"><div><b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b><span>Rango probable. Margen de error ${n(g.precision.cv,0)} %: ${nivel(g.precision.cv)}.</span></div></div>
   <div class="facts"><div><b>${n(g.por_ventas)} personas</b><span>están aquí por lo que vende su empresa</span></div><div><b>${n(g.por_ganancia)} personas</b><span>están aquí por lo que ganan, porque no reportaron ventas</span></div></div>`,
   b:`<h3>Cautelas</h3><ul class="warn">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
@@ -303,7 +326,7 @@ $('#caps').innerHTML=D.grupos.map((g,i)=>`<section class="band ch" id="grupo-${g
  <div class="chh"><div><span class="tag" style="background:${C[i].c};color:${C[i].on}">${PO.unidad1||"Grupo"} ${g.id} de ${D.grupos.length} · ${esc(g.persona_nombre)}</span><h2>${esc(g.nombre)}</h2><p style="font-size:18px;margin-top:12px">${esc(g.resumen)}</p></div>
  <div class="kf"><div><b>${n(g.personas)}</b><span>personas (promedio mensual de 2025)</span></div><div><b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa</span></div><div><b>${g.casos}</b><span>entrevistados</span></div></div></div>
  <div class="deck" id="d${g.id}" tabindex="-1">${tarjetas(g,i).map((t,j)=>`<div class="card" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(g.persona_nombre)}, ${esc(t.t)}: voltear"><div class="in"><div class="fr" style="background:${C[i].c}">${t.a}<span class="turn">Clic o toque para voltear</span></div><div class="bk" aria-hidden="true"><div class="sc">${t.b}</div><div class="ft"><span>Desliza para ver más</span><button class="lee" data-g="${i}">Leer completo</button></div></div></div></div>`).join('')}</div>
- <div class="nav"><button data-all="${g.id}">Voltear todas</button><span class="mv"><button data-mv="${g.id}" data-d="-1">Anterior</button><span class="pos" id="p${g.id}" aria-live="polite">1 de 6</span><button data-mv="${g.id}" data-d="1">Siguiente</button></span></div>
+ <div class="nav"><button data-all="${g.id}">Voltear todas</button><span class="mv"><button data-mv="${g.id}" data-d="-1">Anterior</button><span class="pos" id="p${g.id}" aria-live="polite">1 de ${tarjetas(g,i).length}</span><button data-mv="${g.id}" data-d="1">Siguiente</button></span></div>
  </div></section>`).join('');
 
 const voltear=(c,on)=>{on=on??!c.classList.contains('on');c.classList.toggle('on',on);c.setAttribute('aria-pressed',on);c.querySelector('.bk').setAttribute('aria-hidden',!on);c.querySelector('.fr').setAttribute('aria-hidden',on)};
@@ -316,7 +339,7 @@ const mover=(id,d)=>{const dk=$('#d'+id),w=dk.querySelector('.card').offsetWidth
 document.querySelectorAll('[data-mv]').forEach(b=>b.addEventListener('click',()=>mover(b.dataset.mv,+b.dataset.d)));
 document.querySelectorAll('.deck').forEach(dk=>{
  const id=dk.id.slice(1),pos=$('#p'+id);
- dk.addEventListener('scroll',()=>{const w=dk.querySelector('.card').offsetWidth+12;pos.textContent=`${Math.min(6,Math.round(dk.scrollLeft/w)+1)} de 6`},{passive:true});
+ dk.addEventListener('scroll',()=>{const w=dk.querySelector('.card').offsetWidth+12;const N=dk.querySelectorAll('.card').length;pos.textContent=`${Math.min(N,Math.round(dk.scrollLeft/w)+1)} de ${N}`},{passive:true});
  dk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft')mover(id,e.key==='ArrowRight'?1:-1)});
 });
 
