@@ -38,6 +38,12 @@ a{color:inherit}
 #menu svg{width:44px;height:44px;flex:none;border-radius:50%}
 #menu small{display:block;color:var(--mut);font-size:13px;line-height:1.3}
 @media(prefers-reduced-motion:reduce){#menu,#mb i{transition:none}}
+.hero{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:flex-end;margin-top:28px;padding-top:16px;border-top:3px solid var(--ink)}
+.hero .n1 b{display:block;font-size:clamp(64px,11vw,128px);font-weight:800;line-height:.9;letter-spacing:-.02em}
+.hero .n1 span{display:block;font-size:clamp(18px,2vw,22px);font-weight:600;margin-top:6px;max-width:22em;line-height:1.3}
+.hero .n2{display:flex;gap:16px 36px;flex-wrap:wrap}
+.hero .n2 b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1}
+.hero .n2 span{display:block;font-size:14px;color:var(--mut);max-width:14em;line-height:1.3;margin-top:4px}
 .cast{display:flex;align-items:flex-end;gap:clamp(6px,1.5vw,18px);margin-top:28px}
 .cast a{display:flex;flex-direction:column;align-items:center;text-decoration:none;text-align:center;font-size:14px;line-height:1.25}
 .cast svg{width:100%;height:auto;border-radius:50%}
@@ -142,6 +148,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <h1>Seis personas detrás de la pequeña empresa colombiana</h1>
 <p style="font-size:19px;margin-top:16px">Cuando se habla de "pequeña empresa" se imagina un solo tipo de dueño. La encuesta de hogares del DANE muestra al menos seis, muy distintos: desde el industrial de Medellín con decenas de empleados hasta el comerciante que vende cientos de millones al mes sin pagar renta ni cotizar a pensión.</p>
 <p class="mut" id="lead"></p>
+<div class="hero" id="hero"></div>
 <div class="cast" id="cast"></div>
 <div class="intro">
 <div><h3>¿Quién cuenta aquí como dueño de una pequeña empresa?</h3>
@@ -199,7 +206,8 @@ const n=(x,d=0)=>x==null?'':Number(x).toLocaleString('es-CO',{minimumFractionDig
 document.querySelectorAll('.umb').forEach(e=>e.textContent=D.umbral);
 document.querySelectorAll('.tt').forEach(e=>e.textContent=n(D.total));
 document.querySelectorAll('.cs').forEach(e=>e.textContent=D.casos);
-$('#lead').textContent=`Con la encuesta de hogares del DANE de 2025 contamos a ${n(D.total)} dueños de pequeña empresa en un mes típico (${D.casos} entrevistados) y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.`;
+$('#lead').textContent='Los contamos con la encuesta de hogares de 2025 y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.';
+$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>6</b><span>grupos, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>entrevistados de la encuesta de hogares del DANE</span></div></div>`;
 $('#pocos').textContent=`En un mes típico de 2025 había en Colombia unos ${n(D.independientes/1e6,1)} millones de patrones y trabajadores independientes. Solo ${n(D.total)} (el ${n(D.total/D.independientes*100,2)} %) tienen un negocio del tamaño de una pequeña empresa. Los demás venden menos o no reportan ventas.`;
 
 const prop=(i,col)=>[
