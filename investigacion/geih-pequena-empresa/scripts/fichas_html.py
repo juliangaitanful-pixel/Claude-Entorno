@@ -5,17 +5,27 @@ Regla de lectura: si la respuesta más común de una pregunta reúne el 65 % o m
 se dice esa sola respuesta; si no, se muestran las 5 respuestas principales y el resto."""
 import json
 import sys
+import os
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+# PREFIJO=segmentos_v2 en el entorno genera la versión 2 (3 segmentos por reglas) sin tocar la 1.
+PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fichas_textos import AREA, CIIU4, CIUO4, COMPARA, CONCLUSIONES, GRUPOS, P3069, PREGUNTAS  # noqa: E402
+import importlib  # noqa: E402
+
+from fichas_textos import AREA, CIIU4, CIUO4, P3069, PREGUNTAS  # noqa: E402
+
+_t = importlib.import_module(os.environ.get("TEXTOS", "fichas_textos"))
+COMPARA, CONCLUSIONES, GRUPOS = _t.COMPARA, _t.CONCLUSIONES, _t.GRUPOS
+PORTADA = getattr(_t, "PORTADA", None)
 
 BASE = Path(__file__).resolve().parents[1]
 RES = BASE / "resultados"
-OUT = BASE / "fichas"
+OUT = BASE / os.environ.get("FICHAS_DIR", "fichas")
 UMBRAL = 65
 
 LIMPIA = {
@@ -67,12 +77,12 @@ def precision(sub):
 
 
 def main():
-    dist = pd.read_csv(RES / "grupos_naturales_distribucion.csv")
-    vida = pd.read_csv(RES / "grupos_naturales_actividad_y_vida.csv", dtype={"grupo": str, "categoria": str})
-    fichas = pd.read_csv(RES / "grupos_naturales_fichas.csv").set_index("grupo")
-    margen = pd.read_csv(RES / "grupos_naturales_margen.csv", dtype={"grupo": str}).set_index("grupo")
+    dist = pd.read_csv(RES / f"{PREFIJO}_distribucion.csv")
+    vida = pd.read_csv(RES / f"{PREFIJO}_actividad_y_vida.csv", dtype={"grupo": str, "categoria": str})
+    fichas = pd.read_csv(RES / f"{PREFIJO}_fichas.csv").set_index("grupo")
+    margen = pd.read_csv(RES / f"{PREFIJO}_margen.csv", dtype={"grupo": str}).set_index("grupo")
     pers = pd.read_csv(RES / "segmentos_pequena_2025_personas.csv")
-    pers["g"] = pd.read_csv(RES / "grupos_naturales_personas.csv")["grupo_natural"].values
+    pers["g"] = pd.read_csv(RES / f"{PREFIJO}_personas.csv")["grupo_natural"].values
     pers["w"] = pers["FEX_C18"] / 12
     total = pers["w"].sum()
 
@@ -100,6 +110,12 @@ def main():
                      "pct": float(p), "casos": int(k), "tot": pct_total_area(vida, var, c)}
                     for c, p, k in zip(s.categoria, s.pct_grupo, s.casos)]
 
+        def division():
+            """Actividad a dos dígitos de la CIIU: menos detalle, pero con más entrevistados detrás de cada cifra."""
+            s = x[x.variable.str.startswith("Actividad, división")].sort_values("pct_grupo", ascending=False).head(8)
+            return [{"cat": c.replace(" ", " · ", 1), "pct": float(p), "casos": int(k), "tot": float(t)}
+                    for c, p, k, t in zip(s.categoria, s.pct_grupo, s.casos, s.pct_total)]
+
         nopago = [{"cat": c.split(" (")[0], "pct": float(p), "casos": int(k), "tot": pct_total_area(vida, "Trabajo no pagado", c),
                    "horas": None if pd.isna(h) else float(h)}
                   for c, p, k, h in zip(*[y[y.variable == "Trabajo no pagado"][c] for c in ["categoria", "pct_grupo", "casos", "horas_semana_promedio"]])
@@ -115,7 +131,7 @@ def main():
             "ventas": {"casos": int(f.casos_con_ventas), **{k: float(f[f"ventas_mes_{k}"]) for k in ["min", "mediana", "max"]}},
             "margen": {"casos": int(m.casos_con_ambas), **{k: float(m[f"margen_{k}"]) for k in ["p25", "mediana", "p75"]}},
             "variables": variables,
-            "actividad": ctx("Actividad CIIU 4 dígitos", CIIU4), "oficio": ctx("Oficio CIUO 4 dígitos", CIUO4, 6),
+            "actividad": division() if os.environ.get("ACTIVIDAD") == "division" else ctx("Actividad CIIU 4 dígitos", CIIU4), "oficio": ctx("Oficio CIUO 4 dígitos", CIUO4, 6),
             "ciudad": ctx("Área metropolitana (AREA, 0 = fuera de las 23 ciudades)", AREA, 6),
             "sitio": ctx("Personas en el sitio de trabajo (P3069)", P3069, 6),
             "segundo": float(y[(y.variable == "Tiene segundo trabajo (P7040)") & (y.categoria == "1")].pct_grupo.sum()),
@@ -128,11 +144,22 @@ def main():
     acum = pers.loc[ok, "w"].to_numpy()[orden].cumsum()
     datos = {"total": int(round(total)), "casos": int(len(pers)), "umbral": UMBRAL, "grupos": grupos,
              "independientes": TOTAL_INDEPENDIENTES_2025, "ganancia_mediana_total": float(gan[orden][acum.searchsorted(acum[-1] / 2)]),
-             "precision": precision(pers), "conclusiones": CONCLUSIONES, "compara": COMPARA}
+             "precision": precision(pers), "conclusiones": CONCLUSIONES, "portada": PORTADA, "actividad_nivel": os.environ.get("ACTIVIDAD", "clase"), "compara": COMPARA}
     OUT.mkdir(exist_ok=True)
     plantilla = (Path(__file__).resolve().parent / "fichas_detalle_plantilla.html").read_text()
+    if PORTADA:
+        plantilla = plantilla.replace("Seis maneras de ser dueño de una pequeña empresa", PORTADA["titulo_detalle"]).replace(
+            "Fichas tipo persona de seis grupos", PORTADA["meta_detalle"])
+        for viejo, nuevo in PORTADA.get("reemplazos", []) + PORTADA.get("reemplazos_detalle", []):
+            plantilla = plantilla.replace(viejo, nuevo)
     (OUT / "detalle.html").write_text(plantilla.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))
     personas = (Path(__file__).resolve().parent / "fichas_personas_plantilla.html").read_text()
+    if PORTADA:
+        personas = personas.replace("Seis user personas de dueños", PORTADA["meta"]).replace(
+            "<title>Personas de la pequeña empresa</title>", f"<title>{PORTADA['titulo']}</title>").replace(
+            "<b>Personas de la pequeña empresa</b>", f"<b>{PORTADA['barra']}</b>")
+        for viejo, nuevo in PORTADA.get("reemplazos", []):
+            personas = personas.replace(viejo, nuevo)
     (OUT / "index.html").write_text(personas.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))
     (OUT / "README.md").write_text(markdown(datos))
     print("listo", OUT)

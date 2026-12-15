@@ -2,10 +2,14 @@
 personas en el sitio de trabajo (P3069), segundo trabajo (P7040, P7050) y trabajo no pagado
 del módulo de otras formas de trabajo (P3076-P3082 en su hogar, P3093, P3098, P3099)."""
 import sys
+import os
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+# PREFIJO=segmentos_v2 en el entorno genera la versión 2 (3 segmentos por reglas) sin tocar la 1.
+PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agrupar_pequena import CRUDO, LLAVE_P, SALIDA  # noqa: E402
@@ -19,7 +23,7 @@ NO_PAGO = {"Cocinar en su hogar (P3076S1)": "P3076S1", "Lavar o planchar ropa (P
 
 def base():
     p = pd.read_csv(SALIDA / "segmentos_pequena_2025_personas.csv")
-    p["grupo"] = pd.read_csv(SALIDA / "grupos_naturales_personas.csv")["grupo_natural"].values
+    p["grupo"] = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].values
     p["w"] = p["FEX_C18"] / 12
     ex = []
     for mes in p["mes_encuesta"].unique():
@@ -52,7 +56,7 @@ def main():
                           "personas_mes": round(x.loc[s, "w"].sum()), "pct_grupo": round(x.loc[s, "w"].sum() / W * 100, 1),
                           "horas_semana_promedio": round(np.average(horas[s], weights=x.loc[s, "w"]), 1) if horas is not None and s.any() else np.nan})
     out = pd.DataFrame(filas)
-    out.to_csv(SALIDA / "grupos_naturales_actividad_y_vida.csv", index=False)
+    out.to_csv(SALIDA / f"{PREFIJO}_actividad_y_vida.csv", index=False)
     print(out[(out.grupo.astype(str).isin(["1", "Total"])) & (out.variable == "Trabajo no pagado")].to_string(index=False))
 
 

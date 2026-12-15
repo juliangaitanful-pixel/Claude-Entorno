@@ -145,8 +145,8 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <nav id="menu" aria-label="Ir a cada sección"><div><ul id="ml"></ul></div></nav></div>
 
 <header class="band" id="inicio"><div class="w">
-<h1>Seis personas detrás de la pequeña empresa colombiana</h1>
-<p style="font-size:19px;margin-top:16px">Cuando se habla de "pequeña empresa" se imagina un solo tipo de dueño. La encuesta de hogares del DANE muestra al menos seis, muy distintos: desde el industrial de Medellín con decenas de empleados hasta el comerciante que vende cientos de millones al mes sin pagar renta ni cotizar a pensión.</p>
+<h1 id="tit">Seis personas detrás de la pequeña empresa colombiana</h1>
+<p id="ent" style="font-size:19px;margin-top:16px">Cuando se habla de "pequeña empresa" se imagina un solo tipo de dueño. La encuesta de hogares del DANE muestra al menos seis, muy distintos: desde el industrial de Medellín con decenas de empleados hasta el comerciante que vende cientos de millones al mes sin pagar renta ni cotizar a pensión.</p>
 <p class="mut" id="lead"></p>
 <div class="hero" id="hero"></div>
 <div class="cast" id="cast"></div>
@@ -165,7 +165,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <ul>
 <li><b>La fuente.</b> La Gran Encuesta Integrada de Hogares (GEIH) del DANE entrevista cada mes a miles de hogares de todo el país. Usamos los 12 meses de 2025.</li>
 <li><b>Entrevistados y personas.</b> Cada entrevistado representa a muchas personas parecidas a él, y no todos a la misma cantidad: aquí uno vale por unas 3 personas y otro por más de 600. Por eso un solo entrevistado puede pesar el 35 % de un grupo. "Personas (promedio mensual)" es cuántas personas había en esta situación en un mes típico de 2025.</li>
-<li><b>Los grupos.</b> Comparamos a los <span class="cs"></span> entrevistados en 30 preguntas (empleados, sector, vivienda, impuestos, motivo para ser independiente, entre otras) y un programa los juntó según qué tanto se parecen. No hay fronteras tajantes: los seis grupos son la mejor separación que encontramos, pero es una separación débil, y por eso son retratos para entender perfiles, no conteos exactos.</li>
+<li id="grp"><b>Los grupos.</b> Comparamos a los <span class="cs"></span> entrevistados en 30 preguntas (empleados, sector, vivienda, impuestos, motivo para ser independiente, entre otras) y un programa los juntó según qué tanto se parecen. No hay fronteras tajantes: los seis grupos son la mejor separación que encontramos, pero es una separación débil, y por eso son retratos para entender perfiles, no conteos exactos.</li>
 <li><b>Persona tipo.</b> Hernán, Andrés, Carlos, Jorge, Álvaro y Laura no existen: cada uno es un retrato armado con lo más frecuente en cada pregunta de su grupo. Cuando ninguna respuesta tiene mayoría, damos el porcentaje o decimos "muchos".</li>
 <li><b>Ganancia, ventas y margen.</b> Ganancia es lo que la persona dice que se ganó en el mes, no la utilidad contable de su empresa; muchos dueños reportan lo que retiran para su casa. Ventas es lo que dice que vendió su negocio. Margen: de cada 100 pesos que vende, cuántos le quedan como ganancia. Todo va en millones de pesos al mes.</li>
 <li><b>Margen de error.</b> El DANE mide la precisión con el coeficiente de variación: menos de 5 % es precisa, de 5 % a 10 % aceptable, de 10 % a 15 % hay que usarla con cautela y más de 15 % no es confiable. El total de <span class="tt"></span> tiene <span id="cvt"></span>; el tamaño de cada grupo pasa del 15 %, así que es solo un orden de magnitud. Es una aproximación nuestra: la base pública no trae todos los datos del diseño de la encuesta, y el margen real puede ser algo mayor.</li>
@@ -178,13 +178,13 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <main id="caps"></main>
 
 <section class="band ch" id="comparar"><div class="w">
-<h2>Los seis, cara a cara</h2>
-<p class="mut">Seis datos para comparar a los grupos. La rayita gris es el valor del total de las <span class="tt"></span> personas.</p>
+<h2 id="cmpT">Los seis, cara a cara</h2>
+<p class="mut"><span id="cmpS">Seis datos para comparar a los grupos.</span> La rayita gris es el valor del total de las <span class="tt"></span> personas.</p>
 <div class="cmp" id="cmp"></div>
 </div></section>
 
 <section class="band ch concl" id="conclusiones"><div class="w">
-<h2>Lo que nos dicen estos seis</h2>
+<h2 id="conT">Lo que nos dicen estos seis</h2>
 <ol id="concl"></ol>
 </div></section>
 
@@ -204,11 +204,13 @@ const LOOK=[{f:0,skin:'#c98e66',hair:'#2b211c',g:'h'},{f:0,skin:'#e0b08b',hair:'
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=(x,d=0)=>x==null?'':Number(x).toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
+const PO=D.portada||{};
+if(PO.titulo){$('#tit').textContent=PO.titulo;$('#ent').textContent=PO.entrada;$('#grp').innerHTML=PO.metodo;$('#cmpT').textContent=PO.cara;$('#cmpS').textContent=PO.cara_sub;$('#conT').textContent=PO.conclusiones;document.title=PO.titulo}
 document.querySelectorAll('.umb').forEach(e=>e.textContent=D.umbral);
 document.querySelectorAll('.tt').forEach(e=>e.textContent=n(D.total));
 document.querySelectorAll('.cs').forEach(e=>e.textContent=D.casos);
 $('#lead').textContent='Los contamos con la encuesta de hogares de 2025 y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.';
-$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>6</b><span>grupos, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>entrevistados de la encuesta de hogares del DANE</span></div></div>`;
+$('#hero').innerHTML=`<div class="n1"><b>${n(D.total)}</b><span>dueños de pequeña empresa en Colombia, en un mes típico de 2025</span></div><div class="n2"><div><b>${n(D.total/D.independientes*100,2)} %</b><span>de los ${n(D.independientes/1e6,1)} millones de patrones e independientes del país</span></div><div><b>${D.grupos.length}</b><span>${PO.unidad||'grupos'}, cada uno con su persona tipo</span></div><div><b>${D.casos}</b><span>entrevistados de la encuesta de hogares del DANE</span></div></div>`;
 $('#cvt').textContent=`${n(D.precision.cv,1)} % (podrían ser entre ${n(D.precision.inf)} y ${n(D.precision.sup)})`;
 $('#pocos').textContent=`En un mes típico de 2025 había en Colombia unos ${n(D.independientes/1e6,1)} millones de patrones y trabajadores independientes. Solo ${n(D.total)} (el ${n(D.total/D.independientes*100,2)} %) tienen un negocio del tamaño de una pequeña empresa. Los demás venden menos o no reportan ventas.`;
 
@@ -287,7 +289,7 @@ const tarjetas=(g,i)=>{
   b:`<h3>Cómo vive</h3>${key}<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>${pregunta(V(g,'Edad'),5)}${pregunta(V(g,'Sexo'),2)}${pregunta(V(g,'Nivel educativo'),5)}${pregunta(V(g,'Estado civil'),4)}${pregunta(V(g,'Parentesco'),3)}${pregunta(V(g,'Personas en el hogar'),5)}${pregunta(ten,4)}${pregunta(tip,2)}${pregunta(est,5)}${pregunta(V(g,'Dónde nació'),3)}${pregunta(V(g,'Impuesto de vehículo'),2)}
   <div class="q"><h4>Trabajo sin pago</h4><p>La semana pasada, ¿hizo alguna de estas tareas sin que le pagaran? Cada barra es el porcentaje del grupo que dijo sí.</p>${g.nopago.map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>
   <div class="q"><h4>Segundo trabajo</h4><p>Además de su negocio, ¿tenía la semana pasada otro trabajo?</p><p class="dom"><b>${n(g.segundo)} %</b> sí tiene otro trabajo</p></div>`},
- {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:23px">Las tres preguntas en que más se diferencia de los otros cinco grupos</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
+ {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:23px">Las tres preguntas en que más se diferencia de ${D.grupos.length===6?'los otros cinco grupos':'los otros '+(D.grupos.length===3?'dos segmentos':(D.grupos.length-1)+' grupos')}</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
   b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
  {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p><div class="facts"><div><b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b><span>Rango probable. Margen de error ${n(g.precision.cv,0)} %: ${nivel(g.precision.cv)}.</span></div></div>
   <div class="facts"><div><b>${n(g.por_ventas)} personas</b><span>están aquí por lo que vende su empresa</span></div><div><b>${n(g.por_ganancia)} personas</b><span>están aquí por lo que ganan, porque no reportaron ventas</span></div></div>`,
@@ -295,10 +297,10 @@ const tarjetas=(g,i)=>{
  ];
 };
 
-$('#ml').innerHTML=`<li><a href="#metodo"><span><b>Cómo se hizo</b><small>Qué cuenta como pequeña empresa y cómo leer las cifras</small></span></a></li>`+D.grupos.map((g,i)=>`<li><a href="#grupo-${g.id}">${retrato(i)}<span><b>${esc(g.persona_nombre)}</b><small>${esc(g.nombre)} · ${n(g.personas)} personas</small></span></a></li>`).join('')+`<li><a href="#comparar"><span><b>Los seis, cara a cara</b><small>Seis datos para comparar a los grupos</small></span></a></li><li><a href="#conclusiones"><span><b>Lo que nos dicen estos seis</b><small>Conclusiones</small></span></a></li>`;
+$('#ml').innerHTML=`<li><a href="#metodo"><span><b>Cómo se hizo</b><small>Qué cuenta como pequeña empresa y cómo leer las cifras</small></span></a></li>`+D.grupos.map((g,i)=>`<li><a href="#grupo-${g.id}">${retrato(i)}<span><b>${esc(g.persona_nombre)}</b><small>${esc(g.nombre)} · ${n(g.personas)} personas</small></span></a></li>`).join('')+`<li><a href="#comparar"><span><b>${esc(PO.cara||'Los seis, cara a cara')}</b><small>${esc(PO.cara_sub||'Seis datos para comparar a los grupos')}</small></span></a></li><li><a href="#conclusiones"><span><b>${esc(PO.conclusiones||'Lo que nos dicen estos seis')}</b><small>Conclusiones</small></span></a></li>`;
 $('#cast').innerHTML=D.grupos.map((g,i)=>`<a href="#grupo-${g.id}" style="flex:${Math.sqrt(g.personas)} 1 0">${retrato(i)}<b>${esc(g.persona_nombre)}</b><span class="mut">${n(g.personas)} personas</span></a>`).join('');
 $('#caps').innerHTML=D.grupos.map((g,i)=>`<section class="band ch" id="grupo-${g.id}" style="--c:${C[i].c};--c2:${C[i].c2};--on:${C[i].on}"><div class="w">
- <div class="chh"><div><span class="tag" style="background:${C[i].c};color:${C[i].on}">Grupo ${g.id} de 6 · ${esc(g.persona_nombre)}</span><h2>${esc(g.nombre)}</h2><p style="font-size:18px;margin-top:12px">${esc(g.resumen)}</p></div>
+ <div class="chh"><div><span class="tag" style="background:${C[i].c};color:${C[i].on}">${PO.unidad1||"Grupo"} ${g.id} de ${D.grupos.length} · ${esc(g.persona_nombre)}</span><h2>${esc(g.nombre)}</h2><p style="font-size:18px;margin-top:12px">${esc(g.resumen)}</p></div>
  <div class="kf"><div><b>${n(g.personas)}</b><span>personas (promedio mensual de 2025)</span></div><div><b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa</span></div><div><b>${g.casos}</b><span>entrevistados</span></div></div></div>
  <div class="deck" id="d${g.id}" tabindex="-1">${tarjetas(g,i).map((t,j)=>`<div class="card" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(g.persona_nombre)}, ${esc(t.t)}: voltear"><div class="in"><div class="fr" style="background:${C[i].c}">${t.a}<span class="turn">Clic o toque para voltear</span></div><div class="bk" aria-hidden="true"><div class="sc">${t.b}</div><div class="ft"><span>Desliza para ver más</span><button class="lee" data-g="${i}">Leer completo</button></div></div></div></div>`).join('')}</div>
  <div class="nav"><button data-all="${g.id}">Voltear todas</button><span class="mv"><button data-mv="${g.id}" data-d="-1">Anterior</button><span class="pos" id="p${g.id}" aria-live="polite">1 de 6</span><button data-mv="${g.id}" data-d="1">Siguiente</button></span></div>
@@ -337,8 +339,9 @@ const M=[
  ['Son mujeres','% del grupo.',g=>fila(g,'Sexo','Mujer'),totalDe('Sexo','Mujer'),v=>`${n(v)} %`,'mujeres'],
  ['Pagó impuesto de renta en el último año','% del grupo.',g=>fila(g,'Impuesto de renta','Sí'),totalDe('Impuesto de renta','Sí'),v=>`${n(v)} %`,'renta'],
  ['Vive en arriendo','% del grupo.',g=>fila(g,'Tenencia','En arriendo'),totalDe('Tenencia','En arriendo'),v=>`${n(v)} %`,'arriendo'],
+ ['Cotiza a pensión','% del grupo.',g=>fila(g,'Pensión','Sí'),totalDe('Pensión','Sí'),v=>`${n(v)} %`,'pension'],
  ['Se independizó para montar su empresa','% del grupo que da ese motivo.',g=>fila(g,'Por qué','Empezó su empresa o negocio'),totalDe('Por qué','Empezó su empresa o negocio'),v=>`${n(v)} %`,'empezo']];
-$('#cmp').innerHTML=M.map(([t,u,f,tot,fmt,k])=>{const vals=D.grupos.map(f),mx=Math.max(...vals,tot||0,1);
+$('#cmp').innerHTML=M.filter(m=>m[5] in D.compara).map(([t,u,f,tot,fmt,k])=>{const vals=D.grupos.map(f),mx=Math.max(...vals,tot||0,1);
  return `<div><h3>${t}</h3><p class="rd">${esc(D.compara[k]||'')} ${u} Total: ${fmt(tot)}.</p>${D.grupos.map((g,i)=>`<div class="cr" title="${esc(g.nombre)}: ${fmt(vals[i])}"><span>${esc(g.persona_nombre)}</span><span class="t"><span class="f" style="width:${vals[i]/mx*100}%;background:${C[i].c}"></span>${tot!=null?`<span class="k" style="left:calc(${tot/mx*100}% - 1px)"></span>`:''}</span><span class="v">${fmt(vals[i])}</span></div>`).join('')}</div>`}).join('');
 $('#concl').innerHTML=D.conclusiones.map(x=>`<li>${esc(x)}</li>`).join('');
 }

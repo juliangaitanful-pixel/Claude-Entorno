@@ -1,10 +1,14 @@
 """Para cada grupo natural: cada variable de la agrupación (ordenada por cuánto pesa en separar
 el grupo del resto) y sus 5 categorías más comunes, con % del grupo, casos y % en el total."""
 import sys
+import os
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+# PREFIJO=segmentos_v2 en el entorno genera la versión 2 (3 segmentos por reglas) sin tocar la 1.
+PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agrupar_pequena import SALIDA, armar_base  # noqa: E402
@@ -122,8 +126,8 @@ def categorias(d, lab):
 def main():
     d = armar_base()
     d["w"] = d["FEX_C18"] / 12
-    d["grupo"] = pd.read_csv(SALIDA / "grupos_naturales_personas.csv")["grupo_natural"].values
-    pesos = pd.read_csv(SALIDA / "grupos_naturales_pesos_variables.csv")
+    d["grupo"] = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].values
+    pesos = pd.read_csv(SALIDA / f"{PREFIJO}_pesos_variables.csv")
     cat = categorias(d, etiquetas())
     tot = d["w"].sum()
     filas = []
@@ -143,7 +147,7 @@ def main():
                               "categoria": categoria, "casos": int(r["casos"]), "personas_mes": round(r["personas"]),
                               "pct_grupo": round(r["pct_grupo"], 1), "pct_total": round(r["pct_total"], 1)})
     out = pd.DataFrame(filas)
-    out.to_csv(SALIDA / "grupos_naturales_distribucion.csv", index=False)
+    out.to_csv(SALIDA / f"{PREFIJO}_distribucion.csv", index=False)
     return out
 
 

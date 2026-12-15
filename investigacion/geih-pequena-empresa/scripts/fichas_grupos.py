@@ -1,10 +1,14 @@
 """Ficha de cada grupo natural: variables que más lo separan del resto, rango de ingresos
 y la persona más representativa (el medoide: el caso real más parecido a todos los de su grupo)."""
 import sys
+import os
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+# PREFIJO=segmentos_v2 en el entorno genera la versión 2 (3 segmentos por reglas) sin tocar la 1.
+PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agrupar_pequena import SALIDA, armar_base, variables  # noqa: E402
@@ -27,7 +31,7 @@ def pctl(x, w, q):
 
 def main():
     d = armar_base()
-    g = pd.read_csv(SALIDA / "grupos_naturales_personas.csv")["grupo_natural"].to_numpy()
+    g = pd.read_csv(SALIDA / f"{PREFIJO}_personas.csv")["grupo_natural"].to_numpy()
     w = (d["FEX_C18"] / 12).to_numpy()
     num, binv = variables(d)
     dists = {}
@@ -69,15 +73,15 @@ def main():
         })
     fichas = pd.DataFrame(filas).round(1)
     pesos = pd.DataFrame(pesos).round(3).sort_values(["grupo", "peso"], ascending=[True, False])
-    fichas.to_csv(SALIDA / "grupos_naturales_fichas.csv", index=False)
-    pesos.to_csv(SALIDA / "grupos_naturales_pesos_variables.csv", index=False)
+    fichas.to_csv(SALIDA / f"{PREFIJO}_fichas.csv", index=False)
+    pesos.to_csv(SALIDA / f"{PREFIJO}_pesos_variables.csv", index=False)
     cols = ["P6040", "P3271", "P3042", "RAMA4D_R4", "OFICIO_C8", "P6765", "P6880", "P1801S1", "P3069",
             "P6426", "P6800", "P3048", "P1879", "DPTO", "CLASE", "P6070", "P6050", "P6008", "P4005",
             "P4030S1A1", "P5090", "P3367", "P3371", "P3373", "P6920", "P6100", "ganancia_anual",
             "ventas_anuales", "P5222S7", "P5222S4", "P7500S1", "P7500S2"]
     med = d.iloc[fichas["medoide_fila"]][[c for c in cols if c in d]]
     med.insert(0, "grupo", fichas["grupo"].values)
-    med.to_csv(SALIDA / "grupos_naturales_persona_tipo.csv", index=False)
+    med.to_csv(SALIDA / f"{PREFIJO}_persona_tipo.csv", index=False)
     print(fichas.to_string())
     for k in sorted(set(g)):
         print(f"\n== Grupo {k}"); print(pesos[pesos.grupo == k].head(10).to_string(index=False))

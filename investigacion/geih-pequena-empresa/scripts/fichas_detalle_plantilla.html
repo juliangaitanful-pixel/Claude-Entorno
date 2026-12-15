@@ -116,7 +116,7 @@ const rango=g=>{
 const ficha=g=>{
   const V=g.variables;
   return `<section class="band"><div class="in">
-  <p class="small">Grupo ${g.id} de 6</p><h2>${esc(g.nombre)}</h2><p class="lead">${esc(g.resumen)}</p>
+  <p class="small">${(D.portada&&D.portada.unidad1)||"Grupo"} ${g.id} de ${D.grupos.length}</p><h2>${esc(g.nombre)}</h2><p class="lead">${esc(g.resumen)}</p>
   <div class="figs"><div><b>${n(g.personas)}</b><span>personas al mes · ${n(g.pct,1)} % del total</span></div><div><b>${g.casos}</b><span>casos de la encuesta</span></div><div><b>${n(g.ganancia.mediana,0)} M</b><span>ganancia mediana al mes</span></div><div><b>${n(g.ventas.mediana,0)} M</b><span>ventas medianas al mes (${g.ventas.casos} casos)</span></div><div><b>${n(g.margen.mediana,1)} %</b><span>margen mediano (${g.margen.casos} casos)</span></div></div>
   <div class="two"><div class="per"><h3>Persona tipo: ${esc(g.persona_nombre)}</h3><p class="small">Armada con la respuesta de la mayoría en cada pregunta. Nombre inventado.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
   <div><h3 style="margin-top:0">Ingresos, millones de pesos al mes</h3>${rango(g)}

@@ -167,3 +167,22 @@ ingresos (ganancia, ventas y margen), cada pregunta de la agrupación con su pes
 actividad (CIIU), oficio (CIUO), ciudad, tamaño del sitio de trabajo, segundo trabajo y trabajo sin pago,
 y advertencias. Regla: si una respuesta reúne el 65 % o más del grupo se dice sola; si no, van las 5 principales.
 Se regeneran con `scripts/fichas_html.py` (textos en `scripts/fichas_textos.py`).
+
+## Versión 2: tres segmentos por reglas
+
+Con 192 entrevistados, el tamaño de los seis grupos naturales tiene un margen de error (coeficiente de
+variación) de 24 % a 42 %. Ni con k-medoides de 2 o 3 grupos baja de 18-28 %, y esas fronteras no se
+explican con una regla. La versión 2 separa a todos con dos preguntas, sin cruces (MECE):
+
+| Segmento | Regla | Entrevistados | Personas al mes | Margen de error |
+|---|---|---|---|---|
+| 1. Fernando | Con empleados, en industria, construcción o agro | 63 | 6.350 | 23,1 % |
+| 2. Mauricio | Con empleados, en comercio o servicios | 81 | 4.684 | 19,5 % |
+| 3. Ricardo | Trabaja solo, sin empleados | 48 | 4.207 | 24,7 % |
+| Total | | 192 | 15.242 | 13,2 % |
+
+La actividad se muestra a dos dígitos de la CIIU (menos detalle, más entrevistados por cifra). Para
+regenerar: `python3 scripts/segmentar_v2.py` y luego, con `PREFIJO=segmentos_v2`, los scripts
+`fichas_grupos.py`, `margen_grupos.py`, `distribucion_grupos.py` y `vida_y_actividad_grupos.py`; al final
+`PREFIJO=segmentos_v2 TEXTOS=fichas_textos_v2 FICHAS_DIR=fichas-v2 ACTIVIDAD=division python3 scripts/fichas_html.py`.
+Sale en `fichas-v2/`. La versión 1 (`fichas/`) no cambia.
