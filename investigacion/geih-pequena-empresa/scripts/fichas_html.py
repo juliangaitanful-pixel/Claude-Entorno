@@ -140,6 +140,7 @@ def main():
             "por_ventas": int(round(sub.loc[sub.grupo.str.startswith("A"), "w"].sum())),
             "por_ganancia": int(round(sub.loc[sub.grupo.str.startswith("C"), "w"].sum())),
             "casos_por_ganancia": int(sub.grupo.str.startswith("C").sum()),
+            "por_ventas_patron": int(round(sub.loc[sub.grupo.str.startswith("A") & (sub.posicion == "Patrón o empleador"), "w"].sum())),
             "ganancia": {k: float(f[f"ganancia_mes_{k}"]) for k in ["min", "p10", "mediana", "p90", "max"]},
             "ventas": {"casos": int(f.casos_con_ventas), **{k: float(f[f"ventas_mes_{k}"]) for k in ["min", "mediana", "max"]}},
             "margen": {"casos": int(m.casos_con_ambas), **{k: float(m[f"margen_{k}"]) for k in ["p25", "mediana", "p75"]}},
@@ -197,7 +198,8 @@ def markdown(datos):
     for g in datos["grupos"]:
         L += ["", f"## Grupo {g['id']}. {g['nombre']}", "",
               f"**{fmt(g['personas'], 0)} personas al mes · {g['casos']} casos · {fmt(g['pct'])} % del total.** {g['resumen']}", "",
-              f"Entran por ventas (Decreto 957): {fmt(g['por_ventas'], 0)} personas. Entran por ganancia, sin ventas reportadas: {fmt(g['por_ganancia'], 0)} ({g['casos_por_ganancia']} {'caso' if g['casos_por_ganancia'] == 1 else 'casos'}).", "",
+              (f"Todos entran por lo que vende su empresa (Decreto 957); el {fmt(g['por_ventas_patron'] / g['por_ventas'] * 100, 0)} % son patrones, dueños de la empresa." if g['por_ganancia'] == 0 else
+               f"Entran por lo que vende su empresa (Decreto 957): {fmt(g['por_ventas'] / g['personas'] * 100, 0)} % ({fmt(g['por_ventas'], 0)} personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: {fmt(g['por_ganancia'] / g['personas'] * 100, 0)} % ({fmt(g['por_ganancia'], 0)} personas, {g['casos_por_ganancia']} {'caso' if g['casos_por_ganancia'] == 1 else 'casos'})."), "",
               f"### Persona tipo: {g['persona_nombre']} (nombre inventado, armado con lo que tiene la mayoría)", ""]
         L += [f"- {p}" for p in g["persona"]]
         gn, v, m = g["ganancia"], g["ventas"], g["margen"]

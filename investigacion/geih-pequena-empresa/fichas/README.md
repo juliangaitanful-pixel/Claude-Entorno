@@ -17,7 +17,7 @@
 
 **4.618 personas al mes · 62 casos · 28,2 % del total.** Dueños de empresas con empleados, sobre todo fábricas y obras de construcción, que llevan muchos años en el negocio y ya tienen casa e inmuebles. 8 de cada 10 pagan impuesto de renta.
 
-Entran por ventas (Decreto 957): 4.541 personas. Entran por ganancia, sin ventas reportadas: 77 (1 caso).
+Entran por lo que vende su empresa (Decreto 957): 98 % (4.541 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 2 % (77 personas, 1 caso).
 
 ### Persona tipo: Hernán (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -146,7 +146,7 @@ Tiene un segundo trabajo (P7040): 4,8 %.
 
 **3.181 personas al mes · 41 casos · 19,4 % del total.** Dueños de empresas de servicios y comercio con empleados, nacidos en la ciudad donde trabajan, que viven en apartamento arrendado y no tienen finca raíz. Es el grupo con más personas que ganan más de 40 millones de pesos al mes (28 %).
 
-Entran por ventas (Decreto 957): 2.905 personas. Entran por ganancia, sin ventas reportadas: 276 (4 casos).
+Entran por lo que vende su empresa (Decreto 957): 91 % (2.905 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 9 % (276 personas, 4 casos).
 
 ### Persona tipo: Andrés (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -275,7 +275,7 @@ Tiene un segundo trabajo (P7040): 2,6 %.
 
 **3.443 personas al mes · 28 casos · 21,0 % del total.** Profesionales independientes que trabajan solos, cobran por honorarios y deciden ellos mismos su trabajo. No tienen un establecimiento con empleados: los contamos aquí porque ganan tanto como el dueño de una pequeña empresa, aunque casi ninguno reporta ventas (2 de 28).
 
-Entran por ventas (Decreto 957): 181 personas. Entran por ganancia, sin ventas reportadas: 3.261 (26 casos).
+Entran por lo que vende su empresa (Decreto 957): 5 % (181 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 95 % (3.261 personas, 26 casos).
 
 ### Persona tipo: Carlos (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -404,7 +404,7 @@ Tiene un segundo trabajo (P7040): 23,8 %.
 
 **2.271 personas al mes · 20 casos · 13,8 % del total.** Personas que fundaron su propia empresa (fábricas, obras y algo de agro), con vivienda propia pagada y tarjeta de crédito, que hoy se llevan poco del negocio frente a lo que este vende.
 
-Entran por ventas (Decreto 957): 2.271 personas. Entran por ganancia, sin ventas reportadas: 0 (0 casos).
+Todos entran por lo que vende su empresa (Decreto 957); el 100 % son patrones, dueños de la empresa.
 
 ### Persona tipo: Jorge (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -533,7 +533,7 @@ Tiene un segundo trabajo (P7040): 5,3 %.
 
 **1.686 personas al mes · 31 casos · 10,3 % del total.** Comerciantes, muchos solos, que mueven mucha plata (mayoristas, plazas de mercado, venta ambulante) pero viven en estrato 1 o 2, casi no pagan renta (10 %), pocos cotizan a pensión (27 %) y no usan tarjeta ni crédito (78 %).
 
-Entran por ventas (Decreto 957): 594 personas. Entran por ganancia, sin ventas reportadas: 1.091 (17 casos).
+Entran por lo que vende su empresa (Decreto 957): 35 % (594 personas). Entran por lo que ganan, porque trabajan por su cuenta sin ventas que reportar: 65 % (1.091 personas, 17 casos).
 
 ### Persona tipo: Álvaro (nombre inventado, armado con lo que tiene la mayoría)
 
@@ -661,7 +661,7 @@ Tiene un segundo trabajo (P7040): 0,0 %.
 
 **1.204 personas al mes · 20 casos · 7,3 % del total.** Mujeres de 30 a 39 años, con universidad o especialización, que fundaron hace poco su negocio, casi siempre con socios, y están pagando su vivienda.
 
-Entran por ventas (Decreto 957): 1.204 personas. Entran por ganancia, sin ventas reportadas: 0 (0 casos).
+Todos entran por lo que vende su empresa (Decreto 957); el 98 % son patrones, dueños de la empresa.
 
 ### Persona tipo: Laura (nombre inventado, armado con lo que tiene la mayoría)
 
