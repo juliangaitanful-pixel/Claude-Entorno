@@ -148,7 +148,7 @@ def main():
             "ciudad": ctx("Área metropolitana (AREA, 0 = fuera de las 23 ciudades)", AREA, 6),
             "sitio": ctx("Personas en el sitio de trabajo (P3069)", P3069, 6),
             "segundo": float(y[(y.variable == "Tiene segundo trabajo (P7040)") & (y.categoria == "1")].pct_grupo.sum()),
-            "nopago": nopago,
+            "nopago": sorted(nopago, key=lambda r: -r["pct"]),
             "precision": precision(sub),
             "extras": con_total(extras[str(g)]) if extras else {},
         })

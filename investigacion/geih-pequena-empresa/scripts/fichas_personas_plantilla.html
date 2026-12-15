@@ -201,6 +201,10 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <script>
 {
 const D=/*DATOS*/null;
+/* Toda lista de respuestas va de mayor a menor porcentaje, también las de rangos (edad, años, ganancia, cuartos) */
+(function ordena(o){if(Array.isArray(o)){o.forEach(ordena);return}if(!o||typeof o!=='object')return;
+ for(const k in o){const v=o[k];if(['filas','ciudad','nopago','actividad','oficio'].includes(k)&&Array.isArray(v)&&v.every(x=>x&&typeof x.pct==='number'))v.sort((a,b)=>b.pct-a.pct);ordena(v)}})(D);
+
 const C=[{c:'#257de0',on:'#fff',c2:'#1a62b5'},{c:'#f47230',on:'#141414',c2:'#c2501a'},{c:'#00b894',on:'#0c1f1a',c2:'#008a6f'},{c:'#f2a600',on:'#1d1600',c2:'#a87300'},{c:'#ee7fac',on:'#2a0c18',c2:'#c2457a'},{c:'#6a4ce2',on:'#fff',c2:'#5638c8'}];
 const LOOK=[{f:0,skin:'#c98e66',hair:'#2b211c',g:'h'},{f:0,skin:'#e0b08b',hair:'#3a2a20',g:'j'},{f:0,skin:'#b57a52',hair:'#1f1a17',g:'g'},{f:0,skin:'#d9a27c',hair:'#c9c4bd',g:'v'},{f:0,skin:'#a86c45',hair:'#221a14',g:'c'},{f:1,skin:'#e2b48f',hair:'#4a2c1c',g:'m'}];
 const $=s=>document.querySelector(s);
@@ -352,8 +356,8 @@ const tarjetas=(g,i)=>{
   ${conMargen?`<div><b>De cada 100 pesos que vende, le quedan unos ${n(g.margen.mediana)}</b><span>Margen de ganancia mediano.</span></div>`:''}</div>`,
   b:`<h3>Cuánto gana y qué tiene</h3><p style="font-size:14px">Ganancia de la persona al mes, en millones de pesos. Es lo que dice que se ganó, no la utilidad contable de la empresa.</p>
   <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
-  <div class="rl"><span>Mediana (el del medio)</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>El que menos y el que más</span><b>${n(G.min,1)} y ${n(G.max,1)}</b></div>
-  ${conVentas?`<p style="font-size:14px">Ventas de la empresa: de ${n(g.ventas.min)} a ${n(g.ventas.max)} millones al mes (${g.ventas.casos} entrevistados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} entrevistados las reportan; no alcanza para dar una cifra.</p>`}
+  <div class="rl"><span>El que más gana</span><b>${n(G.max,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>Mediana (el del medio)</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b><span>El que menos gana</span><b>${n(G.min,1)}</b></div>
+  ${conVentas?`<p style="font-size:14px">Ventas de la empresa: la que más vende, ${n(g.ventas.max)} millones al mes; la que menos, ${n(g.ventas.min)} (${g.ventas.casos} entrevistados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} entrevistados las reportan; no alcanza para dar una cifra.</p>`}
   ${conMargen?`<p style="font-size:14px">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}
   ${key}${ord([['Impuesto de renta',3],['Propietario',2],['Arriendos',4],['Intereses',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]))}`},
  {t:'Bancos y protección',a:`<span class="lbl">Bancos y protección</span>${front([

@@ -130,8 +130,8 @@ Tiene un segundo trabajo (P7040): 4,8 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 45,2 % | 56,5 % | 5,0 |
-| Lavar o planchar ropa | 12,1 % | 20,1 % | 2,6 |
 | Limpiar la casa | 24,1 % | 40,7 % | 4,3 |
+| Lavar o planchar ropa | 12,1 % | 20,1 % | 2,6 |
 | Cuidar niños menores de 5 | 6,9 % | 13,2 % | 23,5 |
 | Ayudar con tareas escolares | 3,4 % | 8,7 % | 6,6 |
 
@@ -258,8 +258,8 @@ Tiene un segundo trabajo (P7040): 2,6 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 61,0 % | 56,5 % | 6,1 |
-| Lavar o planchar ropa | 33,2 % | 20,1 % | 3,0 |
 | Limpiar la casa | 40,4 % | 40,7 % | 3,8 |
+| Lavar o planchar ropa | 33,2 % | 20,1 % | 3,0 |
 | Cuidar niños menores de 5 | 14,9 % | 13,2 % | 24,2 |
 | Ayudar con tareas escolares | 3,9 % | 8,7 % | 7,0 |
 | Trabajo comunitario | 0,6 % | 0,1 % |  |
@@ -387,9 +387,9 @@ Tiene un segundo trabajo (P7040): 23,8 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 55,2 % | 56,5 % | 5,3 |
-| Lavar o planchar ropa | 12,3 % | 20,1 % | 3,3 |
 | Limpiar la casa | 40,4 % | 40,7 % | 3,3 |
 | Cuidar niños menores de 5 | 18,3 % | 13,2 % | 15,7 |
+| Lavar o planchar ropa | 12,3 % | 20,1 % | 3,3 |
 | Ayudar con tareas escolares | 4,7 % | 8,7 % | 3,7 |
 
 ### Lo que todavía no me convence
@@ -515,11 +515,11 @@ Tiene un segundo trabajo (P7040): 5,3 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 94,9 % | 56,5 % | 4,5 |
-| Lavar o planchar ropa | 20,6 % | 20,1 % | 1,4 |
 | Limpiar la casa | 66,2 % | 40,7 % | 4,5 |
+| Lavar o planchar ropa | 20,6 % | 20,1 % | 1,4 |
 | Cuidar niños menores de 5 | 18,9 % | 13,2 % | 21,0 |
-| Cuidar enfermos o adultos mayores | 0,3 % | 0,0 % | 14,0 |
 | Ayudar con tareas escolares | 18,9 % | 8,7 % | 2,0 |
+| Cuidar enfermos o adultos mayores | 0,3 % | 0,0 % | 14,0 |
 
 ### Lo que todavía no me convence
 
@@ -644,8 +644,8 @@ Tiene un segundo trabajo (P7040): 0,0 %.
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
 | Cocinar en su hogar | 41,7 % | 56,5 % | 12,5 |
-| Lavar o planchar ropa | 33,0 % | 20,1 % | 4,3 |
 | Limpiar la casa | 35,7 % | 40,7 % | 8,9 |
+| Lavar o planchar ropa | 33,0 % | 20,1 % | 4,3 |
 | Cuidar niños menores de 5 | 9,4 % | 13,2 % | 45,1 |
 | Ayudar con tareas escolares | 7,5 % | 8,7 % | 7,0 |
 
@@ -773,12 +773,12 @@ Tiene un segundo trabajo (P7040): 0,8 %.
 
 | Trabajo sin pago la semana pasada | % del grupo | % del total | Horas a la semana |
 |---|---|---|---|
-| Cocinar en su hogar | 40,5 % | 56,5 % | 7,0 |
-| Lavar o planchar ropa | 19,2 % | 20,1 % | 2,5 |
 | Limpiar la casa | 64,6 % | 40,7 % | 4,7 |
-| Cuidar niños menores de 5 | 13,4 % | 13,2 % | 105,0 |
+| Cocinar en su hogar | 40,5 % | 56,5 % | 7,0 |
 | Ayudar con tareas escolares | 35,8 % | 8,7 % | 9,8 |
 | Voluntariado | 34,9 % | 2,6 % |  |
+| Lavar o planchar ropa | 19,2 % | 20,1 % | 2,5 |
+| Cuidar niños menores de 5 | 13,4 % | 13,2 % | 105,0 |
 
 ### Lo que todavía no me convence
 
