@@ -252,10 +252,52 @@ const frag=k=>k<=2?`<span class="frag">dato frágil: ${caso(k)}</span>`:'';
 const V=(g,s)=>g.variables.find(v=>v.nombre.startsWith(s));
 const fila=(g,s,cat,campo='pct')=>{const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);return f?f[campo]:0};
 const bar=r=>`<div class="r" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}"><span>${esc(r.cat)}${r.casos!=null&&r.casos!==''&&r.casos<=2?` <span class="mut">(${caso(r.casos)})</span>`:''}</span><span class="v">${n(r.pct)} %</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot)}% - 1px)"></span>`:''}</span></div>`;
+/* Cada respuesta como frase: "81 % pagó impuesto de renta", "68 % vive en casa" */
+const lc=t=>t.charAt(0).toLowerCase()+t.slice(1);
+const SN=(si,no,ns='no sabe')=>c=>c==='Sí'?si:c==='No'?no:c==='No sabe'?ns:c==='Sin dato'?'no respondió esta pregunta':`respondió "${lc(c)}"`;
+const FR=[
+ ['Posición',c=>empFr(c)],
+ ['Sector',c=>'está en '+(SECT[c]||lc(c))],
+ ['Forma de trabajo',c=>c==='Tiene un negocio'?'tiene un negocio':c.startsWith('Por honorarios')?'trabaja por honorarios o prestación de servicios':c.startsWith('En su oficio')?'trabaja en su oficio (plomero, taxista…)':`respondió "${lc(c)}"`],
+ ['Dónde trabaja',c=>c==='Otro'?'trabaja en otro sitio':c==='De puerta en puerta'?'trabaja de puerta en puerta':c.startsWith('En ')?'trabaja '+lc(c):'trabaja en un '+lc(c)],
+ ['Registro mercantil',SN('tiene registro mercantil','no tiene registro mercantil')],
+ ['Quién decide',c=>({'Usted':'decide él mismo qué vender','Usted y sus socios':'decide con sus socios qué vender','Su cliente o proveedor':'deja que decida su cliente o proveedor','Quien lo contrató':'deja que decida quien lo contrató'})[c]||`respondió "${lc(c)}"`],
+ ['Por qué es independiente',c=>`respondió "${lc(c)}"`],
+ ['Años en el negocio',c=>c.startsWith('Menos')||c.startsWith('Más')?`lleva ${lc(c).replace(' años','')} años en el negocio`:`lleva de ${c} años en el negocio`],
+ ['Horas',c=>c.startsWith('Menos')||c.startsWith('Más')?`trabaja ${lc(c)} horas a la semana`:`trabaja de ${c} horas a la semana`],
+ ['Ganancia',c=>c==='Sin dato'?'no dijo cuánto gana':c.startsWith('Menos')||c.includes('o más')?`gana ${lc(c)} de pesos al mes`:`gana de ${c} de pesos al mes`],
+ ['Sexo',c=>c==='Hombre'?'es hombre':'es mujer'],
+ ['Edad',c=>c.startsWith('Menos')?`tiene ${lc(c)} años`:c.includes('o más')?`tiene ${c} años`:`tiene de ${c} años`],
+ ['Nivel educativo',c=>`su mayor nivel de estudio es ${lc(c)}`],
+ ['Estado civil',c=>c.startsWith('Unión libre')?'vive en '+lc(c):c==='Viudo(a)'?'es viudo(a)':'está '+lc(c)],
+ ['Parentesco',c=>c.startsWith('Es ')?lc(c):'es '+lc(c)+(c.includes('jefe')?'':' del jefe(a) del hogar')],
+ ['Personas en el hogar',c=>c==='1'?'vive solo(a)':`vive en un hogar de ${c} personas`],
+ ['Departamento',c=>'vive en '+c],
+ ['Dónde nació',c=>'nació '+lc(c)],
+ ['Tipo de vivienda',c=>'vive en '+lc(c)],
+ ['Estrato',c=>'vive en '+lc(c)],
+ ['Tenencia',c=>TEN[c]||`respondió "${lc(c)}"`],
+ ['Salud',c=>({'Contributivo (EPS)':'está en el régimen contributivo (EPS)','Subsidiado':'está en el régimen subsidiado','Especial':'está en un régimen especial','Sin dato':'no respondió esta pregunta'})[c]||`respondió "${lc(c)}"`],
+ ['Pensión',c=>c==='Sí'?'cotiza a pensión':c==='No'?'no cotiza a pensión':c==='Ya es pensionado'?'ya está pensionado':`respondió "${lc(c)}"`],
+ ['Productos financieros del hogar',c=>({'Ninguno de los dos':'no tiene tarjeta de crédito ni crédito de vivienda','Solo tarjeta de crédito':'tiene solo tarjeta de crédito','Solo crédito de vivienda':'tiene solo crédito de vivienda','Tarjeta de crédito y crédito de vivienda':'tiene tarjeta de crédito y crédito de vivienda'})[c]||'usa '+lc(c)],
+ ['Arriendos',c=>({'No recibe':'no recibe arriendos ni pensión','Arriendos':'recibe arriendos','Pensión':'recibe pensión','Arriendos y pensión':'recibe arriendos y pensión'})[c]||`respondió "${lc(c)}"`],
+ ['Intereses',SN('recibe intereses o dividendos','no recibe intereses ni dividendos')],
+ ['Propietario',SN('es dueño de inmuebles','no es dueño de inmuebles')],
+ ['Dueño de inmuebles',SN('es dueño de inmuebles','no es dueño de inmuebles')],
+ ['Impuesto de vehículo',SN('pagó impuesto de vehículo','no pagó impuesto de vehículo')],
+ ['Impuesto de renta',SN('pagó impuesto de renta','no pagó impuesto de renta')],
+ ['Cómo se reconoce',c=>c==='Ninguno de esos grupos'?'no se reconoce en ningún grupo étnico':'se reconoce como '+lc(c)],
+ ['Riesgos laborales',SN('está afiliado a una ARL','no está afiliado a una ARL')],
+ ['Caja de compensación',SN('está afiliado a una caja de compensación','no está afiliado a una caja de compensación')],
+ ['Lleva contabilidad',SN('lleva contabilidad','no lleva contabilidad')],
+ ['Cambiaría su negocio',SN('sí lo cambiaría por un empleo','no cambiaría su negocio por un empleo')],
+ ['Cuartos de la vivienda',c=>`tiene ${c} cuartos en su vivienda`],
+ ['Cuartos para dormir',c=>c==='1'?'duerme en 1 cuarto':`tiene ${c} cuartos para dormir`]];
+const frase=(v,c)=>{const r=FR.find(([k])=>v.nombre.startsWith(k));return r?r[1](c):c==='Sí'?'respondió que sí':c==='No'?'respondió que no':`respondió "${lc(c)}"`};
 const respuesta=(v,max=5)=>{if(!v)return'';const f=v.filas[0];
- return v.dominante?`<p class="dom"><b>${n(f.pct)} %</b> ${esc(f.cat)} <span class="mut">(en el total: ${n(f.tot)} %)</span></p>`
+ return v.dominante?`<p class="dom"><b>${n(f.pct)} %</b> ${esc(frase(v,f.cat))} <span class="mut">(en el total: ${n(f.tot)} %)</span></p>`
   :v.filas.slice(0,max).map(x=>bar({...x,casos:null})).join('')+(v.otros>=1?bar({cat:'Otras respuestas',pct:v.otros,tot:null}):'');};
-const corta=v=>{const f=v.filas[0];return v.dominante?`${n(f.pct)} %: ${f.cat}`:v.filas.slice(0,2).map(x=>`${n(x.pct)} %: ${x.cat}`).join(' · ')};
+const corta=v=>{const f=v.filas[0];return v.dominante?`${n(f.pct)} % ${frase(v,f.cat)}`:v.filas.slice(0,2).map(x=>`${n(x.pct)} % ${frase(v,x.cat)}`).join(' · ')};
 const pregunta=(v,max,conPeso)=>v?`<div class="q"><h4>${esc(nom(v.nombre))}${conPeso?`<span class="str">${fuerza(v.peso)}</span>`:''}</h4><p>${esc(preg(v.pregunta))}</p>${respuesta(v,max)}</div>`:'';
 const key=`<p class="key"><i></i> % del grupo <u></u> % en el total</p>`;
 const alt=(v,fmt=c=>c.toLowerCase())=>v.dominante||!v.filas[1]?'':`<p class="alt">Otro ${n(v.filas[1].pct)} %: ${esc(fmt(v.filas[1].cat))}.</p>`;
@@ -305,7 +347,7 @@ const tarjetas=(g,i)=>{
   ${key}${ord([['Impuesto de renta',3],['Propietario',2],['Arriendos',4],['Intereses',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]))}`},
  {t:'Cómo vive',a:`<span class="lbl">Su casa y su ciudad</span><div class="big">${n(ten.filas[0].pct)} %</div><p class="say">${esc(TEN[ten.filas[0].cat]||ten.filas[0].cat)}</p>${alt(ten,c=>TEN[c]||c)}
   <div class="facts"><div><b>${n(tip.filas[0].pct)} % vive en ${esc(tip.filas[0].cat.toLowerCase())}</b><span>${n(est.filas[0].pct)} % en ${esc(est.filas[0].cat.toLowerCase())}${est.dominante?'':`; otro ${n(est.filas[1].pct)} % en ${esc(est.filas[1].cat.toLowerCase())}`}</span></div>
-  <div><b>${n(ciu.pct)} % vive en ${esc(ciu.cat)}</b><span>es la zona más común del grupo ${frag(ciu.casos)}</span></div>
+  <div><b>${n(ciu.pct)} % vive en ${esc(ciu.cat.startsWith('Otras')?'otras ciudades o zonas rurales':ciu.cat)}</b><span>es la zona más común del grupo ${frag(ciu.casos)}</span></div>
   ${g.extras.arriendo?`<div><b>Su vivienda vale unos ${mill(g.extras.arriendo.mediana)} al mes en arriendo</b><span>${n(g.extras.cuartos.mediana)} cuartos, ${n(g.extras.dormitorios.mediana)} para dormir (medianas)</span></div>`:''}</div>`,
   b:`<h3>Cómo vive</h3>${key}${ord([
   [kv({filas:g.ciudad}),`<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
