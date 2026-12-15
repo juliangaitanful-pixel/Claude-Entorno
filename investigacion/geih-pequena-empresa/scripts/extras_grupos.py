@@ -11,6 +11,7 @@ diccionario de datos del DANE, GEIH 2025, catálogo 853 de microdatos):
          producción, comercio o servicios)
   P3058S1-S5  cuánto pagó el mes anterior para el funcionamiento del negocio: salarios u honorarios;
          insumos o mercancía; arriendo del local; servicios básicos; transporte, mantenimiento y alquiler de equipos
+  P6915  en caso de enfermedad, cómo cubriría los costos médicos (una sola respuesta)
   P1805  si le ofrecieran un empleo asalariado ganando lo mismo y con prestaciones, ¿aceptaría?
 
 Salida: resultados/{PREFIJO}_extras.json
@@ -27,7 +28,7 @@ PREFIJO = os.environ.get("PREFIJO", "grupos_naturales")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agrupar_pequena import CRUDO, LLAVE_P, SALIDA  # noqa: E402
 
-COLS = {"caracteristicas": ["P6080"], "ocupados": ["P6990", "P9450", "P6775", "P1805", "P3056", "P3057"] + [f"P3058S{i}" for i in range(1, 6)],
+COLS = {"caracteristicas": ["P6080"], "ocupados": ["P6990", "P9450", "P6775", "P1805", "P6915", "P3056", "P3057"] + [f"P3058S{i}" for i in range(1, 6)],
         "hogar": ["P5090", "P5000", "P5010", "P5130", "P5140"] + [f"P5222S{i}" for i in range(1, 11)]}
 
 SI_NO = {1: "Sí", 2: "No", 9: "No sabe"}
@@ -39,6 +40,10 @@ PREGUNTAS = {
     "caja": ("Caja de compensación familiar", "¿Está afiliado a una caja de compensación familiar?", "P9450", SI_NO),
     "contabilidad": ("Lleva contabilidad", "¿El negocio lleva contabilidad (balance general y estado de pérdidas y ganancias cada año) o un libro de registro diario de operaciones? Solo se pregunta a quien tiene negocio.", "P6775",
                      {1: "Sí", 2: "No", 3: "No aplica", 4: "No sabe", 9: "No sabe"}),
+    "enfermedad": ("Si se enferma, cómo cubriría los gastos", "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.", "P6915",
+                   {1: "Por la EPS, como cotizante", 2: "Por el régimen subsidiado", 3: "Como beneficiario de otro afiliado", 4: "Con sus ahorros",
+                    5: "Con ayuda de hijos o familiares", 6: "Con otro seguro o cubrimiento (prepagada, póliza)", 7: "Pidiendo prestado",
+                    8: "Vendiendo su vivienda o bienes", 9: "Empeñando bienes del hogar", 10: "No lo ha pensado", 11: "No tiene recursos", 12: "Otro"}),
     "asalariado": ("Cambiaría su negocio por un empleo", "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?", "P1805", {1: "Sí", 2: "No"}),
 }
 PRODUCTOS = {1: "Cuenta corriente", 2: "Cuenta de ahorros", 3: "CDT", 4: "Préstamo para compra de vivienda",

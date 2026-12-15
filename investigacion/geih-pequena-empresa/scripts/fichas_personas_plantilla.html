@@ -205,6 +205,7 @@ details ul{padding-left:20px;max-width:75ch}details li{margin:8px 0}
 .kpi b{display:block;font-size:46px;line-height:1;font-weight:800;color:var(--c2);font-variant-numeric:tabular-nums}
 .kpi span{display:block;font-size:16px;line-height:1.35;color:var(--mut);margin-top:8px}
 .t3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.t3 .wide{grid-column:1/-1}
 .c2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
 .dq{margin-top:16px}.dq h4{margin:0;font-size:17px}.dq>p{font-size:14px;color:var(--mut);margin:0 0 4px;max-width:none}
 .dr{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:16px;margin:8px 0}
@@ -276,7 +277,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <div><h3>Son muy pocos</h3>
 <p id="pocos"></p>
 <h3 style="margin-top:20px">Cómo leer las tarjetas</h3>
-<p>Cada persona tiene siete tarjetas. Por delante va lo principal; con un clic o un toque se voltea y muestra el detalle. Si el reverso es largo, el botón "Leer completo" lo abre en grande.</p>
+<p>Cada persona tiene ocho tarjetas. Por delante va lo principal; con un clic o un toque se voltea y muestra el detalle. Si el reverso es largo, el botón "Leer completo" lo abre en grande.</p>
 <p>Si una respuesta reúne el <span class="umb"></span> % o más del grupo, se dice sola. Si no, se muestran las respuestas principales en barras. La rayita negra de cada barra marca el mismo porcentaje en el total de las <span class="tt"></span> personas, para ver si el grupo está por encima o por debajo.</p></div>
 </div>
 <details id="metodo"><summary>Cómo se hizo, en palabras simples</summary>
@@ -499,14 +500,17 @@ const tarjetas=(g,i)=>{
   ${conVentas?`<p style="font-size:14px">Ventas de la empresa: la que más vende, ${n(g.ventas.max)} millones al mes; la que menos, ${n(g.ventas.min)} (${g.ventas.casos} encuestados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} encuestados las reportan; no alcanza para dar una cifra.</p>`}
   ${conMargen?`<p style="font-size:14px">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}
   ${key}${ord([['Impuesto de renta',3],['Propietario',2],['Arriendos',4],['Intereses',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]))}`},
- {t:'Bancos y protección',a:`<span class="lbl">Bancos y protección</span>${(()=>{const pen=fila(g,'Pensión','Ya es pensionado');const its=[
+ {t:'Bancos y crédito',a:`<span class="lbl">Bancos y crédito</span>${(()=>{const pr=X(g,'productos');if(!pr)return'';const CT={'Cuenta de ahorros':'cuenta de ahorros','Tarjeta de crédito':'tarjeta de crédito','Cuenta corriente':'cuenta corriente','CDT':'CDT','Préstamo para compra de vivienda':'crédito de vivienda','Préstamo para compra de vehículo':'crédito de vehículo','Préstamo de libre inversión':'crédito de libre inversión'};
+   const its=pr.filas.filter(f=>CT[f.cat]).sort((a,b)=>b.pct-a.pct);const [h,...r]=its;
+   return `<div class="big">${n(h.pct)} %</div><p class="say">tiene ${CT[h.cat]} en su hogar</p><div class="rg">${r.slice(0,4).map(x=>fRing(x.pct,CT[x.cat])).join('')}</div><p class="alt" style="margin-top:10px">Productos que usa él o alguien de su hogar.</p>`})()}`,
+  b:`<h3>Bancos y crédito</h3>${key}${multiX(X(g,'productos'))}`},
+ {t:'Salud y protección',a:`<span class="lbl">Salud y protección</span>${(()=>{const pen=fila(g,'Pensión','Ya es pensionado'),en=X(g,'enfermedad');const its=[
    {p:fila(g,'Pensión','Sí'),s:'cotiza a pensión',c:'cotiza a pensión',sub:pen>=1?`Otro ${n(pen)} % ya está pensionado.`:''},
-   {p:pctX(g,'productos','Tarjeta de crédito'),s:'tiene tarjeta de crédito en su hogar',c:'tarjeta de crédito'},
-   {p:pctX(g,'productos','Cuenta de ahorros'),s:'tiene cuenta de ahorros en su hogar',c:'cuenta de ahorros'},
    {p:pctX(g,'arl','Sí'),s:'está afiliado a una ARL',c:'afiliado a una ARL'},
-   {p:pctX(g,'caja','Sí'),s:'está afiliado a una caja de compensación',c:'caja de compensación'}].filter(x=>x.p!=null&&!isNaN(x.p)).sort((a,b)=>b.p-a.p);
-   const [h,...r]=its;return `<div class="big">${n(h.p)} %</div><p class="say">${esc(h.s)}</p>${h.sub?`<p class="alt">${h.sub}</p>`:''}<div class="rg">${r.map(x=>fRing(x.p,x.c)).join('')}</div>${pen>=1&&h.c!=='cotiza a pensión'?`<p class="alt" style="margin-top:8px">Otro ${n(pen)} % ya está pensionado.</p>`:''}`})()}`,
-  b:`<h3>Bancos y protección</h3>${key}${ord([[kv(X(g,'productos')),multiX(X(g,'productos'))],[kv(V(g,'Pensión')),pregunta(V(g,'Pensión'),3)],[kv(V(g,'Salud')),pregunta(V(g,'Salud'),3)],[kv(X(g,'arl')),preguntaX(X(g,'arl'),3)],[kv(X(g,'caja')),preguntaX(X(g,'caja'),3)]])}`},
+   {p:pctX(g,'caja','Sí'),s:'está afiliado a una caja de compensación',c:'caja de compensación'},
+   {p:fila(g,'Salud','Contributivo (EPS)'),s:'está en salud contributiva (EPS)',c:'salud contributiva (EPS)'}].filter(x=>x.p!=null&&!isNaN(x.p)).sort((a,b)=>b.p-a.p);
+   const [h,...r]=its,e0=en&&en.filas[0];return `<div class="big">${n(h.p)} %</div><p class="say">${esc(h.s)}</p><div class="rg">${r.map(x=>fRing(x.p,x.c)).join('')}</div>${e0?`<p class="alt" style="margin-top:10px">Si se enferma, el ${n(e0.pct)} % lo cubriría ${lc(e0.cat)}.</p>`:''}`})()}`,
+  b:`<h3>Salud y protección</h3>${key}${ord([[kv(V(g,'Salud')),pregunta(V(g,'Salud'),3)],[kv(X(g,'enfermedad')),preguntaX(X(g,'enfermedad'),6)],[kv(V(g,'Pensión')),pregunta(V(g,'Pensión'),3)],[kv(X(g,'arl')),preguntaX(X(g,'arl'),3)],[kv(X(g,'caja')),preguntaX(X(g,'caja'),3)]])}<p style="font-size:13px;color:var(--mut);margin-top:12px">La encuesta no pregunta por seguros de vida ni por otros seguros privados (del carro, la casa o el negocio). La ARL es un seguro obligatorio de riesgos laborales. La única otra pista es quien diría que cubriría una enfermedad «con otro seguro o cubrimiento», como medicina prepagada o una póliza de salud.</p>`},
  {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p><div class="facts"><div><b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b><span>Rango probable. Margen de error ${n(g.precision.cv,0)} %: ${nivel(g.precision.cv)}.</span></div></div>
   <div class="facts ent">${entrada(g)}</div>`,
   b:`<h3>Cautelas</h3><ul class="warn">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
@@ -566,12 +570,16 @@ const tablero=(g,i)=>{
    <div class="rl" style="max-width:480px"><span>El que más gana</span><b>${n(G.max,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>Mediana</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b></div>
    ${dBars('Cuánto se lleva al mes','Ganancia declarada, millones de pesos',gan&&gan.filas,5)}
    ${conMargen?`<p style="font-size:14px;max-width:none">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}</div>
-  <div class="pn"><span class="lbl2">Bancos y protección</span>${LB(5)}
-   ${dRings([[fila(g,'Pensión','Sí'),'cotiza a pensión',fila(g,'Pensión','Sí','tot')],[fila(g,'Impuesto de renta','Sí'),'pagó impuesto de renta',fila(g,'Impuesto de renta','Sí','tot')],[pctX(g,'arl','Sí'),'está afiliado a una ARL',totX('arl','Sí')],[pctX(g,'caja','Sí'),'está afiliado a una caja de compensación',totX('caja','Sí')]])}
-   ${prod?dBars('Productos financieros de su hogar','Puede tener varios.',prod.filas.filter(f=>f.pct>=0.5),7):''}</div>
+  <div class="pn"><span class="lbl2">Bancos y crédito</span>${LB(5)}
+   ${prod?dBars('Productos financieros de su hogar','Los que usa él o alguien de su hogar. Puede tener varios.',prod.filas.filter(f=>f.pct>=0.5),9):''}
+   ${dRings([[fila(g,'Impuesto de renta','Sí'),'pagó impuesto de renta',fila(g,'Impuesto de renta','Sí','tot')]])}</div>
+  <div class="pn wide"><span class="lbl2">Salud y protección</span>${LB(6)}
+   <div class="c2"><div>${dRings([[fila(g,'Pensión','Sí'),'cotiza a pensión',fila(g,'Pensión','Sí','tot')],[pctX(g,'arl','Sí'),'está afiliado a una ARL',totX('arl','Sí')],[pctX(g,'caja','Sí'),'está afiliado a una caja de compensación',totX('caja','Sí')],[fila(g,'Salud','Contributivo (EPS)'),'está en salud contributiva (EPS)',fila(g,'Salud','Contributivo (EPS)','tot')]])}</div>
+   <div>${X(g,'enfermedad')?dBars('Si se enferma, cómo cubriría los gastos','En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Una sola respuesta.',X(g,'enfermedad').filas,6):''}${dBars('Régimen de salud',null,(V(g,'Salud')||{}).filas,3)}</div></div>
+   <p style="font-size:14px;color:var(--mut);max-width:none;margin-top:12px">La encuesta no pregunta por seguros de vida ni por otros seguros privados (del carro, la casa o el negocio). La ARL es un seguro obligatorio de riesgos laborales; la única otra pista es «con otro seguro o cubrimiento» en la pregunta de cómo cubriría una enfermedad.</p></div>
  </div>
  <div class="t4">
-  <div class="pn"><span class="lbl2">¿Qué tan sólido es este retrato?</span>${LB(6)}<div class="bign" style="margin-top:8px">${n(g.personas)}</div><p style="max-width:none">personas en un mes típico de 2025, según el DANE. <b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b>: margen de error ${n(g.precision.cv,0)} %, ${nivel(g.precision.cv)}.</p><div class="facts ent">${entrada(g)}</div></div>
+  <div class="pn"><span class="lbl2">¿Qué tan sólido es este retrato?</span>${LB(7)}<div class="bign" style="margin-top:8px">${n(g.personas)}</div><p style="max-width:none">personas en un mes típico de 2025, según el DANE. <b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b>: margen de error ${n(g.precision.cv,0)} %, ${nivel(g.precision.cv)}.</p><div class="facts ent">${entrada(g)}</div></div>
   <div class="pn"><span class="lbl2">Cautelas</span><ul class="warn" style="padding-left:18px">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
  </div>
  <details class="todo"><summary>Ver todas las respuestas de ${esc(g.persona_nombre)} (lo mismo que el reverso de las tarjetas)</summary><div class="cols">${tarjetas(g,i).map(t=>`<div>${t.b}</div>`).join('')}</div></details>

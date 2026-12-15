@@ -68,6 +68,33 @@
     }
    ]
   },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 62,
+   "filas": [
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 89.8,
+     "casos": 56
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 5.1,
+     "casos": 2
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 4.9,
+     "casos": 3
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 0.1,
+     "casos": 1
+    }
+   ]
+  },
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
@@ -339,6 +366,33 @@
     }
    ]
   },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 41,
+   "filas": [
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 75.3,
+     "casos": 32
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 11.2,
+     "casos": 3
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 7.9,
+     "casos": 3
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 5.6,
+     "casos": 3
+    }
+   ]
+  },
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
@@ -596,6 +650,38 @@
     {
      "cat": "Sí",
      "pct": 100.0,
+     "casos": 2
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 28,
+   "filas": [
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 71.9,
+     "casos": 21
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 12.2,
+     "casos": 3
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 11.8,
+     "casos": 1
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 2.2,
+     "casos": 1
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 1.9,
      "casos": 2
     }
    ]
@@ -863,6 +949,23 @@
      "cat": "No",
      "pct": 28.0,
      "casos": 2
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 20,
+   "filas": [
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 83.5,
+     "casos": 19
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 16.5,
+     "casos": 1
     }
    ]
   },
@@ -1134,6 +1237,38 @@
      "cat": "No",
      "pct": 42.9,
      "casos": 4
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 31,
+   "filas": [
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 29.8,
+     "casos": 6
+    },
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 26.1,
+     "casos": 14
+    },
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 25.2,
+     "casos": 7
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 12.9,
+     "casos": 3
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 5.9,
+     "casos": 1
     }
    ]
   },
@@ -1413,6 +1548,28 @@
     }
    ]
   },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 20,
+   "filas": [
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 53.9,
+     "casos": 18
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 34.9,
+     "casos": 1
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 11.2,
+     "casos": 1
+    }
+   ]
+  },
   "asalariado": {
    "nombre": "Cambiaría su negocio por un empleo",
    "pregunta": "Si le ofrecieran un empleo como asalariado en el que ganara lo mismo que hoy, pero con prestaciones, ¿lo aceptaría?",
@@ -1686,6 +1843,43 @@
      "cat": "No",
      "pct": 15.4,
      "casos": 11
+    }
+   ]
+  },
+  "enfermedad": {
+   "nombre": "Si se enferma, cómo cubriría los gastos",
+   "pregunta": "En caso de enfermedad, ¿cómo cubriría los costos médicos y los medicamentos? Da una sola respuesta.",
+   "responden": 202,
+   "filas": [
+    {
+     "cat": "Por la EPS, como cotizante",
+     "pct": 73.2,
+     "casos": 160
+    },
+    {
+     "cat": "Con sus ahorros",
+     "pct": 9.3,
+     "casos": 10
+    },
+    {
+     "cat": "Como beneficiario de otro afiliado",
+     "pct": 7.8,
+     "casos": 13
+    },
+    {
+     "cat": "Con otro seguro o cubrimiento (prepagada, póliza)",
+     "pct": 6.7,
+     "casos": 10
+    },
+    {
+     "cat": "Por el régimen subsidiado",
+     "pct": 2.6,
+     "casos": 7
+    },
+    {
+     "cat": "No lo ha pensado",
+     "pct": 0.4,
+     "casos": 2
     }
    ]
   },
