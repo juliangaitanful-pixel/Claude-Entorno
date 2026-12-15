@@ -205,6 +205,21 @@ details ul{padding-left:20px;max-width:75ch}details li{margin:8px 0}
 .c2{grid-template-columns:minmax(0,1fr)}
 .bign{font-size:46px}
 }
+/* Barra inferior de escritorio: una carita por persona para saltar a su sección */
+#dock{display:none}
+@media(min-width:1100px){
+body{padding-bottom:96px}
+#dock{display:flex;position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;gap:6px;padding:8px 14px;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--rule);border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+#dock a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;padding:2px 8px;border-radius:14px}
+#dock a svg{width:46px;height:46px;display:block;border-radius:50%;transition:transform .15s}
+#dock a:hover svg,#dock a:focus-visible svg{transform:translateY(-3px)}
+#dock a b{font-size:12px;font-weight:600;line-height:1;padding:3px 9px;border-radius:999px;background:var(--trk);color:var(--ink)}
+#dock a.on b{background:var(--c);color:var(--on)}
+#dock a.on svg{outline:3px solid var(--c);outline-offset:2px}
+#dock .sep{width:1px;background:var(--rule);margin:6px 4px}
+#dock a.tx{justify-content:center;font-size:13px;font-weight:600;color:var(--ink)}
+}
+@media(min-width:1100px) and (prefers-reduced-motion:reduce){#dock a svg{transition:none}}
 footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 </style>
 </head>
@@ -262,6 +277,7 @@ footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 <p><a href="detalle.html">Ver todas las cifras en tablas</a></p>
 </div></footer>
 
+<nav id="dock" aria-label="Ir a cada persona"></nav>
 <div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hojat"><div><div class="sc" id="hojac"></div><div class="ft"><button id="hojax">Cerrar</button></div></div></div>
 
 <script>
@@ -515,6 +531,11 @@ $('#caps').innerHTML=D.grupos.map((g,i)=>`<section class="band ch" id="grupo-${g
  ${tablero(g,i)}
  </div></section>`).join('');
 
+/* Barra inferior (solo escritorio): carita y nombre de cada persona; marca en la que se está */
+$('#dock').innerHTML=`<a class="tx" href="#inicio">Inicio</a><span class="sep"></span>`+D.grupos.map((g,i)=>`<a href="#grupo-${g.id}" style="--c:${C[i].c};--on:${C[i].on}" aria-label="Ir a ${esc(g.persona_nombre)}">${retrato(i,false)}<b>${esc(g.persona_nombre)}</b></a>`).join('')+`<span class="sep"></span><a class="tx" href="#comparar">Cara a cara</a>`;
+if('IntersectionObserver' in window){const da=[...document.querySelectorAll('#dock a[href^="#grupo-"]')];
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){da.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}}),{rootMargin:'-45% 0px -50% 0px'});
+ document.querySelectorAll('#caps > section, #comparar, #inicio').forEach(x=>io.observe(x))}
 const voltear=(c,on)=>{on=on??!c.classList.contains('on');c.classList.toggle('on',on);c.setAttribute('aria-pressed',on);c.querySelector('.bk').setAttribute('aria-hidden',!on);c.querySelector('.fr').setAttribute('aria-hidden',on)};
 document.querySelectorAll('.card').forEach(c=>{
  c.addEventListener('click',e=>{if(e.target.closest('button,a'))return;voltear(c)});
