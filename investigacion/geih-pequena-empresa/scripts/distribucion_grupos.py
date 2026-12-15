@@ -15,6 +15,7 @@ from agrupar_pequena import SALIDA, armar_base  # noqa: E402
 
 BASE = Path(__file__).resolve().parents[1]
 CIIU2 = {1: "Agricultura y ganadería", 2: "Silvicultura", 3: "Pesca", 8: "Otras minas y canteras",
+         7: "Minerales metalíferos", 38: "Recolección y tratamiento de desechos", 50: "Transporte acuático", 53: "Correo y mensajería",
          10: "Alimentos", 11: "Bebidas", 13: "Textiles", 14: "Confección de prendas", 15: "Cuero y calzado",
          16: "Madera", 17: "Papel", 18: "Impresión", 20: "Químicos", 22: "Caucho y plástico",
          23: "Minerales no metálicos", 25: "Productos metálicos", 28: "Maquinaria", 31: "Muebles",
@@ -99,7 +100,7 @@ def categorias(d, lab):
     c["antig"] = rangos(d["P6426"] / 12, [0, 3, 6, 11, 21, 31, 200], ["Menos de 3 años", "3 a 5", "6 a 10", "11 a 20", "21 a 30", "Más de 30"])
     c["horas"] = rangos(d["P6800"], [0, 30, 41, 49, 61, 200], ["Menos de 30", "30 a 40", "41 a 48", "49 a 60", "Más de 60"])
     g = d["ganancia_anual"] / 12 / 1e6
-    if PREFIJO == "micro":  # en la microempresa casi todos ganan menos de 5 millones: rangos más finos
+    if PREFIJO.startswith("micro"):  # en la microempresa casi todos ganan menos de 5 millones: rangos más finos
         c["gan"] = rangos(g, [-1e9, 0.5, 1, 2, 3, 5, 1e9], ["Menos de medio millón", "0,5 a 1 millón", "1 a 2 millones", "2 a 3 millones", "3 a 5 millones", "5 millones o más"])
     else:
         c["gan"] = rangos(g, [-1e9, 5, 10, 20, 40, 1e9], ["Menos de 5 millones", "5 a 10 millones", "10 a 20 millones", "20 a 40 millones", "40 millones o más"])

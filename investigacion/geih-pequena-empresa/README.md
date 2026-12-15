@@ -225,3 +225,26 @@ Los nombres de actividad y oficio vienen de la CIIU Rev. 4 A.C. 2022 y la CIUO-0
 gasta de cada 100 que vende) salen de las mismas personas: las que reportan ventas y gastos. En la micro, comparar a
 todos los que venden (incluidas las fincas, que reportan ventas del año en P3059) con solo los que gastan hacía ver
 gastos mayores que las ventas. En la pequeña la tabla pierde 5 encuestados (de 154 a 149).
+
+### Microempresa, versión 2: siete segmentos por dónde trabaja
+
+En la versión 1 de la micro, ocho de las 30 preguntas casi no varían (renta, pensión, empleados, crédito…) y la
+agrupación terminó juntando a la gente por su hogar y su vivienda: en un mismo grupo cabían el albañil y la
+peluquera. La versión 2 (`fichas-micro-v2/`, `scripts/segmentar_micro_v2.py`) separa a todos con una regla,
+sin cruces (MECE), según P6880 («¿Dónde realiza principalmente su trabajo?»). Quien trabaja en otras viviendas
+o en una obra se parte en construcción (CIIU 41 a 43, o en obra) y servicios en casas de otros.
+
+| Segmento | Persona | Encuestados | Personas al mes | % | Margen de error | Le queda al mes (mediana) |
+|---|---|---|---|---|---|---|
+| 1. Trabaja en su casa | Gloria | 30.589 | 1.826.811 | 25,3 % | 1,0 % | 600 mil |
+| 2. En el campo (y minas) | Ramiro | 13.041 | 1.352.780 | 18,7 % | 1,3 % | 600 mil |
+| 3. En un local o kiosco | Fabián | 17.753 | 1.124.654 | 15,5 % | 1,4 % | 1,5 millones |
+| 4. En la calle o de puerta en puerta | Édgar | 16.921 | 954.228 | 13,2 % | 1,5 % | 700 mil |
+| 5. En un vehículo | Jhon | 15.902 | 850.976 | 11,8 % | 1,4 % | 1 millón |
+| 6. Servicios en casas de otros | Luz Marina | 12.063 | 638.128 | 8,8 % | 1,6 % | 600 mil |
+| 7. Construcción, donde el cliente | Orlando | 8.305 | 486.489 | 6,7 % | 2,0 % | 1,1 millones |
+
+Para regenerar: `python3 scripts/segmentar_micro_v2.py` y luego, con `UNIVERSO=micro_2025_personas.csv PREFIJO=micro_v2`,
+`fichas_grupos.py`, `margen_grupos.py`, `distribucion_grupos.py`, `vida_y_actividad_grupos.py`, `extras_grupos.py` y
+`TEXTOS=fichas_textos_micro_v2 FICHAS_DIR=fichas-micro-v2 ACTIVIDAD=division python3 scripts/fichas_html.py`.
+La versión 1 de la micro (`fichas-micro/`) no cambia.

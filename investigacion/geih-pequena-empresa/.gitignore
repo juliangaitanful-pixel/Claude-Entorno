@@ -3,3 +3,4 @@ __pycache__/
 # Universo micro por persona (unos 30 MB cada uno): se regeneran desde los datos crudos
 resultados/micro_2025_personas.csv
 resultados/micro_personas.csv
+resultados/micro_v2_personas.csv
