@@ -340,11 +340,11 @@ Margen de ganancia sobre ventas (2 casos con ambos datos): mediana 6,2 %, la mit
 | | % del grupo | Casos |
 |---|---|---|
 | 6422 · Cooperativas financieras | 16,1 % | 1 |
-| 7112 ·  | 14,5 % | 2 |
+| 7112 · Ingeniería y consultoría técnica | 14,5 % | 2 |
 | 8030 · Investigación privada (detectives) | 13,1 % | 1 |
 | 7490 · Otras actividades profesionales y técnicas | 11,8 % | 1 |
 | 9609 · Otros servicios personales | 11,0 % | 2 |
-| 6910 ·  | 6,4 % | 3 |
+| 6910 · Actividades jurídicas (abogados) | 6,4 % | 3 |
 | 6820 · Inmobiliaria por contrato o comisión | 5,9 % | 2 |
 | 9492 · Asociaciones políticas | 5,0 % | 1 |
 
@@ -353,11 +353,11 @@ Margen de ganancia sobre ventas (2 casos con ambos datos): mediana 6,2 %, la mit
 | | % del grupo | Casos |
 |---|---|---|
 | 3312 · Oficial de préstamos y créditos | 16,1 % | 1 |
-| 2153 ·  | 13,8 % | 1 |
+| 2153 · Ingeniero de telecomunicaciones | 13,8 % | 1 |
 | 2411 · Contador | 13,1 % | 2 |
 | 3119 · Técnico en ingeniería | 13,1 % | 1 |
 | 2634 · Psicólogo | 10,0 % | 1 |
-| 2611 ·  | 7,3 % | 4 |
+| 2611 · Abogado | 7,3 % | 4 |
 
 ### Dónde están: ciudad (AREA)
 
@@ -470,7 +470,7 @@ Margen de ganancia sobre ventas (20 casos con ambos datos): mediana 5,5 %, la mi
 | 1410 · Confección de prendas de vestir | 25,4 % | 2 |
 | 4290 · Otras obras de ingeniería civil | 19,0 % | 2 |
 | 113 · Cultivo de hortalizas, raíces y tubérculos | 16,5 % | 1 |
-| 3812 ·  | 6,4 % | 1 |
+| 3812 · Recolección de desechos peligrosos | 6,4 % | 1 |
 | 5619 · Otros expendios de comida | 5,8 % | 1 |
 | 3250 · Instrumentos médicos y odontológicos | 5,5 % | 1 |
 | 2593 · Cuchillería, herramientas y ferretería | 5,3 % | 1 |
@@ -601,7 +601,7 @@ Margen de ganancia sobre ventas (14 casos con ambos datos): mediana 0,8 %, la mi
 | 4512 · Comercio de vehículos usados | 7,9 % | 2 |
 | 4663 · Mayorista de materiales de construcción y ferretería | 7,7 % | 2 |
 | 3110 · Fabricación de muebles | 7,6 % | 1 |
-| 6910 ·  | 6,7 % | 2 |
+| 6910 · Actividades jurídicas (abogados) | 6,7 % | 2 |
 | 4724 · Venta al por menor de bebidas y tabaco | 6,0 % | 1 |
 | 4791 · Venta por internet | 5,1 % | 1 |
 
@@ -613,7 +613,7 @@ Margen de ganancia sobre ventas (14 casos con ambos datos): mediana 0,8 %, la mi
 | 5211 · Vendedor de puesto de mercado | 18,4 % | 1 |
 | 5221 · Comerciante de tienda | 8,4 % | 3 |
 | 7522 · Ebanista | 7,6 % | 1 |
-| 2611 ·  | 6,7 % | 2 |
+| 2611 · Abogado | 6,7 % | 2 |
 | 5164 · Cuidador de animales | 4,4 % | 1 |
 
 ### Dónde están: ciudad (AREA)
