@@ -104,6 +104,26 @@ details ul{padding-left:20px;max-width:75ch}details li{margin:8px 0}
 .facts b{display:block;font-size:21px;line-height:1.15}
 .facts span{font-size:14px;line-height:1.3;display:block}
 .facts.ent b{font-size:17px}
+.facts.fd{gap:8px}.facts.fd b{font-size:19px}.facts.fd span{font-size:13px}
+/* Gráficos pequeños en el frente de las tarjetas */
+.mb{position:relative;height:7px;border-radius:4px;background:rgba(255,255,255,.3);margin:6px 0 3px}
+.mb i{position:absolute;inset:0 auto 0 0;border-radius:0 4px 4px 0;background:currentColor}
+.mb u{position:absolute;top:-4px;width:6px;height:15px;background:var(--c);border:2px solid currentColor;border-radius:2px;transform:translateX(-3px)}
+.fstk{display:flex;height:16px;border-radius:4px;overflow:hidden;margin:6px 0 4px}
+.fstk span{height:100%;background:currentColor;border-right:2px solid var(--c)}
+.fstk span:last-child{border-right:0}
+.flg{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px;line-height:1.3}
+.flg i{display:inline-block;width:9px;height:9px;border-radius:2px;background:currentColor;margin-right:4px;vertical-align:0}
+.strip{position:relative;height:28px;margin:12px 0 2px}
+.strip .ax{position:absolute;left:0;right:0;top:12px;height:2px;background:currentColor;opacity:.35}
+.strip .bd{position:absolute;top:6px;height:14px;background:currentColor;opacity:.45;border-radius:4px}
+.strip .md{position:absolute;top:1px;width:5px;height:24px;background:currentColor;border-radius:2px;transform:translateX(-2.5px)}
+.stl{display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:1.3}.stl span:first-child,.stl span:last-child{white-space:nowrap}
+.rg{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;margin-top:12px;text-align:center}
+.rg svg{width:58px;height:58px;display:block;margin:0 auto 2px}
+.rg b{display:block;font-size:18px;line-height:1.1}
+.rg span{display:block;font-size:12px;line-height:1.25}
+@media(max-width:370px){.fr{padding:18px}.fr .facts b{font-size:19px}.fr .facts{gap:8px}}
 .facts span.frag,.frag{display:inline-block;width:auto;font-size:12px;font-weight:600;border:1.5px solid currentColor;border-radius:999px;padding:0 8px;margin-left:4px;vertical-align:2px}
 .bk ul{margin:4px 0;padding-left:18px}.bk li{margin:6px 0}
 .r{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:2px 10px;align-items:center;margin:6px 0;font-size:14px}
@@ -387,7 +407,11 @@ const corta=v=>{const f=v.filas[0];return v.dominante?`${n(f.pct)} % ${frase(v,f
 const pregunta=(v,max,conPeso)=>v?`<div class="q"><h4>${esc(nom(v.nombre))}${conPeso?`<span class="str">${fuerza(v.peso)}</span>`:''}</h4><p>${esc(preg(v.pregunta))}</p>${respuesta(v,max)}</div>`:'';
 const key=`<p class="key"><i></i> % del grupo <u></u> % en el total</p>`;
 const altT=(v,fmt=c=>c.toLowerCase())=>v.dominante||!v.filas[1]?'':`Otro ${n(v.filas[1].pct)} %: ${esc(fmt(v.filas[1].cat))}.`;
-const front=(its,tail='')=>{its=its.filter(x=>x&&x.p!=null&&!isNaN(x.p)).sort((a,b)=>b.p-a.p);const [h,...r]=its;return `<div class="big">${n(h.p)} %</div><p class="say">${esc(h.s)}</p>${h.sub?`<p class="alt">${h.sub}</p>`:''}<div class="facts">${r.map(x=>`<div><b>${n(x.p)} % ${esc(x.s)}</b>${x.sub?`<span>${x.sub}</span>`:''}</div>`).join('')}${tail}</div>`};
+const front=(its,tail='',lead='')=>{its=its.filter(x=>x&&x.p!=null&&!isNaN(x.p)).sort((a,b)=>b.p-a.p);const [h,...r]=its;return `<div class="big">${n(h.p)} %</div><p class="say">${esc(h.s)}</p>${h.sub?`<p class="alt">${h.sub}</p>`:''}${lead}<div class="facts">${r.map(x=>`<div><b>${n(x.p)} % ${esc(x.s)}</b>${x.sub?`<span>${x.sub}</span>`:''}</div>`).join('')}${tail}</div>`};
+const mbar=(p,t)=>`<div class="mb" aria-hidden="true"><i style="width:${Math.min(100,p)}%"></i>${t!=null?`<u style="left:${Math.min(100,t)}%"></u>`:''}</div>`;
+const fRing=(p,lab)=>{const r=23,L=2*Math.PI*r,v=Math.max(0,Math.min(100,p||0));return `<div><svg viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="${r}" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="9"/><circle cx="29" cy="29" r="${r}" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="${L*v/100} ${L}" transform="rotate(-90 29 29)"/></svg><b>${n(v)} %</b><span>${esc(lab)}</span></div>`};
+const TENC={'Propia y pagada':'Propia y pagada','En arriendo':'Arriendo','Propia, la están pagando':'La está pagando','Usufructo (prestada)':'Prestada'};
+const tenStk=v=>{if(!v)return'';const rs=v.filas.filter(r=>r.pct>=2),SHF=[1,.62,.4,.25,.15];return `<p class="alt" style="margin:12px 0 0;font-weight:600">Su vivienda</p><div class="fstk" role="img" aria-label="Su vivienda: ${rs.map(r=>`${TENC[r.cat]||r.cat} ${n(r.pct)} %`).join(', ')}">${rs.map((r,j)=>`<span style="width:${r.pct}%;opacity:${SHF[Math.min(j,4)]}"></span>`).join('')}</div><div class="flg">${rs.map((r,j)=>`<span><i style="opacity:${SHF[Math.min(j,4)]}"></i>${esc(TENC[r.cat]||r.cat)} ${n(r.pct)} %</span>`).join('')}</div>`};
 const alt=(v,fmt=c=>c.toLowerCase())=>v.dominante||!v.filas[1]?'':`<p class="alt">Otro ${n(v.filas[1].pct)} %: ${esc(fmt(v.filas[1].cat))}.</p>`;
 
 /* Preguntas adicionales (diccionario del DANE): mismas reglas de lectura que las demás */
@@ -416,13 +440,13 @@ const tarjetas=(g,i)=>{
  return [
  {t:'Quién es',a:`<span class="lbl">Persona tipo del grupo ${g.id}</span><div class="pt">${retrato(i,false)}</div><h3>${esc(g.persona_nombre)}</h3><p style="margin:2px 0 0;font-weight:600">${esc(g.nombre)}</p><p class="gch">${esc(g.gancho)}</p>`,
   b:`<h3>Quién es ${esc(g.persona_nombre)}</h3><p class="mut" style="font-size:13px">${esc(g.persona_nombre)} no existe: es un retrato armado con lo más frecuente en cada pregunta de su grupo. Entre paréntesis, qué porcentaje del grupo tiene ese rasgo.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${key}${multiX(X(g,'etnia'))}`},
- {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:18px;line-height:1.25">Las tres preguntas en que más se diferencia de ${D.grupos.length===6?'los otros cinco grupos':'los otros '+(D.grupos.length===3?'dos segmentos':(D.grupos.length-1)+' grupos')}</h3><div class="facts">${top3.slice().sort((a,b)=>b.filas[0].pct-a.filas[0].pct).map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
+ {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:18px;line-height:1.25">Las tres preguntas que más lo separan de los demás</h3><div class="facts fd">${top3.slice().sort((a,b)=>b.filas[0].pct-a.filas[0].pct).map(v=>`<div><b>${esc(corta(v))}</b>${mbar(v.filas[0].pct,v.filas[0].tot)}<span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div><p class="flg" style="margin-top:8px;display:block"><i style="background:var(--c);border:2px solid currentColor;width:6px;height:11px;vertical-align:-1px"></i>Raya: el total de dueños</p>`,
   b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
  {t:'Cómo vive',a:`<span class="lbl">Su casa y su ciudad</span>${front([
-   {p:ten.filas[0].pct,s:TEN[ten.filas[0].cat]||ten.filas[0].cat,sub:altT(ten,c=>TEN[c]||c)},
-   {p:tip.filas[0].pct,s:`vive en ${tip.filas[0].cat.toLowerCase()}`,sub:`${n(est.filas[0].pct)} % en ${esc(est.filas[0].cat.toLowerCase())}${est.dominante?'':`; otro ${n(est.filas[1].pct)} % en ${esc(est.filas[1].cat.toLowerCase())}`}`},
+   {p:tip.filas[0].pct,s:`vive en ${tip.filas[0].cat.toLowerCase()}`},
+   {p:est.filas[0].pct,s:`vive en ${est.filas[0].cat.toLowerCase()}`,sub:est.dominante||!est.filas[1]?'':`otro ${n(est.filas[1].pct)} % en ${esc(est.filas[1].cat.toLowerCase())}`},
    {p:ciu.pct,s:`vive en ${ciu.cat.startsWith('Otras')?'otras ciudades o zonas rurales':ciu.cat}`,sub:frag(ciu.casos)}],
-  g.extras.arriendo?`<div><b>Su vivienda vale unos ${mill(g.extras.arriendo.mediana)} al mes en arriendo</b><span>${n(g.extras.cuartos.mediana)} cuartos, ${n(g.extras.dormitorios.mediana)} para dormir (medianas)</span></div>`:'')}`,
+  g.extras.arriendo?`<div><b>Su vivienda vale unos ${mill(g.extras.arriendo.mediana)} al mes en arriendo</b></div>`:'',tenStk(ten))}`,
   b:`<h3>Cómo vive</h3>${key}${ord([
   [kv({filas:g.ciudad}),`<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>`],
   ...[['Edad',5],['Sexo',2],['Nivel educativo',5],['Estado civil',4],['Parentesco',3],['Personas en el hogar',5],['Tenencia',4],['Tipo de vivienda',2],['Estrato',5],['Dónde nació',3],['Impuesto de vehículo',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
@@ -441,6 +465,7 @@ const tarjetas=(g,i)=>{
   ...[['Forma de trabajo',3],['Dónde trabaja',4],['Horas',5],['Quién decide',3],['Por qué es independiente',4],['Años en el negocio',5],['Registro mercantil',3]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]),
   [kv(X(g,'asalariado')),preguntaX(X(g,'asalariado'),2)],[kv(X(g,'contabilidad')),preguntaX(X(g,'contabilidad'),3)]])}`},
  {t:'Cuánto gana',a:`<span class="lbl">Cuánto gana</span><div class="big sm">${n(G.mediana)} millones</div><p class="say">de pesos al mes se lleva el dueño típico del grupo</p><p class="alt">La mitad del grupo gana más y la otra mitad menos (mediana).</p>
+  ${(()=>{const M=Math.max(G.p90*1.15,1),q=x=>Math.min(100,x/M*100);return `<div class="strip" role="img" aria-label="8 de cada 10 ganan entre ${n(G.p10,1)} y ${n(G.p90,1)} millones al mes; la mediana es ${n(G.mediana,1)}"><span class="ax"></span><span class="bd" style="left:${q(G.p10)}%;width:${q(G.p90)-q(G.p10)}%"></span><span class="md" style="left:${q(G.mediana)}%"></span></div><div class="stl"><span>${n(G.p10,G.p10%1?1:0)} M</span><span>8 de cada 10 están aquí</span><span>${n(G.p90,G.p90%1?1:0)} M</span></div>`})()}
   <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${n(g.ventas.mediana)} millones al mes</b><span>Mediana; dato de ${g.ventas.casos} de los ${g.casos} entrevistados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${g.ventas.casos} de ${g.casos} entrevistados dijeron cuánto venden.</span></div>`}
   ${conMargen?`<div><b>De cada 100 pesos que vende, le quedan unos ${n(g.margen.mediana)}</b><span>Margen de ganancia mediano.</span></div>`:''}</div>`,
   b:`<h3>Cuánto gana y qué tiene</h3><p style="font-size:14px">Ganancia de la persona al mes, en millones de pesos. Es lo que dice que se ganó, no la utilidad contable de la empresa.</p>
@@ -449,12 +474,13 @@ const tarjetas=(g,i)=>{
   ${conVentas?`<p style="font-size:14px">Ventas de la empresa: la que más vende, ${n(g.ventas.max)} millones al mes; la que menos, ${n(g.ventas.min)} (${g.ventas.casos} entrevistados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} entrevistados las reportan; no alcanza para dar una cifra.</p>`}
   ${conMargen?`<p style="font-size:14px">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}
   ${key}${ord([['Impuesto de renta',3],['Propietario',2],['Arriendos',4],['Intereses',2]].map(([q,m])=>[kv(V(g,q)),pregunta(V(g,q),m)]))}`},
- {t:'Bancos y protección',a:`<span class="lbl">Bancos y protección</span>${front([
-   {p:fila(g,'Pensión','Sí'),s:'cotiza a pensión',sub:fila(g,'Pensión','Ya es pensionado')>=1?`Otro ${n(fila(g,'Pensión','Ya es pensionado'))} % ya está pensionado.`:''},
-   {p:pctX(g,'productos','Tarjeta de crédito'),s:'tiene tarjeta de crédito en su hogar'},
-   {p:pctX(g,'productos','Cuenta de ahorros'),s:'tiene cuenta de ahorros en su hogar'},
-   {p:pctX(g,'arl','Sí'),s:'está afiliado a una ARL'},
-   {p:pctX(g,'caja','Sí'),s:'está afiliado a una caja de compensación'}])}`,
+ {t:'Bancos y protección',a:`<span class="lbl">Bancos y protección</span>${(()=>{const pen=fila(g,'Pensión','Ya es pensionado');const its=[
+   {p:fila(g,'Pensión','Sí'),s:'cotiza a pensión',c:'cotiza a pensión',sub:pen>=1?`Otro ${n(pen)} % ya está pensionado.`:''},
+   {p:pctX(g,'productos','Tarjeta de crédito'),s:'tiene tarjeta de crédito en su hogar',c:'tarjeta de crédito'},
+   {p:pctX(g,'productos','Cuenta de ahorros'),s:'tiene cuenta de ahorros en su hogar',c:'cuenta de ahorros'},
+   {p:pctX(g,'arl','Sí'),s:'está afiliado a una ARL',c:'afiliado a una ARL'},
+   {p:pctX(g,'caja','Sí'),s:'está afiliado a una caja de compensación',c:'caja de compensación'}].filter(x=>x.p!=null&&!isNaN(x.p)).sort((a,b)=>b.p-a.p);
+   const [h,...r]=its;return `<div class="big">${n(h.p)} %</div><p class="say">${esc(h.s)}</p>${h.sub?`<p class="alt">${h.sub}</p>`:''}<div class="rg">${r.map(x=>fRing(x.p,x.c)).join('')}</div>${pen>=1&&h.c!=='cotiza a pensión'?`<p class="alt" style="margin-top:8px">Otro ${n(pen)} % ya está pensionado.</p>`:''}`})()}`,
   b:`<h3>Bancos y protección</h3>${key}${ord([[kv(X(g,'productos')),multiX(X(g,'productos'))],[kv(V(g,'Pensión')),pregunta(V(g,'Pensión'),3)],[kv(V(g,'Salud')),pregunta(V(g,'Salud'),3)],[kv(X(g,'arl')),preguntaX(X(g,'arl'),3)],[kv(X(g,'caja')),preguntaX(X(g,'caja'),3)]])}`},
  {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p><div class="facts"><div><b>Podrían ser entre ${n(g.precision.inf)} y ${n(g.precision.sup)}</b><span>Rango probable. Margen de error ${n(g.precision.cv,0)} %: ${nivel(g.precision.cv)}.</span></div></div>
   <div class="facts ent">${entrada(g)}</div>`,
