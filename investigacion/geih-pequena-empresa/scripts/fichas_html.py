@@ -10,7 +10,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fichas_textos import AREA, CIIU4, CIUO4, GRUPOS, P3069, PREGUNTAS  # noqa: E402
+from fichas_textos import AREA, CIIU4, CIUO4, COMPARA, CONCLUSIONES, GRUPOS, P3069, PREGUNTAS  # noqa: E402
 
 BASE = Path(__file__).resolve().parents[1]
 RES = BASE / "resultados"
@@ -38,8 +38,13 @@ LIMPIA = {
 }
 
 
+LIMPIA = {" ".join(k.split()): v for k, v in LIMPIA.items()}
+# Patrones y cuenta propia en 2025, promedio mensual (GEIH, P6430 = 4 o 5, FEX_C18 / 12)
+TOTAL_INDEPENDIENTES_2025 = 10_422_424
+
+
 def limpia(c):
-    c = str(c)
+    c = " ".join(str(c).split())
     if c in LIMPIA:
         return LIMPIA[c]
     if c.isupper():
@@ -107,7 +112,13 @@ def main():
             "segundo": float(y[(y.variable == "Tiene segundo trabajo (P7040)") & (y.categoria == "1")].pct_grupo.sum()),
             "nopago": nopago,
         })
-    datos = {"total": int(round(total)), "casos": int(len(pers)), "umbral": UMBRAL, "grupos": grupos}
+    ok = pers["ganancia_anual"].notna()
+    gan = (pers.loc[ok, "ganancia_anual"] / 12 / 1e6).to_numpy()
+    orden = gan.argsort()
+    acum = pers.loc[ok, "w"].to_numpy()[orden].cumsum()
+    datos = {"total": int(round(total)), "casos": int(len(pers)), "umbral": UMBRAL, "grupos": grupos,
+             "independientes": TOTAL_INDEPENDIENTES_2025, "ganancia_mediana_total": float(gan[orden][acum.searchsorted(acum[-1] / 2)]),
+             "conclusiones": CONCLUSIONES, "compara": COMPARA}
     OUT.mkdir(exist_ok=True)
     plantilla = (Path(__file__).resolve().parent / "fichas_detalle_plantilla.html").read_text()
     (OUT / "detalle.html").write_text(plantilla.replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False)))

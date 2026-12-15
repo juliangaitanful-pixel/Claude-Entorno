@@ -9,26 +9,26 @@
 | 1. Industriales con trayectoria y patrimonio | 4.618 | 30,3 % | 62 |
 | 2. Empresarios urbanos que viven en arriendo | 3.110 | 20,4 % | 40 |
 | 3. Profesionales que trabajan solos por honorarios | 2.723 | 17,9 % | 24 |
-| 4. Fundadores de larga trayectoria, sobre todo en Bogotá | 2.091 | 13,7 % | 18 |
-| 5. Comerciantes populares con plata pero sin formalidad | 1.496 | 9,8 % | 28 |
-| 6. Mujeres jóvenes que arrancaron negocio en familia | 1.204 | 7,9 % | 20 |
+| 4. Fundadores veteranos que se llevan poco de su empresa | 2.091 | 13,7 % | 18 |
+| 5. Comerciantes que venden mucho sin renta, pensión ni crédito | 1.496 | 9,8 % | 28 |
+| 6. Mujeres jóvenes que arrancaron negocio con socios | 1.204 | 7,9 % | 20 |
 
 ## Grupo 1. Industriales con trayectoria y patrimonio
 
-**4.618 personas al mes · 62 casos · 30,3 % del total.** Dueños de empresas con empleados, sobre todo fábricas y obras, que llevan muchos años en el negocio y ya tienen casa, inmuebles y declaran renta.
+**4.618 personas al mes · 62 casos · 30,3 % del total.** Dueños de empresas con empleados, sobre todo fábricas y obras de construcción, que llevan muchos años en el negocio y ya tienen casa e inmuebles. 8 de cada 10 pagan impuesto de renta.
 
 Entran por ventas (Decreto 957): 4.541 personas. Entran por ganancia, sin ventas reportadas: 77 (1 caso).
 
 ### Persona tipo: Hernán (nombre inventado, armado con lo que tiene la mayoría)
 
-- Hombre de 40 a 49 años, casado y jefe de su hogar.
+- Hombre de 40 a 49 años (56 %), casado (75 %) y jefe de su hogar (82 %).
 - Gerente o director de su propia fábrica, sobre todo de confección o de artículos deportivos; también hay constructores de obras civiles.
-- Tiene entre 6 y 50 empleados y trabaja desde su local o planta.
-- Lleva más de 20 años en el negocio; se hizo independiente para tener más independencia.
-- Vive en casa, en estrato 5, en Medellín o su área metropolitana, o en Bogotá. Nació en otro municipio.
-- Es dueño de inmuebles, declara renta y cotiza a pensión.
-- Se lleva entre 10 y 20 millones al mes; su empresa vende alrededor de 200 millones al mes.
-- Se dedica solo a su empresa. En la casa cocina poco y casi no cuida niños.
+- Tiene empleados: el 43 % tiene entre 21 y 50 y otro 29 % entre 6 y 10. Trabaja desde su local o planta (89 %).
+- Muchos llevan más de 20 años en el negocio (52 %). Se independizó por tener más autonomía (71 %), no por necesidad.
+- Vive en casa (68 %), muchos en estrato 5 (45 %), sobre todo en Medellín y su área metropolitana (38 %) o en Bogotá (25 %). Nació en otro municipio (64 %).
+- Es dueño de inmuebles (86 %), pagó impuesto de renta (81 %) y cotiza a pensión (77 %).
+- El 42 % se lleva entre 10 y 20 millones de pesos al mes; su empresa vende unos 206 millones al mes.
+- Se dedica solo a su empresa (95 % no tiene otro trabajo).
 
 ### Ingresos (millones de pesos al mes)
 
@@ -45,7 +45,7 @@ Margen de ganancia sobre ventas (60 casos con ambos datos): mediana 5,1 %, la mi
 - **Por qué es independiente (P1879)** · peso 0,33. _¿Por qué trabaja de forma independiente y no para un empleador? Opciones: no encontró trabajo como asalariado; por despido; más independencia (no tener jefe, decidir por sí mismo); horario más flexible; muy joven o muy viejo; empezó su empresa o negocio; negocio familiar; mayor nivel de ingreso; tradición familiar; no tiene los estudios; otro._ → **Más independencia: 71,3 %** (51,6 %)
 - **Tipo de vivienda (P4005)** · peso 0,32. _Tipo de vivienda: casa, apartamento, cuarto u otra._ → **Casa: 68,3 %** (50,1 %)
 - **Sector del Decreto 957 (RAMA2D_R4)** · peso 0,29. _La actividad del negocio (CIIU), agrupada en los tres sectores con que la ley mide el tamaño: manufactura (incluye construcción y agro), comercio y servicios._ → **Manufactura, construcción o agro: 71,9 %** (43,9 %)
-- **Impuesto de renta (P3371)** · peso 0,28. _En los últimos 12 meses, ¿pagó impuesto de renta?_ → **Sí: 80,8 %** (55,4 %)
+- **Impuesto de renta (P3371)** · peso 0,28. _En los últimos 12 meses, ¿pagó impuesto de renta? (Pagar no es lo mismo que declarar: aquí se pregunta si pagó.)_ → **Sí: 80,8 %** (55,4 %)
 - **Dónde trabaja (P6880)** · peso 0,22. _¿Dónde realiza principalmente su trabajo? Opciones: en su vivienda; en otras viviendas; kiosco; vehículo; puerta a puerta; en la calle; local fijo, oficina o fábrica; en el campo; en una obra; en una mina; otro._ → **Local fijo, oficina o fábrica: 89,2 %** (71,6 %)
 - **Tenencia de la vivienda (P5090)** · peso 0,21. _La vivienda de este hogar es: propia y pagada; propia y la están pagando; en arriendo; en usufructo (la usan sin pagar, prestada); posesión sin título; colectiva; otra._ → Propia y pagada: 41,1 % (41,5 %) · En arriendo: 37,9 % (39,7 %) · Propia, la están pagando: 21,0 % (15,7 %)
 - **Propietario de inmuebles (P3367)** · peso 0,18. _¿Es propietario de una o varias propiedades inmuebles (casa, apartamento, lote, finca, local)?_ → **Sí: 85,8 %** (57,9 %)
@@ -107,7 +107,7 @@ Margen de ganancia sobre ventas (60 casos con ambos datos): mediana 5,1 %, la mi
 |---|---|---|
 | Medellín y área metropolitana | 37,7 % | 9 |
 | Bogotá | 25,1 % | 2 |
-| Fuera de las 23 ciudades principales | 13,1 % | 15 |
+| Otras ciudades y zonas rurales | 13,1 % | 15 |
 | Cali y área metropolitana | 12,6 % | 5 |
 | Pereira y área metropolitana | 2,4 % | 5 |
 | Cúcuta y área metropolitana | 2,1 % | 2 |
@@ -137,26 +137,26 @@ Tiene un segundo trabajo (P7040): 4,8 %.
 
 ### Lo que todavía no me convence
 
-- Las tres actividades más grandes (confección, artículos deportivos y estructuras metálicas) son el 44 % del grupo y salen de solo 7 casos. Un solo caso de estructuras metálicas representa 633 personas.
-- Construcción tiene 17 casos, más que cualquier otra actividad, pero cada caso pesa poco en personas; por eso se ve pequeña.
+- Las tres actividades más grandes (confección, artículos deportivos y estructuras metálicas) son el 44 % del grupo y salen de solo 7 entrevistados. Un solo entrevistado de estructuras metálicas representa a 633 personas.
+- Construcción tiene 17 entrevistados, más que cualquier otra actividad, pero cada uno representa a pocas personas; por eso se ve pequeña.
 - La vivienda está partida: 41 % propia pagada y 38 % en arriendo. No hay mayoría.
-- El margen de ganancia (5 %) es bajo frente a las encuestas de empresas del DANE (18 % en manufactura). Probablemente el dueño reporta lo que retira, no la utilidad de la empresa.
+- El margen (de cada 100 pesos que vende la empresa, unos 5 le quedan al dueño) es bajo frente a las encuestas del DANE a empresas, donde una pequeña industria deja unos 18. Lo más probable es que el dueño reporte lo que retira para su casa, no la utilidad de la empresa.
 
 ## Grupo 2. Empresarios urbanos que viven en arriendo
 
-**3.110 personas al mes · 40 casos · 20,4 % del total.** Dueños de empresas de servicios y comercio con empleados, nacidos en la misma ciudad donde trabajan, que viven en apartamento arrendado y no tienen finca raíz, aunque son los que más ganan.
+**3.110 personas al mes · 40 casos · 20,4 % del total.** Dueños de empresas de servicios y comercio con empleados, nacidos en la ciudad donde trabajan, que viven en apartamento arrendado y no tienen finca raíz. Es el grupo con más personas que ganan más de 40 millones de pesos al mes (28 %).
 
 Entran por ventas (Decreto 957): 2.905 personas. Entran por ganancia, sin ventas reportadas: 205 (3 casos).
 
 ### Persona tipo: Andrés (nombre inventado, armado con lo que tiene la mayoría)
 
-- Hombre de 30 a 49 años, nacido en la ciudad donde vive.
-- Vive en apartamento y paga arriendo; no es dueño de inmuebles.
-- Su empresa es de servicios (gimnasios, eventos, asistencia social, peluquerías) o de comercio, con 6 a 20 empleados, en un local con registro mercantil.
-- Arrancó su propio negocio y en muchos casos decide con socios qué vender.
-- Vive en Medellín, Bogotá o Bucaramanga, y muchos en estrato 6.
-- Gana más de 20 millones al mes; es el grupo con más personas que reciben intereses o dividendos.
-- Cotiza a pensión. La mitad tiene tarjeta de crédito y casi ninguno tiene crédito de vivienda.
+- Hombre (88 %) de 30 a 49 años (63 %), nacido en la ciudad donde vive (78 %).
+- Vive en apartamento (93 %) y paga arriendo (79 %); no es dueño de inmuebles (79 %).
+- Su empresa es de servicios (50 %) o de comercio (26 %), con 6 a 20 empleados en la mitad de los casos, en un local (92 %) con registro mercantil (93 %).
+- Muchos montaron su propio negocio (39 %) y 4 de cada 10 deciden con socios qué vender.
+- Vive en Medellín (28 %), Bogotá (28 %) o Bucaramanga (11 %); un tercio en estrato 6.
+- Gana bien: el 39 % se lleva entre 20 y 40 millones al mes y el 28 % más de 40. Es el grupo con más personas que reciben intereses o dividendos (12 %).
+- Cotiza a pensión (77 %). La mitad tiene tarjeta de crédito y casi ninguno tiene crédito de vivienda.
 
 ### Ingresos (millones de pesos al mes)
 
@@ -186,7 +186,7 @@ Margen de ganancia sobre ventas (37 casos con ambos datos): mediana 10,0 %, la m
 - **Registro mercantil (P3067)** · peso 0,06. _¿Ha registrado el negocio ante la cámara de comercio? Sí o no. Solo se pregunta a quien dice tener un negocio; a quien cobra por honorarios no se le pregunta (sale como sin dato)._ → **Sí: 93,4 %** (72,0 %)
 - **Por qué es independiente (P1879)** · peso 0,05. _¿Por qué trabaja de forma independiente y no para un empleador? Opciones: no encontró trabajo como asalariado; por despido; más independencia (no tener jefe, decidir por sí mismo); horario más flexible; muy joven o muy viejo; empezó su empresa o negocio; negocio familiar; mayor nivel de ingreso; tradición familiar; no tiene los estudios; otro._ → Empezó su empresa o negocio: 39,2 % (29,5 %) · Más independencia: 19,4 % (51,6 %) · Mayor nivel de ingreso: 17,9 % (8,1 %) · Trabaja en un negocio familiar: 8,1 % (2,9 %) · Por tradición familiar: 7,4 % (2,3 %) · otras respuestas: 8,0 %
 - **Edad (P6040)** · peso 0,05. _Años cumplidos._ → 40 a 49: 33,3 % (36,7 %) · 30 a 39: 29,2 % (20,1 %) · Menos de 30: 19,3 % (5,6 %) · 50 a 59: 10,4 % (17,4 %) · 60 a 69: 7,9 % (14,1 %)
-- **Impuesto de renta (P3371)** · peso 0,05. _En los últimos 12 meses, ¿pagó impuesto de renta?_ → Sí: 49,6 % (55,4 %) · No: 43,3 % (43,0 %) · No sabe: 7,1 % (1,6 %)
+- **Impuesto de renta (P3371)** · peso 0,05. _En los últimos 12 meses, ¿pagó impuesto de renta? (Pagar no es lo mismo que declarar: aquí se pregunta si pagó.)_ → Sí: 49,6 % (55,4 %) · No: 43,3 % (43,0 %) · No sabe: 7,1 % (1,6 %)
 - **Años en el negocio (P6426)** · peso 0,04. _¿Cuánto tiempo lleva trabajando en esta empresa o negocio? (en meses; aquí en rangos de años)._ → 6 a 10: 27,8 % (23,9 %) · 11 a 20: 23,6 % (23,4 %) · Menos de 3 años: 23,2 % (12,1 %) · 3 a 5: 17,9 % (13,8 %) · Más de 30: 4,3 % (9,6 %) · otras respuestas: 3,2 %
 - **Nivel educativo (P3042)** · peso 0,03. _Mayor nivel educativo alcanzado: ninguno, primaria, secundaria, bachillerato, normalista, técnica, tecnológica, universitaria, especialización, maestría o doctorado._ → Bachillerato: 35,5 % (18,0 %) · Especialización: 19,2 % (11,6 %) · Maestría: 17,2 % (14,4 %) · Universitaria: 14,5 % (31,5 %) · Tecnológica: 10,4 % (10,4 %) · otras respuestas: 3,2 %
 - **Estrato (P4030S1A1)** · peso 0,02. _Estrato de la vivienda según el recibo de energía._ → Estrato 6: 34,1 % (24,5 %) · Estrato 3: 25,6 % (15,3 %) · Estrato 2: 18,7 % (17,7 %) · Estrato 5: 12,0 % (22,8 %) · Estrato 4: 9,6 % (15,5 %)
@@ -202,7 +202,7 @@ Margen de ganancia sobre ventas (37 casos con ambos datos): mediana 10,0 %, la m
 - **Intereses o dividendos (P7505, P7510S5)** · peso -0,02. _En los últimos 12 meses, ¿recibió dinero por intereses, dividendos o utilidades de inversiones?_ → **No: 87,9 %** (96,2 %)
 - **Ganancia al mes (P6750/P550)** · peso -0,03. _¿Cuál fue su ganancia neta el mes pasado? (P6750), o la de los últimos 12 meses dividida en 12 (P550) cuando la reporta. Es lo que la persona dice que gana, no la utilidad contable de la empresa._ → 20 a 40 millones: 39,2 % (29,5 %) · 40 millones o más: 28,5 % (12,8 %) · Menos de 5 millones: 25,3 % (19,5 %) · 5 a 10 millones: 4,9 % (8,9 %) · 10 a 20 millones: 2,1 % (29,1 %)
 - **Personas en el hogar (P6008)** · peso -0,03. _Total de personas que viven en el hogar._ → 5 o más: 28,9 % (19,3 %) · 1: 25,2 % (17,5 %) · 4: 15,9 % (19,4 %) · 2: 15,7 % (15,3 %) · 3: 14,3 % (28,6 %)
-- **Estado civil (P6070)** · peso -0,03. _Actualmente: casado; en unión libre (menos o más de dos años); separado o divorciado; viudo; soltero._ → Casado(a): 28,8 % (57,3 %) · No está casado (a) y vive en pareja  hace  menos de dos años: 20,5 % (4,5 %) · Soltero(a): 19,3 % (11,9 %) · Unión libre (2 años o más): 19,1 % (17,0 %) · Separado(a) o divorciado(a): 12,2 % (8,7 %)
+- **Estado civil (P6070)** · peso -0,03. _Actualmente: casado; en unión libre (menos o más de dos años); separado o divorciado; viudo; soltero._ → Casado(a): 28,8 % (57,3 %) · Unión libre (menos de 2 años): 20,5 % (4,5 %) · Soltero(a): 19,3 % (11,9 %) · Unión libre (2 años o más): 19,1 % (17,0 %) · Separado(a) o divorciado(a): 12,2 % (8,7 %)
 - **Quién decide qué vender (P3048)** · peso -0,04. _En su trabajo, ¿quién decide qué producir o vender? Opciones: usted; usted y sus socios; quien lo contrató; su cliente o proveedor principal._ → Usted: 60,1 % (74,5 %) · Usted y sus socios: 39,4 % (22,2 %) · Quien lo contrató: 0,5 % (0,2 %)
 
 ### Qué hacen: actividad (CIIU, 4 dígitos)
@@ -235,7 +235,7 @@ Margen de ganancia sobre ventas (37 casos con ambos datos): mediana 10,0 %, la m
 |---|---|---|
 | Medellín y área metropolitana | 28,2 % | 8 |
 | Bogotá | 28,2 % | 3 |
-| Fuera de las 23 ciudades principales | 13,7 % | 5 |
+| Otras ciudades y zonas rurales | 13,7 % | 5 |
 | Bucaramanga y área metropolitana | 10,8 % | 4 |
 | Cali y área metropolitana | 4,5 % | 1 |
 | Barranquilla y área metropolitana | 2,6 % | 1 |
@@ -266,27 +266,27 @@ Tiene un segundo trabajo (P7040): 2,6 %.
 
 ### Lo que todavía no me convence
 
-- Las actividades están muy repartidas y casi todas las grandes salen de un solo caso (asistencia social, gimnasio, eventos).
-- Lo que más los une es la vivienda (arriendo y apartamento), no el negocio. Puede que esté juntando gente parecida en cómo vive pero distinta en lo que hace.
-- El margen tiene dos extremos: la mitad gana menos del 10 % de lo que vende y una cuarta parte más del 50 %. Puede ser una mezcla de servicios (margen alto) y comercio (margen bajo).
+- Las actividades están muy repartidas y casi todas las grandes salen de un solo entrevistado (asistencia social, gimnasio, eventos).
+- Lo que más los une es la vivienda (arriendo y apartamento), no el negocio. Puede que el grupo junte gente parecida en cómo vive pero distinta en lo que hace.
+- El margen va de un extremo a otro: a la mitad le quedan menos de 10 pesos de cada 100 que vende y a una cuarta parte más de 50. Puede ser una mezcla de servicios (margen alto) y comercio (margen bajo).
 - El 16 % vive como hijo del jefe del hogar: son empresarios que todavía viven con sus padres.
 
 ## Grupo 3. Profesionales que trabajan solos por honorarios
 
-**2.723 personas al mes · 24 casos · 17,9 % del total.** Profesionales independientes de servicios que trabajan solos, cobran por honorarios y deciden ellos mismos su trabajo. Entran a la pequeña empresa por lo que ganan, porque casi ninguno reporta ventas.
+**2.723 personas al mes · 24 casos · 17,9 % del total.** Profesionales independientes que trabajan solos, cobran por honorarios y deciden ellos mismos su trabajo. No tienen un establecimiento con empleados: los contamos aquí porque ganan tanto como el dueño de una pequeña empresa, aunque casi ninguno reporta ventas (2 de 24).
 
 Entran por ventas (Decreto 957): 181 personas. Entran por ganancia, sin ventas reportadas: 2.541 (22 casos).
 
 ### Persona tipo: Carlos (nombre inventado, armado con lo que tiene la mayoría)
 
-- Hombre de 40 a 59 años, jefe de su hogar, casado o en unión libre.
-- Universitario y, en muchos casos, con maestría.
-- Trabaja solo, por honorarios, en servicios profesionales: finanzas, contabilidad, consultoría, psicología, medicina, software.
-- Decide él mismo qué hace y cuánto cobra; se volvió independiente por tener más independencia.
+- Hombre (99 %) de 40 a 59 años (67 %), jefe de su hogar (92 %), casado o en unión libre.
+- Universitario (43 %) o con maestría (33 %).
+- Trabaja solo (100 %), casi siempre por honorarios (78 %), en servicios profesionales y financieros: crédito y finanzas, contabilidad, psicología, finca raíz, ingeniería; también hay médicos y desarrolladores, aunque son pocos.
+- Decide él mismo qué hace (100 %); se independizó por tener más autonomía (81 %).
 - Trabaja desde su casa (39 %); solo 1 de cada 5 tiene local u oficina.
-- Lleva entre 6 y 20 años haciendo lo mismo.
-- Gana entre 20 y 40 millones al mes.
-- Vive en casa, estrato 4 o 5, y tiene carro.
+- Lleva entre 6 y 20 años haciendo lo mismo (87 %).
+- El 83 % se lleva entre 20 y 40 millones de pesos al mes.
+- Vive en casa (74 %), en estrato 4 o 5 (68 %), y tiene carro o moto a su nombre (92 % pagó impuesto de vehículo).
 
 ### Ingresos (millones de pesos al mes)
 
@@ -314,7 +314,7 @@ Margen de ganancia sobre ventas (2 casos con ambos datos): mediana 6,2 %, la mit
 
 - **Tenencia de la vivienda (P5090)** · peso 0,08. _La vivienda de este hogar es: propia y pagada; propia y la están pagando; en arriendo; en usufructo (la usan sin pagar, prestada); posesión sin título; colectiva; otra._ → En arriendo: 39,9 % (39,7 %) · Propia y pagada: 39,0 % (41,5 %) · Propia, la están pagando: 21,1 % (15,7 %)
 - **Parentesco con el jefe de hogar (P6050)** · peso 0,08. _¿Qué es esta persona del jefe o jefa del hogar? Opciones: es el jefe; pareja; hijo(a); padre o madre; otro pariente; no pariente._ → **Es el jefe(a) del hogar: 92,1 %** (71,4 %)
-- **Estado civil (P6070)** · peso 0,06. _Actualmente: casado; en unión libre (menos o más de dos años); separado o divorciado; viudo; soltero._ → Casado(a): 55,8 % (57,3 %) · Unión libre (2 años o más): 26,9 % (17,0 %) · Soltero(a): 12,6 % (11,9 %) · Separado(a) o divorciado(a): 2,8 % (8,7 %) · No está casado (a) y vive en pareja  hace  menos de dos años: 1,8 % (4,5 %)
+- **Estado civil (P6070)** · peso 0,06. _Actualmente: casado; en unión libre (menos o más de dos años); separado o divorciado; viudo; soltero._ → Casado(a): 55,8 % (57,3 %) · Unión libre (2 años o más): 26,9 % (17,0 %) · Soltero(a): 12,6 % (11,9 %) · Separado(a) o divorciado(a): 2,8 % (8,7 %) · Unión libre (menos de 2 años): 1,8 % (4,5 %)
 - **Estrato (P4030S1A1)** · peso 0,06. _Estrato de la vivienda según el recibo de energía._ → Estrato 4: 40,3 % (15,5 %) · Estrato 5: 27,5 % (22,8 %) · Estrato 6: 20,9 % (24,5 %) · Estrato 1: 8,0 % (4,3 %) · Estrato 3: 3,3 % (15,3 %)
 - **Salud (P6100)** · peso 0,06. _¿A qué régimen de salud está afiliado? Contributivo (EPS, se paga cotización); especial (fuerzas armadas, Ecopetrol, universidades públicas); subsidiado (lo paga el Estado)._ → **Contributivo (EPS): 97,5 %** (90,5 %)
 - **Ganancia al mes (P6750/P550)** · peso 0,06. _¿Cuál fue su ganancia neta el mes pasado? (P6750), o la de los últimos 12 meses dividida en 12 (P550) cuando la reporta. Es lo que la persona dice que gana, no la utilidad contable de la empresa._ → **20 a 40 millones: 82,6 %** (29,5 %)
@@ -322,7 +322,7 @@ Margen de ganancia sobre ventas (2 casos con ambos datos): mediana 6,2 %, la mit
 - **Propietario de inmuebles (P3367)** · peso 0,02. _¿Es propietario de una o varias propiedades inmuebles (casa, apartamento, lote, finca, local)?_ → No: 50,2 % (42,1 %) · Sí: 49,8 % (57,9 %)
 - **Años en el negocio (P6426)** · peso 0,02. _¿Cuánto tiempo lleva trabajando en esta empresa o negocio? (en meses; aquí en rangos de años)._ → 6 a 10: 43,8 % (23,9 %) · 11 a 20: 42,9 % (23,4 %) · 3 a 5: 5,3 % (13,8 %) · 21 a 30: 4,0 % (17,1 %) · Menos de 3 años: 2,7 % (12,1 %) · otras respuestas: 1,3 %
 - **Edad (P6040)** · peso 0,01. _Años cumplidos._ → 40 a 49: 41,2 % (36,7 %) · 50 a 59: 25,6 % (17,4 %) · 30 a 39: 21,1 % (20,1 %) · 70 o más: 8,2 % (6,1 %) · 60 a 69: 3,9 % (14,1 %)
-- **Impuesto de renta (P3371)** · peso 0,01. _En los últimos 12 meses, ¿pagó impuesto de renta?_ → No: 55,4 % (43,0 %) · Sí: 44,6 % (55,4 %)
+- **Impuesto de renta (P3371)** · peso 0,01. _En los últimos 12 meses, ¿pagó impuesto de renta? (Pagar no es lo mismo que declarar: aquí se pregunta si pagó.)_ → No: 55,4 % (43,0 %) · Sí: 44,6 % (55,4 %)
 
 ### Las que no lo distinguen (peso 0 o negativo)
 
@@ -363,7 +363,7 @@ Margen de ganancia sobre ventas (2 casos con ambos datos): mediana 6,2 %, la mit
 
 | | % del grupo | Casos |
 |---|---|---|
-| Fuera de las 23 ciudades principales | 32,7 % | 4 |
+| Otras ciudades y zonas rurales | 32,7 % | 4 |
 | Bogotá | 27,5 % | 2 |
 | Medellín y área metropolitana | 22,8 % | 2 |
 | Villavicencio | 5,8 % | 7 |
@@ -394,26 +394,26 @@ Tiene un segundo trabajo (P7040): 12,6 %.
 
 ### Lo que todavía no me convence
 
-- Entran a la pequeña empresa por la ganancia, no por las ventas: 22 de los 24 casos no reportan ventas. Por ley, la medida son las ventas.
-- La actividad más grande (cooperativa financiera, 20 %) es un solo caso, y lo mismo pasa con investigación privada (17 %) y otras actividades profesionales (15 %).
-- Al no tener negocio, no se les pregunta por registro mercantil: el 93 % sale sin dato, y eso no quiere decir que no estén registrados.
-- El 99 % son hombres. Puede ser real o efecto de pocos casos con mucho peso.
+- Entran a la pequeña empresa por lo que ganan, no por lo que venden: 22 de los 24 entrevistados no reportan ventas. La ley mide el tamaño de una empresa por sus ventas, así que este grupo es el menos firme en la definición.
+- La actividad más grande (cooperativa financiera, 20 %) sale de un solo entrevistado, igual que investigación privada (17 %) y otras actividades profesionales (15 %).
+- Como cobran por honorarios y no tienen un negocio, la encuesta no les pregunta por registro mercantil: el 93 % sale sin dato, y eso no quiere decir que no estén registrados.
+- El 99 % son hombres. Puede ser real o efecto de pocos entrevistados que representan a mucha gente.
 
-## Grupo 4. Fundadores de larga trayectoria, sobre todo en Bogotá
+## Grupo 4. Fundadores veteranos que se llevan poco de su empresa
 
-**2.091 personas al mes · 18 casos · 13,7 % del total.** Personas que fundaron su empresa hace décadas (fábricas, obras y algo de agro), con casa propia pagada y tarjeta de crédito, que hoy se llevan poco del negocio y cocinan en casa.
+**2.091 personas al mes · 18 casos · 13,7 % del total.** Personas que fundaron su propia empresa (fábricas, obras y algo de agro), con vivienda propia pagada y tarjeta de crédito, que hoy se llevan poco del negocio frente a lo que este vende.
 
 Entran por ventas (Decreto 957): 2.091 personas. Entran por ganancia, sin ventas reportadas: 0 (0 casos).
 
 ### Persona tipo: Jorge (nombre inventado, armado con lo que tiene la mayoría)
 
-- Hombre (aunque 4 de cada 10 son mujeres), casado, jefe de un hogar pequeño de 2 o 3 personas.
-- Fundó su propia empresa, sobre todo de confección, obras civiles o cultivo de hortalizas.
-- Tiene entre 6 y 50 empleados.
-- En muchos casos lleva más de 30 años en el negocio.
-- Vive en Bogotá, en vivienda propia y pagada (muchos en apartamento); es dueño de inmuebles y tiene tarjeta de crédito.
-- Se lleva poco: casi la mitad dice ganar menos de 5 millones al mes, aunque la empresa vende más de 100 millones al mes.
-- Cocina en su casa: el 96 % lo hizo la semana pasada.
+- Hombre (59 %; 4 de cada 10 son mujeres), casado (75 %), en un hogar pequeño de 2 o 3 personas (71 %).
+- Fundó su propia empresa (75 %), sobre todo de confección, obras civiles o cultivo de hortalizas.
+- Tiene entre 6 y 50 empleados (72 %).
+- El 39 % lleva más de 30 años en el negocio.
+- Vive en Bogotá (66 %), en vivienda propia y pagada (80 %), muchos en apartamento (61 %); es dueño de inmuebles (81 %) y en su hogar hay tarjeta de crédito (99 %).
+- Se lleva poco: el 43 % gana menos de 5 millones de pesos al mes y el 45 % entre 10 y 20, aunque su empresa vende más de 100 millones al mes.
+- Hace las tareas de la casa: el 96 % cocinó la semana pasada, el doble que en el grupo de Hernán.
 
 ### Ingresos (millones de pesos al mes)
 
@@ -446,7 +446,7 @@ Margen de ganancia sobre ventas (18 casos con ambos datos): mediana 4,3 %, la mi
 - **Dónde nació (P3373)** · peso 0,04. _¿Dónde nació? Opciones: en este municipio; en otro municipio; en otro país._ → En otro municipio: 57,5 % (46,2 %) · En este municipio: 42,5 % (53,0 %)
 - **Años en el negocio (P6426)** · peso 0,04. _¿Cuánto tiempo lleva trabajando en esta empresa o negocio? (en meses; aquí en rangos de años)._ → Más de 30: 38,8 % (9,6 %) · 3 a 5: 20,5 % (13,8 %) · 11 a 20: 16,6 % (23,4 %) · 6 a 10: 13,0 % (23,9 %) · 21 a 30: 11,0 % (17,1 %)
 - **Intereses o dividendos (P7505, P7510S5)** · peso 0,03. _En los últimos 12 meses, ¿recibió dinero por intereses, dividendos o utilidades de inversiones?_ → **No: 100,0 %** (96,2 %)
-- **Impuesto de renta (P3371)** · peso 0,03. _En los últimos 12 meses, ¿pagó impuesto de renta?_ → No: 50,1 % (43,0 %) · Sí: 49,9 % (55,4 %)
+- **Impuesto de renta (P3371)** · peso 0,03. _En los últimos 12 meses, ¿pagó impuesto de renta? (Pagar no es lo mismo que declarar: aquí se pregunta si pagó.)_ → No: 50,1 % (43,0 %) · Sí: 49,9 % (55,4 %)
 - **Impuesto de vehículo (P3370)** · peso 0,03. _En los últimos 12 meses, ¿pagó impuesto de vehículo? Es la forma de saber si tiene carro o moto a su nombre._ → Sí: 56,9 % (60,7 %) · No: 43,1 % (39,2 %)
 - **Estrato (P4030S1A1)** · peso 0,01. _Estrato de la vivienda según el recibo de energía._ → Estrato 2: 30,6 % (17,7 %) · Estrato 6: 25,7 % (24,5 %) · Estrato 3: 21,7 % (15,3 %) · Estrato 5: 11,7 % (22,8 %) · Estrato 4: 10,4 % (15,5 %)
 - **Horas a la semana (P6800)** · peso 0,00. _¿Cuántas horas a la semana trabaja normalmente en este trabajo?_ → 41 a 48: 47,7 % (27,2 %) · 49 a 60: 30,4 % (26,1 %) · 30 a 40: 20,4 % (23,5 %) · Más de 60: 1,2 % (12,8 %) · Menos de 30: 0,3 % (10,4 %)
@@ -522,27 +522,27 @@ Tiene un segundo trabajo (P7040): 5,8 %.
 
 ### Lo que todavía no me convence
 
-- Es el grupo más chico en casos: 18. Cada número puede moverse mucho.
-- El 66 % en Bogotá sale de solo 4 casos.
-- La edad está partida: hay fundadores de 60 a 69 años y otros de 30 a 39. Puede que sean dos perfiles distintos juntos.
-- Ganan muy poco frente a lo que venden (margen de 4 %). Es el grupo donde más se nota que el dueño reporta lo que retira.
-- La tarjeta de crédito al 99 % es rara: puede ser que pocos casos grandes la tengan.
+- Es el grupo con menos entrevistados: 18. Cada número puede moverse mucho.
+- El 66 % en Bogotá sale de solo 4 entrevistados.
+- La edad está partida: hay fundadores de 60 a 69 años (31 %) y otros de 30 a 39 (24 %). Puede que sean dos perfiles distintos juntos.
+- Ganan muy poco frente a lo que venden (de cada 100 pesos de ventas, unos 4 le quedan al dueño). Es el grupo donde más se nota que el dueño reporta lo que retira, no la utilidad de la empresa.
+- Que el 99 % tenga tarjeta de crédito en el hogar es raro: puede deberse a unos pocos entrevistados que representan a mucha gente.
 
-## Grupo 5. Comerciantes populares con plata pero sin formalidad
+## Grupo 5. Comerciantes que venden mucho sin renta, pensión ni crédito
 
-**1.496 personas al mes · 28 casos · 9,8 % del total.** Comerciantes, muchos solos, que mueven mucha plata (mayoristas, plaza, ventas ambulantes) pero viven en estrato 1 o 2, no declaran renta, no cotizan a pensión y no usan crédito.
+**1.496 personas al mes · 28 casos · 9,8 % del total.** Comerciantes, muchos solos, que mueven mucha plata (mayoristas, plazas de mercado, venta ambulante) pero viven en estrato 1 o 2, casi no pagan renta (5 %), casi no cotizan a pensión (19 %) y no usan tarjeta ni crédito (81 %).
 
 Entran por ventas (Decreto 957): 594 personas. Entran por ganancia, sin ventas reportadas: 901 (14 casos).
 
 ### Persona tipo: Álvaro (nombre inventado, armado con lo que tiene la mayoría)
 
-- Hombre de 40 a 49 años, con bachillerato.
-- Comerciante: mayorista de productos del campo o de materiales de construcción, vendedor de carros usados o de puestos de mercado.
-- Trabaja solo o con 1 a 5 personas; en local o de puerta en puerta.
-- Se volvió independiente por tener más independencia.
-- Vive en casa propia y pagada, en estrato 1 o 2, fuera de las grandes ciudades.
-- No declara renta, no cotiza a pensión, no tiene tarjeta ni crédito, y muchos están en salud subsidiada.
-- Gana entre 10 y 40 millones al mes.
+- Hombre (84 %) de 40 a 49 años (42 %), con bachillerato (43 %).
+- Comerciante (75 %): mayorista de productos del campo o de materiales de construcción, vendedor de carros usados o de puestos de mercado.
+- Trabaja solo (78 %) o con 1 a 5 personas; en local (50 %) o de puerta en puerta (27 %).
+- Se independizó por tener más autonomía (84 %).
+- Vive en vivienda propia y pagada (71 %), en estrato 1 o 2 (82 %); la mitad fuera de las 23 ciudades principales.
+- No pagó renta (94 %), no cotiza a pensión (77 %), no tiene tarjeta ni crédito de vivienda (81 %), y casi 3 de cada 10 están en salud subsidiada.
+- El 70 % se lleva entre 10 y 40 millones de pesos al mes.
 
 ### Ingresos (millones de pesos al mes)
 
@@ -556,7 +556,7 @@ Margen de ganancia sobre ventas (14 casos con ambos datos): mediana 0,8 %, la mi
 ### Las preguntas que lo definen (peso 0,10 o más)
 
 - **Productos financieros del hogar (P5222S3/S4/S7)** · peso 0,57. _¿Qué productos financieros usa usted o alguien del hogar? Aquí se miran dos: tarjeta de crédito y crédito de vivienda._ → **Ninguno de los dos: 81,4 %** (34,2 %)
-- **Impuesto de renta (P3371)** · peso 0,46. _En los últimos 12 meses, ¿pagó impuesto de renta?_ → **No: 93,5 %** (43,0 %)
+- **Impuesto de renta (P3371)** · peso 0,46. _En los últimos 12 meses, ¿pagó impuesto de renta? (Pagar no es lo mismo que declarar: aquí se pregunta si pagó.)_ → **No: 93,5 %** (43,0 %)
 - **Sector del Decreto 957 (RAMA2D_R4)** · peso 0,45. _La actividad del negocio (CIIU), agrupada en los tres sectores con que la ley mide el tamaño: manufactura (incluye construcción y agro), comercio y servicios._ → **Comercio: 75,2 %** (17,1 %)
 - **Posición y empleados (P6430, P1801S1)** · peso 0,38. _Si trabaja por su cuenta o es patrón (P6430) y cuántos trabajadores con pago tiene (P1801S1). Aquí se juntan: trabaja solo, o el rango de empleados._ → **Trabaja solo, sin empleados: 77,9 %** (27,6 %)
 - **Tenencia de la vivienda (P5090)** · peso 0,35. _La vivienda de este hogar es: propia y pagada; propia y la están pagando; en arriendo; en usufructo (la usan sin pagar, prestada); posesión sin título; colectiva; otra._ → **Propia y pagada: 70,6 %** (41,5 %)
@@ -619,7 +619,7 @@ Margen de ganancia sobre ventas (14 casos con ambos datos): mediana 0,8 %, la mi
 
 | | % del grupo | Casos |
 |---|---|---|
-| Fuera de las 23 ciudades principales | 49,4 % | 9 |
+| Otras ciudades y zonas rurales | 49,4 % | 9 |
 | Bogotá | 20,7 % | 1 |
 | Cali y área metropolitana | 7,3 % | 1 |
 | Barranquilla y área metropolitana | 4,2 % | 1 |
@@ -650,27 +650,28 @@ Tiene un segundo trabajo (P7040): 0,0 %.
 
 ### Lo que todavía no me convence
 
-- Más de la mitad del grupo entra a la pequeña empresa por la ganancia y no por las ventas (14 de 28 casos no reportan ventas).
-- El margen es muy bajo (menos del 1 % en la mitad): vender mucho y ganar poco por unidad es típico del comercio mayorista.
-- La actividad más grande (venta de alimentos en puestos móviles, 21 %) es un solo caso.
-- La mitad vive fuera de las 23 ciudades principales, donde la encuesta tiene menos casos por persona representada.
+- La mitad de los entrevistados (14 de 28) entra a la pequeña empresa por lo que gana y no por lo que vende, porque no reportó ventas.
+- El margen es muy bajo (a la mitad le queda menos de 1 peso de cada 100 que vende): vender mucho y ganar poco por unidad es típico del comercio mayorista.
+- La actividad más grande (venta de alimentos en puestos móviles, 21 %) sale de un solo entrevistado.
+- El 41 % aparece como pareja del jefe del hogar aunque el 84 % son hombres: en muchos de estos hogares la jefatura la declara la esposa.
+- La mitad vive fuera de las 23 ciudades principales, donde la encuesta tiene menos entrevistados y cada uno representa a más gente.
 
-## Grupo 6. Mujeres jóvenes que arrancaron negocio en familia
+## Grupo 6. Mujeres jóvenes que arrancaron negocio con socios
 
-**1.204 personas al mes · 20 casos · 7,9 % del total.** Mujeres de 30 a 39 años, con universidad o especialización, que acaban de fundar un negocio (casi siempre con socios y en familia) y están pagando su vivienda.
+**1.204 personas al mes · 20 casos · 7,9 % del total.** Mujeres de 30 a 39 años, con universidad o especialización, que fundaron hace poco su negocio, casi siempre con socios, y están pagando su vivienda.
 
 Entran por ventas (Decreto 957): 1.204 personas. Entran por ganancia, sin ventas reportadas: 0 (0 casos).
 
 ### Persona tipo: Laura (nombre inventado, armado con lo que tiene la mayoría)
 
-- Mujer de 30 a 39 años, universitaria o con especialización.
-- Es la pareja o la hija del jefe del hogar; vive en un hogar de 4 personas.
-- Fundó su propio negocio hace menos de 3 años y decide con sus socios qué vender.
-- Su empresa es de construcción de vivienda, comercio mayorista o diseño, con 1 a 5 empleados en la mitad de los casos.
-- Trabaja más de 49 horas a la semana, en un local.
-- Está pagando su vivienda, muchas con crédito hipotecario, y cotiza a pensión.
-- Vive sobre todo en el Valle o en Antioquia, en el municipio donde nació.
-- Se lleva entre 10 y 20 millones al mes.
+- Mujer (94 %) de 30 a 39 años (64 %), universitaria (55 %) o con especialización (39 %).
+- Es la pareja (41 %) o la hija (37 %) del jefe del hogar; vive en un hogar de 4 personas (53 %).
+- Fundó su propio negocio (90 %), el 62 % hace menos de 3 años, y la mitad decide con socios qué vender.
+- Su empresa es de construcción de vivienda, comercio mayorista o diseño; la mitad tiene de 1 a 5 empleados.
+- Trabaja más de 49 horas a la semana (70 %), en un local (85 %).
+- Está pagando su vivienda (51 %), muchas con crédito hipotecario, y cotiza a pensión (89 %).
+- Vive en el Valle del Cauca (46 %, casi siempre fuera de Cali) o en Antioquia (25 %), en el municipio donde nació (72 %).
+- El 55 % se lleva entre 10 y 20 millones de pesos al mes.
 
 ### Ingresos (millones de pesos al mes)
 
@@ -709,7 +710,7 @@ Margen de ganancia sobre ventas (19 casos con ambos datos): mediana 5,0 %, la mi
 - **Sector del Decreto 957 (RAMA2D_R4)** · peso 0,03. _La actividad del negocio (CIIU), agrupada en los tres sectores con que la ley mide el tamaño: manufactura (incluye construcción y agro), comercio y servicios._ → Manufactura, construcción o agro: 49,4 % (43,9 %) · Comercio: 30,5 % (17,1 %) · Servicios: 20,2 % (39,0 %)
 - **Horas a la semana (P6800)** · peso 0,02. _¿Cuántas horas a la semana trabaja normalmente en este trabajo?_ → Más de 60: 36,1 % (12,8 %) · 49 a 60: 33,5 % (26,1 %) · 30 a 40: 21,6 % (23,5 %) · 41 a 48: 8,8 % (27,2 %)
 - **Dónde nació (P3373)** · peso 0,02. _¿Dónde nació? Opciones: en este municipio; en otro municipio; en otro país._ → **En este municipio: 72,0 %** (53,0 %)
-- **Impuesto de renta (P3371)** · peso 0,02. _En los últimos 12 meses, ¿pagó impuesto de renta?_ → **Sí: 69,5 %** (55,4 %)
+- **Impuesto de renta (P3371)** · peso 0,02. _En los últimos 12 meses, ¿pagó impuesto de renta? (Pagar no es lo mismo que declarar: aquí se pregunta si pagó.)_ → **Sí: 69,5 %** (55,4 %)
 - **Estrato (P4030S1A1)** · peso 0,01. _Estrato de la vivienda según el recibo de energía._ → Estrato 6: 38,8 % (24,5 %) · Estrato 2: 37,6 % (17,7 %) · Estrato 4: 13,3 % (15,5 %) · Estrato 3: 9,2 % (15,3 %) · Estrato 1: 1,1 % (4,3 %)
 - **Tipo de vivienda (P4005)** · peso 0,01. _Tipo de vivienda: casa, apartamento, cuarto u otra._ → Casa: 55,4 % (50,1 %) · Apartamento: 44,6 % (49,9 %)
 
@@ -747,7 +748,7 @@ Margen de ganancia sobre ventas (19 casos con ambos datos): mediana 5,0 %, la mi
 
 | | % del grupo | Casos |
 |---|---|---|
-| Fuera de las 23 ciudades principales | 34,9 % | 1 |
+| Otras ciudades y zonas rurales | 34,9 % | 1 |
 | Medellín y área metropolitana | 24,9 % | 2 |
 | Cali y área metropolitana | 11,2 % | 1 |
 | Bucaramanga y área metropolitana | 6,9 % | 2 |
@@ -780,10 +781,10 @@ Tiene un segundo trabajo (P7040): 0,8 %.
 
 ### Lo que todavía no me convence
 
-- Construcción de edificios (37 %) sale de 3 casos.
-- El 35 % hace voluntariado, pero eso es un solo caso con mucho peso.
+- Construcción de edificios (37 %) sale de 3 entrevistados.
+- El 35 % que hace voluntariado es un solo entrevistado que representa a mucha gente.
 - El estrato está partido entre 6 (39 %) y 2 (38 %): no hay un estrato típico.
-- Ser 'pareja' o 'hija' del jefe puede querer decir que el negocio es familiar y quien responde no es la cabeza del hogar.
+- Que sea 'pareja' o 'hija' del jefe del hogar puede querer decir que el negocio es familiar y que quien respondió no es la cabeza del hogar.
 
 ---
 Fuente: GEIH 2025 (DANE), microdatos de enero a diciembre. Cálculos propios. Grupos armados con distancia de Gower y k-medoides sobre 30 preguntas; ver `../README.md` y `../scripts/agrupar_pequena.py`.

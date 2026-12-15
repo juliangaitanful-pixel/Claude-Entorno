@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Personas de la pequeña empresa</title>
-<meta name="claude:search" content="Seis user personas de dueños de pequeña empresa en Colombia, armadas con la Gran Encuesta Integrada de Hogares 2025. Cada persona tiene un mazo de tarjetas que se voltean con su historia, su negocio, su plata, su vida, lo que la define y las advertencias. Tiene un menú fijo para saltar a cada persona y se ve en celular y en pantalla grande.">
+<meta name="claude:search" content="Seis user personas de dueños de pequeña empresa en Colombia, armadas con la Gran Encuesta Integrada de Hogares 2025. Cada persona tiene un mazo de tarjetas que se voltean con su historia, su negocio, cuánto gana, cómo vive, lo que la distingue y qué tan sólido es el retrato. Incluye explicación del método, comparación de los seis grupos y conclusiones, con menú fijo y vista para celular.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#14161a,#eef0f3);--mut:light-dark(#5a5f66,#a3a9b2);--rule:light-dark(#e3e5e8,#272c34);--card:light-dark(#ffffff,#171b21);--trk:light-dark(#eef0f2,#232830);--bar:light-dark(rgba(255,255,255,.92),rgba(14,17,22,.92))}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#14161a,#eef0f3);--mut:light-dark(#5a5f66,#a3a9b2);--rule:light-dark(#e3e5e8,#272c34);--card:light-dark(#ffffff,#171b21);--trk:light-dark(#eef0f2,#232830);--bar:light-dark(rgba(255,255,255,.94),rgba(14,17,22,.94));--tot:light-dark(#8a9099,#7d848e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -16,19 +16,18 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
 h1{font-size:clamp(36px,6vw,64px);max-width:15ch}
-h2{font-size:clamp(32px,4.8vw,52px)}
+h2{font-size:clamp(30px,4.6vw,50px)}
 p{margin:.45em 0;max-width:68ch}
 a{color:inherit}
 .band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
 .w{max-width:1240px;margin:0 auto}
 .mut{color:var(--mut)}
-/* barra fija y menú */
 .top{position:sticky;top:0;z-index:20;background:var(--bar);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 .top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px max(5vw,16px);max-width:none}
 .top b{font-size:16px;line-height:1.2}@media(max-width:420px){.top b{font-size:14px}}
 #mb{font:600 16px Figtree,sans-serif;color:var(--ink);background:transparent;border:2px solid var(--ink);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer;display:flex;align-items:center;gap:8px}
-#mb:focus-visible,.card:focus-visible,.nav button:focus-visible,#menu a:focus-visible{outline:3px solid #257de0;outline-offset:3px}
-#mb i{display:inline-block;width:10px;height:10px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+:focus-visible{outline:3px solid #257de0;outline-offset:3px}
+#mb i{display:inline-block;width:9px;height:9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translateY(-3px);transition:transform .2s}
 #mb[aria-expanded=true] i{transform:rotate(-135deg) translateY(-3px)}
 #menu{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s;border-top:0 solid var(--rule)}
 #menu.on{grid-template-rows:1fr;border-top-width:1px}
@@ -38,52 +37,66 @@ a{color:inherit}
 #menu a:hover{background:var(--trk)}
 #menu svg{width:44px;height:44px;flex:none;border-radius:50%}
 #menu small{display:block;color:var(--mut);font-size:13px;line-height:1.3}
-@media(prefers-reduced-motion:reduce){#menu{transition:none}}
-/* portada */
+@media(prefers-reduced-motion:reduce){#menu,#mb i{transition:none}}
 .cast{display:flex;align-items:flex-end;gap:clamp(6px,1.5vw,18px);margin-top:28px}
 .cast a{display:flex;flex-direction:column;align-items:center;text-decoration:none;text-align:center;font-size:14px;line-height:1.25}
 .cast svg{width:100%;height:auto;border-radius:50%}
 .cast b{font-size:clamp(16px,2vw,22px);margin-top:8px}
 @media(max-width:640px){.cast{flex-wrap:wrap;align-items:flex-start}.cast a{flex:0 0 calc(33.3% - 6px)!important}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;margin-top:36px}
+@media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}}
+.intro h3{font-size:22px;margin-bottom:6px}
+.rng3{display:grid;gap:6px;margin:10px 0}
+.rng3 div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;font-size:15px;border-top:1px solid var(--rule);padding-top:6px}
+details{border-top:3px solid var(--ink);margin-top:32px;padding-top:6px}
+summary{cursor:pointer;font-weight:800;font-size:22px;min-height:44px;display:flex;align-items:center}
+details ul{padding-left:20px;max-width:75ch}details li{margin:8px 0}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px;font-size:15px}
 .how div{border-top:3px solid var(--ink);padding-top:8px}
-/* capítulo */
 .ch{border-top:1px solid var(--rule)}
 .chh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;align-items:end}
 @media(max-width:760px){.chh{grid-template-columns:minmax(0,1fr)}}
 .tag{display:inline-block;font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:12px}
-.kf{display:flex;gap:28px;flex-wrap:wrap}
-.kf b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1}
-.kf span{font-size:13px;color:var(--mut)}
+.kf{display:flex;gap:24px;flex-wrap:wrap}
+.kf b{display:block;font-size:clamp(26px,3.2vw,38px);line-height:1}
+.kf span{font-size:13px;color:var(--mut);display:block;max-width:12em;line-height:1.3;margin-top:4px}
 .deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 @media(max-width:1020px){.deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.deck .card{flex:0 0 86%;scroll-snap-align:center}}
 .nav{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:14px;flex-wrap:wrap}
 .nav button{font:600 15px Figtree,sans-serif;color:var(--ink);background:var(--trk);border:0;border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
-.nav .mv{display:none;gap:8px}
+.nav .mv{display:none;gap:8px;align-items:center}
+.nav .pos{font-size:14px;color:var(--mut);min-width:4.5em;text-align:center}
 @media(max-width:640px){.nav .mv{display:flex}}
-/* tarjetas */
-.card{perspective:1400px;height:480px;cursor:pointer;border-radius:16px}
+.card{perspective:1400px;height:500px;cursor:pointer;border-radius:16px}
 .in{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d}
 .card.on .in{transform:rotateY(180deg)}
 @media(prefers-reduced-motion:reduce){.in{transition:none}}
-.fr,.bk{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;padding:22px;display:flex;flex-direction:column}
-.fr{color:var(--on)}
-.bk{transform:rotateY(180deg);background:var(--card);border:2px solid var(--c);overflow-y:auto;overscroll-behavior:contain;font-size:15px}
+.fr,.bk{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;display:flex;flex-direction:column}
+.fr{color:var(--on);padding:22px}
+.fr>*{flex-shrink:0}
+.bk{transform:rotateY(180deg);background:var(--card);border:2px solid var(--c);overflow:hidden;font-size:15px}
+.bk .sc{flex:1;overflow-y:auto;-webkit-mask-image:linear-gradient(#000 calc(100% - 36px),transparent);mask-image:linear-gradient(#000 calc(100% - 36px),transparent);overscroll-behavior:contain;padding:20px 20px 8px}
+.bk .ft{flex:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px 12px 20px;border-top:1px solid var(--rule);font-size:13px;color:var(--mut)}
+.bk .ft button,.hoja button{font:600 14px Figtree,sans-serif;color:var(--ink);background:var(--trk);border:0;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
 .fr h3{font-size:30px}
 .bk h3{font-size:20px;margin-bottom:8px}
-.lbl{font-size:13px;font-weight:600;opacity:.85}
-.turn{margin-top:auto;font-size:13px;font-weight:600;display:flex;align-items:center;gap:6px;opacity:.9}
+.lbl{font-size:14px;font-weight:600;opacity:.9}
+.turn{margin-top:auto;font-size:13px;font-weight:600;display:flex;align-items:center;gap:6px;opacity:.9;padding-top:8px}
 .turn::before{content:"";width:16px;height:16px;border:2px solid currentColor;border-radius:50%;border-left-color:transparent}
-.big{font-size:clamp(52px,6vw,72px);font-weight:800;line-height:.95;margin-top:10px}
-.fr .pt{width:min(220px,62%);margin:6px auto 10px}
+.big.sm{font-size:clamp(40px,4.2vw,52px)}
+.big{font-size:clamp(48px,5.6vw,68px);font-weight:800;line-height:.95;margin-top:10px}
+.say{font-size:19px;font-weight:600;margin-top:6px;line-height:1.25}
+.alt{font-size:14px;opacity:.92;margin-top:4px}
+.gch{font-size:17px;line-height:1.35;margin-top:10px}
+.fr .pt{width:min(170px,48%);margin:4px auto 8px}
 .fr .pt svg{width:100%;height:auto;display:block}
-.facts{display:grid;gap:12px;margin-top:14px}
+.facts{display:grid;gap:10px;margin-top:12px}
 .facts div{border-top:2px solid currentColor;padding-top:6px}
-.facts b{display:block;font-size:26px;line-height:1.05}
-.facts span{font-size:14px}
-.bk>*{flex-shrink:0}.fr>*{flex-shrink:0}.alt{font-size:14px;opacity:.9;margin-top:2px}
-.bk ul{margin:4px 0;padding-left:18px}.bk li{margin:5px 0}
+.facts b{display:block;font-size:21px;line-height:1.15}
+.facts span{font-size:14px;line-height:1.3;display:block}
+.facts span.frag,.frag{display:inline-block;width:auto;font-size:12px;font-weight:600;border:1.5px solid currentColor;border-radius:999px;padding:0 8px;margin-left:4px;vertical-align:2px}
+.bk ul{margin:4px 0;padding-left:18px}.bk li{margin:6px 0}
 .r{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:2px 10px;align-items:center;margin:6px 0;font-size:14px}
 .r .t{grid-column:1/-1;position:relative;height:9px;background:var(--trk);border-radius:4px}
 .r .f{position:absolute;inset:0 auto 0 0;background:var(--c);border-radius:0 4px 4px 0}
@@ -93,53 +106,87 @@ a{color:inherit}
 .q h4{margin:0;font-size:15px}
 .q p{font-size:13px;color:var(--mut);margin:2px 0 4px}
 .dom{font-size:15px}.dom b{font-size:22px;color:var(--c2)}
+.str{font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--trk);margin-left:6px;white-space:nowrap}
 .key{font-size:13px;color:var(--mut);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .key i{display:inline-block;width:14px;height:9px;border-radius:2px;background:var(--c)}
-.key u{display:inline-block;width:2px;height:13px;background:var(--ink);text-decoration:none}
-.rng{position:relative;height:50px;margin:18px 0 4px}
-.rng .ax{position:absolute;left:0;right:0;top:24px;height:2px;background:var(--rule)}
-.rng .bd{position:absolute;top:18px;height:14px;background:var(--c);opacity:.4;border-radius:4px}
-.rng .md{position:absolute;top:13px;width:4px;height:24px;background:var(--c2);border-radius:2px;transform:translateX(-2px)}
-.rng .lb{position:absolute;font-size:12px;white-space:nowrap}
+.key u{display:inline-block;width:2px;height:13px;background:var(--ink)}
+.rng{position:relative;height:28px;margin:10px 0 2px}
+.rng .ax{position:absolute;left:0;right:0;top:12px;height:2px;background:var(--rule)}
+.rng .bd{position:absolute;top:6px;height:14px;background:var(--c);opacity:.4;border-radius:4px}
+.rng .md{position:absolute;top:2px;width:4px;height:22px;background:var(--c2);border-radius:2px;transform:translateX(-2px)}
+.rl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:14px}
+.rl b{text-align:right}
 .warn li{margin:8px 0}
-/* cierre */
-.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 48px;margin-top:24px}
-.cmp h3{font-size:20px;margin-bottom:8px}
-.cr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.4em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.hoja{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:none;align-items:stretch;justify-content:center;padding:16px}
+.hoja.on{display:flex}
+.hoja>div{background:var(--card);color:var(--ink);border-radius:16px;max-width:720px;width:100%;display:flex;flex-direction:column;overflow:hidden;border-top:8px solid var(--c)}
+.hoja .sc{overflow-y:auto;padding:22px;flex:1;font-size:16px}
+.hoja .ft{display:flex;justify-content:flex-end;padding:10px 14px;border-top:1px solid var(--rule)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px 48px;margin-top:24px}
+.cmp h3{font-size:20px;margin-bottom:4px}
+.cmp .rd{font-size:14px;color:var(--mut);margin:0 0 8px}
+.cr{display:grid;grid-template-columns:6em minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
 .cr .t{height:12px;background:var(--trk);border-radius:4px;position:relative}
 .cr .f{position:absolute;inset:0 auto 0 0;border-radius:0 4px 4px 0}
+.cr .k{position:absolute;top:-4px;width:2px;height:20px;background:var(--tot)}
 .cr .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.concl ol{padding-left:22px;max-width:75ch;font-size:18px}.concl li{margin:12px 0}
 footer{font-size:14px;color:var(--mut);border-top:1px solid var(--rule)}
 </style>
 </head>
 <body>
-<div class="top"><div class="w"><b>Personas de la pequeña empresa</b><button id="mb" aria-expanded="false" aria-controls="menu">Personas <i></i></button></div>
-<nav id="menu" aria-label="Ir a cada persona"><div><ul id="ml"></ul></div></nav></div>
+<div class="top"><div class="w"><b>Personas de la pequeña empresa</b><button id="mb" aria-expanded="false" aria-controls="menu">Menú <i></i></button></div>
+<nav id="menu" aria-label="Ir a cada sección"><div><ul id="ml"></ul></div></nav></div>
 
-<header class="band"><div class="w">
+<header class="band" id="inicio"><div class="w">
 <h1>Seis personas detrás de la pequeña empresa colombiana</h1>
-<p class="mut" id="lead" style="font-size:18px;margin-top:14px">Quiénes son los dueños de pequeña empresa que mide la GEIH 2025, contados por cómo trabajan y cómo viven.</p>
+<p style="font-size:19px;margin-top:16px">Cuando se habla de "pequeña empresa" se imagina un solo tipo de dueño. La encuesta de hogares del DANE muestra al menos seis, muy distintos: desde el industrial de Medellín con decenas de empleados hasta el comerciante que vende cientos de millones al mes sin pagar renta ni cotizar a pensión.</p>
+<p class="mut" id="lead"></p>
 <div class="cast" id="cast"></div>
-<div class="how">
-<div><b>Toque una tarjeta</b><br>Cada persona tiene seis tarjetas. Por delante va lo principal; al tocarla se voltea y muestra el detalle.</div>
-<div><b>La regla del <span id="umb"></span> %</b><br>Si una respuesta reúne el <span id="umb2"></span> % o más del grupo, se dice sola. Si no, se muestran las respuestas principales en barras.</div>
-<div><b>La rayita negra</b><br>En cada barra marca el mismo porcentaje en el total de las personas: así se ve si el grupo está por encima o por debajo.</div>
-<div><b>Personas inventadas, datos reales</b><br>Los nombres son inventados. Cada rasgo es la respuesta más común del grupo en la encuesta.</div>
+<div class="intro">
+<div><h3>¿Quién cuenta aquí como dueño de una pequeña empresa?</h3>
+<p>Usamos la definición legal colombiana (Decreto 957 de 2019): una empresa es pequeña según cuánto vende al año, con topes distintos por sector. En 2025, una pequeña empresa vendía al año:</p>
+<div class="rng3"><div><b>Industria</b><span>entre 1.173 y 10.209 millones de pesos (incluye construcción y agro)</span></div><div><b>Servicios</b><span>entre 1.643 y 6.571 millones de pesos</span></div><div><b>Comercio</b><span>entre 2.229 y 21.473 millones de pesos</span></div></div>
+<p>Contamos a los patrones y a los trabajadores independientes cuyo negocio vende dentro de ese rango. Algunos independientes no reportan ventas: a esos los incluimos si ganan tanto como el dueño de una pequeña empresa típica, calculado con las encuestas del DANE a fábricas, comercios y empresas de servicios. Por eso aquí caben dueños con 40 empleados y profesionales que trabajan solos.</p></div>
+<div><h3>Son muy pocos</h3>
+<p id="pocos"></p>
+<h3 style="margin-top:20px">Cómo leer las tarjetas</h3>
+<p>Cada persona tiene seis tarjetas. Por delante va lo principal; con un clic o un toque se voltea y muestra el detalle. Si el reverso es largo, el botón "Leer completo" lo abre en grande.</p>
+<p>Si una respuesta reúne el <span class="umb"></span> % o más del grupo, se dice sola. Si no, se muestran las respuestas principales en barras. La rayita negra de cada barra marca el mismo porcentaje en el total de las <span class="tt"></span> personas, para ver si el grupo está por encima o por debajo.</p></div>
 </div>
+<details id="metodo"><summary>Cómo se hizo, en palabras simples</summary>
+<ul>
+<li><b>La fuente.</b> La Gran Encuesta Integrada de Hogares (GEIH) del DANE entrevista cada mes a miles de hogares de todo el país. Usamos los 12 meses de 2025.</li>
+<li><b>Entrevistados y personas.</b> Cada entrevistado representa a muchas personas parecidas a él, y no todos a la misma cantidad: aquí uno vale por unas 3 personas y otro por más de 600. Por eso un solo entrevistado puede pesar el 35 % de un grupo. "Personas (promedio mensual)" es cuántas personas había en esta situación en un mes típico de 2025.</li>
+<li><b>Los grupos.</b> Comparamos a los <span class="cs"></span> entrevistados en 30 preguntas (empleados, sector, vivienda, impuestos, motivo para ser independiente, entre otras) y un programa los juntó según qué tanto se parecen. No hay fronteras tajantes: los seis grupos son la mejor separación que encontramos, pero es una separación débil, y por eso son retratos para entender perfiles, no conteos exactos.</li>
+<li><b>Persona tipo.</b> Hernán, Andrés, Carlos, Jorge, Álvaro y Laura no existen: cada uno es un retrato armado con lo más frecuente en cada pregunta de su grupo. Cuando ninguna respuesta tiene mayoría, damos el porcentaje o decimos "muchos".</li>
+<li><b>Ganancia, ventas y margen.</b> Ganancia es lo que la persona dice que se ganó en el mes, no la utilidad contable de su empresa; muchos dueños reportan lo que retiran para su casa. Ventas es lo que dice que vendió su negocio. Margen: de cada 100 pesos que vende, cuántos le quedan como ganancia. Todo va en millones de pesos al mes.</li>
+<li><b>Mediana.</b> Es el valor del medio: la mitad del grupo está por encima y la otra mitad por debajo.</li>
+<li><b>Actividad y ocupación.</b> Son las categorías (CIIU para la actividad de la empresa, CIUO para el oficio) en que el DANE clasifica lo que la persona describió que hace.</li>
+<li><b>Ciudades.</b> Las 23 ciudades principales son las capitales y áreas metropolitanas donde la encuesta tiene muestra propia; el resto aparece como "otras ciudades y zonas rurales".</li>
+</ul></details>
 </div></header>
 
 <main id="caps"></main>
 
 <section class="band ch" id="comparar"><div class="w">
-<h2>Lo que los separa</h2>
-<p class="mut">Las mismas cuatro preguntas, para los seis grupos.</p>
+<h2>Los seis, cara a cara</h2>
+<p class="mut">Seis datos para comparar a los grupos. La rayita gris es el valor del total de las <span class="tt"></span> personas.</p>
 <div class="cmp" id="cmp"></div>
 </div></section>
 
+<section class="band ch concl" id="conclusiones"><div class="w">
+<h2>Lo que nos dicen estos seis</h2>
+<ol id="concl"></ol>
+</div></section>
+
 <footer class="band"><div class="w">
-<p>Fuente: Gran Encuesta Integrada de Hogares (GEIH) 2025, DANE, microdatos de enero a diciembre; promedio mensual con el factor de expansión FEX_C18. Universo: patrones y trabajadores por cuenta propia cuya empresa está en el rango de pequeña del Decreto 957 de 2019 por ventas, más cuenta propia autónomos sin ventas reportadas cuya ganancia supera el piso calculado con la EAM, EAS y EAC 2024. Grupos armados con distancia de Gower y k-medoides sobre 30 preguntas de la encuesta. Cálculos propios.</p>
-<p><a href="detalle.html">Ver todas las tablas por grupo</a></p>
+<p>Datos de la Gran Encuesta Integrada de Hogares (GEIH) 2025 del DANE, enero a diciembre, con cálculos propios. Los nombres y retratos son inventados; las cifras son las de la encuesta.</p>
+<p>Detalle técnico: promedio mensual con el factor de expansión FEX_C18. Universo: patrones y cuenta propia (P6430 = 4 o 5) cuya empresa está en el rango de pequeña del Decreto 957 de 2019 por ventas, más cuenta propia autónomos sin ventas reportadas cuya ganancia supera el piso calculado con la EAM, EAS y EAC 2024. Grupos armados con distancia de Gower y k-medoides sobre 30 preguntas.</p>
+<p><a href="detalle.html">Ver todas las cifras en tablas</a></p>
 </div></footer>
+
+<div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hojat"><div><div class="sc" id="hojac"></div><div class="ft"><button id="hojax">Cerrar</button></div></div></div>
 
 <script>
 {
@@ -149,10 +196,12 @@ const LOOK=[{f:0,skin:'#c98e66',hair:'#2b211c',g:'h'},{f:0,skin:'#e0b08b',hair:'
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=(x,d=0)=>x==null?'':Number(x).toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
-$('#umb').textContent=$('#umb2').textContent=D.umbral;
-$('#lead').textContent=`${n(D.total)} personas al mes (${D.casos} casos de la encuesta) son dueñas de una pequeña empresa según la GEIH 2025. Se agrupan en seis maneras de trabajar y de vivir. Cada una tiene aquí una persona tipo.`;
+document.querySelectorAll('.umb').forEach(e=>e.textContent=D.umbral);
+document.querySelectorAll('.tt').forEach(e=>e.textContent=n(D.total));
+document.querySelectorAll('.cs').forEach(e=>e.textContent=D.casos);
+$('#lead').textContent=`Con la encuesta de hogares del DANE de 2025 contamos a ${n(D.total)} dueños de pequeña empresa en un mes típico (${D.casos} entrevistados) y los agrupamos por cómo trabajan y cómo viven. Cada grupo tiene aquí una persona tipo.`;
+$('#pocos').textContent=`En un mes típico de 2025 había en Colombia unos ${n(D.independientes/1e6,1)} millones de patrones y trabajadores independientes. Solo ${n(D.total)} (el ${n(D.total/D.independientes*100,2)} %) tienen un negocio del tamaño de una pequeña empresa. Los demás venden menos o no reportan ventas.`;
 
-/* retrato */
 const prop=(i,col)=>[
  `<g fill="${col}"><rect x="128" y="132" width="52" height="34"/><path d="M128 132l13-12v12l13-12v12l13-12v12l13-12v12z"/><rect x="168" y="104" width="7" height="22"/></g>`,
  `<g fill="${col}"><rect x="138" y="96" width="36" height="72"/></g><g fill="#fff" opacity=".8">${[0,1,2,3,4].map(r=>[0,1,2].map(c=>`<rect x="${143+c*10}" y="${102+r*12}" width="6" height="7"/>`).join('')).join('')}</g>`,
@@ -169,82 +218,118 @@ const retrato=(i,ring=true)=>{const L=LOOK[i],k=C[i];
  <path d="M38 200c4-38 28-58 62-58s58 20 62 58z" fill="${k.c2}"/><path d="M84 142h32l-16 22z" fill="#fff" opacity=".85"/>
  <rect x="90" y="118" width="20" height="26" rx="6" fill="${L.skin}"/>${hair}
  <ellipse cx="100" cy="94" rx="30" ry="34" fill="${L.skin}"/>
- ${L.f?`<path d="M70 86c4-22 16-30 30-30s26 8 30 30c-8-12-18-16-30-16s-22 4-30 16z" fill="${L.hair}"/>`:hair.replace(/M6[46] 8[48]/,'M66 84')}
+ ${L.f?`<path d="M70 86c4-22 16-30 30-30s26 8 30 30c-8-12-18-16-30-16s-22 4-30 16z" fill="${L.hair}"/>`:hair}
  <circle cx="89" cy="94" r="3.4" fill="#1a1a1a"/><circle cx="111" cy="94" r="3.4" fill="#1a1a1a"/>
  <path d="M90 110c6 5 14 5 20 0" stroke="#1a1a1a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
  ${L.g==='g'?`<g stroke="#1a1a1a" stroke-width="2.4" fill="none"><circle cx="89" cy="94" r="8"/><circle cx="111" cy="94" r="8"/><path d="M97 94h6"/></g>`:''}
  ${L.g==='v'?`<path d="M84 80h10M106 80h10" stroke="${L.hair}" stroke-width="3" stroke-linecap="round"/>`:''}</svg>`;};
 
-/* ayudas de datos */
-const V=(g,nom)=>g.variables.find(v=>v.nombre.startsWith(nom));
-const fila=(g,nom,cat)=>{const v=V(g,nom);const f=v&&v.filas.find(x=>x.cat===cat);return f?f.pct:0};
-const bar=(r,i)=>`<div class="r" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}"><span>${esc(r.cat)}</span><span class="v">${n(r.pct)} %</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot)}% - 1px)"></span>`:''}</span></div>`;
+/* nombres y textos sin códigos de la encuesta */
+const NOM={'Posición y empleados':'Empleados','Sector del Decreto 957':'Sector: industria, comercio o servicios','Propietario de inmuebles':'Dueño de inmuebles','Impuesto de renta':'Pagó impuesto de renta','Impuesto de vehículo':'Pagó impuesto de vehículo','Productos financieros del hogar':'Tarjeta de crédito y crédito de vivienda en el hogar','Arriendos y pensión recibidos':'Recibe arriendos o pensión','Intereses o dividendos':'Recibe intereses o dividendos','Ganancia al mes':'Ganancia al mes','Forma de trabajo':'Forma de trabajo','Pensión':'Cotiza a pensión','Salud':'Afiliación a salud','Parentesco con el jefe de hogar':'Lugar en el hogar'};
+const nom=s=>{const b=s.replace(/\s*\([^)]*\)\s*$/,'');return NOM[b]||b};
+const preg=s=>s.replace(/\s*\((P\d|RAMA|CIIU)[^)]*\)/g,'');
+const fuerza=p=>p>=.5?'separa mucho':p>=.2?'separa bastante':p>=.1?'separa algo':p>0?'separa poco':'no separa';
+const SECT={'Manufactura, construcción o agro':'industria, construcción o agro','Servicios':'servicios','Comercio':'comercio'};
+const TEN={'Propia y pagada':'vive en vivienda propia y pagada','En arriendo':'vive en arriendo','Propia, la están pagando':'está pagando su vivienda','Usufructo (prestada)':'vive en vivienda prestada'};
+const empFr=c=>c.startsWith('Trabaja solo')?'trabaja solo, sin empleados':c.startsWith('Patrón')?'es patrón sin empleados pagados':'tiene '+c.toLowerCase();
+const caso=k=>k===1?'1 entrevistado':k+' entrevistados';
+const frag=k=>k<=2?`<span class="frag">dato frágil: ${caso(k)}</span>`:'';
+const V=(g,s)=>g.variables.find(v=>v.nombre.startsWith(s));
+const fila=(g,s,cat,campo='pct')=>{const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);return f?f[campo]:0};
+const bar=r=>`<div class="r" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}"><span>${esc(r.cat)}${r.casos!=null&&r.casos!==''&&r.casos<=2?` <span class="mut">(${caso(r.casos)})</span>`:''}</span><span class="v">${n(r.pct)} %</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot)}% - 1px)"></span>`:''}</span></div>`;
 const respuesta=(v,max=5)=>{if(!v)return'';const f=v.filas[0];
- return v.dominante?`<p class="dom"><b>${n(f.pct)} %</b> ${esc(f.cat)} <span class="mut">(en el total ${n(f.tot)} %)</span></p>`
-  :v.filas.slice(0,max).map(bar).join('')+(v.otros>=1?bar({cat:'Otras respuestas',pct:v.otros,tot:null}):'');};
-const corta=v=>{const f=v.filas[0];return v.dominante?`${n(f.pct)} % ${f.cat}`:v.filas.slice(0,2).map(x=>`${n(x.pct)} % ${x.cat}`).join(' · ')};
-const pregunta=(v,max)=>v?`<div class="q"><h4>${esc(v.nombre)}</h4><p>${esc(v.pregunta)}</p>${respuesta(v,max)}</div>`:'';
-const alt=v=>v.dominante||!v.filas[1]?'':`<p class="alt">le sigue: ${n(v.filas[1].pct)} % ${esc(v.filas[1].cat.toLowerCase())}</p>`;
-const caso=k=>k===1?'1 caso':k+' casos';
-const key=`<p class="key"><i></i> del grupo <u></u> en el total</p>`;
+ return v.dominante?`<p class="dom"><b>${n(f.pct)} %</b> ${esc(f.cat)} <span class="mut">(en el total: ${n(f.tot)} %)</span></p>`
+  :v.filas.slice(0,max).map(x=>bar({...x,casos:null})).join('')+(v.otros>=1?bar({cat:'Otras respuestas',pct:v.otros,tot:null}):'');};
+const corta=v=>{const f=v.filas[0];return v.dominante?`${n(f.pct)} %: ${f.cat}`:v.filas.slice(0,2).map(x=>`${n(x.pct)} %: ${x.cat}`).join(' · ')};
+const pregunta=(v,max,conPeso)=>v?`<div class="q"><h4>${esc(nom(v.nombre))}${conPeso?`<span class="str">${fuerza(v.peso)}</span>`:''}</h4><p>${esc(preg(v.pregunta))}</p>${respuesta(v,max)}</div>`:'';
+const key=`<p class="key"><i></i> % del grupo <u></u> % en el total</p>`;
+const alt=(v,fmt=c=>c.toLowerCase())=>v.dominante||!v.filas[1]?'':`<p class="alt">Otro ${n(v.filas[1].pct)} %: ${esc(fmt(v.filas[1].cat))}.</p>`;
 
 const tarjetas=(g,i)=>{
- const emp=V(g,'Posición'),sec=V(g,'Sector'),ten=V(g,'Tenencia'),tip=V(g,'Tipo de vivienda'),est=V(g,'Estrato');
- const top3=g.variables.slice(0,3),def=g.variables.filter(v=>v.peso>=.1);
+ const emp=V(g,'Posición'),sec=V(g,'Sector'),ten=V(g,'Tenencia'),tip=V(g,'Tipo de vivienda'),est=V(g,'Estrato'),horas=V(g,'Horas');
+ const def=g.variables.filter(v=>v.peso>=.1),top3=g.variables.slice(0,3);
  const G=g.ganancia,mx=Math.max(G.max,1),p=x=>Math.min(100,x/mx*100);
+ const conVentas=g.ventas.casos>=5,conMargen=g.margen.casos>=5;
+ const act=g.actividad[0],ciu=g.ciudad[0];
  return [
- {t:'Quién es',a:`<span class="lbl">Persona tipo del grupo ${g.id}</span><div class="pt">${retrato(i,false)}</div><h3>${esc(g.persona_nombre)}</h3><p style="margin:4px 0 0">${esc(g.nombre)}</p>`,
-  b:`<h3>Quién es ${esc(g.persona_nombre)}</h3><p class="mut" style="font-size:13px">Cada rasgo es la respuesta más común del grupo. El nombre es inventado.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`},
- {t:'Su negocio',a:`<span class="lbl">Su negocio</span><div class="big">${n(emp.filas[0].pct)} %</div><p style="font-size:20px;font-weight:600;margin-top:6px">${esc(emp.filas[0].cat.toLowerCase())}</p>${alt(emp)}<div class="facts"><div><b>${n(sec.filas[0].pct)} %</b><span>${esc(sec.filas[0].cat)}${sec.dominante?'':` · le sigue ${n(sec.filas[1].pct)} % ${esc(sec.filas[1].cat.toLowerCase())}`}</span></div><div><b>${esc(g.actividad[0].cat.split(' · ')[1])}</b><span>la actividad más grande: ${n(g.actividad[0].pct)} % del grupo (${caso(g.actividad[0].casos)})</span></div></div>`,
-  b:`<h3>Qué hace y cómo trabaja</h3>${key}${pregunta(emp,5)}<div class="q"><h4>Actividad (CIIU)</h4>${g.actividad.slice(0,6).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null})).join('')}</div><div class="q"><h4>Cargo que dice tener (CIUO)</h4>${g.oficio.slice(0,4).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null})).join('')}</div>${pregunta(V(g,'Dónde trabaja'),4)}${pregunta(V(g,'Quién decide'),3)}${pregunta(V(g,'Por qué es independiente'),4)}${pregunta(V(g,'Años en el negocio'),5)}`},
- {t:'Su plata',a:`<span class="lbl">Su plata, al mes</span><div class="big">${n(G.mediana)} M</div><p style="font-size:18px;font-weight:600;margin-top:6px">de ganancia mediana para la persona</p><div class="facts"><div><b>${n(g.ventas.mediana)} M</b><span>ventas medianas de su empresa (${g.ventas.casos} casos)</span></div><div><b>${n(g.margen.mediana,1)} %</b><span>margen de ganancia mediano</span></div></div>`,
-  b:`<h3>Cuánto gana y cómo está protegido</h3><p class="mut" style="font-size:13px">Ganancia al mes, millones. Franja: del 10 % que menos gana al 10 % que más gana.</p>
-  <div class="rng"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span><span class="lb" style="top:0;left:${Math.max(0,Math.min(70,p(G.mediana)-12))}%">mediana ${n(G.mediana,1)}</span><span class="lb mut" style="top:34px;left:0">mín. ${n(G.min,1)}</span><span class="lb mut" style="top:34px;right:0">máx. ${n(G.max,1)}</span></div>
-  <p style="font-size:14px">Ventas de la empresa: de ${n(g.ventas.min)} a ${n(g.ventas.max)} millones al mes. Margen: la mitad entre ${n(g.margen.p25,1)} % y ${n(g.margen.p75,1)} %.</p>${key}
-  ${pregunta(V(g,'Impuesto de renta'),3)}${pregunta(V(g,'Pensión'),3)}${pregunta(V(g,'Salud'),3)}${pregunta(V(g,'Propietario'),2)}${pregunta(V(g,'Productos financieros'),4)}${pregunta(V(g,'Arriendos'),4)}${pregunta(V(g,'Intereses'),2)}`},
- {t:'Su vida',a:`<span class="lbl">Su casa y su ciudad</span><div class="big">${n(ten.filas[0].pct)} %</div><p style="font-size:20px;font-weight:600;margin-top:6px">vivienda ${esc(ten.filas[0].cat.toLowerCase())}</p>${alt(ten)}<div class="facts"><div><b>${n(tip.filas[0].pct)} % ${esc(tip.filas[0].cat.toLowerCase())}</b><span>${esc(est.filas[0].cat)}: ${n(est.filas[0].pct)} %</span></div><div><b>${esc(g.ciudad[0].cat)}</b><span>${n(g.ciudad[0].pct)} % del grupo vive allí (${caso(g.ciudad[0].casos)})</span></div></div>`,
-  b:`<h3>Cómo vive</h3>${key}<div class="q"><h4>Dónde vive (ciudad)</h4>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot})).join('')}</div>${pregunta(V(g,'Edad'),5)}${pregunta(V(g,'Sexo'),2)}${pregunta(V(g,'Nivel educativo'),5)}${pregunta(V(g,'Estado civil'),4)}${pregunta(V(g,'Parentesco'),3)}${pregunta(V(g,'Personas en el hogar'),5)}${pregunta(ten,4)}${pregunta(tip,2)}${pregunta(est,5)}${pregunta(V(g,'Dónde nació'),3)}${pregunta(V(g,'Impuesto de vehículo'),2)}
-  <div class="q"><h4>Trabajo sin pago la semana pasada</h4><p>Segundo trabajo: ${n(g.segundo)} % tiene uno.</p>${g.nopago.map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot})).join('')}</div>`},
- {t:'Lo que lo define',a:`<span class="lbl">Lo que lo hace único</span><h3 style="margin-top:10px;font-size:24px">Las tres preguntas que más lo separan de los demás</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(v.nombre.split(' (')[0])} · peso ${n(v.peso,2)}</span></div>`).join('')}</div>`,
-  b:`<h3>Todas las preguntas que lo definen</h3><p class="mut" style="font-size:13px">Peso 0,10 o más: en estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más pesa a la que menos.</p>${key}${def.map(v=>pregunta(v,5).replace('</h4>',` <span class="mut" style="font-weight:400">· peso ${n(v.peso,2)}</span></h4>`)).join('')}`},
- {t:'Antes de creerle',a:`<span class="lbl">Antes de creerle</span><div class="big">${g.casos}</div><p style="font-size:20px;font-weight:600;margin-top:6px">casos de la encuesta detrás de ${n(g.personas)} personas al mes</p><div class="facts"><div><b>${n(g.por_ventas)}</b><span>entran por ventas (Decreto 957)</span></div><div><b>${n(g.por_ganancia)}</b><span>entran por ganancia, sin ventas reportadas</span></div></div>`,
-  b:`<h3>Lo que todavía no me convence</h3><ul class="warn">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
+ {t:'Quién es',a:`<span class="lbl">Persona tipo del grupo ${g.id}</span><div class="pt">${retrato(i,false)}</div><h3>${esc(g.persona_nombre)}</h3><p style="margin:2px 0 0;font-weight:600">${esc(g.nombre)}</p><p class="gch">${esc(g.gancho)}</p>`,
+  b:`<h3>Quién es ${esc(g.persona_nombre)}</h3><p class="mut" style="font-size:13px">${esc(g.persona_nombre)} no existe: es un retrato armado con lo más frecuente en cada pregunta de su grupo. Entre paréntesis, qué porcentaje del grupo tiene ese rasgo.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`},
+ {t:'Su negocio',a:`<span class="lbl">Su negocio</span><div class="big">${n(emp.filas[0].pct)} %</div><p class="say">${esc(empFr(emp.filas[0].cat))}</p>${alt(emp,empFr)}
+  <div class="facts"><div><b>${n(sec.filas[0].pct)} % está en ${esc(SECT[sec.filas[0].cat]||sec.filas[0].cat)}</b>${sec.dominante?'':`<span>Otro ${n(sec.filas[1].pct)} % en ${esc(SECT[sec.filas[1].cat]||sec.filas[1].cat)}</span>`}</div>
+  <div><b>${esc(act.cat.split(' · ')[1])}</b><span>es la actividad más común: ${n(act.pct)} % del grupo ${frag(act.casos)}</span></div></div>`,
+  b:`<h3>Qué hace y cómo trabaja</h3>${key}${pregunta(emp,5)}${pregunta(sec,3)}
+  <div class="q"><h4>Actividad de la empresa</h4><p>Así clasificó el DANE (clasificación CIIU) lo que la persona describió que hace su negocio.</p>${g.actividad.slice(0,6).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>
+  <div class="q"><h4>Ocupación que declara</h4><p>Así clasificó el DANE (clasificación CIUO) el oficio que la persona dijo tener.</p>${g.oficio.slice(0,4).map(r=>bar({cat:r.cat.split(' · ')[1],pct:r.pct,tot:null,casos:r.casos})).join('')}</div>
+  ${pregunta(V(g,'Forma de trabajo'),3)}${pregunta(V(g,'Dónde trabaja'),4)}${pregunta(horas,5)}${pregunta(V(g,'Quién decide'),3)}${pregunta(V(g,'Por qué es independiente'),4)}${pregunta(V(g,'Años en el negocio'),5)}${pregunta(V(g,'Registro mercantil'),3)}`},
+ {t:'Cuánto gana',a:`<span class="lbl">Cuánto gana</span><div class="big sm">${n(G.mediana)} millones</div><p class="say">de pesos al mes se lleva el dueño típico del grupo</p><p class="alt">La mitad del grupo gana más y la otra mitad menos (mediana).</p>
+  <div class="facts">${conVentas?`<div><b>Su empresa vende unos ${n(g.ventas.mediana)} millones al mes</b><span>Mediana; dato de ${g.ventas.casos} de los ${g.casos} entrevistados.</span></div>`:`<div><b>Casi ninguno reporta ventas</b><span>Solo ${g.ventas.casos} de ${g.casos} entrevistados dijeron cuánto venden.</span></div>`}
+  ${conMargen?`<div><b>De cada 100 pesos que vende, le quedan unos ${n(g.margen.mediana)}</b><span>Margen de ganancia mediano.</span></div>`:''}</div>`,
+  b:`<h3>Cuánto gana y qué tan protegido está</h3><p style="font-size:14px">Ganancia de la persona al mes, en millones de pesos. Es lo que dice que se ganó, no la utilidad contable de la empresa.</p>
+  <div class="rng" aria-hidden="true"><span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span></div>
+  <div class="rl"><span>Mediana (el del medio)</span><b>${n(G.mediana,1)}</b><span>El 10 % que menos gana: menos de</span><b>${n(G.p10,1)}</b><span>El 10 % que más gana: más de</span><b>${n(G.p90,1)}</b><span>El que menos y el que más</span><b>${n(G.min,1)} y ${n(G.max,1)}</b></div>
+  ${conVentas?`<p style="font-size:14px">Ventas de la empresa: de ${n(g.ventas.min)} a ${n(g.ventas.max)} millones al mes (${g.ventas.casos} entrevistados con dato).</p>`:`<p style="font-size:14px">Ventas: solo ${g.ventas.casos} de ${g.casos} entrevistados las reportan; no alcanza para dar una cifra.</p>`}
+  ${conMargen?`<p style="font-size:14px">Margen: a la mitad del grupo le quedan entre ${n(g.margen.p25,1)} y ${n(g.margen.p75,1)} pesos de cada 100 que vende.</p>`:''}
+  ${key}${pregunta(V(g,'Impuesto de renta'),3)}${pregunta(V(g,'Pensión'),3)}${pregunta(V(g,'Salud'),3)}${pregunta(V(g,'Propietario'),2)}${pregunta(V(g,'Productos financieros'),4)}${pregunta(V(g,'Arriendos'),4)}${pregunta(V(g,'Intereses'),2)}`},
+ {t:'Cómo vive',a:`<span class="lbl">Su casa y su ciudad</span><div class="big">${n(ten.filas[0].pct)} %</div><p class="say">${esc(TEN[ten.filas[0].cat]||ten.filas[0].cat)}</p>${alt(ten,c=>TEN[c]||c)}
+  <div class="facts"><div><b>${n(tip.filas[0].pct)} % vive en ${esc(tip.filas[0].cat.toLowerCase())}</b><span>${n(est.filas[0].pct)} % en ${esc(est.filas[0].cat.toLowerCase())}${est.dominante?'':`; otro ${n(est.filas[1].pct)} % en ${esc(est.filas[1].cat.toLowerCase())}`}</span></div>
+  <div><b>${n(ciu.pct)} % vive en ${esc(ciu.cat)}</b><span>es la zona más común del grupo ${frag(ciu.casos)}</span></div></div>`,
+  b:`<h3>Cómo vive</h3>${key}<div class="q"><h4>Dónde vive</h4><p>Ciudad o área metropolitana de la vivienda.</p>${g.ciudad.slice(0,5).map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>${pregunta(V(g,'Edad'),5)}${pregunta(V(g,'Sexo'),2)}${pregunta(V(g,'Nivel educativo'),5)}${pregunta(V(g,'Estado civil'),4)}${pregunta(V(g,'Parentesco'),3)}${pregunta(V(g,'Personas en el hogar'),5)}${pregunta(ten,4)}${pregunta(tip,2)}${pregunta(est,5)}${pregunta(V(g,'Dónde nació'),3)}${pregunta(V(g,'Impuesto de vehículo'),2)}
+  <div class="q"><h4>Trabajo sin pago</h4><p>La semana pasada, ¿hizo alguna de estas tareas sin que le pagaran? Cada barra es el porcentaje del grupo que dijo sí.</p>${g.nopago.map(r=>bar({cat:r.cat,pct:r.pct,tot:r.tot,casos:r.casos})).join('')}</div>
+  <div class="q"><h4>Segundo trabajo</h4><p>Además de su negocio, ¿tenía la semana pasada otro trabajo?</p><p class="dom"><b>${n(g.segundo)} %</b> sí tiene otro trabajo</p></div>`},
+ {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:23px">Las tres preguntas en que más se diferencia de los otros cinco grupos</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
+  b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
+ {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big">${g.casos}</div><p class="say">entrevistados representan a ${n(g.personas)} personas en un mes típico</p><p class="alt">Pocos entrevistados = más margen de error.</p>
+  <div class="facts"><div><b>${n(g.por_ventas)} personas</b><span>están aquí por lo que vende su empresa</span></div><div><b>${n(g.por_ganancia)} personas</b><span>están aquí por lo que ganan, porque no reportaron ventas</span></div></div>`,
+  b:`<h3>Cautelas</h3><ul class="warn">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
  ];
 };
 
-$('#ml').innerHTML=D.grupos.map((g,i)=>`<li><a href="#grupo-${g.id}">${retrato(i)}<span><b>${esc(g.persona_nombre)}</b><small>${esc(g.nombre)} · ${n(g.personas)} personas</small></span></a></li>`).join('')+`<li><a href="#comparar"><span><b>Lo que los separa</b><small>Los seis grupos comparados</small></span></a></li>`;
-$('#cast').innerHTML=D.grupos.map((g,i)=>`<a href="#grupo-${g.id}" style="flex:${Math.sqrt(g.personas)} 1 0">${retrato(i)}<b>${esc(g.persona_nombre)}</b><span class="mut">${n(g.personas)} · ${n(g.pct,1)} %</span></a>`).join('');
+$('#ml').innerHTML=`<li><a href="#metodo"><span><b>Cómo se hizo</b><small>Qué cuenta como pequeña empresa y cómo leer las cifras</small></span></a></li>`+D.grupos.map((g,i)=>`<li><a href="#grupo-${g.id}">${retrato(i)}<span><b>${esc(g.persona_nombre)}</b><small>${esc(g.nombre)} · ${n(g.personas)} personas</small></span></a></li>`).join('')+`<li><a href="#comparar"><span><b>Los seis, cara a cara</b><small>Seis datos para comparar a los grupos</small></span></a></li><li><a href="#conclusiones"><span><b>Lo que nos dicen estos seis</b><small>Conclusiones</small></span></a></li>`;
+$('#cast').innerHTML=D.grupos.map((g,i)=>`<a href="#grupo-${g.id}" style="flex:${Math.sqrt(g.personas)} 1 0">${retrato(i)}<b>${esc(g.persona_nombre)}</b><span class="mut">${n(g.personas)} personas</span></a>`).join('');
 $('#caps').innerHTML=D.grupos.map((g,i)=>`<section class="band ch" id="grupo-${g.id}" style="--c:${C[i].c};--c2:${C[i].c2};--on:${C[i].on}"><div class="w">
- <div class="chh"><div><span class="tag" style="background:${C[i].c};color:${C[i].on}">Grupo ${g.id} · ${esc(g.persona_nombre)}</span><h2>${esc(g.nombre)}</h2><p style="font-size:18px;margin-top:12px">${esc(g.resumen)}</p></div>
- <div class="kf"><div><b>${n(g.personas)}</b><span>personas al mes</span></div><div><b>${n(g.pct,1)} %</b><span>del total</span></div><div><b>${g.casos}</b><span>casos</span></div></div></div>
- <div class="deck" id="d${g.id}">${tarjetas(g,i).map((t,j)=>`<div class="card" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(t.t)}: toque para voltear"><div class="in"><div class="fr" style="background:${C[i].c}">${t.a}<span class="turn">Toque para voltear</span></div><div class="bk" aria-hidden="true">${t.b}</div></div></div>`).join('')}</div>
- <div class="nav"><button data-all="${g.id}">Voltear todas</button><span class="mv"><button data-mv="${g.id}" data-d="-1" aria-label="Tarjeta anterior">Anterior</button><button data-mv="${g.id}" data-d="1" aria-label="Tarjeta siguiente">Siguiente</button></span></div>
+ <div class="chh"><div><span class="tag" style="background:${C[i].c};color:${C[i].on}">Grupo ${g.id} de 6 · ${esc(g.persona_nombre)}</span><h2>${esc(g.nombre)}</h2><p style="font-size:18px;margin-top:12px">${esc(g.resumen)}</p></div>
+ <div class="kf"><div><b>${n(g.personas)}</b><span>personas (promedio mensual de 2025)</span></div><div><b>${n(g.pct,1)} %</b><span>de los dueños de pequeña empresa</span></div><div><b>${g.casos}</b><span>entrevistados</span></div></div></div>
+ <div class="deck" id="d${g.id}" tabindex="-1">${tarjetas(g,i).map((t,j)=>`<div class="card" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(g.persona_nombre)}, ${esc(t.t)}: voltear"><div class="in"><div class="fr" style="background:${C[i].c}">${t.a}<span class="turn">Clic o toque para voltear</span></div><div class="bk" aria-hidden="true"><div class="sc">${t.b}</div><div class="ft"><span>Desliza para ver más</span><button class="lee" data-g="${i}">Leer completo</button></div></div></div></div>`).join('')}</div>
+ <div class="nav"><button data-all="${g.id}">Voltear todas</button><span class="mv"><button data-mv="${g.id}" data-d="-1">Anterior</button><span class="pos" id="p${g.id}" aria-live="polite">1 de 6</span><button data-mv="${g.id}" data-d="1">Siguiente</button></span></div>
  </div></section>`).join('');
 
 const voltear=(c,on)=>{on=on??!c.classList.contains('on');c.classList.toggle('on',on);c.setAttribute('aria-pressed',on);c.querySelector('.bk').setAttribute('aria-hidden',!on);c.querySelector('.fr').setAttribute('aria-hidden',on)};
 document.querySelectorAll('.card').forEach(c=>{
- c.addEventListener('click',e=>{if(e.target.closest('a'))return;voltear(c)});
- c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();voltear(c)}});
+ c.addEventListener('click',e=>{if(e.target.closest('button,a'))return;voltear(c)});
+ c.addEventListener('keydown',e=>{if(e.target!==c)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();voltear(c)}});
 });
 document.querySelectorAll('[data-all]').forEach(b=>b.addEventListener('click',()=>{const cs=[...document.querySelectorAll(`#d${b.dataset.all} .card`)],on=!cs.every(c=>c.classList.contains('on'));cs.forEach(c=>voltear(c,on));b.textContent=on?'Ver todas por delante':'Voltear todas'}));
 const mover=(id,d)=>{const dk=$('#d'+id),w=dk.querySelector('.card').offsetWidth+12;dk.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
 document.querySelectorAll('[data-mv]').forEach(b=>b.addEventListener('click',()=>mover(b.dataset.mv,+b.dataset.d)));
-document.querySelectorAll('.deck').forEach(dk=>dk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){mover(dk.id.slice(1),e.key==='ArrowRight'?1:-1)}}));
+document.querySelectorAll('.deck').forEach(dk=>{
+ const id=dk.id.slice(1),pos=$('#p'+id);
+ dk.addEventListener('scroll',()=>{const w=dk.querySelector('.card').offsetWidth+12;pos.textContent=`${Math.min(6,Math.round(dk.scrollLeft/w)+1)} de 6`},{passive:true});
+ dk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft')mover(id,e.key==='ArrowRight'?1:-1)});
+});
+
+const hoja=$('#hoja'),hojac=$('#hojac');let volver=null;
+const cerrar=()=>{hoja.classList.remove('on');document.body.style.overflow='';volver&&volver.focus()};
+document.querySelectorAll('.lee').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();volver=b;const i=+b.dataset.g;hoja.style.setProperty('--c',C[i].c);hoja.style.setProperty('--c2',C[i].c2);hojac.innerHTML=b.closest('.bk').querySelector('.sc').innerHTML;const h=hojac.querySelector('h3');if(h)h.id='hojat';hoja.classList.add('on');document.body.style.overflow='hidden';$('#hojax').focus()}));
+$('#hojax').addEventListener('click',cerrar);
+hoja.addEventListener('click',e=>{if(e.target===hoja)cerrar()});
 
 const mb=$('#mb'),menu=$('#menu');
 const abrir=on=>{menu.classList.toggle('on',on);mb.setAttribute('aria-expanded',on)};
 mb.addEventListener('click',()=>abrir(!menu.classList.contains('on')));
-menu.addEventListener('click',e=>{if(e.target.closest('a'))abrir(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')abrir(false)});
+menu.addEventListener('click',e=>{if(e.target.closest('a')){abrir(false);if(e.target.closest('a').getAttribute('href')==='#metodo')$('#metodo').open=true}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){abrir(false);if(hoja.classList.contains('on'))cerrar()}});
 
-/* comparación final */
+const totalDe=(s,cat)=>{for(const g of D.grupos){const v=V(g,s);const f=v&&v.filas.find(x=>x.cat===cat);if(f)return f.tot}return null};
 const M=[
- ['Ganancia mediana al mes (millones)',g=>g.ganancia.mediana,v=>`${n(v)} M`],
- ['Trabaja solo, sin empleados',g=>fila(g,'Posición','Trabaja solo, sin empleados'),v=>`${n(v)} %`],
- ['Son mujeres',g=>fila(g,'Sexo','Mujer'),v=>`${n(v)} %`],
- ['Declararon renta',g=>fila(g,'Impuesto de renta','Sí'),v=>`${n(v)} %`]];
-$('#cmp').innerHTML=M.map(([t,f,fmt])=>{const vals=D.grupos.map(f),mx=Math.max(...vals,1);
- return `<div><h3>${t}</h3>${D.grupos.map((g,i)=>`<div class="cr" title="${esc(g.nombre)}: ${fmt(vals[i])}"><span>${esc(g.persona_nombre)}</span><span class="t"><span class="f" style="width:${vals[i]/mx*100}%;background:${C[i].c}"></span></span><span class="v">${fmt(vals[i])}</span></div>`).join('')}</div>`}).join('');
+ ['Ganancia mediana al mes','Millones de pesos que se lleva el dueño típico.',g=>g.ganancia.mediana,D.ganancia_mediana_total,v=>`${n(v)} M`,'ganancia'],
+ ['Trabaja solo, sin empleados','% del grupo.',g=>fila(g,'Posición','Trabaja solo, sin empleados'),totalDe('Posición','Trabaja solo, sin empleados'),v=>`${n(v)} %`,'solo'],
+ ['Son mujeres','% del grupo.',g=>fila(g,'Sexo','Mujer'),totalDe('Sexo','Mujer'),v=>`${n(v)} %`,'mujeres'],
+ ['Pagó impuesto de renta en el último año','% del grupo.',g=>fila(g,'Impuesto de renta','Sí'),totalDe('Impuesto de renta','Sí'),v=>`${n(v)} %`,'renta'],
+ ['Vive en arriendo','% del grupo.',g=>fila(g,'Tenencia','En arriendo'),totalDe('Tenencia','En arriendo'),v=>`${n(v)} %`,'arriendo'],
+ ['Se independizó para montar su empresa','% del grupo que da ese motivo.',g=>fila(g,'Por qué','Empezó su empresa o negocio'),totalDe('Por qué','Empezó su empresa o negocio'),v=>`${n(v)} %`,'empezo']];
+$('#cmp').innerHTML=M.map(([t,u,f,tot,fmt,k])=>{const vals=D.grupos.map(f),mx=Math.max(...vals,tot||0,1);
+ return `<div><h3>${t}</h3><p class="rd">${esc(D.compara[k]||'')} ${u} Total: ${fmt(tot)}.</p>${D.grupos.map((g,i)=>`<div class="cr" title="${esc(g.nombre)}: ${fmt(vals[i])}"><span>${esc(g.persona_nombre)}</span><span class="t"><span class="f" style="width:${vals[i]/mx*100}%;background:${C[i].c}"></span>${tot!=null?`<span class="k" style="left:calc(${tot/mx*100}% - 1px)"></span>`:''}</span><span class="v">${fmt(vals[i])}</span></div>`).join('')}</div>`}).join('');
+$('#concl').innerHTML=D.conclusiones.map(x=>`<li>${esc(x)}</li>`).join('');
 }
 </script>
 </body>
