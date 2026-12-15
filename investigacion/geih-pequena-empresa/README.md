@@ -159,3 +159,11 @@ así que los grupos son una propuesta para discutir, no tipos "naturales" fuerte
 todos con al menos 18 casos. Las casillas P5222Sx vacías cuentan como "no tiene"; P7500Sx y P7510Sx
 cuentan como "no" cuando la pregunta filtro (P7495, P7505) es "no".
 Salidas: `resultados/grupos_naturales_tamano.csv`, `grupos_naturales_perfil.csv`, `grupos_naturales_personas.csv`.
+
+## Fichas tipo persona de los 6 grupos
+
+`fichas/README.md` (para leer en GitHub) y `fichas/index.html` (con gráficas) muestran, por grupo: persona tipo,
+ingresos (ganancia, ventas y margen), cada pregunta de la agrupación con su peso y qué pregunta la encuesta,
+actividad (CIIU), oficio (CIUO), ciudad, tamaño del sitio de trabajo, segundo trabajo y trabajo sin pago,
+y advertencias. Regla: si una respuesta reúne el 65 % o más del grupo se dice sola; si no, van las 5 principales.
+Se regeneran con `scripts/fichas_html.py` (textos en `scripts/fichas_textos.py`).

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fichas de la pequeña empresa</title>
+<meta name="claude:search" content="Fichas tipo persona de seis grupos de dueños de pequeña empresa en Colombia, armadas con la Gran Encuesta Integrada de Hogares 2025. Se elige un grupo y se ven su persona tipo, ingresos, las preguntas que lo definen con barras frente al total, actividad, ciudad y advertencias. Parecido a un informe de segmentación de clientes o user personas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f4eeea);--mut:light-dark(#5d5d5d,#b3a8a2);--line:light-dark(#e4e4e4,#33292400);--rule:light-dark(#dcdcdc,#3a302b);--acc:light-dark(#ff4a1c,#ff6a42);--accs:light-dark(#ffe1d8,#3b1a10);--trk:light-dark(#f1f1f1,#231a16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,64px);max-width:16ch}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:24px;margin:36px 0 6px}
+p{margin:.4em 0;max-width:70ch}
+.lead{font-size:18px;color:var(--mut);max-width:62ch;margin-top:14px}
+.mos{display:flex;gap:4px;margin-top:28px;height:clamp(150px,26vw,260px)}
+.mos button{all:unset;cursor:pointer;background:var(--ink);color:var(--bg);border-radius:4px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;min-width:44px}
+.mos button[aria-pressed=true]{background:var(--acc);color:#111}
+.mos button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.mos b{font:800 clamp(22px,3.4vw,44px)/1 "Sofia Sans Condensed",sans-serif}
+.mos span{font-size:14px;line-height:1.25}
+@media(max-width:700px){.mos{flex-direction:column;height:auto}.mos button{flex:none!important;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;min-height:48px}#nota{display:none}.mos b{font-size:24px;width:2ch}}
+.key{font-size:14px;color:var(--mut);margin-top:10px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:4px;margin-top:22px}
+.figs div{border-top:3px solid var(--ink);padding-top:8px}
+.figs b{display:block;font:800 clamp(28px,3.6vw,40px)/1 "Sofia Sans Condensed",sans-serif}
+.figs span{font-size:14px;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:28px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.per{background:var(--accs);border-radius:4px;padding:22px}
+.per h3{margin-top:0}
+.per ul{margin:10px 0 0;padding-left:20px}.per li{margin:6px 0}
+.small{font-size:14px;color:var(--mut)}
+.rng{position:relative;height:56px;margin:26px 0 8px}
+.rng .ax{position:absolute;left:0;right:0;top:27px;height:2px;background:var(--rule)}
+.rng .bd{position:absolute;top:20px;height:16px;background:var(--acc);opacity:.35;border-radius:4px}
+.rng .md{position:absolute;top:16px;width:4px;height:24px;background:var(--acc);border-radius:2px;transform:translateX(-2px)}
+.rng .lb{position:absolute;top:-4px;font-size:13px;transform:translateX(-50%);white-space:nowrap}
+.rng .lb.b{top:40px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:8px}
+td,th{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-weight:600;color:var(--mut);font-size:13px}
+.blk{border-top:3px solid var(--ink);margin-top:36px;padding-top:4px}
+.var{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 28px;padding:16px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:760px){.var{grid-template-columns:minmax(0,1fr)}}
+.var h4{margin:0;font-size:17px}
+.pw{font-size:13px;color:var(--mut);margin-left:6px;white-space:nowrap}
+.q{font-size:14px;color:var(--mut);margin-top:4px}
+.dom{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.dom b{font:800 40px/1 "Sofia Sans Condensed",sans-serif;color:var(--acc)}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px;margin:5px 0}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) 4em}}
+.row .t{position:relative;height:14px;background:var(--trk);border-radius:4px}
+.row .f{position:absolute;inset:0 auto 0 0;background:var(--acc);border-radius:0 4px 4px 0}
+.row .k{position:absolute;top:-3px;width:2px;height:20px;background:var(--ink)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums}
+.row .c{color:var(--mut)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 48px}
+@media(max-width:800px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.adv{background:var(--ink);color:var(--bg)}
+.adv li{margin:8px 0;max-width:80ch}
+.adv h2{color:var(--acc)}
+footer{font-size:14px;color:var(--mut)}
+.sw{display:inline-block;width:14px;height:10px;background:var(--acc);border-radius:2px;vertical-align:middle}
+.tk{display:inline-block;width:2px;height:14px;background:var(--ink);vertical-align:middle;margin:0 4px 0 8px}
+@media(prefers-reduced-motion:no-preference){.row .f{transition:width .3s}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>Seis maneras de ser dueño de una pequeña empresa</h1>
+<p class="lead" id="lead">Los dueños de pequeña empresa que mide la GEIH 2025, agrupados por cómo trabajan y cómo viven. Elija un grupo para ver su ficha.</p>
+<div class="mos" id="mos" role="group" aria-label="Grupos"></div>
+<p class="key" id="nota">El ancho de cada bloque es el número de personas al mes de ese grupo.</p>
+</div></header>
+<main id="ficha"></main>
+<footer class="band"><div class="in">
+<p>Fuente: Gran Encuesta Integrada de Hogares (GEIH) 2025, DANE, microdatos de enero a diciembre; promedio mensual con el factor de expansión FEX_C18. Universo: patrones y cuenta propia cuya empresa está en el rango de pequeña del Decreto 957 de 2019 por ventas, más cuenta propia autónomos sin ventas reportadas cuya ganancia supera el piso calculado con la EAM, EAS y EAC 2024. Grupos armados con distancia de Gower y k-medoides sobre 30 preguntas. Cálculos propios.</p>
+<p>Regla de lectura: si una respuesta reúne el <span id="umb"></span> % o más del grupo se dice esa sola; si no, se muestran las 5 principales y el resto. Nombres de las personas tipo inventados.</p>
+</div></footer>
+<script>
+{
+const D=/*DATOS*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n=(x,d=0)=>x==null?'':x.toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
+$('#umb').textContent=D.umbral;
+$('#lead').textContent=`${n(D.total)} personas al mes (${D.casos} casos de la encuesta) que son dueñas de una pequeña empresa según la GEIH 2025, agrupadas por cómo trabajan y cómo viven. Elija un grupo para ver su ficha.`;
+$('#mos').innerHTML=D.grupos.map(g=>`<button id="b${g.id}" style="flex:${g.personas} 1 0" aria-pressed="false" title="${esc(g.nombre)}: ${n(g.personas)} personas al mes"><b>${g.id}</b><span>${esc(g.nombre)}<br>${n(g.personas)} · ${n(g.pct,1)} %</span></button>`).join('');
+const row=(r,max=100,extra='')=>`<div class="row" title="${esc(r.cat)}: ${n(r.pct,1)} % del grupo${r.tot!=null?`, ${n(r.tot,1)} % del total`:''}, ${r.casos} casos"><span>${esc(r.cat)}</span><span class="t"><span class="f" style="width:${Math.min(100,r.pct/max*100)}%"></span>${r.tot!=null?`<span class="k" style="left:calc(${Math.min(100,r.tot/max*100)}% - 1px)"></span>`:''}</span><span class="v">${n(r.pct,0)} %${extra}</span></div>`;
+const variable=r=>{
+  const f=r.filas[0];
+  const cuerpo=r.dominante
+   ?`<div class="dom"><b>${n(f.pct,0)} %</b><span>${esc(f.cat)}</span><span class="small">en el total: ${n(f.tot,0)} %</span></div>`
+   :r.filas.map(x=>row(x)).join('')+(r.otros>=0.5?row({cat:'Otras respuestas',pct:r.otros,tot:null,casos:''}):'');
+  return `<div class="var"><div><h4>${esc(r.nombre)}<span class="pw">peso ${n(r.peso,2)}</span></h4><p class="q">${esc(r.pregunta)}</p></div><div>${cuerpo}</div></div>`;
+};
+const bloque=(t,sub,lst)=>lst.length?`<div class="blk"><h3>${t}</h3><p class="small">${sub}</p>${lst.map(variable).join('')}</div>`:'';
+const lista=(t,lst)=>`<div><h3>${t}</h3>${lst.map(r=>row(r)).join('')}</div>`;
+const rango=g=>{
+  const G=g.ganancia,mx=Math.max(G.max,1),p=v=>Math.min(100,v/mx*100);
+  return `<div class="rng" role="img" aria-label="Ganancia al mes: mínimo ${n(G.min,1)}, mediana ${n(G.mediana,1)}, máximo ${n(G.max,1)} millones">
+  <span class="ax"></span><span class="bd" style="left:${p(G.p10)}%;width:${p(G.p90)-p(G.p10)}%"></span><span class="md" style="left:${p(G.mediana)}%"></span>
+  <span class="lb" style="left:${Math.max(6,Math.min(94,p(G.mediana)))}%">mediana ${n(G.mediana,1)}</span>
+  <span class="lb b" style="left:4%">mín. ${n(G.min,1)}</span><span class="lb b" style="left:96%">máx. ${n(G.max,1)}</span></div>
+  <p class="small">Franja: del 10 % que menos gana al 10 % que más gana (${n(G.p10,1)} a ${n(G.p90,1)} millones).</p>`;
+};
+const ficha=g=>{
+  const V=g.variables;
+  return `<section class="band"><div class="in">
+  <p class="small">Grupo ${g.id} de 6</p><h2>${esc(g.nombre)}</h2><p class="lead">${esc(g.resumen)}</p>
+  <div class="figs"><div><b>${n(g.personas)}</b><span>personas al mes · ${n(g.pct,1)} % del total</span></div><div><b>${g.casos}</b><span>casos de la encuesta</span></div><div><b>${n(g.ganancia.mediana,0)} M</b><span>ganancia mediana al mes</span></div><div><b>${n(g.ventas.mediana,0)} M</b><span>ventas medianas al mes (${g.ventas.casos} casos)</span></div><div><b>${n(g.margen.mediana,1)} %</b><span>margen mediano (${g.margen.casos} casos)</span></div></div>
+  <div class="two"><div class="per"><h3>Persona tipo: ${esc(g.persona_nombre)}</h3><p class="small">Armada con la respuesta de la mayoría en cada pregunta. Nombre inventado.</p><ul>${g.persona.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div><h3 style="margin-top:0">Ingresos, millones de pesos al mes</h3>${rango(g)}
+  <table class="stack"><thead><tr><th></th><th>Mínimo</th><th>Mediana</th><th>Máximo</th></tr></thead><tbody>
+  <tr><td>Ganancia</td><td>${n(g.ganancia.min,1)}</td><td>${n(g.ganancia.mediana,1)}</td><td>${n(g.ganancia.max,1)}</td></tr>
+  <tr><td>Ventas</td><td>${n(g.ventas.min,1)}</td><td>${n(g.ventas.mediana,1)}</td><td>${n(g.ventas.max,1)}</td></tr></tbody></table>
+  <p class="small">Margen de ganancia sobre ventas: la mitad del grupo entre ${n(g.margen.p25,1)} % y ${n(g.margen.p75,1)} %. Entran por ventas (Decreto 957): ${n(g.por_ventas)} personas; por ganancia, sin ventas reportadas: ${n(g.por_ganancia)} (${g.casos_por_ganancia} ${g.casos_por_ganancia===1?"caso":"casos"}).</p></div></div>
+  <p class="key"><span class="sw"></span> % del grupo <span class="tk"></span> % en el total de las ${n(D.total)} personas</p>
+  ${bloque('Las preguntas que definen el grupo','Peso 0,10 o más: en estas preguntas los del grupo se parecen mucho entre sí y poco a los demás.',V.filter(r=>r.peso>=.1))}
+  ${bloque('Las que acompañan','Peso entre 0 y 0,10: dicen algo del grupo, pero no son las que lo juntan.',V.filter(r=>r.peso>0&&r.peso<.1))}
+  ${bloque('Las que no lo distinguen','Peso 0 o negativo: en esto el grupo es tan variado como todos.',V.filter(r=>r.peso<=0))}
+  <div class="blk"><div class="grid2">
+  ${lista('Qué hacen: actividad (CIIU)',g.actividad)}${lista('Qué cargo dicen tener: oficio (CIUO)',g.oficio)}
+  ${lista('Dónde están: ciudad',g.ciudad)}${lista('Personas en su sitio de trabajo',g.sitio)}
+  <div><h3>Qué más hacen</h3><p>Tiene un segundo trabajo: <b>${n(g.segundo,0)} %</b>.</p><p class="small">Trabajo sin pago la semana pasada:</p>${g.nopago.map(r=>row(r,100,'')).join('')}</div>
+  </div></div></div></section>
+  <section class="band adv"><div class="in"><h2>Lo que todavía no me convence</h2><ul>${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
+};
+const mostrar=()=>{
+  const m=/^#grupo-(\d)$/.exec(location.hash),id=m?+m[1]:1,g=D.grupos.find(x=>x.id===id)||D.grupos[0];
+  $('#ficha').innerHTML=ficha(g);
+  D.grupos.forEach(x=>$('#b'+x.id).setAttribute('aria-pressed',x.id===g.id));
+};
+D.grupos.forEach(g=>$('#b'+g.id).addEventListener('click',()=>{location.hash='grupo-'+g.id;$('#ficha').scrollIntoView({block:'start'})}));
+addEventListener('hashchange',mostrar);mostrar();
+}
+</script>
+</body>
+</html>
