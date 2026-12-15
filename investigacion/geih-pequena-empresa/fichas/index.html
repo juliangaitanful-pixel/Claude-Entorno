@@ -286,7 +286,7 @@ const tarjetas=(g,i)=>{
   <div class="q"><h4>Segundo trabajo</h4><p>Además de su negocio, ¿tenía la semana pasada otro trabajo?</p><p class="dom"><b>${n(g.segundo)} %</b> sí tiene otro trabajo</p></div>`},
  {t:'Lo que lo distingue',a:`<span class="lbl">Lo que lo distingue</span><h3 style="margin-top:10px;font-size:23px">Las tres preguntas en que más se diferencia de los otros cinco grupos</h3><div class="facts">${top3.map(v=>`<div><b>${esc(corta(v))}</b><span>${esc(nom(v.nombre))} · ${fuerza(v.peso)}</span></div>`).join('')}</div>`,
   b:`<h3>Todas las preguntas que lo distinguen</h3><p style="font-size:14px">En estas preguntas los del grupo se parecen mucho entre sí y poco a los demás. Van de la que más separa a la que menos. La etiqueta dice cuánto separa: <b>mucho</b>, <b>bastante</b> o <b>algo</b>.</p>${key}${def.map(v=>pregunta(v,5,true)).join('')}`},
- {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big">${g.casos}</div><p class="say">entrevistados representan a ${n(g.personas)} personas en un mes típico</p><p class="alt">Pocos entrevistados = más margen de error.</p>
+ {t:'Qué tan sólido es',a:`<span class="lbl">¿Qué tan sólido es este retrato?</span><div class="big sm">${n(g.personas)}</div><p class="say">personas en un mes típico de 2025, según el DANE</p>
   <div class="facts"><div><b>${n(g.por_ventas)} personas</b><span>están aquí por lo que vende su empresa</span></div><div><b>${n(g.por_ganancia)} personas</b><span>están aquí por lo que ganan, porque no reportaron ventas</span></div></div>`,
   b:`<h3>Cautelas</h3><ul class="warn">${g.advertencias.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
  ];
