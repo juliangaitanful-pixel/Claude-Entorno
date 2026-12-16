@@ -545,6 +545,9 @@ const LLANO = {'Salud por régimen contributivo':'Paga su salud','Cotiza a pensi
   'Lo que le deja el negocio al mes (mediana)':'Lo que le deja el negocio en un mes típico'};
 function llano(t){ return LLANO[t] || t; }
 const REGION_ART = {'Caribe':'el Caribe','Pacífico':'el Pacífico','Valle del Cauca':'el Valle del Cauca','Centro y Eje Cafetero':'el Centro y el Eje Cafetero','Orinoquía y Amazonía':'la Orinoquía y la Amazonía','Santanderes':'los Santanderes'};
+function rol(F,s){ const g=F.data().segmentos, i=g.findIndex(x=>x.nombre===s.nombre), n=g.length;
+  if(i===0) return 'Light user'; if(i===n-1) return 'Heavy user';
+  return n>3 ? `Intermedio ${i}` : 'Intermedio'; }
 function apodo(F,s){ return (((TEXTOS.segmentos[F.id]||{})[s.nombre])||{}).apodo || s.nombre; }
 function pctTot(s){ return s.pct_adultos!=null?s.pct_adultos:s.pct_total; }
 function autolink(s){ return esc(s).replace(/https?:\/\/[^\s)]+[^\s).,;]/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//,'')}</a>`); }
@@ -682,8 +685,8 @@ function pintarFuente(F){
   </section>
   <section class="frase" aria-labelledby="ef-${F.id}"><h3 class="h4" id="ef-${F.id}">En una frase</h3>
     <div class="ef-grid">
-      <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[0]}"></span>El más light · ${esc(apodo(F,segs[0]))}</p><p>${glosa(esc(EF.light || prim(TSl.retrato)))}</p></div>
-      <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[cols.length-1]}"></span>El más heavy · ${esc(apodo(F,segs[segs.length-1]))}</p><p>${glosa(esc(EF.heavy || prim(TSh.retrato)))}</p></div>
+      <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[0]}"></span>Light user</p><p>${glosa(esc(EF.light || prim(TSl.retrato)))}</p></div>
+      <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[cols.length-1]}"></span>Heavy user</p><p>${glosa(esc(EF.heavy || prim(TSh.retrato)))}</p></div>
     </div>
     ${EF.por_que_ese_orden?`<p class="ef-orden"><b>¿Por qué este orden?</b> ${glosa(esc(EF.por_que_ese_orden))}</p>`:''}
     <p class="hallazgo">${glosa(esc(T.titular_hallazgo))}</p>
@@ -705,10 +708,10 @@ function pintarFuente(F){
       <p class="ctx-lab"><span class="ctx-sw"></span><span>${frase}</span></p></div>`;
   }
   h += `<div class="spec-sticky"><div class="spec-ends"><span>← más light</span><span class="actual" aria-hidden="true"></span><span>más heavy →</span></div>
-    <div class="spec-names" aria-hidden="true">${segs.map((s,i)=>{ const left = segs.slice(0,i).reduce((a,x)=>a+x.pct,0), c = left + s.pct/2; return `<span class="nm" data-i="${i}" data-c="${c}">${esc(s.nombre)}</span>`; }).join('')}</div>
+    <div class="spec-names" aria-hidden="true">${segs.map((s,i)=>{ const left = segs.slice(0,i).reduce((a,x)=>a+x.pct,0), c = left + s.pct/2; return `<span class="nm" data-i="${i}" data-c="${c}">${esc(rol(F,s))}</span>`; }).join('')}</div>
     <div class="spec-bar">${segs.map((s,i)=>`<button class="seg" tabindex="-1" aria-hidden="true" data-seg="${i}" style="flex:${s.pct} 1 0;background:${cols[i]};color:${tintaSobre(cols[i])}" data-tip="${esc(tipSeg(F,s))}"></button>`).join('')}</div></div>
     <div class="tiles" role="tablist" aria-label="Grupos, de más light a más heavy" style="grid-template-columns:repeat(${segs.length},minmax(0,1fr))">${segs.map((s,i)=>`<button class="tile" role="tab" id="tile-${F.id}-${i}" data-seg="${i}" aria-controls="ficha-${F.id}" data-tip="${esc(tipSeg(F,s))}">
-      <span class="sw" style="background:${cols[i]}"></span><span class="tn">${esc(apodo(F,s))}</span>${apodo(F,s)!==s.nombre?`<span class="tt">${esc(s.nombre)}</span>`:''}
+      <span class="sw" style="background:${cols[i]}"></span><span class="tn">${esc(rol(F,s))}</span><span class="tt">${esc(apodo(F,s))}</span>
       <span class="ta">${cuantos(s.abs,F.unidad)}</span>
       <span class="tp">${pc(s.pct)} ${F.uniTxt}</span></button>`).join('')}</div>
   </section>`;
@@ -759,8 +762,8 @@ function pintarFicha(F){
   const conf = TS.confianza && TS.confianza.nivel ? [{alto:'alta',medio:'media',bajo:'baja'}[TS.confianza.nivel]||TS.confianza.nivel, TS.confianza.texto||confianza(s.n)[1]] : confianza(s.n);
   h += `<header class="f-head"><div>
       <p class="kicker"><span class="sw" style="background:${cols[i]}"></span>Grupo ${i+1} de ${N} · ${i===0?'el más light':i===N-1?'el más heavy':'intermedio'}</p>
-      <h3 id="h3-${F.id}">${esc(TS.apodo||s.nombre)}</h3>
-      ${TS.apodo?`<p class="tecnico">Nombre del grupo en el análisis: ${esc(s.nombre)}</p>`:''}
+      <h3 id="h3-${F.id}">${esc(rol(F,s))}</h3>
+      <p class="tecnico">${TS.apodo?`Apodo: ${esc(TS.apodo)} · `:''}Grupo en el análisis: ${esc(s.nombre)}</p>
     </div>
     <div class="cifra" data-tip="${esc(tipSeg(F,s))}">
       <div class="big">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
@@ -801,8 +804,8 @@ function pintarFicha(F){
   // Navegación
   const prev = D.segmentos[i-1], next = D.segmentos[i+1];
   h += `<nav class="f-nav" aria-label="Recorrer la barra">
-    ${prev?`<button class="btn" data-ir="${i-1}"><span aria-hidden="true">←</span><span>Anterior: ${esc(apodo(F,prev))}</span></button>`:'<span></span>'}
-    ${next?`<button class="btn" data-ir="${i+1}"><span>Siguiente: ${esc(apodo(F,next))}</span><span aria-hidden="true">→</span></button>`:'<span></span>'}
+    ${prev?`<button class="btn" data-ir="${i-1}"><span aria-hidden="true">←</span><span>Anterior: ${esc(rol(F,prev))}</span></button>`:'<span></span>'}
+    ${next?`<button class="btn" data-ir="${i+1}"><span>Siguiente: ${esc(rol(F,next))}</span><span aria-hidden="true">→</span></button>`:'<span></span>'}
   </nav>`;
   const el = $('#ficha-'+F.id); el.innerHTML = h; el.setAttribute('aria-labelledby','h3-'+F.id);
   document.body.classList.toggle('modo-tabla', !!estado.tabla);
@@ -810,7 +813,7 @@ function pintarFicha(F){
   // Estado de botones
   $$('.seg', $('#main')).forEach(b=>b.setAttribute('aria-current', +b.dataset.seg===i));
   $$('.tile', $('#main')).forEach(b=>{ const on=+b.dataset.seg===i; b.setAttribute('aria-selected',on); b.tabIndex=on?0:-1; });
-  const act = $('.spec-ends .actual'); if(act) act.textContent = `${s.nombre} · ${legible(s.abs).num} ${l.de?'de ':''}${F.unidad} · ${pc(s.pct)}`;
+  const act = $('.spec-ends .actual'); if(act) act.textContent = `${rol(F,s)} · ${legible(s.abs).num} ${l.de?'de ':''}${F.unidad} · ${pc(s.pct)}`;
 }
 function dgRow(F,s,d,catN,sinColor){
   const dir = d.dif>=0?'up':'down';
@@ -917,7 +920,7 @@ function pintarComparativo(){
       <span class="meta">Toda la barra = <b>${cuantos(D.universo.poblacion_adulta||D.universo.abs_total||D.universo.abs,F.totLargo)}</b> · ${esc(F.cuentaTxt)}</span></div>
       ${(()=>{ const fu=D.fuera?(D.fuera.pct_adultos!=null?D.fuera.pct_adultos:D.fuera.pct_total):0; const pt=s=>s.pct_adultos!=null?s.pct_adultos:(s.pct_total!=null?s.pct_total:s.pct);
         return `<div class="bbar">${D.fuera?`<span class="bfuera" style="flex:${fu} 1 0" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} · ${pc(fu)} ${F.totTxt}`)}"></span>`:''}${segs.map((s,i)=>`<button data-ir-fuente="${id}" data-ir="${i}" style="flex:${pt(s)} 1 0;background:${cols[i]}" aria-label="${esc(`${s.nombre}: ${legible(s.abs).num} ${F.unidad}, ${pc(pt(s))} ${F.totTxt}. Abrir ficha`)}" data-tip="${esc(tipSeg(F,s)+'<br><span class=tl>Clic para abrir su ficha</span>')}"></button>`).join('')}</div>
-      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>Quedan por fuera</b>${legible(D.fuera.abs).num} · ${pc(fu)}</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(s.nombre)}</b>${legible(s.abs).num} · ${pc(pt(s))}</div>`).join('')}</div>`; })()}
+      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>Quedan por fuera</b>${legible(D.fuera.abs).num} · ${pc(fu)}</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(rol(F,s))}</b>${legible(s.abs).num} · ${pc(pt(s))}</div>`).join('')}</div>`; })()}
       <p class="pf">${esc(C.por_fuente[id]||'')}</p></section>`;
   });
   h += `<section class="repite"><h3>Lo que se repite en las cuatro miradas</h3><p>Lectura de las cifras. Cada mini gráfico va de su grupo más light (izquierda) al más heavy (derecha), en su propia escala de 0 a 100; no se comparan barras entre encuestas. Solo incluye a quienes entran en la barra. Es una tendencia general: no todos los grupos la siguen de forma pareja.</p>`;
