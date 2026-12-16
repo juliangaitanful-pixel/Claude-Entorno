@@ -8,7 +8,11 @@ Página get-microdata: 42881 bytes
   - contiene BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025/Módulo de características del micronegocio.dta
   - contiene BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025/Módulo de características del micronegocio.sav
 - omitido BDATOS-EMICRON-Modulo_Costos_Gastos_Activos-2025.zip
-- omitido BDATOS-EMICRON-Modulo_Emprendimiento-2025.zip
+- BDATOS-EMICRON-Modulo_Emprendimiento-2025.zip (catalog/914/download/24778) → HTTP 200, 2138190 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Emprendimiento-2025/
+  - contiene BDATOS-EMICRON-Modulo_Emprendimiento-2025/Módulo de emprendimiento.csv
+  - contiene BDATOS-EMICRON-Modulo_Emprendimiento-2025/Módulo de emprendimiento.dta
+  - contiene BDATOS-EMICRON-Modulo_Emprendimiento-2025/Módulo de emprendimiento.sav
 - BDATOS-EMICRON-Modulo_Identificacion-2025.zip (catalog/914/download/24779) → HTTP 200, 3249669 bytes, application/octet-stream
   - contiene BDATOS-EMICRON-Modulo_Identificacion-2025/
   - contiene BDATOS-EMICRON-Modulo_Identificacion-2025/Módulo de identificación.csv
@@ -25,7 +29,11 @@ Página get-microdata: 42881 bytes
   - contiene BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025/Módulo personal ocupado (propietario(a)).dta
   - contiene BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025/Módulo personal ocupado (propietario(a)).sav
 - omitido BDATOS-EMICRON-Modulo_Personal_Ocupado-2025.zip
-- omitido BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025.zip
+- BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025.zip (catalog/914/download/24783) → HTTP 200, 2155194 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025/
+  - contiene BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025/Módulo de sitio o ubicación.csv
+  - contiene BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025/Módulo de sitio o ubicación.dta
+  - contiene BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025/Módulo de sitio o ubicación.sav
 - BDATOS-EMICRON-Modulo_TIC-2025.zip (catalog/914/download/24784) → HTTP 200, 2493259 bytes, application/octet-stream
   - contiene BDATOS-EMICRON-Modulo_TIC-2025/
   - contiene BDATOS-EMICRON-Modulo_TIC-2025/Módulo de TIC.csv
