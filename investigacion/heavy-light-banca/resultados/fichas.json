@@ -2455,527 +2455,8 @@
    ],
    "segmentos": [
     {
-     "nombre": "Sin productos",
-     "pct": 19.2,
-     "abs": 1863805,
-     "n": 1834,
-     "muestra_pequena": false,
-     "valores": [
-      {
-       "cat": "quien",
-       "t": "Mujer",
-       "v": 29.4,
-       "ref": 38.1,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Menos de 35 años",
-       "v": 21.6,
-       "ref": 30.9,
-       "grupo": "Edad",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "35 a 54",
-       "v": 38.9,
-       "ref": 43.8,
-       "grupo": "Edad",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "55 o más",
-       "v": 39.5,
-       "ref": 25.3,
-       "grupo": "Edad",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Primaria o menos",
-       "v": 57.8,
-       "ref": 28.3,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Bachillerato",
-       "v": 38.8,
-       "ref": 46.6,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Técnica o tecnológica",
-       "v": 2.0,
-       "ref": 10.1,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Universitaria o posgrado",
-       "v": 1.3,
-       "ref": 14.9,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
-       "v": 10.3,
-       "ref": 8.4,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Se reconoce indígena",
-       "v": 13.6,
-       "ref": 6.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Es jefe(a) de su hogar",
-       "v": 64.6,
-       "ref": 57.3,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Bogotá",
-       "v": 5.0,
-       "ref": 13.8,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Antioquia",
-       "v": 6.5,
-       "ref": 10.0,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Valle del Cauca",
-       "v": 4.6,
-       "ref": 7.5,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Caribe",
-       "v": 28.7,
-       "ref": 27.2,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Centro y Eje Cafetero",
-       "v": 15.1,
-       "ref": 16.7,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Santanderes",
-       "v": 7.8,
-       "ref": 9.7,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Pacífico",
-       "v": 30.1,
-       "ref": 11.6,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Orinoquía y Amazonía",
-       "v": 2.1,
-       "ref": 3.5,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Vive en zona rural (resto)",
-       "v": 60.2,
-       "ref": 28.4,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 1",
-       "v": 58.2,
-       "ref": 40.1,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 2",
-       "v": 19.1,
-       "ref": 30.4,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 3",
-       "v": 4.4,
-       "ref": 16.6,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 4 o más",
-       "v": 0.2,
-       "ref": 6.2,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "Propia, pagada",
-       "v": 31.0,
-       "ref": 30.2,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "Propia, la están pagando",
-       "v": 0.3,
-       "ref": 3.7,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "En arriendo",
-       "v": 20.5,
-       "ref": 37.1,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "Otra (usufructo, posesión, colectiva)",
-       "v": 48.2,
-       "ref": 29.0,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Comercio",
-       "v": 11.0,
-       "ref": 16.4,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Servicios",
-       "v": 22.1,
-       "ref": 46.1,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Industria",
-       "v": 8.8,
-       "ref": 8.9,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Construcción",
-       "v": 6.0,
-       "ref": 6.9,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Agro y minería",
-       "v": 49.9,
-       "ref": 20.7,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "En su vivienda",
-       "v": 14.9,
-       "ref": 21.8,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Local fijo u oficina",
-       "v": 8.2,
-       "ref": 20.6,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "En la calle, kiosco o vehículo",
-       "v": 15.2,
-       "ref": 18.7,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Puerta a puerta u otras viviendas",
-       "v": 11.0,
-       "ref": 16.1,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Campo, obra o mina",
-       "v": 50.7,
-       "ref": 22.5,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 86.1,
-       "ref": 75.1,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 6.6,
-       "ref": 6.7,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Cotiza a pensión",
-       "v": 1.3,
-       "ref": 15.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Salud por régimen contributivo",
-       "v": 5.5,
-       "ref": 29.1,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibió plata de otros hogares en Colombia",
-       "v": 9.7,
-       "ref": 7.2,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibió remesas del exterior",
-       "v": 0.5,
-       "ref": 0.9,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibió ayudas en dinero de instituciones",
-       "v": 16.3,
-       "ref": 6.4,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibe arriendos",
-       "v": 1.9,
-       "ref": 2.9,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibe pensión",
-       "v": 0.8,
-       "ref": 2.4,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Nació en otro país",
-       "v": 4.3,
-       "ref": 4.5,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "productos",
-       "t": "Cuenta de ahorros",
-       "v": 0.0,
-       "ref": 47.8,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Cuenta corriente",
-       "v": 0.0,
-       "ref": 0.3,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Billetera (Nequi, Daviplata, etc.)",
-       "v": 0.0,
-       "ref": 57.1,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Tarjeta de crédito",
-       "v": 0.0,
-       "ref": 10.3,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Crédito de libre inversión",
-       "v": 0.0,
-       "ref": 6.1,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Crédito de vivienda",
-       "v": 0.0,
-       "ref": 3.2,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Crédito de vehículo",
-       "v": 0.0,
-       "ref": 1.5,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "CDT",
-       "v": 0.0,
-       "ref": 1.0,
-       "grupo": null,
-       "def": true
-      }
-     ],
-     "distingue": [
-      {
-       "t": "Vive en zona rural (resto)",
-       "v": 60.2,
-       "ref": 28.4,
-       "dif": 31.8,
-       "cat": "donde"
-      },
-      {
-       "t": "Primaria o menos",
-       "v": 57.8,
-       "ref": 28.3,
-       "dif": 29.5,
-       "cat": "quien"
-      },
-      {
-       "t": "Agro y minería",
-       "v": 49.9,
-       "ref": 20.7,
-       "dif": 29.2,
-       "cat": "vida"
-      },
-      {
-       "t": "Campo, obra o mina",
-       "v": 50.7,
-       "ref": 22.5,
-       "dif": 28.2,
-       "cat": "vida"
-      },
-      {
-       "t": "Servicios",
-       "v": 22.1,
-       "ref": 46.1,
-       "dif": -24.0,
-       "cat": "vida"
-      },
-      {
-       "t": "Salud por régimen contributivo",
-       "v": 5.5,
-       "ref": 29.1,
-       "dif": -23.6,
-       "cat": "vida"
-      }
-     ],
-     "medianas": [
-      {
-       "t": "Edad mediana",
-       "v": 49.0
-      },
-      {
-       "t": "Ganancia mensual mediana",
-       "v": 640000.0
-      },
-      {
-       "t": "Horas de trabajo a la semana (mediana)",
-       "v": 40.0
-      },
-      {
-       "t": "Personas en el hogar (mediana)",
-       "v": 3.0
-      }
-     ]
-    },
-    {
      "nombre": "Solo billetera",
-     "pct": 30.6,
+     "pct": 37.8,
      "abs": 2970380,
      "n": 3860,
      "muestra_pequena": false,
@@ -2984,7 +2465,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 38.9,
-       "ref": 38.1,
+       "ref": 40.2,
        "grupo": null,
        "def": false
       },
@@ -2992,7 +2473,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 33.7,
-       "ref": 30.9,
+       "ref": 33.1,
        "grupo": "Edad",
        "def": false
       },
@@ -3000,7 +2481,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 45.8,
-       "ref": 43.8,
+       "ref": 44.9,
        "grupo": "Edad",
        "def": false
       },
@@ -3008,7 +2489,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 20.4,
-       "ref": 25.3,
+       "ref": 22.0,
        "grupo": "Edad",
        "def": false
       },
@@ -3016,7 +2497,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 30.5,
-       "ref": 28.3,
+       "ref": 21.3,
        "grupo": "Educación",
        "def": false
       },
@@ -3024,7 +2505,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 59.4,
-       "ref": 46.6,
+       "ref": 48.5,
        "grupo": "Educación",
        "def": false
       },
@@ -3032,7 +2513,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 6.7,
-       "ref": 10.1,
+       "ref": 12.0,
        "grupo": "Educación",
        "def": false
       },
@@ -3040,7 +2521,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 3.5,
-       "ref": 14.9,
+       "ref": 18.2,
        "grupo": "Educación",
        "def": false
       },
@@ -3048,7 +2529,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 8.9,
-       "ref": 8.4,
+       "ref": 8.0,
        "grupo": null,
        "def": false
       },
@@ -3056,7 +2537,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 6.9,
-       "ref": 6.0,
+       "ref": 4.2,
        "grupo": null,
        "def": false
       },
@@ -3064,7 +2545,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 61.2,
-       "ref": 57.3,
+       "ref": 55.6,
        "grupo": null,
        "def": false
       },
@@ -3072,7 +2553,7 @@
        "cat": "donde",
        "t": "Bogotá",
        "v": 10.4,
-       "ref": 13.8,
+       "ref": 15.8,
        "grupo": "Región",
        "def": false
       },
@@ -3080,7 +2561,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 4.6,
-       "ref": 10.0,
+       "ref": 10.9,
        "grupo": "Región",
        "def": false
       },
@@ -3088,7 +2569,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 6.6,
-       "ref": 7.5,
+       "ref": 8.2,
        "grupo": "Región",
        "def": false
       },
@@ -3096,7 +2577,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 39.9,
-       "ref": 27.2,
+       "ref": 26.8,
        "grupo": "Región",
        "def": false
       },
@@ -3104,7 +2585,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 14.4,
-       "ref": 16.7,
+       "ref": 17.1,
        "grupo": "Región",
        "def": false
       },
@@ -3112,7 +2593,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 11.7,
-       "ref": 9.7,
+       "ref": 10.2,
        "grupo": "Región",
        "def": false
       },
@@ -3120,7 +2601,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 8.8,
-       "ref": 11.6,
+       "ref": 7.2,
        "grupo": "Región",
        "def": false
       },
@@ -3128,7 +2609,7 @@
        "cat": "donde",
        "t": "Orinoquía y Amazonía",
        "v": 3.6,
-       "ref": 3.5,
+       "ref": 3.9,
        "grupo": "Región",
        "def": false
       },
@@ -3136,7 +2617,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 32.1,
-       "ref": 28.4,
+       "ref": 20.9,
        "grupo": null,
        "def": false
       },
@@ -3144,7 +2625,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 54.0,
-       "ref": 40.1,
+       "ref": 35.8,
        "grupo": "Estrato",
        "def": false
       },
@@ -3152,7 +2633,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 30.0,
-       "ref": 30.4,
+       "ref": 33.1,
        "grupo": "Estrato",
        "def": false
       },
@@ -3160,7 +2641,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 7.5,
-       "ref": 16.6,
+       "ref": 19.4,
        "grupo": "Estrato",
        "def": false
       },
@@ -3168,7 +2649,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 0.5,
-       "ref": 6.2,
+       "ref": 7.7,
        "grupo": "Estrato",
        "def": false
       },
@@ -3176,7 +2657,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 25.9,
-       "ref": 30.2,
+       "ref": 30.0,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3184,7 +2665,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 0.3,
-       "ref": 3.7,
+       "ref": 4.5,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3192,7 +2673,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 38.2,
-       "ref": 37.1,
+       "ref": 41.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3200,7 +2681,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 35.5,
-       "ref": 29.0,
+       "ref": 24.4,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3208,7 +2689,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 18.7,
-       "ref": 16.4,
+       "ref": 17.7,
        "grupo": "Sector",
        "def": false
       },
@@ -3216,7 +2697,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 41.7,
-       "ref": 46.1,
+       "ref": 51.8,
        "grupo": "Sector",
        "def": false
       },
@@ -3232,7 +2713,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 8.5,
-       "ref": 6.9,
+       "ref": 7.1,
        "grupo": "Sector",
        "def": false
       },
@@ -3240,7 +2721,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 20.5,
-       "ref": 20.7,
+       "ref": 13.7,
        "grupo": "Sector",
        "def": false
       },
@@ -3248,7 +2729,7 @@
        "cat": "vida",
        "t": "En su vivienda",
        "v": 20.8,
-       "ref": 21.8,
+       "ref": 23.4,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3256,7 +2737,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 14.4,
-       "ref": 20.6,
+       "ref": 23.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3264,7 +2745,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 23.3,
-       "ref": 18.7,
+       "ref": 19.5,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3272,7 +2753,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 18.2,
-       "ref": 16.1,
+       "ref": 17.3,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3280,7 +2761,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 23.3,
-       "ref": 22.5,
+       "ref": 15.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3288,7 +2769,7 @@
        "cat": "vida",
        "t": "Trabaja solo",
        "v": 80.2,
-       "ref": 75.1,
+       "ref": 72.5,
        "grupo": null,
        "def": false
       },
@@ -3296,7 +2777,7 @@
        "cat": "vida",
        "t": "Tiene empleados o ayudantes",
        "v": 6.4,
-       "ref": 6.7,
+       "ref": 6.8,
        "grupo": null,
        "def": false
       },
@@ -3304,7 +2785,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 3.5,
-       "ref": 15.0,
+       "ref": 18.2,
        "grupo": null,
        "def": false
       },
@@ -3312,7 +2793,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 9.9,
-       "ref": 29.1,
+       "ref": 34.7,
        "grupo": null,
        "def": false
       },
@@ -3320,7 +2801,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 9.6,
-       "ref": 7.2,
+       "ref": 6.6,
        "grupo": null,
        "def": false
       },
@@ -3336,7 +2817,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 6.7,
-       "ref": 6.4,
+       "ref": 4.1,
        "grupo": null,
        "def": false
       },
@@ -3344,7 +2825,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 1.0,
-       "ref": 2.9,
+       "ref": 3.2,
        "grupo": null,
        "def": false
       },
@@ -3352,7 +2833,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 0.2,
-       "ref": 2.4,
+       "ref": 2.7,
        "grupo": null,
        "def": false
       },
@@ -3360,7 +2841,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 5.5,
-       "ref": 4.5,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -3368,7 +2849,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 0.0,
-       "ref": 47.8,
+       "ref": 59.2,
        "grupo": null,
        "def": true
       },
@@ -3384,7 +2865,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 100.0,
-       "ref": 57.1,
+       "ref": 70.6,
        "grupo": null,
        "def": true
       },
@@ -3392,7 +2873,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 0.0,
-       "ref": 10.3,
+       "ref": 12.7,
        "grupo": null,
        "def": true
       },
@@ -3400,7 +2881,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 0.0,
-       "ref": 6.1,
+       "ref": 7.6,
        "grupo": null,
        "def": true
       },
@@ -3408,7 +2889,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 0.0,
-       "ref": 3.2,
+       "ref": 3.9,
        "grupo": null,
        "def": true
       },
@@ -3416,7 +2897,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 0.0,
-       "ref": 1.5,
+       "ref": 1.9,
        "grupo": null,
        "def": true
       },
@@ -3424,7 +2905,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 0.0,
-       "ref": 1.0,
+       "ref": 1.2,
        "grupo": null,
        "def": true
       }
@@ -3433,44 +2914,44 @@
       {
        "t": "Salud por régimen contributivo",
        "v": 9.9,
-       "ref": 29.1,
-       "dif": -19.2,
+       "ref": 34.7,
+       "dif": -24.8,
        "cat": "vida"
       },
       {
        "t": "Estrato 1",
        "v": 54.0,
-       "ref": 40.1,
-       "dif": 13.9,
+       "ref": 35.8,
+       "dif": 18.2,
        "cat": "donde"
-      },
-      {
-       "t": "Bachillerato",
-       "v": 59.4,
-       "ref": 46.6,
-       "dif": 12.8,
-       "cat": "quien"
-      },
-      {
-       "t": "Caribe",
-       "v": 39.9,
-       "ref": 27.2,
-       "dif": 12.7,
-       "cat": "donde"
-      },
-      {
-       "t": "Cotiza a pensión",
-       "v": 3.5,
-       "ref": 15.0,
-       "dif": -11.5,
-       "cat": "vida"
       },
       {
        "t": "Universitaria o posgrado",
        "v": 3.5,
-       "ref": 14.9,
-       "dif": -11.4,
+       "ref": 18.2,
+       "dif": -14.7,
        "cat": "quien"
+      },
+      {
+       "t": "Cotiza a pensión",
+       "v": 3.5,
+       "ref": 18.2,
+       "dif": -14.7,
+       "cat": "vida"
+      },
+      {
+       "t": "Caribe",
+       "v": 39.9,
+       "ref": 26.8,
+       "dif": 13.1,
+       "cat": "donde"
+      },
+      {
+       "t": "Estrato 3",
+       "v": 7.5,
+       "ref": 19.4,
+       "dif": -11.9,
+       "cat": "donde"
       }
      ],
      "medianas": [
@@ -3490,11 +2971,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 30.6
     },
     {
      "nombre": "Solo banco tradicional",
-     "pct": 14.9,
+     "pct": 18.4,
      "abs": 1444552,
      "n": 2006,
      "muestra_pequena": false,
@@ -3503,7 +2985,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 40.1,
-       "ref": 38.1,
+       "ref": 40.2,
        "grupo": null,
        "def": false
       },
@@ -3511,7 +2993,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 31.4,
-       "ref": 30.9,
+       "ref": 33.1,
        "grupo": "Edad",
        "def": false
       },
@@ -3519,7 +3001,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 42.4,
-       "ref": 43.8,
+       "ref": 44.9,
        "grupo": "Edad",
        "def": false
       },
@@ -3527,7 +3009,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 26.2,
-       "ref": 25.3,
+       "ref": 22.0,
        "grupo": "Edad",
        "def": false
       },
@@ -3535,7 +3017,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 19.9,
-       "ref": 28.3,
+       "ref": 21.3,
        "grupo": "Educación",
        "def": false
       },
@@ -3543,7 +3025,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 47.6,
-       "ref": 46.6,
+       "ref": 48.5,
        "grupo": "Educación",
        "def": false
       },
@@ -3551,7 +3033,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 13.1,
-       "ref": 10.1,
+       "ref": 12.0,
        "grupo": "Educación",
        "def": false
       },
@@ -3559,7 +3041,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 19.4,
-       "ref": 14.9,
+       "ref": 18.2,
        "grupo": "Educación",
        "def": false
       },
@@ -3567,7 +3049,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 9.5,
-       "ref": 8.4,
+       "ref": 8.0,
        "grupo": null,
        "def": false
       },
@@ -3575,7 +3057,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 3.6,
-       "ref": 6.0,
+       "ref": 4.2,
        "grupo": null,
        "def": false
       },
@@ -3583,7 +3065,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 55.4,
-       "ref": 57.3,
+       "ref": 55.6,
        "grupo": null,
        "def": false
       },
@@ -3591,7 +3073,7 @@
        "cat": "donde",
        "t": "Bogotá",
        "v": 10.3,
-       "ref": 13.8,
+       "ref": 15.8,
        "grupo": "Región",
        "def": false
       },
@@ -3599,7 +3081,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 17.0,
-       "ref": 10.0,
+       "ref": 10.9,
        "grupo": "Región",
        "def": false
       },
@@ -3607,7 +3089,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 14.6,
-       "ref": 7.5,
+       "ref": 8.2,
        "grupo": "Región",
        "def": false
       },
@@ -3615,7 +3097,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 20.4,
-       "ref": 27.2,
+       "ref": 26.8,
        "grupo": "Región",
        "def": false
       },
@@ -3623,7 +3105,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 17.9,
-       "ref": 16.7,
+       "ref": 17.1,
        "grupo": "Región",
        "def": false
       },
@@ -3631,7 +3113,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 9.1,
-       "ref": 9.7,
+       "ref": 10.2,
        "grupo": "Región",
        "def": false
       },
@@ -3639,7 +3121,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 5.8,
-       "ref": 11.6,
+       "ref": 7.2,
        "grupo": "Región",
        "def": false
       },
@@ -3647,7 +3129,7 @@
        "cat": "donde",
        "t": "Orinoquía y Amazonía",
        "v": 4.8,
-       "ref": 3.5,
+       "ref": 3.9,
        "grupo": "Región",
        "def": false
       },
@@ -3655,7 +3137,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 17.7,
-       "ref": 28.4,
+       "ref": 20.9,
        "grupo": null,
        "def": false
       },
@@ -3663,7 +3145,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 29.3,
-       "ref": 40.1,
+       "ref": 35.8,
        "grupo": "Estrato",
        "def": false
       },
@@ -3671,7 +3153,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 38.3,
-       "ref": 30.4,
+       "ref": 33.1,
        "grupo": "Estrato",
        "def": false
       },
@@ -3679,7 +3161,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 23.5,
-       "ref": 16.6,
+       "ref": 19.4,
        "grupo": "Estrato",
        "def": false
       },
@@ -3687,7 +3169,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 6.7,
-       "ref": 6.2,
+       "ref": 7.7,
        "grupo": "Estrato",
        "def": false
       },
@@ -3695,7 +3177,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 32.6,
-       "ref": 30.2,
+       "ref": 30.0,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3703,7 +3185,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 1.3,
-       "ref": 3.7,
+       "ref": 4.5,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3711,7 +3193,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 46.0,
-       "ref": 37.1,
+       "ref": 41.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3719,7 +3201,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 20.0,
-       "ref": 29.0,
+       "ref": 24.4,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -3727,7 +3209,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 16.7,
-       "ref": 16.4,
+       "ref": 17.7,
        "grupo": "Sector",
        "def": false
       },
@@ -3735,7 +3217,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 54.9,
-       "ref": 46.1,
+       "ref": 51.8,
        "grupo": "Sector",
        "def": false
       },
@@ -3751,7 +3233,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 7.1,
-       "ref": 6.9,
+       "ref": 7.1,
        "grupo": "Sector",
        "def": false
       },
@@ -3759,7 +3241,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 11.4,
-       "ref": 20.7,
+       "ref": 13.7,
        "grupo": "Sector",
        "def": false
       },
@@ -3767,7 +3249,7 @@
        "cat": "vida",
        "t": "En su vivienda",
        "v": 21.0,
-       "ref": 21.8,
+       "ref": 23.4,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3775,7 +3257,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 26.9,
-       "ref": 20.6,
+       "ref": 23.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3783,7 +3265,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 18.8,
-       "ref": 18.7,
+       "ref": 19.5,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3791,7 +3273,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 18.4,
-       "ref": 16.1,
+       "ref": 17.3,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3799,7 +3281,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 14.2,
-       "ref": 22.5,
+       "ref": 15.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -3807,7 +3289,7 @@
        "cat": "vida",
        "t": "Trabaja solo",
        "v": 69.7,
-       "ref": 75.1,
+       "ref": 72.5,
        "grupo": null,
        "def": false
       },
@@ -3815,7 +3297,7 @@
        "cat": "vida",
        "t": "Tiene empleados o ayudantes",
        "v": 6.9,
-       "ref": 6.7,
+       "ref": 6.8,
        "grupo": null,
        "def": false
       },
@@ -3823,7 +3305,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 21.9,
-       "ref": 15.0,
+       "ref": 18.2,
        "grupo": null,
        "def": false
       },
@@ -3831,7 +3313,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 44.8,
-       "ref": 29.1,
+       "ref": 34.7,
        "grupo": null,
        "def": false
       },
@@ -3839,7 +3321,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 4.9,
-       "ref": 7.2,
+       "ref": 6.6,
        "grupo": null,
        "def": false
       },
@@ -3855,7 +3337,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 3.6,
-       "ref": 6.4,
+       "ref": 4.1,
        "grupo": null,
        "def": false
       },
@@ -3863,7 +3345,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 3.8,
-       "ref": 2.9,
+       "ref": 3.2,
        "grupo": null,
        "def": false
       },
@@ -3871,7 +3353,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 5.5,
-       "ref": 2.4,
+       "ref": 2.7,
        "grupo": null,
        "def": false
       },
@@ -3879,7 +3361,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 5.6,
-       "ref": 4.5,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -3887,7 +3369,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 99.9,
-       "ref": 47.8,
+       "ref": 59.2,
        "grupo": null,
        "def": true
       },
@@ -3903,7 +3385,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 0.0,
-       "ref": 57.1,
+       "ref": 70.6,
        "grupo": null,
        "def": true
       },
@@ -3911,7 +3393,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 0.0,
-       "ref": 10.3,
+       "ref": 12.7,
        "grupo": null,
        "def": true
       },
@@ -3919,7 +3401,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 0.0,
-       "ref": 6.1,
+       "ref": 7.6,
        "grupo": null,
        "def": true
       },
@@ -3927,7 +3409,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 0.0,
-       "ref": 3.2,
+       "ref": 3.9,
        "grupo": null,
        "def": true
       },
@@ -3935,7 +3417,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 0.0,
-       "ref": 1.5,
+       "ref": 1.9,
        "grupo": null,
        "def": true
       },
@@ -3943,7 +3425,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 0.0,
-       "ref": 1.0,
+       "ref": 1.2,
        "grupo": null,
        "def": true
       }
@@ -3952,44 +3434,44 @@
       {
        "t": "Salud por régimen contributivo",
        "v": 44.8,
-       "ref": 29.1,
-       "dif": 15.7,
+       "ref": 34.7,
+       "dif": 10.1,
        "cat": "vida"
       },
       {
        "t": "Estrato 1",
        "v": 29.3,
-       "ref": 40.1,
-       "dif": -10.8,
+       "ref": 35.8,
+       "dif": -6.5,
        "cat": "donde"
       },
       {
-       "t": "Vive en zona rural (resto)",
-       "v": 17.7,
-       "ref": 28.4,
-       "dif": -10.7,
+       "t": "Caribe",
+       "v": 20.4,
+       "ref": 26.8,
+       "dif": -6.4,
        "cat": "donde"
       },
       {
-       "t": "Agro y minería",
-       "v": 11.4,
-       "ref": 20.7,
-       "dif": -9.3,
-       "cat": "vida"
+       "t": "Valle del Cauca",
+       "v": 14.6,
+       "ref": 8.2,
+       "dif": 6.4,
+       "cat": "donde"
       },
       {
-       "t": "Otra (usufructo, posesión, colectiva)",
-       "v": 20.0,
-       "ref": 29.0,
-       "dif": -9.0,
-       "cat": "vivienda"
+       "t": "Antioquia",
+       "v": 17.0,
+       "ref": 10.9,
+       "dif": 6.1,
+       "cat": "donde"
       },
       {
-       "t": "En arriendo",
-       "v": 46.0,
-       "ref": 37.1,
-       "dif": 8.9,
-       "cat": "vivienda"
+       "t": "Bogotá",
+       "v": 10.3,
+       "ref": 15.8,
+       "dif": -5.5,
+       "cat": "donde"
       }
      ],
      "medianas": [
@@ -4009,11 +3491,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 14.9
     },
     {
      "nombre": "Banco + billetera",
-     "pct": 19.4,
+     "pct": 24.0,
      "abs": 1887636,
      "n": 2742,
      "muestra_pequena": false,
@@ -4022,7 +3505,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 38.2,
-       "ref": 38.1,
+       "ref": 40.2,
        "grupo": null,
        "def": false
       },
@@ -4030,7 +3513,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 34.8,
-       "ref": 30.9,
+       "ref": 33.1,
        "grupo": "Edad",
        "def": false
       },
@@ -4038,7 +3521,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 44.0,
-       "ref": 43.8,
+       "ref": 44.9,
        "grupo": "Edad",
        "def": false
       },
@@ -4046,7 +3529,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 21.2,
-       "ref": 25.3,
+       "ref": 22.0,
        "grupo": "Edad",
        "def": false
       },
@@ -4054,7 +3537,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 16.9,
-       "ref": 28.3,
+       "ref": 21.3,
        "grupo": "Educación",
        "def": false
       },
@@ -4062,7 +3545,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 45.9,
-       "ref": 46.6,
+       "ref": 48.5,
        "grupo": "Educación",
        "def": false
       },
@@ -4070,7 +3553,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 15.8,
-       "ref": 10.1,
+       "ref": 12.0,
        "grupo": "Educación",
        "def": false
       },
@@ -4078,7 +3561,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 21.4,
-       "ref": 14.9,
+       "ref": 18.2,
        "grupo": "Educación",
        "def": false
       },
@@ -4086,7 +3569,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 7.7,
-       "ref": 8.4,
+       "ref": 8.0,
        "grupo": null,
        "def": false
       },
@@ -4094,7 +3577,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 2.9,
-       "ref": 6.0,
+       "ref": 4.2,
        "grupo": null,
        "def": false
       },
@@ -4102,7 +3585,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 51.7,
-       "ref": 57.3,
+       "ref": 55.6,
        "grupo": null,
        "def": false
       },
@@ -4110,7 +3593,7 @@
        "cat": "donde",
        "t": "Bogotá",
        "v": 19.7,
-       "ref": 13.8,
+       "ref": 15.8,
        "grupo": "Región",
        "def": false
       },
@@ -4118,7 +3601,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 12.2,
-       "ref": 10.0,
+       "ref": 10.9,
        "grupo": "Región",
        "def": false
       },
@@ -4126,7 +3609,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 5.2,
-       "ref": 7.5,
+       "ref": 8.2,
        "grupo": "Región",
        "def": false
       },
@@ -4134,7 +3617,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 26.9,
-       "ref": 27.2,
+       "ref": 26.8,
        "grupo": "Región",
        "def": false
       },
@@ -4142,7 +3625,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 19.0,
-       "ref": 16.7,
+       "ref": 17.1,
        "grupo": "Región",
        "def": false
       },
@@ -4150,7 +3633,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 8.8,
-       "ref": 9.7,
+       "ref": 10.2,
        "grupo": "Región",
        "def": false
       },
@@ -4158,7 +3641,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 4.2,
-       "ref": 11.6,
+       "ref": 7.2,
        "grupo": "Región",
        "def": false
       },
@@ -4166,7 +3649,7 @@
        "cat": "donde",
        "t": "Orinoquía y Amazonía",
        "v": 4.1,
-       "ref": 3.5,
+       "ref": 3.9,
        "grupo": "Región",
        "def": false
       },
@@ -4174,7 +3657,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 13.5,
-       "ref": 28.4,
+       "ref": 20.9,
        "grupo": null,
        "def": false
       },
@@ -4182,7 +3665,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 28.9,
-       "ref": 40.1,
+       "ref": 35.8,
        "grupo": "Estrato",
        "def": false
       },
@@ -4190,7 +3673,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 39.6,
-       "ref": 30.4,
+       "ref": 33.1,
        "grupo": "Estrato",
        "def": false
       },
@@ -4198,7 +3681,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 23.9,
-       "ref": 16.6,
+       "ref": 19.4,
        "grupo": "Estrato",
        "def": false
       },
@@ -4206,7 +3689,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 6.0,
-       "ref": 6.2,
+       "ref": 7.7,
        "grupo": "Estrato",
        "def": false
       },
@@ -4214,7 +3697,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 33.1,
-       "ref": 30.2,
+       "ref": 30.0,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4222,7 +3705,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 2.3,
-       "ref": 3.7,
+       "ref": 4.5,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4230,7 +3713,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 45.7,
-       "ref": 37.1,
+       "ref": 41.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4238,7 +3721,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 19.0,
-       "ref": 29.0,
+       "ref": 24.4,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4246,7 +3729,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 16.6,
-       "ref": 16.4,
+       "ref": 17.7,
        "grupo": "Sector",
        "def": false
       },
@@ -4254,7 +3737,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 57.7,
-       "ref": 46.1,
+       "ref": 51.8,
        "grupo": "Sector",
        "def": false
       },
@@ -4270,7 +3753,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 7.9,
-       "ref": 6.9,
+       "ref": 7.1,
        "grupo": "Sector",
        "def": false
       },
@@ -4278,7 +3761,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 8.3,
-       "ref": 20.7,
+       "ref": 13.7,
        "grupo": "Sector",
        "def": false
       },
@@ -4286,7 +3769,7 @@
        "cat": "vida",
        "t": "En su vivienda",
        "v": 24.1,
-       "ref": 21.8,
+       "ref": 23.4,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4294,7 +3777,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 27.0,
-       "ref": 20.6,
+       "ref": 23.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4302,7 +3785,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 20.4,
-       "ref": 18.7,
+       "ref": 19.5,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4310,7 +3793,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 18.2,
-       "ref": 16.1,
+       "ref": 17.3,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4318,7 +3801,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 10.2,
-       "ref": 22.5,
+       "ref": 15.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4326,7 +3809,7 @@
        "cat": "vida",
        "t": "Trabaja solo",
        "v": 71.2,
-       "ref": 75.1,
+       "ref": 72.5,
        "grupo": null,
        "def": false
       },
@@ -4334,7 +3817,7 @@
        "cat": "vida",
        "t": "Tiene empleados o ayudantes",
        "v": 5.3,
-       "ref": 6.7,
+       "ref": 6.8,
        "grupo": null,
        "def": false
       },
@@ -4342,7 +3825,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 21.5,
-       "ref": 15.0,
+       "ref": 18.2,
        "grupo": null,
        "def": false
       },
@@ -4350,7 +3833,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 41.6,
-       "ref": 29.1,
+       "ref": 34.7,
        "grupo": null,
        "def": false
       },
@@ -4358,7 +3841,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 4.9,
-       "ref": 7.2,
+       "ref": 6.6,
        "grupo": null,
        "def": false
       },
@@ -4374,7 +3857,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 2.4,
-       "ref": 6.4,
+       "ref": 4.1,
        "grupo": null,
        "def": false
       },
@@ -4382,7 +3865,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 3.2,
-       "ref": 2.9,
+       "ref": 3.2,
        "grupo": null,
        "def": false
       },
@@ -4390,7 +3873,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 2.8,
-       "ref": 2.4,
+       "ref": 2.7,
        "grupo": null,
        "def": false
       },
@@ -4398,7 +3881,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 4.7,
-       "ref": 4.5,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -4406,7 +3889,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 99.6,
-       "ref": 47.8,
+       "ref": 59.2,
        "grupo": null,
        "def": true
       },
@@ -4422,7 +3905,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 100.0,
-       "ref": 57.1,
+       "ref": 70.6,
        "grupo": null,
        "def": true
       },
@@ -4430,7 +3913,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 0.0,
-       "ref": 10.3,
+       "ref": 12.7,
        "grupo": null,
        "def": true
       },
@@ -4438,7 +3921,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 0.0,
-       "ref": 6.1,
+       "ref": 7.6,
        "grupo": null,
        "def": true
       },
@@ -4446,7 +3929,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 0.0,
-       "ref": 3.2,
+       "ref": 3.9,
        "grupo": null,
        "def": true
       },
@@ -4454,7 +3937,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 0.0,
-       "ref": 1.5,
+       "ref": 1.9,
        "grupo": null,
        "def": true
       },
@@ -4462,7 +3945,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 0.0,
-       "ref": 1.0,
+       "ref": 1.2,
        "grupo": null,
        "def": true
       }
@@ -4471,44 +3954,44 @@
       {
        "t": "Vive en zona rural (resto)",
        "v": 13.5,
-       "ref": 28.4,
-       "dif": -14.9,
+       "ref": 20.9,
+       "dif": -7.4,
+       "cat": "donde"
+      },
+      {
+       "t": "Estrato 1",
+       "v": 28.9,
+       "ref": 35.8,
+       "dif": -6.9,
        "cat": "donde"
       },
       {
        "t": "Salud por régimen contributivo",
        "v": 41.6,
-       "ref": 29.1,
-       "dif": 12.5,
+       "ref": 34.7,
+       "dif": 6.9,
        "cat": "vida"
       },
       {
-       "t": "Agro y minería",
-       "v": 8.3,
-       "ref": 20.7,
-       "dif": -12.4,
+       "t": "Estrato 2",
+       "v": 39.6,
+       "ref": 33.1,
+       "dif": 6.5,
+       "cat": "donde"
+      },
+      {
+       "t": "Servicios",
+       "v": 57.7,
+       "ref": 51.8,
+       "dif": 5.9,
        "cat": "vida"
       },
       {
        "t": "Campo, obra o mina",
        "v": 10.2,
-       "ref": 22.5,
-       "dif": -12.3,
+       "ref": 15.8,
+       "dif": -5.6,
        "cat": "vida"
-      },
-      {
-       "t": "Servicios",
-       "v": 57.7,
-       "ref": 46.1,
-       "dif": 11.6,
-       "cat": "vida"
-      },
-      {
-       "t": "Primaria o menos",
-       "v": 16.9,
-       "ref": 28.3,
-       "dif": -11.4,
-       "cat": "quien"
       }
      ],
      "medianas": [
@@ -4528,11 +4011,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 19.4
     },
     {
      "nombre": "Crédito sin billetera",
-     "pct": 8.9,
+     "pct": 11.0,
      "abs": 862996,
      "n": 1001,
      "muestra_pequena": false,
@@ -4541,7 +4025,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 43.1,
-       "ref": 38.1,
+       "ref": 40.2,
        "grupo": null,
        "def": false
       },
@@ -4549,7 +4033,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 32.1,
-       "ref": 30.9,
+       "ref": 33.1,
        "grupo": "Edad",
        "def": false
       },
@@ -4557,7 +4041,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 46.0,
-       "ref": 43.8,
+       "ref": 44.9,
        "grupo": "Edad",
        "def": false
       },
@@ -4565,7 +4049,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 21.9,
-       "ref": 25.3,
+       "ref": 22.0,
        "grupo": "Edad",
        "def": false
       },
@@ -4573,7 +4057,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 10.7,
-       "ref": 28.3,
+       "ref": 21.3,
        "grupo": "Educación",
        "def": false
       },
@@ -4581,7 +4065,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 34.2,
-       "ref": 46.6,
+       "ref": 48.5,
        "grupo": "Educación",
        "def": false
       },
@@ -4589,7 +4073,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 19.1,
-       "ref": 10.1,
+       "ref": 12.0,
        "grupo": "Educación",
        "def": false
       },
@@ -4597,7 +4081,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 35.9,
-       "ref": 14.9,
+       "ref": 18.2,
        "grupo": "Educación",
        "def": false
       },
@@ -4605,7 +4089,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 6.7,
-       "ref": 8.4,
+       "ref": 8.0,
        "grupo": null,
        "def": false
       },
@@ -4613,7 +4097,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 1.3,
-       "ref": 6.0,
+       "ref": 4.2,
        "grupo": null,
        "def": false
       },
@@ -4621,7 +4105,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 48.1,
-       "ref": 57.3,
+       "ref": 55.6,
        "grupo": null,
        "def": false
       },
@@ -4629,7 +4113,7 @@
        "cat": "donde",
        "t": "Bogotá",
        "v": 20.1,
-       "ref": 13.8,
+       "ref": 15.8,
        "grupo": "Región",
        "def": false
       },
@@ -4637,7 +4121,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 19.9,
-       "ref": 10.0,
+       "ref": 10.9,
        "grupo": "Región",
        "def": false
       },
@@ -4645,7 +4129,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 6.5,
-       "ref": 7.5,
+       "ref": 8.2,
        "grupo": "Región",
        "def": false
       },
@@ -4653,7 +4137,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 10.0,
-       "ref": 27.2,
+       "ref": 26.8,
        "grupo": "Región",
        "def": false
       },
@@ -4661,7 +4145,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 20.2,
-       "ref": 16.7,
+       "ref": 17.1,
        "grupo": "Región",
        "def": false
       },
@@ -4669,7 +4153,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 8.8,
-       "ref": 9.7,
+       "ref": 10.2,
        "grupo": "Región",
        "def": false
       },
@@ -4677,7 +4161,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 11.4,
-       "ref": 11.6,
+       "ref": 7.2,
        "grupo": "Región",
        "def": false
       },
@@ -4685,7 +4169,7 @@
        "cat": "donde",
        "t": "Orinoquía y Amazonía",
        "v": 3.0,
-       "ref": 3.5,
+       "ref": 3.9,
        "grupo": "Región",
        "def": false
       },
@@ -4693,7 +4177,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 15.2,
-       "ref": 28.4,
+       "ref": 20.9,
        "grupo": null,
        "def": false
       },
@@ -4701,7 +4185,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 17.1,
-       "ref": 40.1,
+       "ref": 35.8,
        "grupo": "Estrato",
        "def": false
       },
@@ -4709,7 +4193,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 24.9,
-       "ref": 30.4,
+       "ref": 33.1,
        "grupo": "Estrato",
        "def": false
       },
@@ -4717,7 +4201,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 33.2,
-       "ref": 16.6,
+       "ref": 19.4,
        "grupo": "Estrato",
        "def": false
       },
@@ -4725,7 +4209,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 23.4,
-       "ref": 6.2,
+       "ref": 7.7,
        "grupo": "Estrato",
        "def": false
       },
@@ -4733,7 +4217,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 32.0,
-       "ref": 30.2,
+       "ref": 30.0,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4741,7 +4225,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 17.0,
-       "ref": 3.7,
+       "ref": 4.5,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4749,7 +4233,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 34.7,
-       "ref": 37.1,
+       "ref": 41.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4757,7 +4241,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 16.3,
-       "ref": 29.0,
+       "ref": 24.4,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -4765,7 +4249,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 17.7,
-       "ref": 16.4,
+       "ref": 17.7,
        "grupo": "Sector",
        "def": false
       },
@@ -4773,7 +4257,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 55.8,
-       "ref": 46.1,
+       "ref": 51.8,
        "grupo": "Sector",
        "def": false
       },
@@ -4789,7 +4273,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 4.2,
-       "ref": 6.9,
+       "ref": 7.1,
        "grupo": "Sector",
        "def": false
       },
@@ -4797,7 +4281,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 13.6,
-       "ref": 20.7,
+       "ref": 13.7,
        "grupo": "Sector",
        "def": false
       },
@@ -4805,7 +4289,7 @@
        "cat": "vida",
        "t": "En su vivienda",
        "v": 30.0,
-       "ref": 21.8,
+       "ref": 23.4,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4813,7 +4297,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 30.2,
-       "ref": 20.6,
+       "ref": 23.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4821,7 +4305,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 11.6,
-       "ref": 18.7,
+       "ref": 19.5,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4829,7 +4313,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 12.6,
-       "ref": 16.1,
+       "ref": 17.3,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4837,7 +4321,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 14.2,
-       "ref": 22.5,
+       "ref": 15.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -4845,7 +4329,7 @@
        "cat": "vida",
        "t": "Trabaja solo",
        "v": 66.6,
-       "ref": 75.1,
+       "ref": 72.5,
        "grupo": null,
        "def": false
       },
@@ -4853,7 +4337,7 @@
        "cat": "vida",
        "t": "Tiene empleados o ayudantes",
        "v": 9.7,
-       "ref": 6.7,
+       "ref": 6.8,
        "grupo": null,
        "def": false
       },
@@ -4861,7 +4345,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 34.6,
-       "ref": 15.0,
+       "ref": 18.2,
        "grupo": null,
        "def": false
       },
@@ -4869,7 +4353,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 58.9,
-       "ref": 29.1,
+       "ref": 34.7,
        "grupo": null,
        "def": false
       },
@@ -4877,7 +4361,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 4.5,
-       "ref": 7.2,
+       "ref": 6.6,
        "grupo": null,
        "def": false
       },
@@ -4893,7 +4377,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 2.0,
-       "ref": 6.4,
+       "ref": 4.1,
        "grupo": null,
        "def": false
       },
@@ -4901,7 +4385,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 6.5,
-       "ref": 2.9,
+       "ref": 3.2,
        "grupo": null,
        "def": false
       },
@@ -4909,7 +4393,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 4.4,
-       "ref": 2.4,
+       "ref": 2.7,
        "grupo": null,
        "def": false
       },
@@ -4917,7 +4401,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 1.7,
-       "ref": 4.5,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -4925,7 +4409,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 83.2,
-       "ref": 47.8,
+       "ref": 59.2,
        "grupo": null,
        "def": true
       },
@@ -4941,7 +4425,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 0.0,
-       "ref": 57.1,
+       "ref": 70.6,
        "grupo": null,
        "def": true
       },
@@ -4949,7 +4433,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 58.4,
-       "ref": 10.3,
+       "ref": 12.7,
        "grupo": null,
        "def": true
       },
@@ -4957,7 +4441,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 40.1,
-       "ref": 6.1,
+       "ref": 7.6,
        "grupo": null,
        "def": true
       },
@@ -4965,7 +4449,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 19.2,
-       "ref": 3.2,
+       "ref": 3.9,
        "grupo": null,
        "def": true
       },
@@ -4973,7 +4457,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 8.9,
-       "ref": 1.5,
+       "ref": 1.9,
        "grupo": null,
        "def": true
       },
@@ -4981,7 +4465,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 5.5,
-       "ref": 1.0,
+       "ref": 1.2,
        "grupo": null,
        "def": true
       }
@@ -4990,43 +4474,43 @@
       {
        "t": "Salud por régimen contributivo",
        "v": 58.9,
-       "ref": 29.1,
-       "dif": 29.8,
+       "ref": 34.7,
+       "dif": 24.2,
        "cat": "vida"
       },
       {
        "t": "Estrato 1",
        "v": 17.1,
-       "ref": 40.1,
-       "dif": -23.0,
+       "ref": 35.8,
+       "dif": -18.7,
        "cat": "donde"
       },
       {
        "t": "Universitaria o posgrado",
        "v": 35.9,
-       "ref": 14.9,
-       "dif": 21.0,
-       "cat": "quien"
-      },
-      {
-       "t": "Cotiza a pensión",
-       "v": 34.6,
-       "ref": 15.0,
-       "dif": 19.6,
-       "cat": "vida"
-      },
-      {
-       "t": "Primaria o menos",
-       "v": 10.7,
-       "ref": 28.3,
-       "dif": -17.6,
+       "ref": 18.2,
+       "dif": 17.7,
        "cat": "quien"
       },
       {
        "t": "Caribe",
        "v": 10.0,
-       "ref": 27.2,
-       "dif": -17.2,
+       "ref": 26.8,
+       "dif": -16.8,
+       "cat": "donde"
+      },
+      {
+       "t": "Cotiza a pensión",
+       "v": 34.6,
+       "ref": 18.2,
+       "dif": 16.4,
+       "cat": "vida"
+      },
+      {
+       "t": "Estrato 4 o más",
+       "v": 23.4,
+       "ref": 7.7,
+       "dif": 15.7,
        "cat": "donde"
       }
      ],
@@ -5047,11 +4531,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 8.9
     },
     {
      "nombre": "Crédito + billetera",
-     "pct": 7.1,
+     "pct": 8.8,
      "abs": 687165,
      "n": 788,
      "muestra_pequena": false,
@@ -5060,7 +4545,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 48.0,
-       "ref": 38.1,
+       "ref": 40.2,
        "grupo": null,
        "def": false
       },
@@ -5068,7 +4553,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 30.3,
-       "ref": 30.9,
+       "ref": 33.1,
        "grupo": "Edad",
        "def": false
       },
@@ -5076,7 +4561,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 47.8,
-       "ref": 43.8,
+       "ref": 44.9,
        "grupo": "Edad",
        "def": false
       },
@@ -5084,7 +4569,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 21.8,
-       "ref": 25.3,
+       "ref": 22.0,
        "grupo": "Edad",
        "def": false
       },
@@ -5092,7 +4577,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 10.3,
-       "ref": 28.3,
+       "ref": 21.3,
        "grupo": "Educación",
        "def": false
       },
@@ -5100,7 +4585,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 28.2,
-       "ref": 46.6,
+       "ref": 48.5,
        "grupo": "Educación",
        "def": false
       },
@@ -5108,7 +4593,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 13.8,
-       "ref": 10.1,
+       "ref": 12.0,
        "grupo": "Educación",
        "def": false
       },
@@ -5116,7 +4601,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 47.7,
-       "ref": 14.9,
+       "ref": 18.2,
        "grupo": "Educación",
        "def": false
       },
@@ -5124,7 +4609,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 3.1,
-       "ref": 8.4,
+       "ref": 8.0,
        "grupo": null,
        "def": false
       },
@@ -5132,7 +4617,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 1.1,
-       "ref": 6.0,
+       "ref": 4.2,
        "grupo": null,
        "def": false
       },
@@ -5140,7 +4625,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 51.4,
-       "ref": 57.3,
+       "ref": 55.6,
        "grupo": null,
        "def": false
       },
@@ -5148,7 +4633,7 @@
        "cat": "donde",
        "t": "Bogotá",
        "v": 35.1,
-       "ref": 13.8,
+       "ref": 15.8,
        "grupo": "Región",
        "def": false
       },
@@ -5156,7 +4641,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 10.0,
-       "ref": 10.0,
+       "ref": 10.9,
        "grupo": "Región",
        "def": false
       },
@@ -5164,7 +4649,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 11.9,
-       "ref": 7.5,
+       "ref": 8.2,
        "grupo": "Región",
        "def": false
       },
@@ -5172,7 +4657,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 4.8,
-       "ref": 27.2,
+       "ref": 26.8,
        "grupo": "Región",
        "def": false
       },
@@ -5180,7 +4665,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 17.4,
-       "ref": 16.7,
+       "ref": 17.1,
        "grupo": "Región",
        "def": false
       },
@@ -5188,7 +4673,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 11.5,
-       "ref": 9.7,
+       "ref": 10.2,
        "grupo": "Región",
        "def": false
       },
@@ -5196,7 +4681,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 5.9,
-       "ref": 11.6,
+       "ref": 7.2,
        "grupo": "Región",
        "def": false
       },
@@ -5204,7 +4689,7 @@
        "cat": "donde",
        "t": "Orinoquía y Amazonía",
        "v": 3.4,
-       "ref": 3.5,
+       "ref": 3.9,
        "grupo": "Región",
        "def": false
       },
@@ -5212,7 +4697,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 6.5,
-       "ref": 28.4,
+       "ref": 20.9,
        "grupo": null,
        "def": false
       },
@@ -5220,7 +4705,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 13.1,
-       "ref": 40.1,
+       "ref": 35.8,
        "grupo": "Estrato",
        "def": false
       },
@@ -5228,7 +4713,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 28.0,
-       "ref": 30.4,
+       "ref": 33.1,
        "grupo": "Estrato",
        "def": false
       },
@@ -5236,7 +4721,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 33.1,
-       "ref": 16.6,
+       "ref": 19.4,
        "grupo": "Estrato",
        "def": false
       },
@@ -5244,7 +4729,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 25.4,
-       "ref": 6.2,
+       "ref": 7.7,
        "grupo": "Estrato",
        "def": false
       },
@@ -5252,7 +4737,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 31.4,
-       "ref": 30.2,
+       "ref": 30.0,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -5260,7 +4745,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 19.2,
-       "ref": 3.7,
+       "ref": 4.5,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -5268,7 +4753,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 38.3,
-       "ref": 37.1,
+       "ref": 41.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -5276,7 +4761,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 11.1,
-       "ref": 29.0,
+       "ref": 24.4,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -5284,7 +4769,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 18.4,
-       "ref": 16.4,
+       "ref": 17.7,
        "grupo": "Sector",
        "def": false
       },
@@ -5292,7 +4777,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 68.1,
-       "ref": 46.1,
+       "ref": 51.8,
        "grupo": "Sector",
        "def": false
       },
@@ -5308,7 +4793,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 2.8,
-       "ref": 6.9,
+       "ref": 7.1,
        "grupo": "Sector",
        "def": false
       },
@@ -5316,7 +4801,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 4.7,
-       "ref": 20.7,
+       "ref": 13.7,
        "grupo": "Sector",
        "def": false
       },
@@ -5324,7 +4809,7 @@
        "cat": "vida",
        "t": "En su vivienda",
        "v": 29.9,
-       "ref": 21.8,
+       "ref": 23.4,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -5332,7 +4817,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 38.7,
-       "ref": 20.6,
+       "ref": 23.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -5340,7 +4825,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 12.4,
-       "ref": 18.7,
+       "ref": 19.5,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -5348,7 +4833,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 14.6,
-       "ref": 16.1,
+       "ref": 17.3,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -5356,7 +4841,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 4.4,
-       "ref": 22.5,
+       "ref": 15.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -5364,7 +4849,7 @@
        "cat": "vida",
        "t": "Trabaja solo",
        "v": 56.1,
-       "ref": 75.1,
+       "ref": 72.5,
        "grupo": null,
        "def": false
       },
@@ -5372,7 +4857,7 @@
        "cat": "vida",
        "t": "Tiene empleados o ayudantes",
        "v": 8.0,
-       "ref": 6.7,
+       "ref": 6.8,
        "grupo": null,
        "def": false
       },
@@ -5380,7 +4865,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 44.7,
-       "ref": 15.0,
+       "ref": 18.2,
        "grupo": null,
        "def": false
       },
@@ -5388,7 +4873,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 70.7,
-       "ref": 29.1,
+       "ref": 34.7,
        "grupo": null,
        "def": false
       },
@@ -5396,7 +4881,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 4.9,
-       "ref": 7.2,
+       "ref": 6.6,
        "grupo": null,
        "def": false
       },
@@ -5412,7 +4897,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 0.7,
-       "ref": 6.4,
+       "ref": 4.1,
        "grupo": null,
        "def": false
       },
@@ -5420,7 +4905,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 7.5,
-       "ref": 2.9,
+       "ref": 3.2,
        "grupo": null,
        "def": false
       },
@@ -5428,7 +4913,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 5.8,
-       "ref": 2.4,
+       "ref": 2.7,
        "grupo": null,
        "def": false
       },
@@ -5436,7 +4921,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 1.9,
-       "ref": 4.5,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -5444,7 +4929,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 88.5,
-       "ref": 47.8,
+       "ref": 59.2,
        "grupo": null,
        "def": true
       },
@@ -5460,7 +4945,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 100.0,
-       "ref": 57.1,
+       "ref": 70.6,
        "grupo": null,
        "def": true
       },
@@ -5468,7 +4953,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 71.9,
-       "ref": 10.3,
+       "ref": 12.7,
        "grupo": null,
        "def": true
       },
@@ -5476,7 +4961,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 36.1,
-       "ref": 6.1,
+       "ref": 7.6,
        "grupo": null,
        "def": true
       },
@@ -5484,7 +4969,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 20.6,
-       "ref": 3.2,
+       "ref": 3.9,
        "grupo": null,
        "def": true
       },
@@ -5492,7 +4977,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 10.5,
-       "ref": 1.5,
+       "ref": 1.9,
        "grupo": null,
        "def": true
       },
@@ -5500,7 +4985,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 6.9,
-       "ref": 1.0,
+       "ref": 1.2,
        "grupo": null,
        "def": true
       }
@@ -5509,44 +4994,44 @@
       {
        "t": "Salud por régimen contributivo",
        "v": 70.7,
-       "ref": 29.1,
-       "dif": 41.6,
+       "ref": 34.7,
+       "dif": 36.0,
        "cat": "vida"
       },
       {
        "t": "Universitaria o posgrado",
        "v": 47.7,
-       "ref": 14.9,
-       "dif": 32.8,
+       "ref": 18.2,
+       "dif": 29.5,
        "cat": "quien"
       },
       {
        "t": "Cotiza a pensión",
        "v": 44.7,
-       "ref": 15.0,
-       "dif": 29.7,
+       "ref": 18.2,
+       "dif": 26.5,
        "cat": "vida"
       },
       {
        "t": "Estrato 1",
        "v": 13.1,
-       "ref": 40.1,
-       "dif": -27.0,
+       "ref": 35.8,
+       "dif": -22.7,
        "cat": "donde"
       },
       {
        "t": "Caribe",
        "v": 4.8,
-       "ref": 27.2,
-       "dif": -22.4,
+       "ref": 26.8,
+       "dif": -22.0,
        "cat": "donde"
       },
       {
-       "t": "Servicios",
-       "v": 68.1,
-       "ref": 46.1,
-       "dif": 22.0,
-       "cat": "vida"
+       "t": "Bachillerato",
+       "v": 28.2,
+       "ref": 48.5,
+       "dif": -20.3,
+       "cat": "quien"
       }
      ],
      "medianas": [
@@ -5566,20 +5051,21 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 7.1
     }
    ],
    "universo": {
-    "abs": 9716535,
-    "n": 12231,
+    "abs": 7852730,
+    "n": 10397,
     "medianas": [
      {
       "t": "Edad mediana",
-      "v": 43.0
+      "v": 42.0
      },
      {
       "t": "Ganancia mensual mediana",
-      "v": 1000000.0
+      "v": 1200000.0
      },
      {
       "t": "Horas de trabajo a la semana (mediana)",
@@ -5589,7 +5075,15 @@
       "t": "Personas en el hogar (mediana)",
       "v": 3.0
      }
-    ]
+    ],
+    "pct_total": 80.8,
+    "abs_total": 9716535
+   },
+   "fuera": {
+    "nombre": "Sin productos financieros en el hogar (no se miden)",
+    "pct_total": 19.2,
+    "abs": 1863805,
+    "n": 1834
    }
   },
   "patrones": {
@@ -5627,535 +5121,8 @@
    ],
    "segmentos": [
     {
-     "nombre": "Sin productos",
-     "pct": 5.8,
-     "abs": 32810,
-     "n": 35,
-     "muestra_pequena": false,
-     "valores": [
-      {
-       "cat": "quien",
-       "t": "Mujer",
-       "v": 9.5,
-       "ref": 24.6,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Menos de 35 años",
-       "v": 4.9,
-       "ref": 15.1,
-       "grupo": "Edad",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "35 a 54",
-       "v": 27.4,
-       "ref": 50.0,
-       "grupo": "Edad",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "55 o más",
-       "v": 67.8,
-       "ref": 35.0,
-       "grupo": "Edad",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Primaria o menos",
-       "v": 43.4,
-       "ref": 21.0,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Bachillerato",
-       "v": 31.0,
-       "ref": 39.0,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Técnica o tecnológica",
-       "v": 11.6,
-       "ref": 16.7,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Universitaria o posgrado",
-       "v": 14.0,
-       "ref": 23.4,
-       "grupo": "Educación",
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
-       "v": 11.2,
-       "ref": 6.2,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Se reconoce indígena",
-       "v": 12.9,
-       "ref": 5.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "quien",
-       "t": "Es jefe(a) de su hogar",
-       "v": 86.7,
-       "ref": 74.9,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Bogotá",
-       "v": 19.7,
-       "ref": 19.7,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Antioquia",
-       "v": 6.8,
-       "ref": 17.4,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Valle del Cauca",
-       "v": 20.4,
-       "ref": 12.6,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Caribe",
-       "v": 15.1,
-       "ref": 13.4,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Centro y Eje Cafetero",
-       "v": 6.6,
-       "ref": 19.6,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Santanderes",
-       "v": 7.8,
-       "ref": 7.0,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Pacífico",
-       "v": 18.6,
-       "ref": 4.8,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Orinoquía y Amazonía",
-       "v": 4.9,
-       "ref": 5.5,
-       "grupo": "Región",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Vive en zona rural (resto)",
-       "v": 38.4,
-       "ref": 17.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 1",
-       "v": 32.4,
-       "ref": 18.9,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 2",
-       "v": 30.5,
-       "ref": 33.8,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 3",
-       "v": 19.6,
-       "ref": 26.1,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "donde",
-       "t": "Estrato 4 o más",
-       "v": 1.5,
-       "ref": 19.4,
-       "grupo": "Estrato",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "Propia, pagada",
-       "v": 29.9,
-       "ref": 36.2,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "Propia, la están pagando",
-       "v": 0.0,
-       "ref": 7.8,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "En arriendo",
-       "v": 51.9,
-       "ref": 44.5,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vivienda",
-       "t": "Otra (usufructo, posesión, colectiva)",
-       "v": 18.2,
-       "ref": 11.5,
-       "grupo": "La vivienda es",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Comercio",
-       "v": 36.8,
-       "ref": 27.3,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Servicios",
-       "v": 21.3,
-       "ref": 34.2,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Industria",
-       "v": 0.0,
-       "ref": 15.2,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Construcción",
-       "v": 16.9,
-       "ref": 6.8,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Agro y minería",
-       "v": 24.9,
-       "ref": 16.6,
-       "grupo": "Sector",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "En su vivienda",
-       "v": 14.9,
-       "ref": 14.8,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Local fijo u oficina",
-       "v": 18.2,
-       "ref": 53.6,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "En la calle, kiosco o vehículo",
-       "v": 15.5,
-       "ref": 6.7,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Puerta a puerta u otras viviendas",
-       "v": 14.1,
-       "ref": 4.2,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Campo, obra o mina",
-       "v": 37.2,
-       "ref": 20.8,
-       "grupo": "Dónde trabaja",
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 12.2,
-       "ref": 26.5,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Lleva contabilidad",
-       "v": 17.0,
-       "ref": 39.4,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 26.4,
-       "ref": 50.5,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Cotiza a pensión",
-       "v": 10.3,
-       "ref": 31.3,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Salud por régimen contributivo",
-       "v": 40.6,
-       "ref": 53.8,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibió plata de otros hogares en Colombia",
-       "v": 9.0,
-       "ref": 3.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibió remesas del exterior",
-       "v": 8.5,
-       "ref": 1.9,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibió ayudas en dinero de instituciones",
-       "v": 4.5,
-       "ref": 1.3,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibe arriendos",
-       "v": 0.6,
-       "ref": 7.5,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Recibe pensión",
-       "v": 4.1,
-       "ref": 5.4,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "otros",
-       "t": "Nació en otro país",
-       "v": 0.3,
-       "ref": 5.2,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "productos",
-       "t": "Cuenta de ahorros",
-       "v": 0.0,
-       "ref": 74.5,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Cuenta corriente",
-       "v": 0.0,
-       "ref": 0.7,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Billetera (Nequi, Daviplata, etc.)",
-       "v": 0.0,
-       "ref": 58.8,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Tarjeta de crédito",
-       "v": 0.0,
-       "ref": 21.2,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Crédito de libre inversión",
-       "v": 0.0,
-       "ref": 12.8,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Crédito de vivienda",
-       "v": 0.0,
-       "ref": 8.3,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "Crédito de vehículo",
-       "v": 0.0,
-       "ref": 5.8,
-       "grupo": null,
-       "def": true
-      },
-      {
-       "cat": "productos",
-       "t": "CDT",
-       "v": 0.0,
-       "ref": 0.7,
-       "grupo": null,
-       "def": true
-      }
-     ],
-     "distingue": [
-      {
-       "t": "Local fijo u oficina",
-       "v": 18.2,
-       "ref": 53.6,
-       "dif": -35.4,
-       "cat": "vida"
-      },
-      {
-       "t": "55 o más",
-       "v": 67.8,
-       "ref": 35.0,
-       "dif": 32.8,
-       "cat": "quien"
-      },
-      {
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 26.4,
-       "ref": 50.5,
-       "dif": -24.1,
-       "cat": "vida"
-      },
-      {
-       "t": "35 a 54",
-       "v": 27.4,
-       "ref": 50.0,
-       "dif": -22.6,
-       "cat": "quien"
-      },
-      {
-       "t": "Primaria o menos",
-       "v": 43.4,
-       "ref": 21.0,
-       "dif": 22.4,
-       "cat": "quien"
-      },
-      {
-       "t": "Lleva contabilidad",
-       "v": 17.0,
-       "ref": 39.4,
-       "dif": -22.4,
-       "cat": "vida"
-      }
-     ],
-     "medianas": [
-      {
-       "t": "Edad mediana",
-       "v": 59.0
-      },
-      {
-       "t": "Ganancia mensual mediana",
-       "v": 2000000.0
-      },
-      {
-       "t": "Horas de trabajo a la semana (mediana)",
-       "v": 45.0
-      },
-      {
-       "t": "Personas en el hogar (mediana)",
-       "v": 3.0
-      }
-     ]
-    },
-    {
      "nombre": "Solo billetera",
-     "pct": 16.4,
+     "pct": 17.4,
      "abs": 92419,
      "n": 108,
      "muestra_pequena": false,
@@ -6164,7 +5131,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 27.8,
-       "ref": 24.6,
+       "ref": 25.6,
        "grupo": null,
        "def": false
       },
@@ -6172,7 +5139,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 8.6,
-       "ref": 15.1,
+       "ref": 15.7,
        "grupo": "Edad",
        "def": false
       },
@@ -6180,7 +5147,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 58.5,
-       "ref": 50.0,
+       "ref": 51.4,
        "grupo": "Edad",
        "def": false
       },
@@ -6188,7 +5155,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 32.9,
-       "ref": 35.0,
+       "ref": 32.9,
        "grupo": "Edad",
        "def": false
       },
@@ -6196,7 +5163,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 33.5,
-       "ref": 21.0,
+       "ref": 19.6,
        "grupo": "Educación",
        "def": false
       },
@@ -6204,7 +5171,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 62.7,
-       "ref": 39.0,
+       "ref": 39.5,
        "grupo": "Educación",
        "def": false
       },
@@ -6212,7 +5179,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 2.1,
-       "ref": 16.7,
+       "ref": 17.0,
        "grupo": "Educación",
        "def": false
       },
@@ -6220,7 +5187,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 1.7,
-       "ref": 23.4,
+       "ref": 23.9,
        "grupo": "Educación",
        "def": false
       },
@@ -6228,7 +5195,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 10.7,
-       "ref": 6.2,
+       "ref": 5.8,
        "grupo": null,
        "def": false
       },
@@ -6236,7 +5203,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 11.3,
-       "ref": 5.0,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -6244,7 +5211,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 76.0,
-       "ref": 74.9,
+       "ref": 74.2,
        "grupo": null,
        "def": false
       },
@@ -6260,7 +5227,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 7.9,
-       "ref": 17.4,
+       "ref": 18.1,
        "grupo": "Región",
        "def": false
       },
@@ -6268,7 +5235,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 12.0,
-       "ref": 12.6,
+       "ref": 12.1,
        "grupo": "Región",
        "def": false
       },
@@ -6276,7 +5243,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 18.8,
-       "ref": 13.4,
+       "ref": 13.3,
        "grupo": "Región",
        "def": false
       },
@@ -6284,7 +5251,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 18.2,
-       "ref": 19.6,
+       "ref": 20.4,
        "grupo": "Región",
        "def": false
       },
@@ -6292,7 +5259,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 6.7,
-       "ref": 7.0,
+       "ref": 6.9,
        "grupo": "Región",
        "def": false
       },
@@ -6300,7 +5267,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 10.0,
-       "ref": 4.8,
+       "ref": 4.0,
        "grupo": "Región",
        "def": false
       },
@@ -6316,7 +5283,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 30.3,
-       "ref": 17.0,
+       "ref": 15.7,
        "grupo": null,
        "def": false
       },
@@ -6324,7 +5291,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 36.3,
-       "ref": 18.9,
+       "ref": 18.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -6332,7 +5299,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 45.9,
-       "ref": 33.8,
+       "ref": 34.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -6340,7 +5307,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 15.3,
-       "ref": 26.1,
+       "ref": 26.6,
        "grupo": "Estrato",
        "def": false
       },
@@ -6348,7 +5315,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 0.0,
-       "ref": 19.4,
+       "ref": 20.5,
        "grupo": "Estrato",
        "def": false
       },
@@ -6356,7 +5323,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 28.1,
-       "ref": 36.2,
+       "ref": 36.6,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6364,7 +5331,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 0.7,
-       "ref": 7.8,
+       "ref": 8.3,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6372,7 +5339,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 42.8,
-       "ref": 44.5,
+       "ref": 44.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6380,7 +5347,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 28.4,
-       "ref": 11.5,
+       "ref": 11.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6388,7 +5355,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 12.5,
-       "ref": 27.3,
+       "ref": 26.7,
        "grupo": "Sector",
        "def": false
       },
@@ -6396,7 +5363,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 18.8,
-       "ref": 34.2,
+       "ref": 35.0,
        "grupo": "Sector",
        "def": false
       },
@@ -6404,7 +5371,7 @@
        "cat": "vida",
        "t": "Industria",
        "v": 24.2,
-       "ref": 15.2,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -6412,7 +5379,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 18.4,
-       "ref": 6.8,
+       "ref": 6.1,
        "grupo": "Sector",
        "def": false
       },
@@ -6420,7 +5387,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 26.1,
-       "ref": 16.6,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -6436,7 +5403,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 40.0,
-       "ref": 53.6,
+       "ref": 55.7,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6444,7 +5411,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 4.7,
-       "ref": 6.7,
+       "ref": 6.1,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6452,7 +5419,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 5.0,
-       "ref": 4.2,
+       "ref": 3.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6460,7 +5427,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 34.6,
-       "ref": 20.8,
+       "ref": 19.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6468,7 +5435,7 @@
        "cat": "vida",
        "t": "Su negocio tiene RUT",
        "v": 25.1,
-       "ref": 26.5,
+       "ref": 27.4,
        "grupo": null,
        "def": false
       },
@@ -6476,7 +5443,7 @@
        "cat": "vida",
        "t": "Lleva contabilidad",
        "v": 11.0,
-       "ref": 39.4,
+       "ref": 40.8,
        "grupo": null,
        "def": false
       },
@@ -6484,7 +5451,7 @@
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
        "v": 22.5,
-       "ref": 50.5,
+       "ref": 52.0,
        "grupo": null,
        "def": false
       },
@@ -6492,7 +5459,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 7.1,
-       "ref": 31.3,
+       "ref": 32.6,
        "grupo": null,
        "def": false
       },
@@ -6500,7 +5467,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 14.8,
-       "ref": 53.8,
+       "ref": 54.6,
        "grupo": null,
        "def": false
       },
@@ -6508,7 +5475,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 1.7,
-       "ref": 3.0,
+       "ref": 2.6,
        "grupo": null,
        "def": false
       },
@@ -6516,7 +5483,7 @@
        "cat": "otros",
        "t": "Recibió remesas del exterior",
        "v": 0.8,
-       "ref": 1.9,
+       "ref": 1.5,
        "grupo": null,
        "def": false
       },
@@ -6524,7 +5491,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 2.9,
-       "ref": 1.3,
+       "ref": 1.1,
        "grupo": null,
        "def": false
       },
@@ -6532,7 +5499,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 1.3,
-       "ref": 7.5,
+       "ref": 7.9,
        "grupo": null,
        "def": false
       },
@@ -6540,7 +5507,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 0.6,
-       "ref": 5.4,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -6548,7 +5515,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 9.2,
-       "ref": 5.2,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -6556,7 +5523,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 0.0,
-       "ref": 74.5,
+       "ref": 79.1,
        "grupo": null,
        "def": true
       },
@@ -6564,7 +5531,7 @@
        "cat": "productos",
        "t": "Cuenta corriente",
        "v": 0.0,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       },
@@ -6572,7 +5539,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 100.0,
-       "ref": 58.8,
+       "ref": 62.4,
        "grupo": null,
        "def": true
       },
@@ -6580,7 +5547,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 0.0,
-       "ref": 21.2,
+       "ref": 22.6,
        "grupo": null,
        "def": true
       },
@@ -6588,7 +5555,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 0.0,
-       "ref": 12.8,
+       "ref": 13.6,
        "grupo": null,
        "def": true
       },
@@ -6596,7 +5563,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 0.0,
-       "ref": 8.3,
+       "ref": 8.8,
        "grupo": null,
        "def": true
       },
@@ -6604,7 +5571,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 0.0,
-       "ref": 5.8,
+       "ref": 6.2,
        "grupo": null,
        "def": true
       },
@@ -6612,7 +5579,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 0.0,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       }
@@ -6621,43 +5588,43 @@
       {
        "t": "Salud por régimen contributivo",
        "v": 14.8,
-       "ref": 53.8,
-       "dif": -39.0,
+       "ref": 54.6,
+       "dif": -39.8,
        "cat": "vida"
       },
       {
        "t": "Lleva contabilidad",
        "v": 11.0,
-       "ref": 39.4,
-       "dif": -28.4,
+       "ref": 40.8,
+       "dif": -29.8,
        "cat": "vida"
       },
       {
        "t": "Su negocio está en Cámara de Comercio",
        "v": 22.5,
-       "ref": 50.5,
-       "dif": -28.0,
+       "ref": 52.0,
+       "dif": -29.5,
        "cat": "vida"
       },
       {
        "t": "Cotiza a pensión",
        "v": 7.1,
-       "ref": 31.3,
-       "dif": -24.2,
+       "ref": 32.6,
+       "dif": -25.5,
        "cat": "vida"
       },
       {
        "t": "Bachillerato",
        "v": 62.7,
-       "ref": 39.0,
-       "dif": 23.7,
+       "ref": 39.5,
+       "dif": 23.2,
        "cat": "quien"
       },
       {
        "t": "Universitaria o posgrado",
        "v": 1.7,
-       "ref": 23.4,
-       "dif": -21.7,
+       "ref": 23.9,
+       "dif": -22.2,
        "cat": "quien"
       }
      ],
@@ -6678,11 +5645,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 16.4
     },
     {
      "nombre": "Solo banco tradicional",
-     "pct": 19.5,
+     "pct": 20.8,
      "abs": 109927,
      "n": 131,
      "muestra_pequena": false,
@@ -6691,7 +5659,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 17.7,
-       "ref": 24.6,
+       "ref": 25.6,
        "grupo": null,
        "def": false
       },
@@ -6699,7 +5667,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 12.7,
-       "ref": 15.1,
+       "ref": 15.7,
        "grupo": "Edad",
        "def": false
       },
@@ -6707,7 +5675,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 41.6,
-       "ref": 50.0,
+       "ref": 51.4,
        "grupo": "Edad",
        "def": false
       },
@@ -6715,7 +5683,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 45.7,
-       "ref": 35.0,
+       "ref": 32.9,
        "grupo": "Edad",
        "def": false
       },
@@ -6723,7 +5691,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 18.1,
-       "ref": 21.0,
+       "ref": 19.6,
        "grupo": "Educación",
        "def": false
       },
@@ -6731,7 +5699,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 34.9,
-       "ref": 39.0,
+       "ref": 39.5,
        "grupo": "Educación",
        "def": false
       },
@@ -6739,7 +5707,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 14.0,
-       "ref": 16.7,
+       "ref": 17.0,
        "grupo": "Educación",
        "def": false
       },
@@ -6747,7 +5715,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 33.0,
-       "ref": 23.4,
+       "ref": 23.9,
        "grupo": "Educación",
        "def": false
       },
@@ -6755,7 +5723,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 5.5,
-       "ref": 6.2,
+       "ref": 5.8,
        "grupo": null,
        "def": false
       },
@@ -6763,7 +5731,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 0.8,
-       "ref": 5.0,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -6771,7 +5739,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 73.4,
-       "ref": 74.9,
+       "ref": 74.2,
        "grupo": null,
        "def": false
       },
@@ -6787,7 +5755,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 30.6,
-       "ref": 17.4,
+       "ref": 18.1,
        "grupo": "Región",
        "def": false
       },
@@ -6795,7 +5763,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 17.6,
-       "ref": 12.6,
+       "ref": 12.1,
        "grupo": "Región",
        "def": false
       },
@@ -6803,7 +5771,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 15.5,
-       "ref": 13.4,
+       "ref": 13.3,
        "grupo": "Región",
        "def": false
       },
@@ -6811,7 +5779,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 12.3,
-       "ref": 19.6,
+       "ref": 20.4,
        "grupo": "Región",
        "def": false
       },
@@ -6819,7 +5787,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 8.5,
-       "ref": 7.0,
+       "ref": 6.9,
        "grupo": "Región",
        "def": false
       },
@@ -6827,7 +5795,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 0.8,
-       "ref": 4.8,
+       "ref": 4.0,
        "grupo": "Región",
        "def": false
       },
@@ -6843,7 +5811,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 21.3,
-       "ref": 17.0,
+       "ref": 15.7,
        "grupo": null,
        "def": false
       },
@@ -6851,7 +5819,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 13.3,
-       "ref": 18.9,
+       "ref": 18.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -6859,7 +5827,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 36.0,
-       "ref": 33.8,
+       "ref": 34.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -6867,7 +5835,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 21.3,
-       "ref": 26.1,
+       "ref": 26.6,
        "grupo": "Estrato",
        "def": false
       },
@@ -6875,7 +5843,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 27.9,
-       "ref": 19.4,
+       "ref": 20.5,
        "grupo": "Estrato",
        "def": false
       },
@@ -6883,7 +5851,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 46.7,
-       "ref": 36.2,
+       "ref": 36.6,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6891,7 +5859,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 9.4,
-       "ref": 7.8,
+       "ref": 8.3,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6899,7 +5867,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 37.0,
-       "ref": 44.5,
+       "ref": 44.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6907,7 +5875,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 6.8,
-       "ref": 11.5,
+       "ref": 11.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -6915,7 +5883,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 33.1,
-       "ref": 27.3,
+       "ref": 26.7,
        "grupo": "Sector",
        "def": false
       },
@@ -6923,7 +5891,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 35.1,
-       "ref": 34.2,
+       "ref": 35.0,
        "grupo": "Sector",
        "def": false
       },
@@ -6931,7 +5899,7 @@
        "cat": "vida",
        "t": "Industria",
        "v": 15.5,
-       "ref": 15.2,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -6939,7 +5907,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 2.4,
-       "ref": 6.8,
+       "ref": 6.1,
        "grupo": "Sector",
        "def": false
       },
@@ -6947,7 +5915,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 14.0,
-       "ref": 16.6,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -6963,7 +5931,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 64.2,
-       "ref": 53.6,
+       "ref": 55.7,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6971,7 +5939,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 2.4,
-       "ref": 6.7,
+       "ref": 6.1,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6979,7 +5947,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 7.2,
-       "ref": 4.2,
+       "ref": 3.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6987,7 +5955,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 15.8,
-       "ref": 20.8,
+       "ref": 19.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -6995,7 +5963,7 @@
        "cat": "vida",
        "t": "Su negocio tiene RUT",
        "v": 26.8,
-       "ref": 26.5,
+       "ref": 27.4,
        "grupo": null,
        "def": false
       },
@@ -7003,7 +5971,7 @@
        "cat": "vida",
        "t": "Lleva contabilidad",
        "v": 43.6,
-       "ref": 39.4,
+       "ref": 40.8,
        "grupo": null,
        "def": false
       },
@@ -7011,7 +5979,7 @@
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
        "v": 59.3,
-       "ref": 50.5,
+       "ref": 52.0,
        "grupo": null,
        "def": false
       },
@@ -7019,7 +5987,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 39.1,
-       "ref": 31.3,
+       "ref": 32.6,
        "grupo": null,
        "def": false
       },
@@ -7027,7 +5995,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 71.4,
-       "ref": 53.8,
+       "ref": 54.6,
        "grupo": null,
        "def": false
       },
@@ -7035,7 +6003,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 1.6,
-       "ref": 3.0,
+       "ref": 2.6,
        "grupo": null,
        "def": false
       },
@@ -7043,7 +6011,7 @@
        "cat": "otros",
        "t": "Recibió remesas del exterior",
        "v": 0.5,
-       "ref": 1.9,
+       "ref": 1.5,
        "grupo": null,
        "def": false
       },
@@ -7051,7 +6019,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 1.4,
-       "ref": 1.3,
+       "ref": 1.1,
        "grupo": null,
        "def": false
       },
@@ -7059,7 +6027,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 7.5,
-       "ref": 7.5,
+       "ref": 7.9,
        "grupo": null,
        "def": false
       },
@@ -7067,7 +6035,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 12.4,
-       "ref": 5.4,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -7075,7 +6043,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 0.1,
-       "ref": 5.2,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -7083,7 +6051,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 100.0,
-       "ref": 74.5,
+       "ref": 79.1,
        "grupo": null,
        "def": true
       },
@@ -7091,7 +6059,7 @@
        "cat": "productos",
        "t": "Cuenta corriente",
        "v": 0.4,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       },
@@ -7099,7 +6067,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 0.0,
-       "ref": 58.8,
+       "ref": 62.4,
        "grupo": null,
        "def": true
       },
@@ -7107,7 +6075,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 0.0,
-       "ref": 21.2,
+       "ref": 22.6,
        "grupo": null,
        "def": true
       },
@@ -7115,7 +6083,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 0.0,
-       "ref": 12.8,
+       "ref": 13.6,
        "grupo": null,
        "def": true
       },
@@ -7123,7 +6091,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 0.0,
-       "ref": 8.3,
+       "ref": 8.8,
        "grupo": null,
        "def": true
       },
@@ -7131,7 +6099,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 0.0,
-       "ref": 5.8,
+       "ref": 6.2,
        "grupo": null,
        "def": true
       },
@@ -7139,7 +6107,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 0.0,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       }
@@ -7148,43 +6116,43 @@
       {
        "t": "Salud por régimen contributivo",
        "v": 71.4,
-       "ref": 53.8,
-       "dif": 17.6,
+       "ref": 54.6,
+       "dif": 16.8,
        "cat": "vida"
-      },
-      {
-       "t": "Antioquia",
-       "v": 30.6,
-       "ref": 17.4,
-       "dif": 13.2,
-       "cat": "donde"
       },
       {
        "t": "55 o más",
        "v": 45.7,
-       "ref": 35.0,
-       "dif": 10.7,
+       "ref": 32.9,
+       "dif": 12.8,
        "cat": "quien"
       },
       {
-       "t": "Local fijo u oficina",
-       "v": 64.2,
-       "ref": 53.6,
-       "dif": 10.6,
-       "cat": "vida"
+       "t": "Antioquia",
+       "v": 30.6,
+       "ref": 18.1,
+       "dif": 12.5,
+       "cat": "donde"
       },
       {
        "t": "Propia, pagada",
        "v": 46.7,
-       "ref": 36.2,
-       "dif": 10.5,
+       "ref": 36.6,
+       "dif": 10.1,
        "cat": "vivienda"
+      },
+      {
+       "t": "35 a 54",
+       "v": 41.6,
+       "ref": 51.4,
+       "dif": -9.8,
+       "cat": "quien"
       },
       {
        "t": "Universitaria o posgrado",
        "v": 33.0,
-       "ref": 23.4,
-       "dif": 9.6,
+       "ref": 23.9,
+       "dif": 9.1,
        "cat": "quien"
       }
      ],
@@ -7205,11 +6173,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 19.5
     },
     {
      "nombre": "Banco + billetera",
-     "pct": 27.3,
+     "pct": 29.0,
      "abs": 153519,
      "n": 176,
      "muestra_pequena": false,
@@ -7218,7 +6187,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 28.9,
-       "ref": 24.6,
+       "ref": 25.6,
        "grupo": null,
        "def": false
       },
@@ -7226,7 +6195,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 21.4,
-       "ref": 15.1,
+       "ref": 15.7,
        "grupo": "Edad",
        "def": false
       },
@@ -7234,7 +6203,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 56.0,
-       "ref": 50.0,
+       "ref": 51.4,
        "grupo": "Edad",
        "def": false
       },
@@ -7242,7 +6211,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 22.6,
-       "ref": 35.0,
+       "ref": 32.9,
        "grupo": "Edad",
        "def": false
       },
@@ -7250,7 +6219,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 17.8,
-       "ref": 21.0,
+       "ref": 19.6,
        "grupo": "Educación",
        "def": false
       },
@@ -7258,7 +6227,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 33.5,
-       "ref": 39.0,
+       "ref": 39.5,
        "grupo": "Educación",
        "def": false
       },
@@ -7266,7 +6235,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 26.0,
-       "ref": 16.7,
+       "ref": 17.0,
        "grupo": "Educación",
        "def": false
       },
@@ -7274,7 +6243,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 22.7,
-       "ref": 23.4,
+       "ref": 23.9,
        "grupo": "Educación",
        "def": false
       },
@@ -7282,7 +6251,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 5.1,
-       "ref": 6.2,
+       "ref": 5.8,
        "grupo": null,
        "def": false
       },
@@ -7290,7 +6259,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 6.0,
-       "ref": 5.0,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -7298,7 +6267,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 68.2,
-       "ref": 74.9,
+       "ref": 74.2,
        "grupo": null,
        "def": false
       },
@@ -7314,7 +6283,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 14.5,
-       "ref": 17.4,
+       "ref": 18.1,
        "grupo": "Región",
        "def": false
       },
@@ -7322,7 +6291,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 11.4,
-       "ref": 12.6,
+       "ref": 12.1,
        "grupo": "Región",
        "def": false
       },
@@ -7330,7 +6299,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 16.7,
-       "ref": 13.4,
+       "ref": 13.3,
        "grupo": "Región",
        "def": false
       },
@@ -7338,7 +6307,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 19.2,
-       "ref": 19.6,
+       "ref": 20.4,
        "grupo": "Región",
        "def": false
       },
@@ -7346,7 +6315,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 7.6,
-       "ref": 7.0,
+       "ref": 6.9,
        "grupo": "Región",
        "def": false
       },
@@ -7354,7 +6323,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 4.1,
-       "ref": 4.8,
+       "ref": 4.0,
        "grupo": "Región",
        "def": false
       },
@@ -7370,7 +6339,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 9.4,
-       "ref": 17.0,
+       "ref": 15.7,
        "grupo": null,
        "def": false
       },
@@ -7378,7 +6347,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 20.9,
-       "ref": 18.9,
+       "ref": 18.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -7386,7 +6355,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 26.6,
-       "ref": 33.8,
+       "ref": 34.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -7394,7 +6363,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 41.4,
-       "ref": 26.1,
+       "ref": 26.6,
        "grupo": "Estrato",
        "def": false
       },
@@ -7402,7 +6371,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 10.5,
-       "ref": 19.4,
+       "ref": 20.5,
        "grupo": "Estrato",
        "def": false
       },
@@ -7410,7 +6379,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 36.3,
-       "ref": 36.2,
+       "ref": 36.6,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7418,7 +6387,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 3.0,
-       "ref": 7.8,
+       "ref": 8.3,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7426,7 +6395,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 52.8,
-       "ref": 44.5,
+       "ref": 44.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7434,7 +6403,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 7.9,
-       "ref": 11.5,
+       "ref": 11.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7442,7 +6411,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 24.6,
-       "ref": 27.3,
+       "ref": 26.7,
        "grupo": "Sector",
        "def": false
       },
@@ -7450,7 +6419,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 40.8,
-       "ref": 34.2,
+       "ref": 35.0,
        "grupo": "Sector",
        "def": false
       },
@@ -7458,7 +6427,7 @@
        "cat": "vida",
        "t": "Industria",
        "v": 17.8,
-       "ref": 15.2,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -7466,7 +6435,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 5.7,
-       "ref": 6.8,
+       "ref": 6.1,
        "grupo": "Sector",
        "def": false
       },
@@ -7474,7 +6443,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 11.1,
-       "ref": 16.6,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -7490,7 +6459,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 56.8,
-       "ref": 53.6,
+       "ref": 55.7,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -7498,7 +6467,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 11.5,
-       "ref": 6.7,
+       "ref": 6.1,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -7506,7 +6475,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 4.0,
-       "ref": 4.2,
+       "ref": 3.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -7514,7 +6483,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 15.5,
-       "ref": 20.8,
+       "ref": 19.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -7522,7 +6491,7 @@
        "cat": "vida",
        "t": "Su negocio tiene RUT",
        "v": 28.2,
-       "ref": 26.5,
+       "ref": 27.4,
        "grupo": null,
        "def": false
       },
@@ -7530,7 +6499,7 @@
        "cat": "vida",
        "t": "Lleva contabilidad",
        "v": 42.1,
-       "ref": 39.4,
+       "ref": 40.8,
        "grupo": null,
        "def": false
       },
@@ -7538,7 +6507,7 @@
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
        "v": 52.0,
-       "ref": 50.5,
+       "ref": 52.0,
        "grupo": null,
        "def": false
       },
@@ -7546,7 +6515,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 32.3,
-       "ref": 31.3,
+       "ref": 32.6,
        "grupo": null,
        "def": false
       },
@@ -7554,7 +6523,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 49.9,
-       "ref": 53.8,
+       "ref": 54.6,
        "grupo": null,
        "def": false
       },
@@ -7562,7 +6531,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 0.3,
-       "ref": 3.0,
+       "ref": 2.6,
        "grupo": null,
        "def": false
       },
@@ -7570,7 +6539,7 @@
        "cat": "otros",
        "t": "Recibió remesas del exterior",
        "v": 4.0,
-       "ref": 1.9,
+       "ref": 1.5,
        "grupo": null,
        "def": false
       },
@@ -7578,7 +6547,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 0.1,
-       "ref": 1.3,
+       "ref": 1.1,
        "grupo": null,
        "def": false
       },
@@ -7586,7 +6555,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 6.4,
-       "ref": 7.5,
+       "ref": 7.9,
        "grupo": null,
        "def": false
       },
@@ -7594,7 +6563,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 0.9,
-       "ref": 5.4,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -7602,7 +6571,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 8.4,
-       "ref": 5.2,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -7610,7 +6579,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 99.9,
-       "ref": 74.5,
+       "ref": 79.1,
        "grupo": null,
        "def": true
       },
@@ -7618,7 +6587,7 @@
        "cat": "productos",
        "t": "Cuenta corriente",
        "v": 0.1,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       },
@@ -7626,7 +6595,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 100.0,
-       "ref": 58.8,
+       "ref": 62.4,
        "grupo": null,
        "def": true
       },
@@ -7634,7 +6603,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 0.0,
-       "ref": 21.2,
+       "ref": 22.6,
        "grupo": null,
        "def": true
       },
@@ -7642,7 +6611,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 0.0,
-       "ref": 12.8,
+       "ref": 13.6,
        "grupo": null,
        "def": true
       },
@@ -7650,7 +6619,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 0.0,
-       "ref": 8.3,
+       "ref": 8.8,
        "grupo": null,
        "def": true
       },
@@ -7658,7 +6627,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 0.0,
-       "ref": 5.8,
+       "ref": 6.2,
        "grupo": null,
        "def": true
       },
@@ -7666,7 +6635,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 0.0,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       }
@@ -7675,43 +6644,43 @@
       {
        "t": "Estrato 3",
        "v": 41.4,
-       "ref": 26.1,
-       "dif": 15.3,
+       "ref": 26.6,
+       "dif": 14.8,
        "cat": "donde"
       },
       {
        "t": "55 o más",
        "v": 22.6,
-       "ref": 35.0,
-       "dif": -12.4,
-       "cat": "quien"
-      },
-      {
-       "t": "Técnica o tecnológica",
-       "v": 26.0,
-       "ref": 16.7,
-       "dif": 9.3,
+       "ref": 32.9,
+       "dif": -10.3,
        "cat": "quien"
       },
       {
        "t": "Estrato 4 o más",
        "v": 10.5,
-       "ref": 19.4,
-       "dif": -8.9,
+       "ref": 20.5,
+       "dif": -10.0,
        "cat": "donde"
+      },
+      {
+       "t": "Técnica o tecnológica",
+       "v": 26.0,
+       "ref": 17.0,
+       "dif": 9.0,
+       "cat": "quien"
       },
       {
        "t": "En arriendo",
        "v": 52.8,
-       "ref": 44.5,
-       "dif": 8.3,
+       "ref": 44.1,
+       "dif": 8.7,
        "cat": "vivienda"
       },
       {
-       "t": "Vive en zona rural (resto)",
-       "v": 9.4,
-       "ref": 17.0,
-       "dif": -7.6,
+       "t": "Estrato 2",
+       "v": 26.6,
+       "ref": 34.0,
+       "dif": -7.4,
        "cat": "donde"
       }
      ],
@@ -7732,11 +6701,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 4.0
       }
-     ]
+     ],
+     "pct_total": 27.3
     },
     {
      "nombre": "Crédito sin billetera",
-     "pct": 15.8,
+     "pct": 16.8,
      "abs": 89154,
      "n": 132,
      "muestra_pequena": false,
@@ -7745,7 +6715,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 21.4,
-       "ref": 24.6,
+       "ref": 25.6,
        "grupo": null,
        "def": false
       },
@@ -7753,7 +6723,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 8.9,
-       "ref": 15.1,
+       "ref": 15.7,
        "grupo": "Edad",
        "def": false
       },
@@ -7761,7 +6731,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 47.5,
-       "ref": 50.0,
+       "ref": 51.4,
        "grupo": "Edad",
        "def": false
       },
@@ -7769,7 +6739,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 43.6,
-       "ref": 35.0,
+       "ref": 32.9,
        "grupo": "Edad",
        "def": false
       },
@@ -7777,7 +6747,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 18.2,
-       "ref": 21.0,
+       "ref": 19.6,
        "grupo": "Educación",
        "def": false
       },
@@ -7785,7 +6755,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 32.6,
-       "ref": 39.0,
+       "ref": 39.5,
        "grupo": "Educación",
        "def": false
       },
@@ -7793,7 +6763,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 26.4,
-       "ref": 16.7,
+       "ref": 17.0,
        "grupo": "Educación",
        "def": false
       },
@@ -7801,7 +6771,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 22.7,
-       "ref": 23.4,
+       "ref": 23.9,
        "grupo": "Educación",
        "def": false
       },
@@ -7809,7 +6779,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 7.5,
-       "ref": 6.2,
+       "ref": 5.8,
        "grupo": null,
        "def": false
       },
@@ -7817,7 +6787,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 3.9,
-       "ref": 5.0,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -7825,7 +6795,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 78.8,
-       "ref": 74.9,
+       "ref": 74.2,
        "grupo": null,
        "def": false
       },
@@ -7841,7 +6811,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 19.5,
-       "ref": 17.4,
+       "ref": 18.1,
        "grupo": "Región",
        "def": false
       },
@@ -7849,7 +6819,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 12.2,
-       "ref": 12.6,
+       "ref": 12.1,
        "grupo": "Región",
        "def": false
       },
@@ -7857,7 +6827,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 7.9,
-       "ref": 13.4,
+       "ref": 13.3,
        "grupo": "Región",
        "def": false
       },
@@ -7865,7 +6835,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 27.3,
-       "ref": 19.6,
+       "ref": 20.4,
        "grupo": "Región",
        "def": false
       },
@@ -7873,7 +6843,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 5.4,
-       "ref": 7.0,
+       "ref": 6.9,
        "grupo": "Región",
        "def": false
       },
@@ -7881,7 +6851,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 3.1,
-       "ref": 4.8,
+       "ref": 4.0,
        "grupo": "Región",
        "def": false
       },
@@ -7897,7 +6867,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 10.1,
-       "ref": 17.0,
+       "ref": 15.7,
        "grupo": null,
        "def": false
       },
@@ -7905,7 +6875,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 10.8,
-       "ref": 18.9,
+       "ref": 18.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -7913,7 +6883,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 33.9,
-       "ref": 33.8,
+       "ref": 34.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -7921,7 +6891,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 15.4,
-       "ref": 26.1,
+       "ref": 26.6,
        "grupo": "Estrato",
        "def": false
       },
@@ -7929,7 +6899,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 39.9,
-       "ref": 19.4,
+       "ref": 20.5,
        "grupo": "Estrato",
        "def": false
       },
@@ -7937,7 +6907,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 45.8,
-       "ref": 36.2,
+       "ref": 36.6,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7945,7 +6915,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 12.0,
-       "ref": 7.8,
+       "ref": 8.3,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7953,7 +6923,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 32.2,
-       "ref": 44.5,
+       "ref": 44.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7961,7 +6931,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 9.9,
-       "ref": 11.5,
+       "ref": 11.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -7969,7 +6939,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 27.8,
-       "ref": 27.3,
+       "ref": 26.7,
        "grupo": "Sector",
        "def": false
       },
@@ -7977,7 +6947,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 35.6,
-       "ref": 34.2,
+       "ref": 35.0,
        "grupo": "Sector",
        "def": false
       },
@@ -7985,7 +6955,7 @@
        "cat": "vida",
        "t": "Industria",
        "v": 12.5,
-       "ref": 15.2,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -7993,7 +6963,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 1.4,
-       "ref": 6.8,
+       "ref": 6.1,
        "grupo": "Sector",
        "def": false
       },
@@ -8001,7 +6971,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 22.7,
-       "ref": 16.6,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -8017,7 +6987,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 63.0,
-       "ref": 53.6,
+       "ref": 55.7,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8025,7 +6995,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 0.0,
-       "ref": 6.7,
+       "ref": 6.1,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8033,7 +7003,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 0.0,
-       "ref": 4.2,
+       "ref": 3.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8041,7 +7011,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 22.5,
-       "ref": 20.8,
+       "ref": 19.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8049,7 +7019,7 @@
        "cat": "vida",
        "t": "Su negocio tiene RUT",
        "v": 34.8,
-       "ref": 26.5,
+       "ref": 27.4,
        "grupo": null,
        "def": false
       },
@@ -8057,7 +7027,7 @@
        "cat": "vida",
        "t": "Lleva contabilidad",
        "v": 50.4,
-       "ref": 39.4,
+       "ref": 40.8,
        "grupo": null,
        "def": false
       },
@@ -8065,7 +7035,7 @@
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
        "v": 70.7,
-       "ref": 50.5,
+       "ref": 52.0,
        "grupo": null,
        "def": false
       },
@@ -8073,7 +7043,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 43.6,
-       "ref": 31.3,
+       "ref": 32.6,
        "grupo": null,
        "def": false
       },
@@ -8081,7 +7051,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 74.0,
-       "ref": 53.8,
+       "ref": 54.6,
        "grupo": null,
        "def": false
       },
@@ -8089,7 +7059,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 7.7,
-       "ref": 3.0,
+       "ref": 2.6,
        "grupo": null,
        "def": false
       },
@@ -8097,7 +7067,7 @@
        "cat": "otros",
        "t": "Recibió remesas del exterior",
        "v": 0.0,
-       "ref": 1.9,
+       "ref": 1.5,
        "grupo": null,
        "def": false
       },
@@ -8105,7 +7075,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 1.6,
-       "ref": 1.3,
+       "ref": 1.1,
        "grupo": null,
        "def": false
       },
@@ -8113,7 +7083,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 17.6,
-       "ref": 7.5,
+       "ref": 7.9,
        "grupo": null,
        "def": false
       },
@@ -8121,7 +7091,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 10.1,
-       "ref": 5.4,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -8129,7 +7099,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 4.9,
-       "ref": 5.2,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -8137,7 +7107,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 95.2,
-       "ref": 74.5,
+       "ref": 79.1,
        "grupo": null,
        "def": true
       },
@@ -8145,7 +7115,7 @@
        "cat": "productos",
        "t": "Cuenta corriente",
        "v": 2.2,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       },
@@ -8153,7 +7123,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 0.0,
-       "ref": 58.8,
+       "ref": 62.4,
        "grupo": null,
        "def": true
       },
@@ -8161,7 +7131,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 64.4,
-       "ref": 21.2,
+       "ref": 22.6,
        "grupo": null,
        "def": true
       },
@@ -8169,7 +7139,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 42.3,
-       "ref": 12.8,
+       "ref": 13.6,
        "grupo": null,
        "def": true
       },
@@ -8177,7 +7147,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 21.1,
-       "ref": 8.3,
+       "ref": 8.8,
        "grupo": null,
        "def": true
       },
@@ -8185,7 +7155,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 20.4,
-       "ref": 5.8,
+       "ref": 6.2,
        "grupo": null,
        "def": true
       },
@@ -8193,7 +7163,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 1.7,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       }
@@ -8202,42 +7172,42 @@
       {
        "t": "Estrato 4 o más",
        "v": 39.9,
-       "ref": 19.4,
-       "dif": 20.5,
+       "ref": 20.5,
+       "dif": 19.4,
        "cat": "donde"
-      },
-      {
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 70.7,
-       "ref": 50.5,
-       "dif": 20.2,
-       "cat": "vida"
       },
       {
        "t": "Salud por régimen contributivo",
        "v": 74.0,
-       "ref": 53.8,
-       "dif": 20.2,
+       "ref": 54.6,
+       "dif": 19.4,
        "cat": "vida"
       },
       {
-       "t": "Cotiza a pensión",
-       "v": 43.6,
-       "ref": 31.3,
-       "dif": 12.3,
+       "t": "Su negocio está en Cámara de Comercio",
+       "v": 70.7,
+       "ref": 52.0,
+       "dif": 18.7,
        "cat": "vida"
       },
       {
        "t": "En arriendo",
        "v": 32.2,
-       "ref": 44.5,
-       "dif": -12.3,
+       "ref": 44.1,
+       "dif": -11.9,
        "cat": "vivienda"
       },
       {
-       "t": "Lleva contabilidad",
-       "v": 50.4,
-       "ref": 39.4,
+       "t": "Estrato 3",
+       "v": 15.4,
+       "ref": 26.6,
+       "dif": -11.2,
+       "cat": "donde"
+      },
+      {
+       "t": "Cotiza a pensión",
+       "v": 43.6,
+       "ref": 32.6,
        "dif": 11.0,
        "cat": "vida"
       }
@@ -8259,11 +7229,12 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 15.8
     },
     {
      "nombre": "Crédito + billetera",
-     "pct": 15.1,
+     "pct": 16.0,
      "abs": 84687,
      "n": 109,
      "muestra_pequena": false,
@@ -8272,7 +7243,7 @@
        "cat": "quien",
        "t": "Mujer",
        "v": 31.6,
-       "ref": 24.6,
+       "ref": 25.6,
        "grupo": null,
        "def": false
       },
@@ -8280,7 +7251,7 @@
        "cat": "quien",
        "t": "Menos de 35 años",
        "v": 24.3,
-       "ref": 15.1,
+       "ref": 15.7,
        "grupo": "Edad",
        "def": false
       },
@@ -8288,7 +7259,7 @@
        "cat": "quien",
        "t": "35 a 54",
        "v": 51.7,
-       "ref": 50.0,
+       "ref": 51.4,
        "grupo": "Edad",
        "def": false
       },
@@ -8296,7 +7267,7 @@
        "cat": "quien",
        "t": "55 o más",
        "v": 23.9,
-       "ref": 35.0,
+       "ref": 32.9,
        "grupo": "Edad",
        "def": false
       },
@@ -8304,7 +7275,7 @@
        "cat": "quien",
        "t": "Primaria o menos",
        "v": 11.0,
-       "ref": 21.0,
+       "ref": 19.6,
        "grupo": "Educación",
        "def": false
       },
@@ -8312,7 +7283,7 @@
        "cat": "quien",
        "t": "Bachillerato",
        "v": 38.0,
-       "ref": 39.0,
+       "ref": 39.5,
        "grupo": "Educación",
        "def": false
       },
@@ -8320,7 +7291,7 @@
        "cat": "quien",
        "t": "Técnica o tecnológica",
        "v": 11.0,
-       "ref": 16.7,
+       "ref": 17.0,
        "grupo": "Educación",
        "def": false
       },
@@ -8328,7 +7299,7 @@
        "cat": "quien",
        "t": "Universitaria o posgrado",
        "v": 40.0,
-       "ref": 23.4,
+       "ref": 23.9,
        "grupo": "Educación",
        "def": false
       },
@@ -8336,7 +7307,7 @@
        "cat": "quien",
        "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)",
        "v": 0.6,
-       "ref": 6.2,
+       "ref": 5.8,
        "grupo": null,
        "def": false
       },
@@ -8344,7 +7315,7 @@
        "cat": "quien",
        "t": "Se reconoce indígena",
        "v": 0.2,
-       "ref": 5.0,
+       "ref": 4.6,
        "grupo": null,
        "def": false
       },
@@ -8352,7 +7323,7 @@
        "cat": "quien",
        "t": "Es jefe(a) de su hogar",
        "v": 79.0,
-       "ref": 74.9,
+       "ref": 74.2,
        "grupo": null,
        "def": false
       },
@@ -8368,7 +7339,7 @@
        "cat": "donde",
        "t": "Antioquia",
        "v": 18.1,
-       "ref": 17.4,
+       "ref": 18.1,
        "grupo": "Región",
        "def": false
       },
@@ -8376,7 +7347,7 @@
        "cat": "donde",
        "t": "Valle del Cauca",
        "v": 6.3,
-       "ref": 12.6,
+       "ref": 12.1,
        "grupo": "Región",
        "def": false
       },
@@ -8384,7 +7355,7 @@
        "cat": "donde",
        "t": "Caribe",
        "v": 3.9,
-       "ref": 13.4,
+       "ref": 13.3,
        "grupo": "Región",
        "def": false
       },
@@ -8392,7 +7363,7 @@
        "cat": "donde",
        "t": "Centro y Eje Cafetero",
        "v": 28.2,
-       "ref": 19.6,
+       "ref": 20.4,
        "grupo": "Región",
        "def": false
       },
@@ -8400,7 +7371,7 @@
        "cat": "donde",
        "t": "Santanderes",
        "v": 5.3,
-       "ref": 7.0,
+       "ref": 6.9,
        "grupo": "Región",
        "def": false
       },
@@ -8408,7 +7379,7 @@
        "cat": "donde",
        "t": "Pacífico",
        "v": 2.4,
-       "ref": 4.8,
+       "ref": 4.0,
        "grupo": "Región",
        "def": false
       },
@@ -8424,7 +7395,7 @@
        "cat": "donde",
        "t": "Vive en zona rural (resto)",
        "v": 9.8,
-       "ref": 17.0,
+       "ref": 15.7,
        "grupo": null,
        "def": false
       },
@@ -8432,7 +7403,7 @@
        "cat": "donde",
        "t": "Estrato 1",
        "v": 6.7,
-       "ref": 18.9,
+       "ref": 18.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -8440,7 +7411,7 @@
        "cat": "donde",
        "t": "Estrato 2",
        "v": 32.0,
-       "ref": 33.8,
+       "ref": 34.0,
        "grupo": "Estrato",
        "def": false
       },
@@ -8448,7 +7419,7 @@
        "cat": "donde",
        "t": "Estrato 3",
        "v": 30.6,
-       "ref": 26.1,
+       "ref": 26.6,
        "grupo": "Estrato",
        "def": false
       },
@@ -8456,7 +7427,7 @@
        "cat": "donde",
        "t": "Estrato 4 o más",
        "v": 30.7,
-       "ref": 19.4,
+       "ref": 20.5,
        "grupo": "Estrato",
        "def": false
       },
@@ -8464,7 +7435,7 @@
        "cat": "vivienda",
        "t": "Propia, pagada",
        "v": 23.6,
-       "ref": 36.2,
+       "ref": 36.6,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -8472,7 +7443,7 @@
        "cat": "vivienda",
        "t": "Propia, la están pagando",
        "v": 20.6,
-       "ref": 7.8,
+       "ref": 8.3,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -8480,7 +7451,7 @@
        "cat": "vivienda",
        "t": "En arriendo",
        "v": 51.2,
-       "ref": 44.5,
+       "ref": 44.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -8488,7 +7459,7 @@
        "cat": "vivienda",
        "t": "Otra (usufructo, posesión, colectiva)",
        "v": 4.6,
-       "ref": 11.5,
+       "ref": 11.1,
        "grupo": "La vivienda es",
        "def": false
       },
@@ -8496,7 +7467,7 @@
        "cat": "vida",
        "t": "Comercio",
        "v": 36.2,
-       "ref": 27.3,
+       "ref": 26.7,
        "grupo": "Sector",
        "def": false
       },
@@ -8504,7 +7475,7 @@
        "cat": "vida",
        "t": "Servicios",
        "v": 41.4,
-       "ref": 34.2,
+       "ref": 35.0,
        "grupo": "Sector",
        "def": false
       },
@@ -8512,7 +7483,7 @@
        "cat": "vida",
        "t": "Industria",
        "v": 9.1,
-       "ref": 15.2,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -8520,7 +7491,7 @@
        "cat": "vida",
        "t": "Construcción",
        "v": 3.3,
-       "ref": 6.8,
+       "ref": 6.1,
        "grupo": "Sector",
        "def": false
       },
@@ -8528,7 +7499,7 @@
        "cat": "vida",
        "t": "Agro y minería",
        "v": 10.0,
-       "ref": 16.6,
+       "ref": 16.1,
        "grupo": "Sector",
        "def": false
       },
@@ -8544,7 +7515,7 @@
        "cat": "vida",
        "t": "Local fijo u oficina",
        "v": 52.5,
-       "ref": 53.6,
+       "ref": 55.7,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8552,7 +7523,7 @@
        "cat": "vida",
        "t": "En la calle, kiosco o vehículo",
        "v": 9.1,
-       "ref": 6.7,
+       "ref": 6.1,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8560,7 +7531,7 @@
        "cat": "vida",
        "t": "Puerta a puerta u otras viviendas",
        "v": 0.4,
-       "ref": 4.2,
+       "ref": 3.6,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8568,7 +7539,7 @@
        "cat": "vida",
        "t": "Campo, obra o mina",
        "v": 13.7,
-       "ref": 20.8,
+       "ref": 19.8,
        "grupo": "Dónde trabaja",
        "def": false
       },
@@ -8576,7 +7547,7 @@
        "cat": "vida",
        "t": "Su negocio tiene RUT",
        "v": 21.7,
-       "ref": 26.5,
+       "ref": 27.4,
        "grupo": null,
        "def": false
       },
@@ -8584,7 +7555,7 @@
        "cat": "vida",
        "t": "Lleva contabilidad",
        "v": 57.3,
-       "ref": 39.4,
+       "ref": 40.8,
        "grupo": null,
        "def": false
       },
@@ -8592,7 +7563,7 @@
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
        "v": 54.8,
-       "ref": 50.5,
+       "ref": 52.0,
        "grupo": null,
        "def": false
       },
@@ -8600,7 +7571,7 @@
        "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 40.8,
-       "ref": 31.3,
+       "ref": 32.6,
        "grupo": null,
        "def": false
       },
@@ -8608,7 +7579,7 @@
        "cat": "vida",
        "t": "Salud por régimen contributivo",
        "v": 64.2,
-       "ref": 53.8,
+       "ref": 54.6,
        "grupo": null,
        "def": false
       },
@@ -8616,7 +7587,7 @@
        "cat": "otros",
        "t": "Recibió plata de otros hogares en Colombia",
        "v": 3.8,
-       "ref": 3.0,
+       "ref": 2.6,
        "grupo": null,
        "def": false
       },
@@ -8624,7 +7595,7 @@
        "cat": "otros",
        "t": "Recibió remesas del exterior",
        "v": 0.4,
-       "ref": 1.9,
+       "ref": 1.5,
        "grupo": null,
        "def": false
       },
@@ -8632,7 +7603,7 @@
        "cat": "otros",
        "t": "Recibió ayudas en dinero de instituciones",
        "v": 0.2,
-       "ref": 1.3,
+       "ref": 1.1,
        "grupo": null,
        "def": false
       },
@@ -8640,7 +7611,7 @@
        "cat": "otros",
        "t": "Recibe arriendos",
        "v": 8.3,
-       "ref": 7.5,
+       "ref": 7.9,
        "grupo": null,
        "def": false
       },
@@ -8648,7 +7619,7 @@
        "cat": "otros",
        "t": "Recibe pensión",
        "v": 5.4,
-       "ref": 5.4,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -8656,7 +7627,7 @@
        "cat": "otros",
        "t": "Nació en otro país",
        "v": 3.7,
-       "ref": 5.2,
+       "ref": 5.5,
        "grupo": null,
        "def": false
       },
@@ -8664,7 +7635,7 @@
        "cat": "productos",
        "t": "Cuenta de ahorros",
        "v": 83.7,
-       "ref": 74.5,
+       "ref": 79.1,
        "grupo": null,
        "def": true
       },
@@ -8672,7 +7643,7 @@
        "cat": "productos",
        "t": "Cuenta corriente",
        "v": 1.7,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       },
@@ -8680,7 +7651,7 @@
        "cat": "productos",
        "t": "Billetera (Nequi, Daviplata, etc.)",
        "v": 100.0,
-       "ref": 58.8,
+       "ref": 62.4,
        "grupo": null,
        "def": true
       },
@@ -8688,7 +7659,7 @@
        "cat": "productos",
        "t": "Tarjeta de crédito",
        "v": 73.3,
-       "ref": 21.2,
+       "ref": 22.6,
        "grupo": null,
        "def": true
       },
@@ -8696,7 +7667,7 @@
        "cat": "productos",
        "t": "Crédito de libre inversión",
        "v": 40.6,
-       "ref": 12.8,
+       "ref": 13.6,
        "grupo": null,
        "def": true
       },
@@ -8704,7 +7675,7 @@
        "cat": "productos",
        "t": "Crédito de vivienda",
        "v": 33.1,
-       "ref": 8.3,
+       "ref": 8.8,
        "grupo": null,
        "def": true
       },
@@ -8712,7 +7683,7 @@
        "cat": "productos",
        "t": "Crédito de vehículo",
        "v": 17.1,
-       "ref": 5.8,
+       "ref": 6.2,
        "grupo": null,
        "def": true
       },
@@ -8720,7 +7691,7 @@
        "cat": "productos",
        "t": "CDT",
        "v": 3.1,
-       "ref": 0.7,
+       "ref": 0.8,
        "grupo": null,
        "def": true
       }
@@ -8729,43 +7700,43 @@
       {
        "t": "Lleva contabilidad",
        "v": 57.3,
-       "ref": 39.4,
-       "dif": 17.9,
+       "ref": 40.8,
+       "dif": 16.5,
        "cat": "vida"
       },
       {
        "t": "Universitaria o posgrado",
        "v": 40.0,
-       "ref": 23.4,
-       "dif": 16.6,
+       "ref": 23.9,
+       "dif": 16.1,
        "cat": "quien"
-      },
-      {
-       "t": "Propia, la están pagando",
-       "v": 20.6,
-       "ref": 7.8,
-       "dif": 12.8,
-       "cat": "vivienda"
       },
       {
        "t": "Propia, pagada",
        "v": 23.6,
-       "ref": 36.2,
-       "dif": -12.6,
+       "ref": 36.6,
+       "dif": -13.0,
+       "cat": "vivienda"
+      },
+      {
+       "t": "Propia, la están pagando",
+       "v": 20.6,
+       "ref": 8.3,
+       "dif": 12.3,
        "cat": "vivienda"
       },
       {
        "t": "Estrato 1",
        "v": 6.7,
-       "ref": 18.9,
-       "dif": -12.2,
+       "ref": 18.0,
+       "dif": -11.3,
        "cat": "donde"
       },
       {
-       "t": "Estrato 4 o más",
-       "v": 30.7,
-       "ref": 19.4,
-       "dif": 11.3,
+       "t": "Bogotá",
+       "v": 30.1,
+       "ref": 19.7,
+       "dif": 10.4,
        "cat": "donde"
       }
      ],
@@ -8786,16 +7757,17 @@
        "t": "Personas en el hogar (mediana)",
        "v": 3.0
       }
-     ]
+     ],
+     "pct_total": 15.1
     }
    ],
    "universo": {
-    "abs": 562516,
-    "n": 691,
+    "abs": 529706,
+    "n": 656,
     "medianas": [
      {
       "t": "Edad mediana",
-      "v": 49.0
+      "v": 48.0
      },
      {
       "t": "Ganancia mensual mediana",
@@ -8809,7 +7781,15 @@
       "t": "Personas en el hogar (mediana)",
       "v": 3.0
      }
-    ]
+    ],
+    "pct_total": 94.2,
+    "abs_total": 562516
+   },
+   "fuera": {
+    "nombre": "Sin productos financieros en el hogar (no se miden)",
+    "pct_total": 5.8,
+    "abs": 32810,
+    "n": 35
    },
    "nota_registro": "RUT, Cámara de Comercio y contabilidad solo se preguntan a quien declara tener un negocio (83 % de los patrones); el porcentaje es sobre todos los patrones del segmento."
   },
@@ -8860,587 +7840,8 @@
   ],
   "segmentos": [
    {
-    "nombre": "Solo efectivo",
-    "pct": 25.5,
-    "abs": 621908,
-    "n": 20582,
-    "muestra_pequena": false,
-    "valores": [
-     {
-      "cat": "quien",
-      "t": "Mujer",
-      "v": 38.9,
-      "ref": 37.5,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "quien",
-      "t": "Menos de 35 años",
-      "v": 16.7,
-      "ref": 25.6,
-      "grupo": "Edad",
-      "def": false
-     },
-     {
-      "cat": "quien",
-      "t": "35 a 54",
-      "v": 37.5,
-      "ref": 44.9,
-      "grupo": "Edad",
-      "def": false
-     },
-     {
-      "cat": "quien",
-      "t": "55 o más",
-      "v": 45.8,
-      "ref": 29.4,
-      "grupo": "Edad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Bogotá",
-      "v": 14.6,
-      "ref": 25.8,
-      "grupo": "Ciudad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Medellín y área metropolitana",
-      "v": 9.6,
-      "ref": 17.5,
-      "grupo": "Ciudad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Cali y área metropolitana",
-      "v": 9.7,
-      "ref": 9.1,
-      "grupo": "Ciudad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Barranquilla y área metropolitana",
-      "v": 10.1,
-      "ref": 10.4,
-      "grupo": "Ciudad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Bucaramanga y área metropolitana",
-      "v": 3.8,
-      "ref": 5.7,
-      "grupo": "Ciudad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Otras 19 ciudades",
-      "v": 52.3,
-      "ref": 31.4,
-      "grupo": "Ciudad",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "En la vivienda",
-      "v": 29.3,
-      "ref": 29.1,
-      "grupo": "Dónde funciona",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Local, tienda u oficina",
-      "v": 7.0,
-      "ref": 16.6,
-      "grupo": "Dónde funciona",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Puerta a puerta",
-      "v": 15.7,
-      "ref": 22.3,
-      "grupo": "Dónde funciona",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Ambulante o en la calle",
-      "v": 27.1,
-      "ref": 11.7,
-      "grupo": "Dónde funciona",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "En un vehículo",
-      "v": 16.2,
-      "ref": 16.8,
-      "grupo": "Dónde funciona",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Obra, finca u otro",
-      "v": 4.9,
-      "ref": 3.5,
-      "grupo": "Dónde funciona",
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "Paga arriendo por el sitio del negocio",
-      "v": 17.3,
-      "ref": 26.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "donde",
-      "t": "El negocio es visible al público",
-      "v": 46.9,
-      "ref": 45.6,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Comercio",
-      "v": 32.0,
-      "ref": 29.0,
-      "grupo": "Sector",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Servicios",
-      "v": 53.3,
-      "ref": 59.2,
-      "grupo": "Sector",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Industria",
-      "v": 13.3,
-      "ref": 10.8,
-      "grupo": "Sector",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Agro",
-      "v": 1.5,
-      "ref": 1.0,
-      "grupo": "Sector",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Menos de 3 años",
-      "v": 23.6,
-      "ref": 24.1,
-      "grupo": "Tiempo funcionando",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "3 a 10 años",
-      "v": 30.5,
-      "ref": 35.9,
-      "grupo": "Tiempo funcionando",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "10 años o más",
-      "v": 46.0,
-      "ref": 39.9,
-      "grupo": "Tiempo funcionando",
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 92.5,
-      "ref": 85.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Tiene RUT",
-      "v": 9.4,
-      "ref": 31.6,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Registrado en Cámara de Comercio",
-      "v": 3.9,
-      "ref": 13.0,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "El dueño pagó salud o pensión el mes pasado",
-      "v": 2.6,
-      "ref": 14.9,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "negocio",
-      "t": "Tiene nombre comercial",
-      "v": 6.2,
-      "ref": 16.9,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "No tenía otra opción de ingresos",
-      "v": 45.7,
-      "ref": 29.5,
-      "grupo": "Por qué lo montó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Vio una oportunidad de negocio",
-      "v": 30.7,
-      "ref": 37.8,
-      "grupo": "Por qué lo montó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Para complementar el ingreso",
-      "v": 9.8,
-      "ref": 8.4,
-      "grupo": "Por qué lo montó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Para ejercer su oficio o profesión",
-      "v": 9.8,
-      "ref": 20.4,
-      "grupo": "Por qué lo montó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Tradición familiar o herencia",
-      "v": 3.1,
-      "ref": 2.9,
-      "grupo": "Por qué lo montó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Ahorros personales",
-      "v": 63.8,
-      "ref": 60.6,
-      "grupo": "Con qué plata empezó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Préstamo de familiares",
-      "v": 8.5,
-      "ref": 10.4,
-      "grupo": "Con qué plata empezó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Préstamo bancario",
-      "v": 2.7,
-      "ref": 7.0,
-      "grupo": "Con qué plata empezó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "Prestamista",
-      "v": 3.0,
-      "ref": 2.3,
-      "grupo": "Con qué plata empezó",
-      "def": false
-     },
-     {
-      "cat": "origen",
-      "t": "No necesitó plata",
-      "v": 19.6,
-      "ref": 17.8,
-      "grupo": "Con qué plata empezó",
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa celular en el negocio",
-      "v": 49.2,
-      "ref": 83.9,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa smartphone en el negocio",
-      "v": 45.9,
-      "ref": 82.9,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa computador en el negocio",
-      "v": 1.2,
-      "ref": 17.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa internet en el negocio",
-      "v": 23.0,
-      "ref": 75.8,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Tiene redes sociales del negocio",
-      "v": 1.5,
-      "ref": 19.8,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Tiene página web",
-      "v": 0.1,
-      "ref": 2.5,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa aplicaciones",
-      "v": 7.9,
-      "ref": 56.0,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa chat o mensajería con clientes o proveedores",
-      "v": 22.7,
-      "ref": 74.8,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Usa banca por internet",
-      "v": 0.0,
-      "ref": 67.1,
-      "grupo": null,
-      "def": true
-     },
-     {
-      "cat": "conexion",
-      "t": "Compra a proveedores por internet",
-      "v": 0.2,
-      "ref": 3.5,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "conexion",
-      "t": "Vende por internet",
-      "v": 0.0,
-      "ref": 3.2,
-      "grupo": null,
-      "def": true
-     },
-     {
-      "cat": "pago",
-      "t": "Acepta efectivo",
-      "v": 100.0,
-      "ref": 95.6,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "pago",
-      "t": "Acepta transferencias o pagos por internet",
-      "v": 0.0,
-      "ref": 71.8,
-      "grupo": null,
-      "def": true
-     },
-     {
-      "cat": "pago",
-      "t": "Acepta tarjeta débito o crédito",
-      "v": 0.0,
-      "ref": 2.8,
-      "grupo": null,
-      "def": true
-     },
-     {
-      "cat": "pago",
-      "t": "Vende con factura a 15, 30 o más días",
-      "v": 0.9,
-      "ref": 2.5,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Ahorró en banco o entidad financiera",
-      "v": 0.0,
-      "ref": 9.3,
-      "grupo": null,
-      "def": true
-     },
-     {
-      "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.0,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Ahorró en natillera o cadena",
-      "v": 0.3,
-      "ref": 1.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Ahorró en su casa",
-      "v": 9.1,
-      "ref": 8.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a banco o cooperativa",
-      "v": 0.0,
-      "ref": 5.5,
-      "grupo": null,
-      "def": true
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a proveedores",
-      "v": 0.3,
-      "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.1,
-      "ref": 0.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió al gota a gota",
-      "v": 7.4,
-      "ref": 4.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió prestado a familia o amigos",
-      "v": 2.1,
-      "ref": 2.3,
-      "grupo": null,
-      "def": false
-     }
-    ],
-    "distingue": [
-     {
-      "t": "Usa internet en el negocio",
-      "v": 23.0,
-      "ref": 75.8,
-      "dif": -52.8,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa chat o mensajería con clientes o proveedores",
-      "v": 22.7,
-      "ref": 74.8,
-      "dif": -52.1,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa aplicaciones",
-      "v": 7.9,
-      "ref": 56.0,
-      "dif": -48.1,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa smartphone en el negocio",
-      "v": 45.9,
-      "ref": 82.9,
-      "dif": -37.0,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa celular en el negocio",
-      "v": 49.2,
-      "ref": 83.9,
-      "dif": -34.7,
-      "cat": "conexion"
-     },
-     {
-      "t": "Tiene RUT",
-      "v": 9.4,
-      "ref": 31.6,
-      "dif": -22.2,
-      "cat": "negocio"
-     }
-    ],
-    "medianas": [
-     {
-      "t": "Edad mediana del dueño(a)",
-      "v": 53.0
-     },
-     {
-      "t": "Ventas al mes (mediana)",
-      "v": 1300000.0
-     },
-     {
-      "t": "Lo que le deja el negocio al mes (mediana)",
-      "v": 650000.0
-     }
-    ]
-   },
-   {
     "nombre": "Digital básico",
-    "pct": 59.4,
+    "pct": 79.7,
     "abs": 1445286,
     "n": 26406,
     "muestra_pequena": false,
@@ -9449,7 +7850,7 @@
       "cat": "quien",
       "t": "Mujer",
       "v": 36.8,
-      "ref": 37.5,
+      "ref": 37.1,
       "grupo": null,
       "def": false
      },
@@ -9457,7 +7858,7 @@
       "cat": "quien",
       "t": "Menos de 35 años",
       "v": 28.9,
-      "ref": 25.6,
+      "ref": 28.7,
       "grupo": "Edad",
       "def": false
      },
@@ -9465,7 +7866,7 @@
       "cat": "quien",
       "t": "35 a 54",
       "v": 46.6,
-      "ref": 44.9,
+      "ref": 47.5,
       "grupo": "Edad",
       "def": false
      },
@@ -9473,7 +7874,7 @@
       "cat": "quien",
       "t": "55 o más",
       "v": 24.4,
-      "ref": 29.4,
+      "ref": 23.8,
       "grupo": "Edad",
       "def": false
      },
@@ -9481,7 +7882,7 @@
       "cat": "donde",
       "t": "Bogotá",
       "v": 29.1,
-      "ref": 25.8,
+      "ref": 29.7,
       "grupo": "Ciudad",
       "def": false
      },
@@ -9489,7 +7890,7 @@
       "cat": "donde",
       "t": "Medellín y área metropolitana",
       "v": 20.4,
-      "ref": 17.5,
+      "ref": 20.3,
       "grupo": "Ciudad",
       "def": false
      },
@@ -9497,7 +7898,7 @@
       "cat": "donde",
       "t": "Cali y área metropolitana",
       "v": 7.9,
-      "ref": 9.1,
+      "ref": 8.9,
       "grupo": "Ciudad",
       "def": false
      },
@@ -9505,7 +7906,7 @@
       "cat": "donde",
       "t": "Barranquilla y área metropolitana",
       "v": 11.2,
-      "ref": 10.4,
+      "ref": 10.6,
       "grupo": "Ciudad",
       "def": false
      },
@@ -9513,7 +7914,7 @@
       "cat": "donde",
       "t": "Bucaramanga y área metropolitana",
       "v": 6.7,
-      "ref": 5.7,
+      "ref": 6.4,
       "grupo": "Ciudad",
       "def": false
      },
@@ -9521,7 +7922,7 @@
       "cat": "donde",
       "t": "Otras 19 ciudades",
       "v": 24.8,
-      "ref": 31.4,
+      "ref": 24.2,
       "grupo": "Ciudad",
       "def": false
      },
@@ -9529,7 +7930,7 @@
       "cat": "donde",
       "t": "En la vivienda",
       "v": 28.0,
-      "ref": 29.1,
+      "ref": 29.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -9537,7 +7938,7 @@
       "cat": "donde",
       "t": "Local, tienda u oficina",
       "v": 15.8,
-      "ref": 16.6,
+      "ref": 19.9,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -9545,7 +7946,7 @@
       "cat": "donde",
       "t": "Puerta a puerta",
       "v": 26.3,
-      "ref": 22.3,
+      "ref": 24.6,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -9553,7 +7954,7 @@
       "cat": "donde",
       "t": "Ambulante o en la calle",
       "v": 7.4,
-      "ref": 11.7,
+      "ref": 6.5,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -9561,7 +7962,7 @@
       "cat": "donde",
       "t": "En un vehículo",
       "v": 19.3,
-      "ref": 16.8,
+      "ref": 17.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -9569,7 +7970,7 @@
       "cat": "donde",
       "t": "Obra, finca u otro",
       "v": 3.2,
-      "ref": 3.5,
+      "ref": 3.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -9577,7 +7978,7 @@
       "cat": "donde",
       "t": "Paga arriendo por el sitio del negocio",
       "v": 26.7,
-      "ref": 26.1,
+      "ref": 29.1,
       "grupo": null,
       "def": false
      },
@@ -9585,7 +7986,7 @@
       "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 43.5,
-      "ref": 45.6,
+      "ref": 45.1,
       "grupo": null,
       "def": false
      },
@@ -9593,7 +7994,7 @@
       "cat": "negocio",
       "t": "Comercio",
       "v": 26.1,
-      "ref": 29.0,
+      "ref": 28.0,
       "grupo": "Sector",
       "def": false
      },
@@ -9601,7 +8002,7 @@
       "cat": "negocio",
       "t": "Servicios",
       "v": 63.1,
-      "ref": 59.2,
+      "ref": 61.2,
       "grupo": "Sector",
       "def": false
      },
@@ -9609,7 +8010,7 @@
       "cat": "negocio",
       "t": "Industria",
       "v": 9.9,
-      "ref": 10.8,
+      "ref": 10.0,
       "grupo": "Sector",
       "def": false
      },
@@ -9617,7 +8018,7 @@
       "cat": "negocio",
       "t": "Agro",
       "v": 0.8,
-      "ref": 1.0,
+      "ref": 0.8,
       "grupo": "Sector",
       "def": false
      },
@@ -9625,7 +8026,7 @@
       "cat": "negocio",
       "t": "Menos de 3 años",
       "v": 25.9,
-      "ref": 24.1,
+      "ref": 24.3,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -9633,7 +8034,7 @@
       "cat": "negocio",
       "t": "3 a 10 años",
       "v": 37.0,
-      "ref": 35.9,
+      "ref": 37.8,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -9641,7 +8042,7 @@
       "cat": "negocio",
       "t": "10 años o más",
       "v": 37.0,
-      "ref": 39.9,
+      "ref": 37.9,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -9649,7 +8050,7 @@
       "cat": "negocio",
       "t": "Trabaja solo(a), sin ayudantes",
       "v": 87.5,
-      "ref": 85.7,
+      "ref": 83.4,
       "grupo": null,
       "def": false
      },
@@ -9657,7 +8058,7 @@
       "cat": "negocio",
       "t": "Tiene RUT",
       "v": 31.4,
-      "ref": 31.6,
+      "ref": 39.2,
       "grupo": null,
       "def": false
      },
@@ -9665,7 +8066,7 @@
       "cat": "negocio",
       "t": "Registrado en Cámara de Comercio",
       "v": 10.9,
-      "ref": 13.0,
+      "ref": 16.1,
       "grupo": null,
       "def": false
      },
@@ -9673,7 +8074,7 @@
       "cat": "negocio",
       "t": "El dueño pagó salud o pensión el mes pasado",
       "v": 14.0,
-      "ref": 14.9,
+      "ref": 19.2,
       "grupo": null,
       "def": false
      },
@@ -9681,7 +8082,7 @@
       "cat": "negocio",
       "t": "Tiene nombre comercial",
       "v": 15.7,
-      "ref": 16.9,
+      "ref": 20.6,
       "grupo": null,
       "def": false
      },
@@ -9689,7 +8090,7 @@
       "cat": "origen",
       "t": "No tenía otra opción de ingresos",
       "v": 27.1,
-      "ref": 29.5,
+      "ref": 23.9,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -9697,7 +8098,7 @@
       "cat": "origen",
       "t": "Vio una oportunidad de negocio",
       "v": 38.5,
-      "ref": 37.8,
+      "ref": 40.2,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -9705,7 +8106,7 @@
       "cat": "origen",
       "t": "Para complementar el ingreso",
       "v": 8.4,
-      "ref": 8.4,
+      "ref": 7.9,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -9713,7 +8114,7 @@
       "cat": "origen",
       "t": "Para ejercer su oficio o profesión",
       "v": 22.3,
-      "ref": 20.4,
+      "ref": 24.1,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -9721,7 +8122,7 @@
       "cat": "origen",
       "t": "Tradición familiar o herencia",
       "v": 2.7,
-      "ref": 2.9,
+      "ref": 2.8,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -9729,7 +8130,7 @@
       "cat": "origen",
       "t": "Ahorros personales",
       "v": 59.9,
-      "ref": 60.6,
+      "ref": 59.5,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -9737,7 +8138,7 @@
       "cat": "origen",
       "t": "Préstamo de familiares",
       "v": 11.2,
-      "ref": 10.4,
+      "ref": 11.0,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -9745,7 +8146,7 @@
       "cat": "origen",
       "t": "Préstamo bancario",
       "v": 6.3,
-      "ref": 7.0,
+      "ref": 8.5,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -9753,7 +8154,7 @@
       "cat": "origen",
       "t": "Prestamista",
       "v": 2.3,
-      "ref": 2.3,
+      "ref": 2.0,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -9761,7 +8162,7 @@
       "cat": "origen",
       "t": "No necesitó plata",
       "v": 18.6,
-      "ref": 17.8,
+      "ref": 17.2,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -9769,7 +8170,7 @@
       "cat": "conexion",
       "t": "Usa celular en el negocio",
       "v": 94.9,
-      "ref": 83.9,
+      "ref": 95.8,
       "grupo": null,
       "def": false
      },
@@ -9777,7 +8178,7 @@
       "cat": "conexion",
       "t": "Usa smartphone en el negocio",
       "v": 94.8,
-      "ref": 82.9,
+      "ref": 95.6,
       "grupo": null,
       "def": false
      },
@@ -9785,7 +8186,7 @@
       "cat": "conexion",
       "t": "Usa computador en el negocio",
       "v": 15.0,
-      "ref": 17.2,
+      "ref": 22.7,
       "grupo": null,
       "def": false
      },
@@ -9793,7 +8194,7 @@
       "cat": "conexion",
       "t": "Usa internet en el negocio",
       "v": 92.5,
-      "ref": 75.8,
+      "ref": 94.0,
       "grupo": null,
       "def": false
      },
@@ -9801,7 +8202,7 @@
       "cat": "conexion",
       "t": "Tiene redes sociales del negocio",
       "v": 21.0,
-      "ref": 19.8,
+      "ref": 26.1,
       "grupo": null,
       "def": false
      },
@@ -9809,7 +8210,7 @@
       "cat": "conexion",
       "t": "Tiene página web",
       "v": 1.8,
-      "ref": 2.5,
+      "ref": 3.3,
       "grupo": null,
       "def": false
      },
@@ -9817,7 +8218,7 @@
       "cat": "conexion",
       "t": "Usa aplicaciones",
       "v": 70.2,
-      "ref": 56.0,
+      "ref": 72.5,
       "grupo": null,
       "def": false
      },
@@ -9825,7 +8226,7 @@
       "cat": "conexion",
       "t": "Usa chat o mensajería con clientes o proveedores",
       "v": 91.2,
-      "ref": 74.8,
+      "ref": 92.7,
       "grupo": null,
       "def": false
      },
@@ -9833,7 +8234,7 @@
       "cat": "conexion",
       "t": "Usa banca por internet",
       "v": 87.8,
-      "ref": 67.1,
+      "ref": 90.2,
       "grupo": null,
       "def": true
      },
@@ -9841,7 +8242,7 @@
       "cat": "conexion",
       "t": "Compra a proveedores por internet",
       "v": 1.8,
-      "ref": 3.5,
+      "ref": 4.6,
       "grupo": null,
       "def": false
      },
@@ -9849,7 +8250,7 @@
       "cat": "conexion",
       "t": "Vende por internet",
       "v": 0.5,
-      "ref": 3.2,
+      "ref": 4.3,
       "grupo": null,
       "def": true
      },
@@ -9857,7 +8258,7 @@
       "cat": "pago",
       "t": "Acepta efectivo",
       "v": 95.3,
-      "ref": 95.6,
+      "ref": 94.0,
       "grupo": null,
       "def": false
      },
@@ -9865,7 +8266,7 @@
       "cat": "pago",
       "t": "Acepta transferencias o pagos por internet",
       "v": 95.6,
-      "ref": 71.8,
+      "ref": 96.4,
       "grupo": null,
       "def": true
      },
@@ -9873,7 +8274,7 @@
       "cat": "pago",
       "t": "Acepta tarjeta débito o crédito",
       "v": 0.1,
-      "ref": 2.8,
+      "ref": 3.8,
       "grupo": null,
       "def": true
      },
@@ -9881,7 +8282,7 @@
       "cat": "pago",
       "t": "Vende con factura a 15, 30 o más días",
       "v": 1.6,
-      "ref": 2.5,
+      "ref": 3.1,
       "grupo": null,
       "def": false
      },
@@ -9889,7 +8290,7 @@
       "cat": "ahorro",
       "t": "Ahorró en banco o entidad financiera",
       "v": 1.2,
-      "ref": 9.3,
+      "ref": 12.5,
       "grupo": null,
       "def": true
      },
@@ -9905,7 +8306,7 @@
       "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 1.6,
-      "ref": 1.2,
+      "ref": 1.5,
       "grupo": null,
       "def": false
      },
@@ -9913,7 +8314,7 @@
       "cat": "ahorro",
       "t": "Ahorró en su casa",
       "v": 9.3,
-      "ref": 8.7,
+      "ref": 8.6,
       "grupo": null,
       "def": false
      },
@@ -9921,7 +8322,7 @@
       "cat": "ahorro",
       "t": "Pidió crédito a banco o cooperativa",
       "v": 1.8,
-      "ref": 5.5,
+      "ref": 7.4,
       "grupo": null,
       "def": true
      },
@@ -9945,7 +8346,7 @@
       "cat": "ahorro",
       "t": "Pidió al gota a gota",
       "v": 4.5,
-      "ref": 4.7,
+      "ref": 3.8,
       "grupo": null,
       "def": false
      },
@@ -9953,53 +8354,53 @@
       "cat": "ahorro",
       "t": "Pidió prestado a familia o amigos",
       "v": 2.7,
-      "ref": 2.3,
+      "ref": 2.4,
       "grupo": null,
       "def": false
      }
     ],
     "distingue": [
      {
-      "t": "Usa internet en el negocio",
-      "v": 92.5,
-      "ref": 75.8,
-      "dif": 16.7,
+      "t": "Tiene RUT",
+      "v": 31.4,
+      "ref": 39.2,
+      "dif": -7.8,
+      "cat": "negocio"
+     },
+     {
+      "t": "Usa computador en el negocio",
+      "v": 15.0,
+      "ref": 22.7,
+      "dif": -7.7,
       "cat": "conexion"
      },
      {
-      "t": "Usa chat o mensajería con clientes o proveedores",
-      "v": 91.2,
-      "ref": 74.8,
-      "dif": 16.4,
+      "t": "Registrado en Cámara de Comercio",
+      "v": 10.9,
+      "ref": 16.1,
+      "dif": -5.2,
+      "cat": "negocio"
+     },
+     {
+      "t": "El dueño pagó salud o pensión el mes pasado",
+      "v": 14.0,
+      "ref": 19.2,
+      "dif": -5.2,
+      "cat": "negocio"
+     },
+     {
+      "t": "Tiene redes sociales del negocio",
+      "v": 21.0,
+      "ref": 26.1,
+      "dif": -5.1,
       "cat": "conexion"
      },
      {
-      "t": "Usa aplicaciones",
-      "v": 70.2,
-      "ref": 56.0,
-      "dif": 14.2,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa smartphone en el negocio",
-      "v": 94.8,
-      "ref": 82.9,
-      "dif": 11.9,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa celular en el negocio",
-      "v": 94.9,
-      "ref": 83.9,
-      "dif": 11.0,
-      "cat": "conexion"
-     },
-     {
-      "t": "Otras 19 ciudades",
-      "v": 24.8,
-      "ref": 31.4,
-      "dif": -6.6,
-      "cat": "donde"
+      "t": "Tiene nombre comercial",
+      "v": 15.7,
+      "ref": 20.6,
+      "dif": -4.9,
+      "cat": "negocio"
      }
     ],
     "medianas": [
@@ -10015,11 +8416,12 @@
       "t": "Lo que le deja el negocio al mes (mediana)",
       "v": 1200000.0
      }
-    ]
+    ],
+    "pct_total": 59.4
    },
    {
     "nombre": "Digital intermedio",
-    "pct": 12.3,
+    "pct": 16.5,
     "abs": 298333,
     "n": 5482,
     "muestra_pequena": false,
@@ -10028,7 +8430,7 @@
       "cat": "quien",
       "t": "Mujer",
       "v": 39.3,
-      "ref": 37.5,
+      "ref": 37.1,
       "grupo": null,
       "def": false
      },
@@ -10036,7 +8438,7 @@
       "cat": "quien",
       "t": "Menos de 35 años",
       "v": 27.5,
-      "ref": 25.6,
+      "ref": 28.7,
       "grupo": "Edad",
       "def": false
      },
@@ -10044,7 +8446,7 @@
       "cat": "quien",
       "t": "35 a 54",
       "v": 49.9,
-      "ref": 44.9,
+      "ref": 47.5,
       "grupo": "Edad",
       "def": false
      },
@@ -10052,7 +8454,7 @@
       "cat": "quien",
       "t": "55 o más",
       "v": 22.7,
-      "ref": 29.4,
+      "ref": 23.8,
       "grupo": "Edad",
       "def": false
      },
@@ -10060,7 +8462,7 @@
       "cat": "donde",
       "t": "Bogotá",
       "v": 30.9,
-      "ref": 25.8,
+      "ref": 29.7,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10068,7 +8470,7 @@
       "cat": "donde",
       "t": "Medellín y área metropolitana",
       "v": 19.9,
-      "ref": 17.5,
+      "ref": 20.3,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10076,7 +8478,7 @@
       "cat": "donde",
       "t": "Cali y área metropolitana",
       "v": 12.0,
-      "ref": 9.1,
+      "ref": 8.9,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10084,7 +8486,7 @@
       "cat": "donde",
       "t": "Barranquilla y área metropolitana",
       "v": 9.1,
-      "ref": 10.4,
+      "ref": 10.6,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10092,7 +8494,7 @@
       "cat": "donde",
       "t": "Bucaramanga y área metropolitana",
       "v": 5.6,
-      "ref": 5.7,
+      "ref": 6.4,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10100,7 +8502,7 @@
       "cat": "donde",
       "t": "Otras 19 ciudades",
       "v": 22.4,
-      "ref": 31.4,
+      "ref": 24.2,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10108,7 +8510,7 @@
       "cat": "donde",
       "t": "En la vivienda",
       "v": 34.1,
-      "ref": 29.1,
+      "ref": 29.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10116,7 +8518,7 @@
       "cat": "donde",
       "t": "Local, tienda u oficina",
       "v": 31.0,
-      "ref": 16.6,
+      "ref": 19.9,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10124,7 +8526,7 @@
       "cat": "donde",
       "t": "Puerta a puerta",
       "v": 20.3,
-      "ref": 22.3,
+      "ref": 24.6,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10132,7 +8534,7 @@
       "cat": "donde",
       "t": "Ambulante o en la calle",
       "v": 2.9,
-      "ref": 11.7,
+      "ref": 6.5,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10140,7 +8542,7 @@
       "cat": "donde",
       "t": "En un vehículo",
       "v": 9.2,
-      "ref": 16.8,
+      "ref": 17.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10148,7 +8550,7 @@
       "cat": "donde",
       "t": "Obra, finca u otro",
       "v": 2.5,
-      "ref": 3.5,
+      "ref": 3.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10156,7 +8558,7 @@
       "cat": "donde",
       "t": "Paga arriendo por el sitio del negocio",
       "v": 34.8,
-      "ref": 26.1,
+      "ref": 29.1,
       "grupo": null,
       "def": false
      },
@@ -10164,7 +8566,7 @@
       "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 48.0,
-      "ref": 45.6,
+      "ref": 45.1,
       "grupo": null,
       "def": false
      },
@@ -10172,7 +8574,7 @@
       "cat": "negocio",
       "t": "Comercio",
       "v": 33.7,
-      "ref": 29.0,
+      "ref": 28.0,
       "grupo": "Sector",
       "def": false
      },
@@ -10180,7 +8582,7 @@
       "cat": "negocio",
       "t": "Servicios",
       "v": 55.8,
-      "ref": 59.2,
+      "ref": 61.2,
       "grupo": "Sector",
       "def": false
      },
@@ -10188,7 +8590,7 @@
       "cat": "negocio",
       "t": "Industria",
       "v": 9.3,
-      "ref": 10.8,
+      "ref": 10.0,
       "grupo": "Sector",
       "def": false
      },
@@ -10196,7 +8598,7 @@
       "cat": "negocio",
       "t": "Agro",
       "v": 1.1,
-      "ref": 1.0,
+      "ref": 0.8,
       "grupo": "Sector",
       "def": false
      },
@@ -10204,7 +8606,7 @@
       "cat": "negocio",
       "t": "Menos de 3 años",
       "v": 18.1,
-      "ref": 24.1,
+      "ref": 24.3,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -10212,7 +8614,7 @@
       "cat": "negocio",
       "t": "3 a 10 años",
       "v": 41.3,
-      "ref": 35.9,
+      "ref": 37.8,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -10220,7 +8622,7 @@
       "cat": "negocio",
       "t": "10 años o más",
       "v": 40.6,
-      "ref": 39.9,
+      "ref": 37.9,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -10228,7 +8630,7 @@
       "cat": "negocio",
       "t": "Trabaja solo(a), sin ayudantes",
       "v": 71.2,
-      "ref": 85.7,
+      "ref": 83.4,
       "grupo": null,
       "def": false
      },
@@ -10236,7 +8638,7 @@
       "cat": "negocio",
       "t": "Tiene RUT",
       "v": 66.0,
-      "ref": 31.6,
+      "ref": 39.2,
       "grupo": null,
       "def": false
      },
@@ -10244,7 +8646,7 @@
       "cat": "negocio",
       "t": "Registrado en Cámara de Comercio",
       "v": 30.7,
-      "ref": 13.0,
+      "ref": 16.1,
       "grupo": null,
       "def": false
      },
@@ -10252,7 +8654,7 @@
       "cat": "negocio",
       "t": "El dueño pagó salud o pensión el mes pasado",
       "v": 35.6,
-      "ref": 14.9,
+      "ref": 19.2,
       "grupo": null,
       "def": false
      },
@@ -10260,7 +8662,7 @@
       "cat": "negocio",
       "t": "Tiene nombre comercial",
       "v": 34.6,
-      "ref": 16.9,
+      "ref": 20.6,
       "grupo": null,
       "def": false
      },
@@ -10268,7 +8670,7 @@
       "cat": "origen",
       "t": "No tenía otra opción de ingresos",
       "v": 12.5,
-      "ref": 29.5,
+      "ref": 23.9,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10276,7 +8678,7 @@
       "cat": "origen",
       "t": "Vio una oportunidad de negocio",
       "v": 45.7,
-      "ref": 37.8,
+      "ref": 40.2,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10284,7 +8686,7 @@
       "cat": "origen",
       "t": "Para complementar el ingreso",
       "v": 6.0,
-      "ref": 8.4,
+      "ref": 7.9,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10292,7 +8694,7 @@
       "cat": "origen",
       "t": "Para ejercer su oficio o profesión",
       "v": 30.6,
-      "ref": 20.4,
+      "ref": 24.1,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10300,7 +8702,7 @@
       "cat": "origen",
       "t": "Tradición familiar o herencia",
       "v": 3.8,
-      "ref": 2.9,
+      "ref": 2.8,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10308,7 +8710,7 @@
       "cat": "origen",
       "t": "Ahorros personales",
       "v": 58.5,
-      "ref": 60.6,
+      "ref": 59.5,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10316,7 +8718,7 @@
       "cat": "origen",
       "t": "Préstamo de familiares",
       "v": 10.7,
-      "ref": 10.4,
+      "ref": 11.0,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10324,7 +8726,7 @@
       "cat": "origen",
       "t": "Préstamo bancario",
       "v": 15.0,
-      "ref": 7.0,
+      "ref": 8.5,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10332,7 +8734,7 @@
       "cat": "origen",
       "t": "Prestamista",
       "v": 1.0,
-      "ref": 2.3,
+      "ref": 2.0,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10340,7 +8742,7 @@
       "cat": "origen",
       "t": "No necesitó plata",
       "v": 13.1,
-      "ref": 17.8,
+      "ref": 17.2,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10348,7 +8750,7 @@
       "cat": "conexion",
       "t": "Usa celular en el negocio",
       "v": 99.1,
-      "ref": 83.9,
+      "ref": 95.8,
       "grupo": null,
       "def": false
      },
@@ -10356,7 +8758,7 @@
       "cat": "conexion",
       "t": "Usa smartphone en el negocio",
       "v": 99.0,
-      "ref": 82.9,
+      "ref": 95.6,
       "grupo": null,
       "def": false
      },
@@ -10364,7 +8766,7 @@
       "cat": "conexion",
       "t": "Usa computador en el negocio",
       "v": 48.5,
-      "ref": 17.2,
+      "ref": 22.7,
       "grupo": null,
       "def": false
      },
@@ -10372,7 +8774,7 @@
       "cat": "conexion",
       "t": "Usa internet en el negocio",
       "v": 99.7,
-      "ref": 75.8,
+      "ref": 94.0,
       "grupo": null,
       "def": false
      },
@@ -10380,7 +8782,7 @@
       "cat": "conexion",
       "t": "Tiene redes sociales del negocio",
       "v": 41.3,
-      "ref": 19.8,
+      "ref": 26.1,
       "grupo": null,
       "def": false
      },
@@ -10388,7 +8790,7 @@
       "cat": "conexion",
       "t": "Tiene página web",
       "v": 6.6,
-      "ref": 2.5,
+      "ref": 3.3,
       "grupo": null,
       "def": false
      },
@@ -10396,7 +8798,7 @@
       "cat": "conexion",
       "t": "Usa aplicaciones",
       "v": 80.8,
-      "ref": 56.0,
+      "ref": 72.5,
       "grupo": null,
       "def": false
      },
@@ -10404,7 +8806,7 @@
       "cat": "conexion",
       "t": "Usa chat o mensajería con clientes o proveedores",
       "v": 98.5,
-      "ref": 74.8,
+      "ref": 92.7,
       "grupo": null,
       "def": false
      },
@@ -10412,7 +8814,7 @@
       "cat": "conexion",
       "t": "Usa banca por internet",
       "v": 99.3,
-      "ref": 67.1,
+      "ref": 90.2,
       "grupo": null,
       "def": true
      },
@@ -10420,7 +8822,7 @@
       "cat": "conexion",
       "t": "Compra a proveedores por internet",
       "v": 12.3,
-      "ref": 3.5,
+      "ref": 4.6,
       "grupo": null,
       "def": false
      },
@@ -10428,7 +8830,7 @@
       "cat": "conexion",
       "t": "Vende por internet",
       "v": 14.5,
-      "ref": 3.2,
+      "ref": 4.3,
       "grupo": null,
       "def": true
      },
@@ -10436,7 +8838,7 @@
       "cat": "pago",
       "t": "Acepta efectivo",
       "v": 87.9,
-      "ref": 95.6,
+      "ref": 94.0,
       "grupo": null,
       "def": false
      },
@@ -10444,7 +8846,7 @@
       "cat": "pago",
       "t": "Acepta transferencias o pagos por internet",
       "v": 99.7,
-      "ref": 71.8,
+      "ref": 96.4,
       "grupo": null,
       "def": true
      },
@@ -10452,7 +8854,7 @@
       "cat": "pago",
       "t": "Acepta tarjeta débito o crédito",
       "v": 9.3,
-      "ref": 2.8,
+      "ref": 3.8,
       "grupo": null,
       "def": true
      },
@@ -10460,7 +8862,7 @@
       "cat": "pago",
       "t": "Vende con factura a 15, 30 o más días",
       "v": 6.6,
-      "ref": 2.5,
+      "ref": 3.1,
       "grupo": null,
       "def": false
      },
@@ -10468,7 +8870,7 @@
       "cat": "ahorro",
       "t": "Ahorró en banco o entidad financiera",
       "v": 51.8,
-      "ref": 9.3,
+      "ref": 12.5,
       "grupo": null,
       "def": true
      },
@@ -10484,7 +8886,7 @@
       "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 0.9,
-      "ref": 1.2,
+      "ref": 1.5,
       "grupo": null,
       "def": false
      },
@@ -10492,7 +8894,7 @@
       "cat": "ahorro",
       "t": "Ahorró en su casa",
       "v": 6.5,
-      "ref": 8.7,
+      "ref": 8.6,
       "grupo": null,
       "def": false
      },
@@ -10500,7 +8902,7 @@
       "cat": "ahorro",
       "t": "Pidió crédito a banco o cooperativa",
       "v": 25.4,
-      "ref": 5.5,
+      "ref": 7.4,
       "grupo": null,
       "def": true
      },
@@ -10524,7 +8926,7 @@
       "cat": "ahorro",
       "t": "Pidió al gota a gota",
       "v": 1.0,
-      "ref": 4.7,
+      "ref": 3.8,
       "grupo": null,
       "def": false
      },
@@ -10532,7 +8934,7 @@
       "cat": "ahorro",
       "t": "Pidió prestado a familia o amigos",
       "v": 1.6,
-      "ref": 2.3,
+      "ref": 2.4,
       "grupo": null,
       "def": false
      }
@@ -10541,44 +8943,44 @@
      {
       "t": "Tiene RUT",
       "v": 66.0,
-      "ref": 31.6,
-      "dif": 34.4,
+      "ref": 39.2,
+      "dif": 26.8,
       "cat": "negocio"
      },
      {
       "t": "Usa computador en el negocio",
       "v": 48.5,
-      "ref": 17.2,
-      "dif": 31.3,
+      "ref": 22.7,
+      "dif": 25.8,
       "cat": "conexion"
      },
      {
-      "t": "Usa aplicaciones",
-      "v": 80.8,
-      "ref": 56.0,
-      "dif": 24.8,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa internet en el negocio",
-      "v": 99.7,
-      "ref": 75.8,
-      "dif": 23.9,
-      "cat": "conexion"
-     },
-     {
-      "t": "Usa chat o mensajería con clientes o proveedores",
-      "v": 98.5,
-      "ref": 74.8,
-      "dif": 23.7,
-      "cat": "conexion"
+      "t": "El dueño pagó salud o pensión el mes pasado",
+      "v": 35.6,
+      "ref": 19.2,
+      "dif": 16.4,
+      "cat": "negocio"
      },
      {
       "t": "Tiene redes sociales del negocio",
       "v": 41.3,
-      "ref": 19.8,
-      "dif": 21.5,
+      "ref": 26.1,
+      "dif": 15.2,
       "cat": "conexion"
+     },
+     {
+      "t": "Registrado en Cámara de Comercio",
+      "v": 30.7,
+      "ref": 16.1,
+      "dif": 14.6,
+      "cat": "negocio"
+     },
+     {
+      "t": "Tiene nombre comercial",
+      "v": 34.6,
+      "ref": 20.6,
+      "dif": 14.0,
+      "cat": "negocio"
      }
     ],
     "medianas": [
@@ -10594,11 +8996,12 @@
       "t": "Lo que le deja el negocio al mes (mediana)",
       "v": 1900000.0
      }
-    ]
+    ],
+    "pct_total": 12.3
    },
    {
     "nombre": "Digital amplio",
-    "pct": 2.9,
+    "pct": 3.8,
     "abs": 69414,
     "n": 1154,
     "muestra_pequena": false,
@@ -10607,7 +9010,7 @@
       "cat": "quien",
       "t": "Mujer",
       "v": 33.5,
-      "ref": 37.5,
+      "ref": 37.1,
       "grupo": null,
       "def": false
      },
@@ -10615,7 +9018,7 @@
       "cat": "quien",
       "t": "Menos de 35 años",
       "v": 28.9,
-      "ref": 25.6,
+      "ref": 28.7,
       "grupo": "Edad",
       "def": false
      },
@@ -10623,7 +9026,7 @@
       "cat": "quien",
       "t": "35 a 54",
       "v": 55.1,
-      "ref": 44.9,
+      "ref": 47.5,
       "grupo": "Edad",
       "def": false
      },
@@ -10631,7 +9034,7 @@
       "cat": "quien",
       "t": "55 o más",
       "v": 16.0,
-      "ref": 29.4,
+      "ref": 23.8,
       "grupo": "Edad",
       "def": false
      },
@@ -10639,7 +9042,7 @@
       "cat": "donde",
       "t": "Bogotá",
       "v": 35.9,
-      "ref": 25.8,
+      "ref": 29.7,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10647,7 +9050,7 @@
       "cat": "donde",
       "t": "Medellín y área metropolitana",
       "v": 19.9,
-      "ref": 17.5,
+      "ref": 20.3,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10655,7 +9058,7 @@
       "cat": "donde",
       "t": "Cali y área metropolitana",
       "v": 17.5,
-      "ref": 9.1,
+      "ref": 8.9,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10663,7 +9066,7 @@
       "cat": "donde",
       "t": "Barranquilla y área metropolitana",
       "v": 2.8,
-      "ref": 10.4,
+      "ref": 10.6,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10671,7 +9074,7 @@
       "cat": "donde",
       "t": "Bucaramanga y área metropolitana",
       "v": 4.0,
-      "ref": 5.7,
+      "ref": 6.4,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10679,7 +9082,7 @@
       "cat": "donde",
       "t": "Otras 19 ciudades",
       "v": 20.0,
-      "ref": 31.4,
+      "ref": 24.2,
       "grupo": "Ciudad",
       "def": false
      },
@@ -10687,7 +9090,7 @@
       "cat": "donde",
       "t": "En la vivienda",
       "v": 27.4,
-      "ref": 29.1,
+      "ref": 29.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10695,7 +9098,7 @@
       "cat": "donde",
       "t": "Local, tienda u oficina",
       "v": 57.2,
-      "ref": 16.6,
+      "ref": 19.9,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10703,7 +9106,7 @@
       "cat": "donde",
       "t": "Puerta a puerta",
       "v": 9.3,
-      "ref": 22.3,
+      "ref": 24.6,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10711,7 +9114,7 @@
       "cat": "donde",
       "t": "Ambulante o en la calle",
       "v": 2.5,
-      "ref": 11.7,
+      "ref": 6.5,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10719,7 +9122,7 @@
       "cat": "donde",
       "t": "En un vehículo",
       "v": 1.7,
-      "ref": 16.8,
+      "ref": 17.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10727,7 +9130,7 @@
       "cat": "donde",
       "t": "Obra, finca u otro",
       "v": 2.0,
-      "ref": 3.5,
+      "ref": 3.0,
       "grupo": "Dónde funciona",
       "def": false
      },
@@ -10735,7 +9138,7 @@
       "cat": "donde",
       "t": "Paga arriendo por el sitio del negocio",
       "v": 54.8,
-      "ref": 26.1,
+      "ref": 29.1,
       "grupo": null,
       "def": false
      },
@@ -10743,7 +9146,7 @@
       "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 66.0,
-      "ref": 45.6,
+      "ref": 45.1,
       "grupo": null,
       "def": false
      },
@@ -10751,7 +9154,7 @@
       "cat": "negocio",
       "t": "Comercio",
       "v": 42.6,
-      "ref": 29.0,
+      "ref": 28.0,
       "grupo": "Sector",
       "def": false
      },
@@ -10759,7 +9162,7 @@
       "cat": "negocio",
       "t": "Servicios",
       "v": 44.2,
-      "ref": 59.2,
+      "ref": 61.2,
       "grupo": "Sector",
       "def": false
      },
@@ -10767,7 +9170,7 @@
       "cat": "negocio",
       "t": "Industria",
       "v": 13.0,
-      "ref": 10.8,
+      "ref": 10.0,
       "grupo": "Sector",
       "def": false
      },
@@ -10775,7 +9178,7 @@
       "cat": "negocio",
       "t": "Agro",
       "v": 0.3,
-      "ref": 1.0,
+      "ref": 0.8,
       "grupo": "Sector",
       "def": false
      },
@@ -10783,7 +9186,7 @@
       "cat": "negocio",
       "t": "Menos de 3 años",
       "v": 16.4,
-      "ref": 24.1,
+      "ref": 24.3,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -10791,7 +9194,7 @@
       "cat": "negocio",
       "t": "3 a 10 años",
       "v": 40.1,
-      "ref": 35.9,
+      "ref": 37.8,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -10799,7 +9202,7 @@
       "cat": "negocio",
       "t": "10 años o más",
       "v": 43.5,
-      "ref": 39.9,
+      "ref": 37.9,
       "grupo": "Tiempo funcionando",
       "def": false
      },
@@ -10807,7 +9210,7 @@
       "cat": "negocio",
       "t": "Trabaja solo(a), sin ayudantes",
       "v": 51.6,
-      "ref": 85.7,
+      "ref": 83.4,
       "grupo": null,
       "def": false
      },
@@ -10815,7 +9218,7 @@
       "cat": "negocio",
       "t": "Tiene RUT",
       "v": 86.7,
-      "ref": 31.6,
+      "ref": 39.2,
       "grupo": null,
       "def": false
      },
@@ -10823,7 +9226,7 @@
       "cat": "negocio",
       "t": "Registrado en Cámara de Comercio",
       "v": 60.5,
-      "ref": 13.0,
+      "ref": 16.1,
       "grupo": null,
       "def": false
      },
@@ -10831,7 +9234,7 @@
       "cat": "negocio",
       "t": "El dueño pagó salud o pensión el mes pasado",
       "v": 56.7,
-      "ref": 14.9,
+      "ref": 19.2,
       "grupo": null,
       "def": false
      },
@@ -10839,7 +9242,7 @@
       "cat": "negocio",
       "t": "Tiene nombre comercial",
       "v": 62.3,
-      "ref": 16.9,
+      "ref": 20.6,
       "grupo": null,
       "def": false
      },
@@ -10847,7 +9250,7 @@
       "cat": "origen",
       "t": "No tenía otra opción de ingresos",
       "v": 6.6,
-      "ref": 29.5,
+      "ref": 23.9,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10855,7 +9258,7 @@
       "cat": "origen",
       "t": "Vio una oportunidad de negocio",
       "v": 53.3,
-      "ref": 37.8,
+      "ref": 40.2,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10863,7 +9266,7 @@
       "cat": "origen",
       "t": "Para complementar el ingreso",
       "v": 4.2,
-      "ref": 8.4,
+      "ref": 7.9,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10871,7 +9274,7 @@
       "cat": "origen",
       "t": "Para ejercer su oficio o profesión",
       "v": 32.8,
-      "ref": 20.4,
+      "ref": 24.1,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10879,7 +9282,7 @@
       "cat": "origen",
       "t": "Tradición familiar o herencia",
       "v": 2.5,
-      "ref": 2.9,
+      "ref": 2.8,
       "grupo": "Por qué lo montó",
       "def": false
      },
@@ -10887,7 +9290,7 @@
       "cat": "origen",
       "t": "Ahorros personales",
       "v": 56.5,
-      "ref": 60.6,
+      "ref": 59.5,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10895,7 +9298,7 @@
       "cat": "origen",
       "t": "Préstamo de familiares",
       "v": 9.0,
-      "ref": 10.4,
+      "ref": 11.0,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10903,7 +9306,7 @@
       "cat": "origen",
       "t": "Préstamo bancario",
       "v": 26.7,
-      "ref": 7.0,
+      "ref": 8.5,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10911,7 +9314,7 @@
       "cat": "origen",
       "t": "Prestamista",
       "v": 0.5,
-      "ref": 2.3,
+      "ref": 2.0,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10919,7 +9322,7 @@
       "cat": "origen",
       "t": "No necesitó plata",
       "v": 5.0,
-      "ref": 17.8,
+      "ref": 17.2,
       "grupo": "Con qué plata empezó",
       "def": false
      },
@@ -10927,7 +9330,7 @@
       "cat": "conexion",
       "t": "Usa celular en el negocio",
       "v": 99.6,
-      "ref": 83.9,
+      "ref": 95.8,
       "grupo": null,
       "def": false
      },
@@ -10935,7 +9338,7 @@
       "cat": "conexion",
       "t": "Usa smartphone en el negocio",
       "v": 99.2,
-      "ref": 82.9,
+      "ref": 95.6,
       "grupo": null,
       "def": false
      },
@@ -10943,7 +9346,7 @@
       "cat": "conexion",
       "t": "Usa computador en el negocio",
       "v": 71.7,
-      "ref": 17.2,
+      "ref": 22.7,
       "grupo": null,
       "def": false
      },
@@ -10951,7 +9354,7 @@
       "cat": "conexion",
       "t": "Usa internet en el negocio",
       "v": 100.0,
-      "ref": 75.8,
+      "ref": 94.0,
       "grupo": null,
       "def": false
      },
@@ -10959,7 +9362,7 @@
       "cat": "conexion",
       "t": "Tiene redes sociales del negocio",
       "v": 66.4,
-      "ref": 19.8,
+      "ref": 26.1,
       "grupo": null,
       "def": false
      },
@@ -10967,7 +9370,7 @@
       "cat": "conexion",
       "t": "Tiene página web",
       "v": 20.6,
-      "ref": 2.5,
+      "ref": 3.3,
       "grupo": null,
       "def": false
      },
@@ -10975,7 +9378,7 @@
       "cat": "conexion",
       "t": "Usa aplicaciones",
       "v": 85.4,
-      "ref": 56.0,
+      "ref": 72.5,
       "grupo": null,
       "def": false
      },
@@ -10983,7 +9386,7 @@
       "cat": "conexion",
       "t": "Usa chat o mensajería con clientes o proveedores",
       "v": 98.6,
-      "ref": 74.8,
+      "ref": 92.7,
       "grupo": null,
       "def": false
      },
@@ -10991,7 +9394,7 @@
       "cat": "conexion",
       "t": "Usa banca por internet",
       "v": 99.9,
-      "ref": 67.1,
+      "ref": 90.2,
       "grupo": null,
       "def": true
      },
@@ -10999,7 +9402,7 @@
       "cat": "conexion",
       "t": "Compra a proveedores por internet",
       "v": 31.7,
-      "ref": 3.5,
+      "ref": 4.6,
       "grupo": null,
       "def": false
      },
@@ -11007,7 +9410,7 @@
       "cat": "conexion",
       "t": "Vende por internet",
       "v": 39.4,
-      "ref": 3.2,
+      "ref": 4.3,
       "grupo": null,
       "def": true
      },
@@ -11015,7 +9418,7 @@
       "cat": "pago",
       "t": "Acepta efectivo",
       "v": 93.3,
-      "ref": 95.6,
+      "ref": 94.0,
       "grupo": null,
       "def": false
      },
@@ -11023,7 +9426,7 @@
       "cat": "pago",
       "t": "Acepta transferencias o pagos por internet",
       "v": 99.5,
-      "ref": 71.8,
+      "ref": 96.4,
       "grupo": null,
       "def": true
      },
@@ -11031,7 +9434,7 @@
       "cat": "pago",
       "t": "Acepta tarjeta débito o crédito",
       "v": 56.5,
-      "ref": 2.8,
+      "ref": 3.8,
       "grupo": null,
       "def": true
      },
@@ -11039,7 +9442,7 @@
       "cat": "pago",
       "t": "Vende con factura a 15, 30 o más días",
       "v": 18.7,
-      "ref": 2.5,
+      "ref": 3.1,
       "grupo": null,
       "def": false
      },
@@ -11047,7 +9450,7 @@
       "cat": "ahorro",
       "t": "Ahorró en banco o entidad financiera",
       "v": 78.5,
-      "ref": 9.3,
+      "ref": 12.5,
       "grupo": null,
       "def": true
      },
@@ -11063,7 +9466,7 @@
       "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 0.6,
-      "ref": 1.2,
+      "ref": 1.5,
       "grupo": null,
       "def": false
      },
@@ -11071,7 +9474,7 @@
       "cat": "ahorro",
       "t": "Ahorró en su casa",
       "v": 2.9,
-      "ref": 8.7,
+      "ref": 8.6,
       "grupo": null,
       "def": false
      },
@@ -11079,7 +9482,7 @@
       "cat": "ahorro",
       "t": "Pidió crédito a banco o cooperativa",
       "v": 45.2,
-      "ref": 5.5,
+      "ref": 7.4,
       "grupo": null,
       "def": true
      },
@@ -11103,7 +9506,7 @@
       "cat": "ahorro",
       "t": "Pidió al gota a gota",
       "v": 0.0,
-      "ref": 4.7,
+      "ref": 3.8,
       "grupo": null,
       "def": false
      },
@@ -11111,52 +9514,52 @@
       "cat": "ahorro",
       "t": "Pidió prestado a familia o amigos",
       "v": 0.2,
-      "ref": 2.3,
+      "ref": 2.4,
       "grupo": null,
       "def": false
      }
     ],
     "distingue": [
      {
-      "t": "Tiene RUT",
-      "v": 86.7,
-      "ref": 31.6,
-      "dif": 55.1,
-      "cat": "negocio"
-     },
-     {
       "t": "Usa computador en el negocio",
       "v": 71.7,
-      "ref": 17.2,
-      "dif": 54.5,
+      "ref": 22.7,
+      "dif": 49.0,
       "cat": "conexion"
+     },
+     {
+      "t": "Tiene RUT",
+      "v": 86.7,
+      "ref": 39.2,
+      "dif": 47.5,
+      "cat": "negocio"
      },
      {
       "t": "Registrado en Cámara de Comercio",
       "v": 60.5,
-      "ref": 13.0,
-      "dif": 47.5,
+      "ref": 16.1,
+      "dif": 44.4,
+      "cat": "negocio"
+     },
+     {
+      "t": "Tiene nombre comercial",
+      "v": 62.3,
+      "ref": 20.6,
+      "dif": 41.7,
       "cat": "negocio"
      },
      {
       "t": "Tiene redes sociales del negocio",
       "v": 66.4,
-      "ref": 19.8,
-      "dif": 46.6,
+      "ref": 26.1,
+      "dif": 40.3,
       "cat": "conexion"
-     },
-     {
-      "t": "Tiene nombre comercial",
-      "v": 62.3,
-      "ref": 16.9,
-      "dif": 45.4,
-      "cat": "negocio"
      },
      {
       "t": "El dueño pagó salud o pensión el mes pasado",
       "v": 56.7,
-      "ref": 14.9,
-      "dif": 41.8,
+      "ref": 19.2,
+      "dif": 37.5,
       "cat": "negocio"
      }
     ],
@@ -11173,26 +9576,35 @@
       "t": "Lo que le deja el negocio al mes (mediana)",
       "v": 2800000.0
      }
-    ]
+    ],
+    "pct_total": 2.9
    }
   ],
   "universo": {
-   "abs": 2434942,
-   "n": 53624,
+   "abs": 1813034,
+   "n": 33042,
    "medianas": [
     {
      "t": "Edad mediana del dueño(a)",
-     "v": 45.0
+     "v": 43.0
     },
     {
      "t": "Ventas al mes (mediana)",
-     "v": 2000000.0
+     "v": 2500000.0
     },
     {
      "t": "Lo que le deja el negocio al mes (mediana)",
-     "v": 1050000.0
+     "v": 1300000.0
     }
-   ]
+   ],
+   "pct_total": 74.5,
+   "abs_total": 2434942
+  },
+  "fuera": {
+   "nombre": "Solo efectivo: ningún uso financiero digital (no se miden)",
+   "pct_total": 25.5,
+   "abs": 621908,
+   "n": 20582
   }
  }
 }

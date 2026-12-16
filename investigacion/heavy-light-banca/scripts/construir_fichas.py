@@ -54,6 +54,20 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
 def dist(cat, grupo, col_fn, etiquetas):
     return [{"cat": cat, "grupo": grupo, "t": lab, "f": (lambda d, fn=fn: fn(d))} for lab, fn in etiquetas]
 
+
+def con_fuera(df, w, seg_col, excluido, orden, cats, items, med, nombre_fuera):
+    """Saca del espectro al segmento que no usa nada (no es light) y lo deja como franja de no medidos."""
+    tot = df[w].sum()
+    u = df[df[seg_col] != excluido]
+    res = armar(u, w, seg_col, [o for o in orden if o != excluido], cats, items, med, lambda sw: round(sw))
+    share = u[w].sum() / tot
+    res["fuera"] = {"nombre": nombre_fuera, "pct_total": round(100 * (1 - share), 1), "abs": round(tot - u[w].sum()), "n": int((df[seg_col] == excluido).sum())}
+    res["universo"]["pct_total"] = round(100 * share, 1)
+    res["universo"]["abs_total"] = round(tot)
+    for x in res["segmentos"]:
+        x["pct_total"] = round(100 * x["abs"] / tot, 1)
+    return res
+
 # ---------------------------------------------------------------- Global Findex
 def findex(ruta):
     import pyreadstat
@@ -232,7 +246,7 @@ def geih():
             I2 = [i for i in I2 if i["t"] not in ("Su negocio tiene RUT", "Su negocio está en Cámara de Comercio", "Lleva contabilidad")]
         else:  # constantes por definición en patrones
             I2 = [i for i in I2 if i["t"] not in ("Trabaja solo", "Tiene empleados o ayudantes")]
-        out[nombre] = armar(x, W, "seg", orden, cats, I2, med, lambda sw: round(sw))
+        out[nombre] = con_fuera(x, W, "seg", "Sin productos", orden, cats, I2, med, "Sin productos financieros en el hogar (no se miden)")
     out["filtro"] = {k: round(v) for k, v in filtro.items()}
     out["patrones"]["nota_registro"] = "RUT, Cámara de Comercio y contabilidad solo se preguntan a quien declara tener un negocio (83 % de los patrones); el porcentaje es sobre todos los patrones del segmento."
     return out
@@ -305,7 +319,7 @@ def emicron():
     W = "F_EXP"
     med = [("Edad mediana del dueño(a)", lambda x: wmed(x.P241, x[W])), ("Ventas al mes (mediana)", lambda x: wmed(x.VENTAS_MES_ANTERIOR, x[W])),
            ("Lo que le deja el negocio al mes (mediana)", lambda x: wmed(x.P3072, x[W]))]
-    return armar(d, W, "seg", ["Solo efectivo", "Digital básico", "Digital intermedio", "Digital amplio"], cats, I, med, lambda sw: round(sw))
+    return con_fuera(d, W, "seg", "Solo efectivo", ["Solo efectivo", "Digital básico", "Digital intermedio", "Digital amplio"], cats, I, med, "Solo efectivo: ningún uso financiero digital (no se miden)")
 
 if __name__ == "__main__":
     res = {"findex": findex(sys.argv[1]), "geih": geih(), "emicron": emicron()}

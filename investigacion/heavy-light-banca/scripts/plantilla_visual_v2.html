@@ -81,7 +81,8 @@ h2{font:700 28px/1.2 var(--serif);margin:0 0 10px;letter-spacing:-.005em}
 .ctx-in{border-radius:0 3px 3px 0}
 .ctx-lab{display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--ink-2);margin-top:6px}
 .ctx-lab b{color:var(--ink);font-weight:600}
-.ctx-lab .r{text-align:right}
+.ctx-lab .r{text-align:right;flex:none}
+.ctx-lab .tot{color:var(--ink-3);font-size:12px}
 .spec-sticky{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0 10px;margin:0 -2px;padding-left:2px;padding-right:2px}
 .spec-sticky.pegado{box-shadow:0 6px 12px -10px rgba(0,0,0,.35);border-bottom:1px solid var(--rule)}
 .spec-ends{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px;gap:12px}
@@ -246,6 +247,8 @@ footer p{margin:0 0 6px;max-width:80ch}
 .blabs{display:grid;gap:10px;margin:10px 0 0}
 .blab{font-size:12.5px;line-height:1.3;border-top:4px solid;padding-top:6px;color:var(--ink-2)}
 .blab b{display:block;color:var(--ink);font-size:13px}
+.bfuera{background:repeating-linear-gradient(135deg,var(--hatch) 0 2px,transparent 2px 6px);border:1px solid var(--hatch);border-radius:4px 0 0 4px;min-width:4px}
+.bl-fuera{border-top:4px solid var(--hatch);border-top-style:dashed}
 .banda .pf{font-size:14px;color:var(--ink-2);margin:12px 0 0;max-width:90ch}
 .repite{margin:30px 0 0}
 .repite h3{font:700 24px/1.2 var(--serif);margin:0 0 4px}
@@ -314,6 +317,7 @@ footer p{margin:0 0 6px;max-width:80ch}
 .qe{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 16px 16px;font-size:14px;color:var(--ink-2);line-height:1.5}
 .qe h4{font:700 16px/1.25 var(--serif);color:var(--ink);margin:0 0 6px}
 .qe p{margin:0 0 6px}
+.qe a, .limites a, .aside-fuente a{overflow-wrap:anywhere;word-break:break-word}
 .qe .qe-n{font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:.06em;margin:0 0 4px}
 .queEs .hallazgo{max-width:none}
 .queEs .aviso{margin:0 0 14px}
@@ -413,20 +417,20 @@ function medTxt(m){
 /* ---------- Colores ---------- */
 const oscuro = matchMedia('(prefers-color-scheme: dark)');
 const RAMPA = {
-  light:{4:['#84b9f3','#338ced','#1b64be','#0e3d7e'],6:['#84b9f3','#519ced','#257de0','#1b64be','#0f4a96','#0e3d7e']},
-  dark:{4:['#cce3fd','#84b9f3','#338ced','#1757ac'],6:['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1757ac']}
+  light:{3:['#84b9f3','#257de0','#0e3d7e'],4:['#84b9f3','#338ced','#1b64be','#0e3d7e'],5:['#84b9f3','#338ced','#2370cd','#1757ac','#0e3d7e'],6:['#84b9f3','#519ced','#257de0','#1b64be','#0f4a96','#0e3d7e']},
+  dark:{3:['#cce3fd','#6aabf1','#1757ac'],4:['#cce3fd','#84b9f3','#338ced','#1757ac'],5:['#cce3fd','#9dc8f7','#6aabf1','#338ced','#1757ac'],6:['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1757ac']}
 };
 const RAMPA_COMP = { // Comparativo: un tono por encuesta, así segmentos de distinto nombre no comparten color
   blue:RAMPA,
-  violet:{light:{6:['#c4b8f7','#a291f0','#8169e8','#6a4ce2','#5236c4','#3b2696']},dark:{6:['#ddd5fb','#c4b8f7','#a291f0','#8169e8','#6a4ce2','#5236c4']}},
-  aqua:{light:{4:['#7fd6c2','#1fb092','#00866c','#005c4a']},dark:{4:['#b5eadd','#5fcfb4','#1fb092','#00866c']}}
+  violet:{light:{5:['#c4b8f7','#a291f0','#8169e8','#5236c4','#3b2696'],6:['#c4b8f7','#a291f0','#8169e8','#6a4ce2','#5236c4','#3b2696']},dark:{5:['#ddd5fb','#c4b8f7','#a291f0','#8169e8','#6a4ce2'],6:['#ddd5fb','#c4b8f7','#a291f0','#8169e8','#6a4ce2','#5236c4']}},
+  aqua:{light:{3:['#7fd6c2','#00866c','#005c4a'],4:['#7fd6c2','#1fb092','#00866c','#005c4a']},dark:{3:['#b5eadd','#5fcfb4','#00866c'],4:['#b5eadd','#5fcfb4','#1fb092','#00866c']}}
 };
 const CATEG = {light:['#257de0','#f47230','#00b894','#f2a600','#ee7fac','#008a17','#6a4ce2','#ec4647'],
                dark:['#338ced','#e76624','#00a888','#d28e05','#e24d8b','#0aac23','#9887ef','#eb6263']};
 const GRIS = {light:['#cfcbc1','#aca89e','#8a867c','#66625a','#403d38'], dark:['#55524c','#7a766e','#a19d94','#c8c4bb','#e6e3dc']};
 const ORDINALES = ['Edad','Educación','Ingreso del hogar (quintiles del país)','Estrato','Tiempo funcionando'];
 function modo(){ return oscuro.matches?'dark':'light'; }
-function rampa(n,fam){ fam=fam||'blue'; const r=(fam==='blue'?RAMPA:RAMPA_COMP[fam])[modo()]; return r[n]||r[6]||r[4]; }
+function rampa(n,fam){ fam=fam||'blue'; const r=(fam==='blue'?RAMPA:RAMPA_COMP[fam])[modo()]; return r[n]||r[6]||r[5]||r[4]||r[3]; }
 function tintaSobre(hex){ const c=hex.replace('#',''); const [r,g,b]=[0,2,4].map(i=>parseInt(c.substr(i,2),16)/255).map(v=>v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)); const L=.2126*r+.7152*g+.0722*b; return L>.36?'#141414':'#ffffff'; }
 function coloresGrupo(nombre,n){
   if(ORDINALES.includes(nombre)){ const g=GRIS[modo()]; if(n<=g.length){ const idx = n===2?[1,3]: n===3?[0,2,4]: n===4?[0,1,3,4]:[0,1,2,3,4]; return idx.map(i=>g[i]); } }
@@ -436,7 +440,6 @@ function coloresGrupo(nombre,n){
 /* ---------- Configuración por fuente ---------- */
 const LOCK = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor"/><path d="M5.2 7V5.2a2.8 2.8 0 0 1 5.6 0V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
 const REGLAS_GEIH = {
-  'Sin productos':'nadie en el hogar usa cuenta de ahorros o corriente, billetera, crédito formal ni CDT.',
   'Solo billetera':'alguien del hogar usa billetera (Nequi, Daviplata, etc.); nadie tiene cuenta de ahorros o corriente, crédito formal ni CDT.',
   'Solo banco tradicional':'alguien del hogar tiene cuenta de ahorros o corriente; nadie usa billetera ni tiene crédito formal o CDT.',
   'Banco + billetera':'el hogar tiene cuenta de ahorros o corriente y billetera; nadie tiene crédito formal ni CDT.',
@@ -446,7 +449,7 @@ const REGLAS_GEIH = {
 const FUENTES = [
  { id:'findex', tab:'Global Findex', sub:'Personas · 2025', data:()=>FICHAS.findex,
    unidad:'personas', unidad1:'persona', muestra:'entrevistas', mide:'Uso y frecuencia', verbo:'usa',
-   uniTxt:'de quienes tienen cuenta', uniLargo:'personas con cuenta en entidad financiera',
+   uniTxt:'de quienes tienen cuenta', uniLargo:'personas con cuenta en entidad financiera', totTxt:'de todos los adultos', totLargo:'adultos', dentroTxt:'con cuenta',
    rec:'Lo que la persona declara; solo quienes tienen cuenta en una entidad financiera.',
    link:'https://microdata.worldbank.org/catalog/7885', cita:'Banco Mundial, Global Findex 2025',
    orden:[['quien','donde'],['vida'],['conexion'],['productos'],['plata'],['ahorro'],['golpe'],['confianza']],
@@ -459,32 +462,31 @@ const FUENTES = [
    fam:'blue' },
  { id:'geih_cuenta_propia', tab:'GEIH: cuenta propia', sub:'Trabajadores · oct. 2026', data:()=>FICHAS.geih.cuenta_propia,
    unidad:'trabajadores', unidad1:'trabajador', muestra:'encuestas', mide:'Tenencia del hogar', verbo:'tiene',
-   uniTxt:'de los trabajadores por cuenta propia', uniLargo:'trabajadores por cuenta propia (micro y pequeña empresa)',
+   uniTxt:'de quienes tienen algún producto', uniLargo:'trabajadores por cuenta propia con algún producto financiero en el hogar', totTxt:'de todos los trabajadores por cuenta propia', totLargo:'trabajadores por cuenta propia (micro y pequeña empresa)', dentroTxt:'con algún producto en el hogar',
    rec:'Productos que usa alguien del hogar: es tenencia, no uso ni frecuencia.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/900', cita:'DANE, GEIH octubre 2026',
    orden:[['quien'],['donde','vivienda'],['vida'],['otros'],['productos']],
    omitir:['Su negocio tiene RUT','Su negocio está en Cámara de Comercio','Lleva contabilidad'],
-   arq:{'Sin productos':'El trabajador del campo sin banco','Solo billetera':'El independiente de billetera y estrato 1','Solo banco tradicional':'El independiente con cuenta de siempre','Banco + billetera':'El independiente urbano de servicios','Crédito sin billetera':'El profesional independiente con crédito','Crédito + billetera':'El profesional que cotiza y combina'},
+   arq:{'Solo billetera':'El independiente de billetera y estrato 1','Solo banco tradicional':'El independiente con cuenta de siempre','Banco + billetera':'El independiente urbano de servicios','Crédito sin billetera':'El profesional independiente con crédito','Crédito + billetera':'El profesional que cotiza y combina'},
    regla:REGLAS_GEIH, fam:'violet' },
  { id:'geih_patrones', tab:'GEIH: patrones', sub:'Empleadores · oct. 2026', data:()=>FICHAS.geih.patrones,
    unidad:'patrones', unidad1:'patrón', muestra:'encuestas', mide:'Tenencia del hogar', verbo:'tiene',
-   uniTxt:'de los patrones', uniLargo:'patrones o empleadores (micro y pequeña empresa)',
+   uniTxt:'de quienes tienen algún producto', uniLargo:'patrones con algún producto financiero en el hogar', totTxt:'de todos los patrones', totLargo:'patrones (micro y pequeña empresa)', dentroTxt:'con algún producto en el hogar',
    rec:'Productos que usa alguien del hogar: es tenencia, no uso ni frecuencia.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/900', cita:'DANE, GEIH octubre 2026',
    orden:[['quien'],['donde','vivienda'],['vida'],['otros'],['productos']],
    omitir:['Trabaja solo','Tiene empleados o ayudantes'],
-   arq:{'Sin productos':'El patrón mayor, lejos del banco','Solo billetera':'El empleador de barrio','Solo banco tradicional':'El empleador establecido con local','Banco + billetera':'El empleador de estrato medio','Crédito sin billetera':'El empleador acomodado','Crédito + billetera':'El empleador profesional que paga casa'},
+   arq:{'Solo billetera':'El empleador de barrio','Solo banco tradicional':'El empleador establecido con local','Banco + billetera':'El empleador de estrato medio','Crédito sin billetera':'El empleador acomodado','Crédito + billetera':'El empleador profesional que paga casa'},
    regla:REGLAS_GEIH, fam:'violet' },
  { id:'emicron', tab:'EMICRON', sub:'Micronegocios · 2025', data:()=>FICHAS.emicron,
    unidad:'micronegocios', unidad1:'micronegocio', muestra:'encuestas', mide:'Usos del negocio', verbo:'acepta o usa',
-   uniTxt:'de los micronegocios', uniLargo:'micronegocios de 24 ciudades',
+   uniTxt:'de los que usan algún servicio digital', uniLargo:'micronegocios de 24 ciudades con al menos un uso financiero digital', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con al menos un uso digital',
    rec:'Solo las 24 ciudades principales y sus áreas metropolitanas: no hay zona rural.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/914', cita:'DANE, EMICRON 2025',
    orden:[['negocio'],['quien'],['donde'],['origen'],['conexion'],['pago'],['ahorro']],
    omitir:['Ahorró en cooperativa o fondo de empleados','Pidió crédito a proveedores','Pidió crédito a una ONG de microcrédito','Acepta efectivo'],
-   arq:{'Solo efectivo':'El rebusque en efectivo','Digital básico':'El negocio del chat y la transferencia','Digital intermedio':'El negocio que se está formalizando','Digital amplio':'El micronegocio formal y conectado'},
-   regla:{'Solo efectivo':'no tiene ninguno de los 6 usos financieros digitales (aceptar transferencias o pagos por internet, aceptar tarjeta, banca por internet, ahorro en entidad financiera, crédito de entidad financiera, vender por internet).',
-          'Digital básico':'tiene 1 o 2 de los 6 usos financieros digitales.',
+   arq:{'Digital básico':'El negocio del chat y la transferencia','Digital intermedio':'El negocio que se está formalizando','Digital amplio':'El micronegocio formal y conectado'},
+   regla:{'Digital básico':'tiene 1 o 2 de los 6 usos financieros digitales.',
           'Digital intermedio':'tiene 3 de los 6 usos financieros digitales.',
           'Digital amplio':'tiene 4 o más de los 6 usos financieros digitales.'},
    fam:'aqua' }
@@ -524,7 +526,7 @@ function pintarFuente(F){
   const tarjetas = [
     ['Qué es', DS.que_es || T.que_es, ''],
     ['Qué mide', DS.que_mide || T.a_quien_mide, ''],
-    ['Cómo lo mide', DS.como_lo_mide || T.como_se_ordena, F.id.startsWith('geih')?filtroGeih():''],
+    ['Cómo lo mide', DS.como_lo_mide || T.como_se_ordena, (F.id.startsWith('geih') && !DS.como_lo_mide)?filtroGeih():''],
     ['Por qué confiar, y hasta dónde', DS.por_que_confiar || F.rec, '']
   ];
   h += `<section class="fuente-head" aria-labelledby="h2-${F.id}">
@@ -540,16 +542,19 @@ function pintarFuente(F){
   // Espectro
   h += `<section class="espectro" aria-label="Espectro de segmentos de light a heavy">`;
   if(D.fuera){
-    const cu = U.pct_adultos, fu = D.fuera.pct_adultos;
-    h += `<div class="ctx"><div class="ctx-bar" aria-hidden="true"><div class="ctx-out" style="width:${fu}%" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} adultos · ${pc(fu)} de los adultos`)}"></div><div class="ctx-in" style="width:${cu}%;background:${cols[cols.length-1]}" data-tip="${esc(`<b>Con cuenta en entidad financiera</b><br>${miles(U.abs)} personas · ${pc(cu)} de los adultos<br><span class=tl>Es el universo de la barra de abajo</span>`)}"></div></div>
-      <div class="ctx-lab"><span><b>${legible(D.fuera.abs).num} de adultos (${pc(fu)})</b> no tienen cuenta en entidad financiera: no se miden aquí.</span><span class="r"><b>${legible(U.abs).num} con cuenta (${pc(cu)})</b> = 100 % de la barra ↓</span></div></div>`;
+    const cu = U.pct_adultos!=null?U.pct_adultos:U.pct_total, fu = D.fuera.pct_adultos!=null?D.fuera.pct_adultos:D.fuera.pct_total;
+    const totAbs = U.poblacion_adulta || U.abs_total;
+    const TF = typeof T.fuera==='string' ? T.fuera : (T.fuera && (T.fuera.texto||T.fuera.frase||T.fuera.franja));
+    const frase = TF ? esc(TF) : `<b>${cuantos(D.fuera.abs,F.totLargo)} (${pc(fu)})</b>: ${esc(D.fuera.nombre.replace(/\s*\(no se mid\w+\)\s*$/,''))}. No se miden aquí.`;
+    h += `<div class="ctx"><div class="ctx-bar" aria-hidden="true"><div class="ctx-out" style="width:${fu}%" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} ${F.totLargo.replace(/ \(.*\)$/,'')} · ${pc(fu)} ${F.totTxt}`)}"></div><div class="ctx-in" style="width:${cu}%;background:${cols[cols.length-1]}" data-tip="${esc(`<b>${esc(F.uniLargo)}</b><br>${miles(U.abs)} · ${pc(cu)} ${F.totTxt}<br><span class=tl>Es el universo de la barra de abajo</span>`)}"></div></div>
+      <div class="ctx-lab"><span>${frase}</span><span class="r"><b>${legible(U.abs).num} ${F.dentroTxt} (${pc(cu)})</b> = 100 % de la barra ↓${totAbs?`<br><span class="tot">Total: ${cuantos(totAbs,F.totLargo.replace(/ \(.*\)$/,''))}</span>`:''}</span></div></div>`;
   }
   h += `<div class="spec-sticky"><div class="spec-ends"><span>← más light</span><span class="actual" aria-hidden="true"></span><span>más heavy →</span></div>
     <div class="spec-bar">${segs.map((s,i)=>`<button class="seg" tabindex="-1" aria-hidden="true" data-seg="${i}" style="flex:${s.pct} 1 0;background:${cols[i]};color:${tintaSobre(cols[i])}" data-tip="${esc(tipSeg(F,s))}"><span class="lbl">${s.pct>=11?esc(s.nombre):''}</span></button>`).join('')}</div></div>
     <div class="tiles" role="tablist" aria-label="Segmentos, de más light a más heavy" style="grid-template-columns:repeat(${segs.length},minmax(0,1fr))">${segs.map((s,i)=>`<button class="tile" role="tab" id="tile-${F.id}-${i}" data-seg="${i}" aria-controls="ficha-${F.id}">
       <span class="sw" style="background:${cols[i]}"></span><span class="tn">${esc(s.nombre)}</span>
       <span class="ta" title="${miles(s.abs)} ${F.unidad}">${legible(s.abs).num}</span>
-      <span class="tp">${pc(s.pct)} ${F.uniTxt}${s.pct_adultos!=null?`<br>${pc(s.pct_adultos)} de todos los adultos`:''}</span></button>`).join('')}</div>
+      <span class="tp">${pc(s.pct)} ${F.uniTxt}${(s.pct_adultos!=null?s.pct_adultos:s.pct_total)!=null?`<br>${pc((s.pct_adultos!=null?s.pct_adultos:s.pct_total))} ${F.totTxt}`:''}</span></button>`).join('')}</div>
   </section>`;
   h += `<article class="ficha" id="ficha-${F.id}" role="tabpanel" tabindex="-1"></article>`;
   // Límites
@@ -562,7 +567,7 @@ function filtroGeih(){
   return `<p>Filtro de tamaño (Decreto 957 de 2019): de ${miles(f.total)} trabajadores por cuenta propia y patrones, se excluyen ${miles(f.sin_dato)} sin dato de ingresos o de sector y ${miles(f.fuera)} cuyo ingreso supera el tope de pequeña empresa.</p>`;
 }
 function tipSeg(F,s){
-  return `<b>${esc(s.nombre)}</b><br>${miles(s.abs)} ${F.unidad}<br>${pc(s.pct)} ${F.uniTxt}${s.pct_adultos!=null?`<br>${pc(s.pct_adultos)} de todos los adultos`:''}<br><span class=tl>${miles(s.n)} ${F.muestra}</span>`;
+  return `<b>${esc(s.nombre)}</b><br>${miles(s.abs)} ${F.unidad}<br>${pc(s.pct)} ${F.uniTxt}${(s.pct_adultos!=null?s.pct_adultos:s.pct_total)!=null?`<br>${pc((s.pct_adultos!=null?s.pct_adultos:s.pct_total))} ${F.totTxt}`:''}<br><span class=tl>${miles(s.n)} ${F.muestra}</span>`;
 }
 
 /* ---------- Ficha ---------- */
@@ -587,7 +592,7 @@ function pintarFicha(F){
     </div>
     <div class="cifra" data-tip="${esc(`<b>${miles(s.abs)} ${F.unidad}</b><br><span class=tl>Cifra expandida con los factores de la encuesta</span>`)}">
       <div class="big" title="${miles(s.abs)} ${F.unidad}">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
-      <p class="pcts"><b>${pc(s.pct)}</b> ${F.uniTxt}${s.pct_adultos!=null?`<br><b>${pc(s.pct_adultos)}</b> de todos los adultos`:''}</p>
+      <p class="pcts"><b>${pc(s.pct)}</b> ${F.uniTxt}${(s.pct_adultos!=null?s.pct_adultos:s.pct_total)!=null?`<br><b>${pc((s.pct_adultos!=null?s.pct_adultos:s.pct_total))}</b> ${F.totTxt}`:''}</p>
     </div>
   </header>`;
   // Retrato primero
@@ -718,15 +723,12 @@ const REPITE = [
   {t:'Más estudios superiores hacia la punta heavy', items:[
     {f:'findex',v:'Terciaria',l:'Educación terciaria'},{f:'geih_cuenta_propia',v:'Universitaria o posgrado',l:'Universitaria o posgrado'},
     {f:'geih_patrones',v:'Universitaria o posgrado',l:'Universitaria o posgrado'},{f:'emicron',na:'La EMICRON pública no trae el nivel educativo del dueño(a).'}]},
-  {t:'Menos campo, más ciudad grande hacia la punta heavy', items:[
+  {t:'Menos campo hacia la punta heavy', items:[
     {f:'findex',v:'Vive en zona rural',l:'Vive en zona rural (definición Findex)'},{f:'geih_cuenta_propia',v:'Vive en zona rural (resto)',l:'Vive en zona rural (resto)'},
-    {f:'geih_patrones',v:'Vive en zona rural (resto)',l:'Vive en zona rural (resto)'},{f:'emicron',v:'Otras 19 ciudades',l:'Está fuera de las 5 ciudades más grandes'}]},
+    {f:'geih_patrones',v:'Vive en zona rural (resto)',l:'Vive en zona rural (resto)'},{f:'emicron',na:'La EMICRON solo cubre 24 ciudades: no tiene zona rural.'}]},
   {t:'Más formalidad hacia la punta heavy', items:[
     {f:'findex',na:'El Findex no pregunta por afiliación ni registro del negocio.'},{f:'geih_cuenta_propia',v:'Salud por régimen contributivo',l:'Salud por régimen contributivo'},
-    {f:'geih_patrones',v:'Su negocio está en Cámara de Comercio',l:'Su negocio está en Cámara de Comercio'},{f:'emicron',v:'Tiene RUT',l:'Tiene RUT'}]},
-  {t:'El extremo light es el de más edad', items:[
-    {f:'findex',med:0,l:'Edad mediana (años)'},{f:'geih_cuenta_propia',med:0,l:'Edad mediana (años)'},
-    {f:'geih_patrones',med:0,l:'Edad mediana (años)'},{f:'emicron',med:0,l:'Edad mediana del dueño(a) (años)'}]}
+    {f:'geih_patrones',v:'Su negocio está en Cámara de Comercio',l:'Su negocio está en Cámara de Comercio'},{f:'emicron',v:'Tiene RUT',l:'Tiene RUT'}]}
 ];
 function pintarComparativo(){
   const C = TEXTOS.comparativo;
@@ -737,12 +739,13 @@ function pintarComparativo(){
     const F = fuente(id), D = F.data(), segs = D.segmentos, cols = rampa(segs.length, F.fam);
     const chica = id==='geih_patrones';
     h += `<section class="banda ${chica?'chica':''}" aria-labelledby="b-${id}"><div class="banda-h"><h3 id="b-${id}">${esc(F.cita)}${id.startsWith('geih')?(id==='geih_patrones'?' · patrones':' · cuenta propia'):''}</h3>
-      <span class="meta">100 % = <b>${cuantos(D.universo.abs,F.uniLargo)}</b> · Mide: ${esc(F.mide.toLowerCase())} · Verbo: «${esc(F.verbo)}»</span></div>
-      <div class="bbar">${segs.map((s,i)=>`<button data-ir-fuente="${id}" data-ir="${i}" style="flex:${s.pct} 1 0;background:${cols[i]}" aria-label="${esc(`${s.nombre}: ${legible(s.abs).num} ${F.unidad}, ${pc(s.pct)}. Abrir ficha`)}" data-tip="${esc(tipSeg(F,s)+'<br><span class=tl>Clic para abrir su ficha</span>')}"></button>`).join('')}</div>
-      <div class="blabs" style="grid-template-columns:repeat(${segs.length},minmax(0,1fr))">${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(s.nombre)}</b>${legible(s.abs).num} · ${pc(s.pct)}</div>`).join('')}</div>
+      <span class="meta">100 % = <b>${cuantos(D.universo.poblacion_adulta||D.universo.abs_total||D.universo.abs,F.totLargo)}</b> · Mide: ${esc(F.mide.toLowerCase())} · Verbo: «${esc(F.verbo)}»</span></div>
+      ${(()=>{ const fu=D.fuera?(D.fuera.pct_adultos!=null?D.fuera.pct_adultos:D.fuera.pct_total):0; const pt=s=>s.pct_adultos!=null?s.pct_adultos:(s.pct_total!=null?s.pct_total:s.pct);
+        return `<div class="bbar">${D.fuera?`<span class="bfuera" style="flex:${fu} 1 0" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} · ${pc(fu)} ${F.totTxt}`)}"></span>`:''}${segs.map((s,i)=>`<button data-ir-fuente="${id}" data-ir="${i}" style="flex:${pt(s)} 1 0;background:${cols[i]}" aria-label="${esc(`${s.nombre}: ${legible(s.abs).num} ${F.unidad}, ${pc(pt(s))} ${F.totTxt}. Abrir ficha`)}" data-tip="${esc(tipSeg(F,s)+'<br><span class=tl>Clic para abrir su ficha</span>')}"></button>`).join('')}</div>
+      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>No se miden</b>${legible(D.fuera.abs).num} · ${pc(fu)}</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(s.nombre)}</b>${legible(s.abs).num} · ${pc(pt(s))}</div>`).join('')}</div>`; })()}
       <p class="pf">${esc(C.por_fuente[id]||'')}</p></section>`;
   });
-  h += `<section class="repite"><h3>Lo que se repite en las tres</h3><p>Lectura de las cifras. Cada mini gráfico va de su segmento más light (izquierda) al más heavy (derecha), en su propia escala de 0 a 100 % (o en años); no se comparan barras entre encuestas. Es una tendencia general: no todos los segmentos la siguen de forma pareja.</p>`;
+  h += `<section class="repite"><h3>Lo que se repite en las tres</h3><p>Lectura de las cifras. Cada mini gráfico va de su segmento más light (izquierda) al más heavy (derecha), en su propia escala de 0 a 100 %; no se comparan barras entre encuestas. Solo incluye a quienes entran en los segmentos. Es una tendencia general: no todos los segmentos la siguen de forma pareja.</p>`;
   REPITE.forEach(r=>{
     h += `<div class="rp"><h4>${esc(r.t)}</h4><div class="rp-grid">${r.items.map(it=>miniComp(it)).join('')}</div></div>`;
   });
