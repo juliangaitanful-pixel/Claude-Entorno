@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heavy y light users financieros en Colombia</title>
+<meta name="claude:search" content="Visual interactiva que ordena a personas, hogares y micronegocios de Colombia de menor a mayor uso de servicios financieros digitales, según tres encuestas públicas. Tiene pestañas por fuente, barras de espectro clicables y fichas de perfil con barras comparativas. Segmentación tipo heavy user y light user, arquetipos.">
+<style>
+.viz-root{color-scheme:light;--bg:#f7f6f3;--surface-1:#ffffff;--line:#e4e2dc;--text-primary:#191919;--text-secondary:#666666;--ref:#191919;
+ --s0:#d9d7d1;--s1:#cfe2f7;--s2:#9cc4ef;--s3:#5f9fe6;--s4:#257de0;--s5:#1b5fae;--s6:#123f78;--accent:#257de0}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--bg:#121212;--surface-1:#1c1c1c;--line:#333;--text-primary:#efefef;--text-secondary:#9c9c9c;--ref:#efefef;
+ --s0:#3a3a3a;--s1:#1d3a5c;--s2:#24507f;--s3:#2c68a8;--s4:#338ced;--s5:#6aaaf2;--s6:#a7cdf7;--accent:#338ced}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--bg:#121212;--surface-1:#1c1c1c;--line:#333;--text-primary:#efefef;--text-secondary:#9c9c9c;--ref:#efefef;--s0:#3a3a3a;--s1:#1d3a5c;--s2:#24507f;--s3:#2c68a8;--s4:#338ced;--s5:#6aaaf2;--s6:#a7cdf7;--accent:#338ced}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.viz-root{background:var(--bg);color:var(--text-primary);min-height:100vh;padding:24px 28px 48px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--text-secondary);margin:0 0 18px;max-width:900px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.tab{border:1px solid var(--line);background:var(--surface-1);color:var(--text-primary);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit}
+.tab[aria-selected="true"]{background:var(--text-primary);color:var(--surface-1);border-color:var(--text-primary)}
+.grid{display:grid;grid-template-columns:minmax(260px,320px) 1fr;gap:18px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface-1);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card h2{font-size:17px;margin:0 0 2px}.card h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);margin:14px 0 4px}
+.card p{margin:0 0 6px}.card ul{margin:0;padding-left:18px}.card li{margin-bottom:4px}
+.muted{color:var(--text-secondary);font-size:13px}
+a{color:var(--accent)}
+.spec{display:flex;height:56px;border-radius:8px;overflow:hidden;gap:2px;background:var(--surface-1);margin-top:8px}
+.seg{border:0;cursor:pointer;padding:0;position:relative;min-width:4px;transition:filter .15s,outline-color .15s;outline:3px solid transparent;outline-offset:-3px}
+.seg:hover,.seg:focus-visible{filter:brightness(1.08)}
+.seg.sel{outline-color:var(--text-primary)}
+.seglabels{display:flex;gap:2px;margin-top:6px}
+.seglabels div{font-size:12px;line-height:1.25;overflow:hidden;color:var(--text-secondary);min-width:4px}
+.seglabels b{display:block;color:var(--text-primary);font-size:15px}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--text-secondary);margin-top:2px}
+.persona{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
+.ph{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ph .big{font-size:34px;font-weight:650;letter-spacing:-.01em}
+.chip{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.meds{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}
+.med{border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:150px}
+.med span{display:block;font-size:12px;color:var(--text-secondary)}.med b{font-size:17px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:8px 24px;margin-top:6px}
+.row{display:grid;grid-template-columns:minmax(140px,1.1fr) 1fr 58px;gap:8px;align-items:center;padding:3px 0;position:relative}
+.row .lab{font-size:13px}.row .val{font-size:13px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.track{position:relative;height:12px;background:var(--line);border-radius:4px}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--accent)}
+.tick{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ref)}
+.legend{font-size:12px;color:var(--text-secondary);display:flex;gap:16px;align-items:center;margin-top:6px}
+.legend i{display:inline-block;vertical-align:-1px;margin-right:5px}
+.tip{position:fixed;pointer-events:none;background:var(--text-primary);color:var(--surface-1);font-size:12px;padding:6px 8px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s;z-index:9}
+.cmp{display:grid;gap:22px}
+.cmp .card h2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.note{background:var(--surface-1);border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;margin-bottom:16px;max-width:980px}
+details{margin-top:12px}summary{cursor:pointer;color:var(--text-secondary);font-size:13px}
+table{border-collapse:collapse;font-size:12px;margin-top:8px;width:100%}th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:right}th:first-child,td:first-child{text-align:left}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1>Del light al heavy: usuarios financieros digitales en Colombia</h1>
+<p class="sub">Tres encuestas públicas, cada una con su propia regla para ordenar a la gente de menos a más uso. No se mezclan: cada pestaña muestra lo que dice una fuente, cuántos son y cómo son. Haz clic en un segmento de la barra para ver su perfil.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="view"></div>
+<p class="muted" style="margin-top:28px">Cálculos propios con los microdatos de cada encuesta y sus factores de expansión. Los textos de cada segmento son una lectura de esas cifras. Código y tablas: carpeta <code>investigacion/heavy-light-banca</code> del repositorio Claude-Entorno.</p>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const DATA=/*DATA*/;
+const tabs=document.getElementById('tabs'),view=document.getElementById('view'),tip=document.getElementById('tip');
+const fmt=v=>v.toLocaleString('es-CO',{maximumFractionDigits:1});
+const COLS=n=>{const all=['--s1','--s2','--s3','--s4','--s5','--s6'];if(n>=6)return all;if(n===4)return['--s1','--s3','--s4','--s6'];return all.slice(0,n)};
+let state={tab:'cmp',sel:{}};
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;tip.style.left=Math.min(e.clientX+12,innerWidth-270)+'px';tip.style.top=(e.clientY+14)+'px'}
+function hideTip(){tip.style.opacity=0}
+function renderTabs(){
+  const items=[['cmp','Comparativo'],...DATA.map(d=>[d.id,d.nombre])];
+  tabs.innerHTML='';
+  items.forEach(([id,name])=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=name;b.setAttribute('aria-selected',state.tab===id);b.onclick=()=>{state.tab=id;render()};tabs.appendChild(b)});
+}
+function spectrum(d,useTotal,onPick){
+  const wrap=document.createElement('div');const cols=COLS(d.segmentos.length);
+  let parts=d.segmentos.map((s,i)=>({s,i,pct:useTotal?s.pct_total:s.pct,col:`var(${cols[i]})`}));
+  if(useTotal&&d.fuera)parts=[{s:{nombre:d.fuera.nombre},i:-1,pct:d.fuera.pct_total,col:'var(--s0)'},...parts];
+  const bar=document.createElement('div');bar.className='spec';const labs=document.createElement('div');labs.className='seglabels';
+  parts.forEach(p=>{
+    const b=document.createElement('button');b.className='seg'+(p.i>=0&&state.sel[d.id]===p.i?' sel':'');b.style.flex=p.pct;b.style.background=p.col;
+    b.setAttribute('aria-label',`${p.s.nombre}: ${fmt(p.pct)}%`);
+    b.onmousemove=e=>showTip(e,`<b>${p.s.nombre}</b><br>${fmt(p.pct)} % ${useTotal&&d.total_label?'de todos los adultos':'del grupo'}${p.s.abs?'<br>'+p.s.abs:''}${p.s.n?'<br>'+p.s.n.toLocaleString('es-CO')+' encuestas':''}`);
+    b.onmouseleave=hideTip;
+    if(p.i>=0)b.onclick=()=>onPick(p.i);else b.style.cursor='default';
+    bar.appendChild(b);
+    const l=document.createElement('div');l.style.flex=p.pct;l.innerHTML=p.pct>=7?`<b>${fmt(p.pct)} %</b>${p.s.nombre}`:(p.pct>=2?`<b>${fmt(p.pct)}</b>`:'');labs.appendChild(l);
+  });
+  wrap.appendChild(bar);wrap.appendChild(labs);
+  const ax=document.createElement('div');ax.className='axis';ax.innerHTML='<span>← menos uso (light)</span><span>más uso (heavy) →</span>';wrap.appendChild(ax);
+  return wrap;
+}
+function sourceCard(d){
+  const c=document.createElement('div');c.className='card';
+  c.innerHTML=`<h2>${d.nombre}</h2><div class="muted">${d.entidad} · <a href="${d.link}" target="_blank" rel="noopener">microdatos</a></div>
+  <h3>Qué es</h3><p>${d.que_es}</p><h3>A quién mide</h3><p>${d.unidad}</p><h3>Cómo ordena de light a heavy</h3><p>${d.ejes}</p>
+  <h3>Qué aporta</h3><p>${d.aporta}</p><h3>Límites</h3><ul>${d.limites.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  return c;
+}
+function persona(d,i){
+  const s=d.segmentos[i],cols=COLS(d.segmentos.length);
+  const el=document.createElement('div');el.className='persona';
+  let h=`<div class="ph"><span class="big">${fmt(s.pct)} %</span><div><div style="font-size:19px;font-weight:600"><span class="chip" style="background:var(${cols[i]})"></span>${s.nombre}</div>
+   <div class="muted">${d.base_label}${s.pct_total!=null?` · ${fmt(s.pct_total)} % de todos los adultos`:''}${s.abs?' · '+s.abs:''} · ${s.n.toLocaleString('es-CO')} encuestas</div></div></div>
+   <p style="margin:0;max-width:880px">${s.texto}</p>`;
+  if(s.medianas.length)h+=`<div class="meds">${s.medianas.map(m=>`<div class="med"><span>${m[0]}</span><b>${m[1]}</b></div>`).join('')}</div>`;
+  h+=`<div class="legend"><span><i style="width:14px;height:10px;background:var(--accent);border-radius:2px"></i>${s.nombre}</span><span><i style="width:2px;height:12px;background:var(--ref)"></i>${d.ref_label}</span></div><div class="groups">`;
+  s.rasgos.forEach(g=>{h+=`<div><h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);margin:12px 0 4px">${g.grupo}</h3>`;
+    g.filas.forEach(r=>{h+=`<div class="row" data-t="${r.t}" data-v="${r.v}" data-r="${r.ref}"><span class="lab">${r.t}</span><span class="track"><span class="fill" style="width:${r.v}%"></span><span class="tick" style="left:calc(${r.ref}% - 1px)"></span></span><span class="val">${fmt(r.v)} %</span></div>`});h+='</div>'});
+  h+='</div>';
+  const rows=s.rasgos.flatMap(g=>g.filas);
+  h+=`<details><summary>Ver como tabla</summary><table><tr><th>Rasgo</th><th>${s.nombre}</th><th>${d.ref_label}</th></tr>${rows.map(r=>`<tr><td>${r.t}</td><td>${fmt(r.v)} %</td><td>${fmt(r.ref)} %</td></tr>`).join('')}</table></details>`;
+  el.innerHTML=h;
+  el.querySelectorAll('.row').forEach(r=>{r.onmousemove=e=>{const v=+r.dataset.v,ref=+r.dataset.r,df=v-ref;showTip(e,`<b>${r.dataset.t}</b><br>${s.nombre}: ${fmt(v)} %<br>${d.ref_label}: ${fmt(ref)} %<br>${df>=0?'+':''}${fmt(df)} puntos`)};r.onmouseleave=hideTip});
+  return el;
+}
+function renderSource(d){
+  if(state.sel[d.id]==null)state.sel[d.id]=d.segmentos.length-1;
+  const g=document.createElement('div');g.className='grid';g.appendChild(sourceCard(d));
+  const main=document.createElement('div');main.className='card';
+  const t=document.createElement('div');t.innerHTML=`<h2>Cuántos son en cada segmento</h2><div class="muted">${d.base_label}. Clic en un segmento para ver su perfil.</div>`;main.appendChild(t);
+  main.appendChild(spectrum(d,false,i=>{state.sel[d.id]=i;render()}));
+  if(d.fuera){const t2=document.createElement('div');t2.innerHTML=`<h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);margin:18px 0 0">Sobre todos los adultos</h3>`;main.appendChild(t2);main.appendChild(spectrum(d,true,i=>{state.sel[d.id]=i;render()}))}
+  main.appendChild(persona(d,state.sel[d.id]));g.appendChild(main);view.appendChild(g);
+}
+function renderCmp(){
+  const n=document.createElement('div');n.className='note';
+  n.innerHTML='<b>Cómo leer esto.</b> Las tres barras van de menos a más uso, pero cada fuente mide algo distinto: el Global Findex mide <b>uso</b> de la persona (frecuencia y funciones), la GEIH mide <b>tenencia</b> de productos en el hogar y la EMICRON mide <b>usos financieros digitales</b> del micronegocio. Por eso los porcentajes no se suman ni se comparan uno a uno; lo que se compara es la forma: dónde está la mayoría y qué tan delgado es el extremo heavy.';
+  view.appendChild(n);
+  const c=document.createElement('div');c.className='cmp';
+  DATA.forEach(d=>{const k=document.createElement('div');k.className='card';
+    const useTotal=!!d.fuera;
+    k.innerHTML=`<h2><span>${d.nombre} <span class="muted" style="font-weight:400">· ${d.entidad}</span></span><button class="tab" style="font-size:13px;padding:4px 12px">Ver perfiles →</button></h2><div class="muted">${useTotal?'% de todos los adultos':d.base_label} · ${d.unidad}</div>`;
+    k.querySelector('button').onclick=()=>{state.tab=d.id;render()};
+    k.appendChild(spectrum(d,useTotal,i=>{state.sel[d.id]=i;state.tab=d.id;render()}));c.appendChild(k)});
+  view.appendChild(c);
+}
+function render(){renderTabs();view.innerHTML='';hideTip();if(state.tab==='cmp')renderCmp();else renderSource(DATA.find(d=>d.id===state.tab));}
+render();
+</script>
+</body>
+</html>
