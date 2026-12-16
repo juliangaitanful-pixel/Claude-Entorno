@@ -1,0 +1,30 @@
+name: Descargar microdatos heavy-light
+
+# Corre solo cuando se sube algo a esta rama, para no tocar main.
+on:
+  push:
+    branches: [datos-heavy-light]
+    paths:
+      - "investigacion/heavy-light-banca/scripts/**"
+      - ".github/workflows/descargar-microdatos.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python investigacion/heavy-light-banca/scripts/descargar_microdatos.py
+      - name: Guardar resultados en la rama
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add investigacion/heavy-light-banca/datos
+          git commit -m "Microdatos y registro de descarga (automático)" || echo "Sin cambios"
+          git push
