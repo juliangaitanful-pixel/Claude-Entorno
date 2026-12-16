@@ -9,7 +9,7 @@ import requests
 
 BASE = Path(__file__).resolve().parents[1] / "datos" / "emicron_2025"
 CAT = "https://microdatos.dane.gov.co/index.php/catalog/914"
-QUIERO = ["Identificacion", "Inclusion_Financiera", "TIC", "propietario", "Caracteristicas", "Ventas_Ingresos"]
+QUIERO = ["Emprendimiento", "Sitio", "Ubicacion", "Identificacion", "Inclusion_Financiera", "TIC", "propietario", "Caracteristicas", "Ventas_Ingresos"]
 BASE.mkdir(parents=True, exist_ok=True)
 log = ["# Registro EMICRON 2025", ""]
 s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0"
