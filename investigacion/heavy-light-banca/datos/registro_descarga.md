@@ -11,7 +11,7 @@ Archivos candidatos: 0
 
 ## world_bank_findex
 
-- `https://microdata.worldbank.org/catalog/7885/get-microdata` → HTTP 200, 32177 bytes
+- `https://microdata.worldbank.org/catalog/7885/get-microdata` → HTTP 200, 32160 bytes
   - enlace relacionado: `https://microdata.worldbank.org//catalog/global-findex`
   - enlace relacionado: `https://microdata.worldbank.org/catalog/global-findex`
   - enlace relacionado: `https://microdata.worldbank.org/collections/global-findex`
