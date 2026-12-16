@@ -367,6 +367,83 @@ footer p{margin:0 0 6px;max-width:80ch}
   .dg-t{flex-direction:column;gap:0}
   .dg-n{text-align:left}
 }
+
+/* v2.2: comprensión */
+.def-lh{max-width:68ch;font-size:16px;line-height:1.55;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:12px 16px;margin:0 0 14px}
+.def-lh b{font-weight:700}
+.gl{border-bottom:1px dotted currentColor;cursor:help;text-decoration:none}
+.frase{margin:10px 0 0}
+.ef-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}
+.ef{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 18px 16px}
+.ef p{margin:0;font-size:16.5px;line-height:1.5}
+.ef .ef-k{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.ef .sw{width:14px;height:14px;border-radius:3px;display:inline-block;flex:none}
+.ef-orden{font-size:14.5px;color:var(--ink-2);margin:0 0 12px;max-width:90ch}
+.ef-orden b{color:var(--ink)}
+details.metodo{margin:14px 0 0}
+details.metodo > summary{font-size:14px;padding:8px 12px;border:1px solid var(--rule-2);border-radius:6px;background:var(--surface)}
+details.metodo[open] > summary{margin-bottom:12px}
+.ctx-t{font-size:15px;margin:0 0 8px}
+.ctx-t .tot{color:var(--ink-3);font-size:13px}
+p.ctx-lab{display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink-2);max-width:90ch}
+.ctx-sw{flex:none;width:14px;height:12px;margin-top:3px;border:1px solid var(--hatch);background:repeating-linear-gradient(135deg,var(--hatch) 0 2px,transparent 2px 5px)}
+.spec-names{position:relative;margin:2px 0 0}
+.nm{position:absolute;white-space:nowrap;font-size:12.5px;font-weight:600;color:var(--ink-2);line-height:15px;background:var(--bg);padding:0 2px}
+.nm::after{content:"";position:absolute;left:var(--cx,50%);top:15px;width:1px;height:var(--guia,4px);background:var(--rule-2);z-index:-1}
+.spec-names{isolation:isolate}
+.nm.on{color:var(--ink)}
+.pegado .spec-names{display:none}
+.modo-tabla .spec-sticky{position:static;box-shadow:none;border:0}
+.tile .ta{font-size:18px}
+.pcts2{margin:2px 0 0;font-size:12.5px;color:var(--ink-3)}
+.meta-row{grid-template-columns:auto minmax(0,1fr);align-items:start}
+.sello{margin:0;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:6px 10px;border-radius:6px;border:1px solid var(--rule-2);background:var(--surface);white-space:nowrap;cursor:help}
+.sello small{display:none}
+.sello .dots{display:inline-flex;gap:3px}
+.sello .dots i{width:8px;height:8px;border-radius:50%;background:var(--track);border:1px solid var(--rule-2)}
+.sello-alta .dots i{background:var(--ink)}
+.sello-media .dots i:nth-child(-n+2){background:var(--ink)}
+.sello-baja .dots i:first-child{background:var(--ink)}
+.meta-f .regla{margin:0;font-size:13.5px}
+.meta-f .medianas{margin-top:12px}
+.explica{font-size:16px;line-height:1.55;margin:0 0 10px;max-width:80ch}
+.como-leer-dg{display:flex;gap:12px;align-items:flex-start;font-size:13px;color:var(--ink-2);margin:0 0 10px;background:var(--bg);border-radius:6px;padding:8px 12px}
+.como-leer-dg svg{flex:none;color:var(--ink);margin-top:2px}
+.como-leer-dg p{margin:0}
+.kc{font-weight:600;white-space:nowrap}
+.dg-n .d{font-weight:700;margin-left:2px}
+.dg-n .pr{color:var(--ink-3)}
+.leg-ind{font-size:12.5px;color:var(--ink-3);margin:4px 0 0;max-width:80ch}
+.nota-q{font-size:12px;color:var(--ink-3);margin:6px 0 0 96px}
+.banda-h h3 small{font:400 12px var(--sans);color:var(--ink-3);margin-left:6px}
+@media (max-width:640px){
+  .ef-grid{grid-template-columns:1fr}
+  .def-lh{font-size:15px}
+  .nm{font-size:11px}
+  .meta-row{grid-template-columns:1fr}
+  .sello{justify-self:start}
+  .nota-q{margin-left:0}
+  .dg-n{white-space:normal}
+}
+
+.glosario{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 20px;margin:0 0 20px;font-size:14px;color:var(--ink-2)}
+.glosario dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px 28px;margin:12px 0 0}
+.glosario dt{font-weight:700;color:var(--ink)}
+.glosario dd{margin:2px 0 0}
+.arq .tag{margin:0 6px 0 0}
+
+.tecnico{margin:4px 0 0;font-size:12.5px;color:var(--ink-3)}
+.tile .tt{font-size:11.5px;color:var(--ink-3);line-height:1.3}
+.tile .tn{font-size:14.5px}
+p.como-leer-dg{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;color:var(--ink-2);margin:0 0 4px;background:none;padding:0}
+.lk{display:inline-flex;align-items:center;gap:5px}
+.lk i{display:inline-block}
+details.leer-dg{font-size:13px;color:var(--ink-2);margin:0 0 10px}
+details.leer-dg summary{font-size:13px;font-weight:600}
+details.leer-dg p{margin:6px 0 0;max-width:90ch}
+.rp-nota{font-size:13px;color:var(--ink-2);margin:-6px 0 10px}
+.tabla-wrap{overflow-x:visible}
+@media (max-width:640px){ .tabla-wrap{overflow-x:auto} }
 @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important}}
 @media (forced-colors: active){.seg,.stk span,.fl{forced-color-adjust:none}}
 </style>
@@ -378,6 +455,7 @@ footer p{margin:0 0 6px;max-width:80ch}
     <p class="eyebrow">Investigación · Servicios financieros digitales en Colombia</p>
     <h1 id="titulo"></h1>
     <p class="bajada" id="bajada"></p>
+    <div class="def-lh" id="def-lh"></div>
     <details class="leer"><summary>Cómo leer esta visual</summary><p id="como-leer"></p></details>
   </div>
 </header>
@@ -404,6 +482,71 @@ function cuantos(n,unidad){ const l=legible(n); return l.num+(l.de?' de ':' ')+u
 function pesos(v){ if(v>=1e6){ let s=dec(v/1e6,1).replace(/,0$/,''); return s+(s==='1'?' millón':' millones')+' de pesos'; } return miles(v)+' pesos'; }
 function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/(\d) (%|pts)/g,'$1\u00a0$2'); }
 function pc(x){ return dec(x,1)+'\u00a0%'; }
+const GLOSARIO = [
+  [/\bmedianas?\b/i,'Mediana','El valor del medio: la mitad está por encima y la mitad por debajo.'],
+  [/régimen contributivo/i,'Régimen contributivo','Paga la salud con su plata o la de su empleador; no la subsidia el Estado.'],
+  [/cotiza\w* a pensión/i,'Cotizar a pensión','Ahorrar para la jubilación en un fondo de pensiones.'],
+  [/\bCDT\b/,'CDT','Certificado de depósito a término: ahorro a plazo fijo en un banco.'],
+  [/libre inversión/i,'Crédito de libre inversión','Préstamo personal del banco, para lo que la persona quiera.'],
+  [/\bRUT\b/,'RUT','Registro Único Tributario: el registro ante la DIAN para pagar impuestos.'],
+  [/remesas digitales/i,'Remesas digitales','Plata enviada o recibida, casi siempre de otro país, por una app o página web.'],
+  [/\(resto\)/i,'Zona rural (resto)','Todo lo que queda fuera de los cascos urbanos: veredas y centros poblados.'],
+  [/terciaria/i,'Educación terciaria','Estudios técnicos, tecnológicos o universitarios.'],
+  [/fuerza laboral/i,'Fuerza laboral','Trabaja o está buscando trabajo.'],
+  [/Cámara de Comercio/,'Cámara de Comercio','Registro mercantil: formaliza el negocio como empresa.'],
+  [/banca por internet/i,'Banca por internet','Consultar o mover la plata en la página o la app de un banco.'],
+  [/\bestratos?\b/i,'Estrato','Clasificación de la vivienda del 1 (más bajo) al 6 (más alto) que se usa para cobrar los servicios públicos.'],
+  [/\bbilleteras?\b/i,'Billetera','Cuenta en el celular, como Nequi o Daviplata.'],
+  [/\bquintiles?\b/i,'Quintil','Cada quinta parte de los hogares del país, ordenados de menor a mayor ingreso.'],
+  [/\bsmartphone\b/i,'Smartphone','Celular con internet y aplicaciones.'],
+  [/gota a gota/i,'Gota a gota','Préstamo informal que se paga a diario, por fuera de los bancos.']
+];
+// Las definiciones del periodista (pagina.glosario) reemplazan a las de respaldo
+const GLOS_MAP = {'Régimen contributivo':'Régimen contributivo (salud)','Cotizar a pensión':'Cotiza a pensión','Educación terciaria':'Estudios superiores (terciaria)','Quintil':'Hogares de ingresos bajos, medios y altos'};
+(function(){ const G = (TEXTOS.pagina||{}).glosario || {}; GLOSARIO.forEach(e=>{ const k = GLOS_MAP[e[1]] || e[1]; if(G[k]){ e[1]=k; e[2]=G[k]; } }); })();
+function glosa(html){ // marca la primera aparición de cada término, sin tocar etiquetas
+  let out = html;
+  GLOSARIO.forEach(([re,t,d])=>{
+    const parts = out.split(/(<[^>]+>)/); let hecho=false;
+    for(let k=0;k<parts.length && !hecho;k++){ if(parts[k].startsWith('<')) continue;
+      if(k>0 && /^<span class="gl"/.test(parts[k-1])) continue;
+      const m = parts[k].match(re); if(m){ hecho=true;
+        parts[k] = parts[k].replace(re, x=>`<span class="gl" tabindex="0" data-tip="${esc('<b>'+t+'</b><br>'+d)}">${x}</span>`); } }
+    out = parts.join('');
+  });
+  return out;
+}
+const QUINT = {'40 % más pobre':'Ingresos bajos','40 % del medio':'Ingresos medios','20 % más rico':'Ingresos altos'};
+const NOTA_QUINT = 'Ingresos bajos = el 40 % de hogares más pobres del país; medios = el 40 % del medio; altos = el 20 % más rico.';
+function etqGrupo(g){ return g==='Ingreso del hogar (quintiles del país)' ? 'Ingreso del hogar' : g; }
+function etqVal(v){ return (v.grupo==='Ingreso del hogar (quintiles del país)' && QUINT[v.t]) ? QUINT[v.t] : llano(v.t); }
+const PREF = {'Edad':'Edad: ','Educación':'Estudios: ','Región':'Vive en: ','La vivienda es':'Vivienda: ','Sector':'Trabaja en el sector: ','Dónde trabaja':'Trabaja: ','Ciudad':'Está en: ','Dónde funciona':'El negocio funciona: ','Tiempo funcionando':'Lleva funcionando: ','Por qué lo montó':'Lo montó: ','Con qué plata empezó':'Empezó con: ','Ingreso del hogar (quintiles del país)':'Hogar con ','De dónde sacaría plata en una emergencia':'En una emergencia sacaría plata de: ','Su mayor preocupación con la plata':'Su mayor preocupación: '};
+function etqDistingue(F,s,d){
+  const v = s.valores.find(x=>x.t===d.t && x.cat===d.cat); if(!v || !v.grupo) return llano(d.t);
+  if(v.grupo==='Estrato') return 'Vive en '+d.t.charAt(0).toLowerCase()+d.t.slice(1);
+  if(v.grupo==='Ingreso del hogar (quintiles del país)') return 'Hogar con '+(QUINT[d.t]||d.t).toLowerCase();
+  if(v.grupo==='Región') return 'Vive en '+(REGION_ART[d.t]||d.t);
+  if(v.grupo==='Ciudad') return 'Está en '+(d.t.startsWith('Otras')?'otras'+d.t.slice(5):d.t);
+  const pf = PREF[v.grupo]; return pf ? pf + llano(d.t).charAt(0).toLowerCase()+llano(d.t).slice(1) : llano(d.t);
+}
+function confianza(n){ return n<50?['baja','Basado en '+n+' encuestas: tómelo como una pista, no como un dato firme.']:n<200?['media','Basado en '+n+' encuestas: sirve para ver tendencias; las diferencias pequeñas no son concluyentes.']:['alta','Basado en '+n.toLocaleString('es-CO')+' encuestas: cifras sólidas para este grupo.']; }
+function deCada10(v){
+  if(v<5) return 'casi nadie'; if(v>=95) return 'casi todos';
+  const n = Math.round(v/10); return n<=0 ? 'menos de 1 de cada 10' : n+' de cada 10';
+}
+function calificar(v,ref){ // por cuántas veces cambia, no por distancia en puntos
+  if(ref<=0) return v>0?'mucho más':'igual';
+  const r = v/ref; return r>=2?'mucho más':r>1?'más':r<=0.5?'mucho menos':'menos';
+}
+const LLANO = {'Salud por régimen contributivo':'Paga su salud','Cotiza a pensión':'Ahorra para su pensión','Terciaria':'Universidad o técnica','Educación terciaria':'Universidad o técnica',
+  'Está en la fuerza laboral':'Trabaja o busca trabajo','Vive en zona rural (resto)':'Vive en zona rural',
+  'Edad mediana':'Edad típica','Ganancia mensual mediana':'Lo que gana en un mes típico','Horas de trabajo a la semana (mediana)':'Horas de trabajo en una semana típica',
+  'Personas en el hogar (mediana)':'Personas en un hogar típico','Edad mediana del dueño(a)':'Edad típica del dueño(a)','Ventas al mes (mediana)':'Ventas en un mes típico',
+  'Lo que le deja el negocio al mes (mediana)':'Lo que le deja el negocio en un mes típico'};
+function llano(t){ return LLANO[t] || t; }
+const REGION_ART = {'Caribe':'el Caribe','Pacífico':'el Pacífico','Valle del Cauca':'el Valle del Cauca','Centro y Eje Cafetero':'el Centro y el Eje Cafetero','Orinoquía y Amazonía':'la Orinoquía y la Amazonía','Santanderes':'los Santanderes'};
+function apodo(F,s){ return (((TEXTOS.segmentos[F.id]||{})[s.nombre])||{}).apodo || s.nombre; }
+function pctTot(s){ return s.pct_adultos!=null?s.pct_adultos:s.pct_total; }
 function autolink(s){ return esc(s).replace(/https?:\/\/[^\s)]+[^\s).,;]/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//,'')}</a>`); }
 function medTxt(m){
   const t=m.t.toLowerCase();
@@ -447,9 +590,9 @@ const REGLAS_GEIH = {
   'Crédito + billetera':'alguien del hogar tiene tarjeta de crédito o crédito de libre inversión, de vivienda o de vehículo, o un CDT (el CDT es un producto de ahorro, pero aquí cuenta como «crédito»), y además usa billetera.'
 };
 const FUENTES = [
- { id:'findex', tab:'Global Findex', sub:'Personas · 2025', data:()=>FICHAS.findex,
+ { id:'findex', tab:'Personas con cuenta', sub:'Global Findex 2025', corto:'Global Findex', data:()=>FICHAS.findex,
    unidad:'personas', unidad1:'persona', muestra:'entrevistas', mide:'Uso y frecuencia', verbo:'usa',
-   uniTxt:'de quienes tienen cuenta', uniLargo:'personas con cuenta en entidad financiera', totTxt:'de todos los adultos', totLargo:'adultos', dentroTxt:'con cuenta',
+   uniTxt:'de quienes tienen cuenta', uniLargo:'personas con cuenta en entidad financiera', totTxt:'de todos los adultos del país', totLargo:'adultos', cuentaTxt:'Aquí cuenta usar la cuenta y cada cuánto', dentroTxt:'con cuenta',
    rec:'Lo que la persona declara; solo quienes tienen cuenta en una entidad financiera.',
    link:'https://microdata.worldbank.org/catalog/7885', cita:'Banco Mundial, Global Findex 2025',
    orden:[['quien','donde'],['vida'],['conexion'],['productos'],['plata'],['ahorro'],['golpe'],['confianza']],
@@ -460,27 +603,27 @@ const FUENTES = [
           'Ocasional resolutivo':'usa 3 o más de las 6 funciones digitales, pero no saca ni envía plata de su cuenta cada semana.',
           'Heavy':'saca o envía plata de su cuenta cada semana y usa 3 o más de las 6 funciones digitales.'},
    fam:'blue' },
- { id:'geih_cuenta_propia', tab:'GEIH: cuenta propia', sub:'Trabajadores · oct. 2026', data:()=>FICHAS.geih.cuenta_propia,
+ { id:'geih_cuenta_propia', tab:'Independientes', sub:'GEIH · cuenta propia', corto:'GEIH · cuenta propia', data:()=>FICHAS.geih.cuenta_propia,
    unidad:'trabajadores', unidad1:'trabajador', muestra:'encuestas', mide:'Tenencia del hogar', verbo:'tiene',
-   uniTxt:'de quienes tienen algún producto', uniLargo:'trabajadores por cuenta propia con algún producto financiero en el hogar', totTxt:'de todos los trabajadores por cuenta propia', totLargo:'trabajadores por cuenta propia (micro y pequeña empresa)', dentroTxt:'con algún producto en el hogar',
+   uniTxt:'de quienes tienen algún producto', uniLargo:'trabajadores por cuenta propia con algún producto financiero en el hogar', cuentaTxt:'Aquí cuenta tener productos en la casa, no usarlos', totTxt:'de todos los trabajadores por cuenta propia', totLargo:'trabajadores por cuenta propia (micro y pequeña empresa)', dentroTxt:'con algún producto en el hogar',
    rec:'Productos que usa alguien del hogar: es tenencia, no uso ni frecuencia.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/900', cita:'DANE, GEIH octubre 2026',
    orden:[['quien'],['donde','vivienda'],['vida'],['otros'],['productos']],
    omitir:['Su negocio tiene RUT','Su negocio está en Cámara de Comercio','Lleva contabilidad'],
    arq:{'Solo billetera':'El independiente de billetera y estrato 1','Solo banco tradicional':'El independiente con cuenta de siempre','Banco + billetera':'El independiente urbano de servicios','Crédito sin billetera':'El profesional independiente con crédito','Crédito + billetera':'El profesional que cotiza y combina'},
    regla:REGLAS_GEIH, fam:'violet' },
- { id:'geih_patrones', tab:'GEIH: patrones', sub:'Empleadores · oct. 2026', data:()=>FICHAS.geih.patrones,
+ { id:'geih_patrones', tab:'Dueños con empleados', sub:'GEIH · patrones', corto:'GEIH · patrones', data:()=>FICHAS.geih.patrones,
    unidad:'patrones', unidad1:'patrón', muestra:'encuestas', mide:'Tenencia del hogar', verbo:'tiene',
-   uniTxt:'de quienes tienen algún producto', uniLargo:'patrones con algún producto financiero en el hogar', totTxt:'de todos los patrones', totLargo:'patrones (micro y pequeña empresa)', dentroTxt:'con algún producto en el hogar',
+   uniTxt:'de quienes tienen algún producto', uniLargo:'patrones con algún producto financiero en el hogar', cuentaTxt:'Aquí cuenta tener productos en la casa, no usarlos', totTxt:'de todos los patrones', totLargo:'patrones (micro y pequeña empresa)', dentroTxt:'con algún producto en el hogar',
    rec:'Productos que usa alguien del hogar: es tenencia, no uso ni frecuencia.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/900', cita:'DANE, GEIH octubre 2026',
    orden:[['quien'],['donde','vivienda'],['vida'],['otros'],['productos']],
    omitir:['Trabaja solo','Tiene empleados o ayudantes'],
    arq:{'Solo billetera':'El empleador de barrio','Solo banco tradicional':'El empleador establecido con local','Banco + billetera':'El empleador de estrato medio','Crédito sin billetera':'El empleador acomodado','Crédito + billetera':'El empleador profesional que paga casa'},
    regla:REGLAS_GEIH, fam:'violet' },
- { id:'emicron', tab:'EMICRON', sub:'Micronegocios · 2025', data:()=>FICHAS.emicron,
+ { id:'emicron', tab:'Micronegocios', sub:'EMICRON 2025', corto:'EMICRON', data:()=>FICHAS.emicron,
    unidad:'micronegocios', unidad1:'micronegocio', muestra:'encuestas', mide:'Usos del negocio', verbo:'acepta o usa',
-   uniTxt:'de los que usan algún servicio digital', uniLargo:'micronegocios de 24 ciudades con al menos un uso financiero digital', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con al menos un uso digital',
+   uniTxt:'de los que usan algún servicio digital', uniLargo:'micronegocios de 24 ciudades con al menos un uso financiero digital', cuentaTxt:'Aquí cuenta usar servicios digitales en el negocio', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con al menos un uso digital',
    rec:'Solo las 24 ciudades principales y sus áreas metropolitanas: no hay zona rural.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/914', cita:'DANE, EMICRON 2025',
    orden:[['negocio'],['quien'],['donde'],['origen'],['conexion'],['pago'],['ahorro']],
@@ -509,10 +652,12 @@ function fuente(id){ return FUENTES.find(f=>f.id===id); }
 $('#titulo').textContent = TEXTOS.pagina.titulo;
 $('#bajada').textContent = TEXTOS.pagina.bajada;
 $('#como-leer').textContent = TEXTOS.pagina.como_leer;
+$('#def-lh').innerHTML = glosa(esc(TEXTOS.pagina.que_es_light_heavy || 'Light es quien usa poco los servicios financieros: los tiene, pero casi no los aprovecha. Heavy es quien los usa para casi todo en su día a día. En el medio hay grupos intermedios. Quien no tiene nada no es light: queda por fuera y se muestra aparte, en gris.'))
+  .replace(/^(Light|Un light|El light)/,'<b>$1</b>').replace(/(Heavy|un heavy|el heavy)/,'<b>$1</b>');
 document.title = TEXTOS.pagina.titulo;
 
 function pintarTabs(){
-  const items = FUENTES.map(f=>({id:f.id,t:f.tab,s:f.sub})).concat([{id:'comparativo',t:'Comparativo',s:'Las tres, lado a lado'}]);
+  const items = FUENTES.map(f=>({id:f.id,t:(TEXTOS.fuentes[f.id]||{}).nombre_corto||f.tab,s:f.sub})).concat([{id:'comparativo',t:'Comparativo',s:'Las cuatro, lado a lado'}]);
   $('#tabs').innerHTML = items.map(i=>`<button class="tab" role="tab" id="tab-${i.id}" data-tab="${i.id}" aria-controls="main" aria-selected="${i.id===estado.tab}" tabindex="${i.id===estado.tab?0:-1}">${esc(i.t)}<small>${esc(i.s)}</small></button>`).join('');
 }
 
@@ -521,8 +666,9 @@ function pintarFuente(F){
   const D = F.data(), T = TEXTOS.fuentes[F.id], U = D.universo;
   const segs = D.segmentos, cols = rampa(segs.length, 'blue');
   let h = '';
-  // Cabeza
-  const DS = T.descripcion || {};
+  const DS = T.descripcion || {}, EF = T.en_una_frase || {};
+  const TSl = (TEXTOS.segmentos[F.id]||{})[segs[0].nombre]||{}, TSh = (TEXTOS.segmentos[F.id]||{})[segs[segs.length-1].nombre]||{};
+  const prim = x => (x||'').split(/(?<=\.)\s/)[0];
   const tarjetas = [
     ['Qué es', DS.que_es || T.que_es, ''],
     ['Qué mide', DS.que_mide || T.a_quien_mide, ''],
@@ -530,38 +676,63 @@ function pintarFuente(F){
     ['Por qué confiar, y hasta dónde', DS.por_que_confiar || F.rec, '']
   ];
   h += `<section class="fuente-head" aria-labelledby="h2-${F.id}">
-    <p class="mide"><span class="pill">Mide: ${esc(F.mide)}</span><span>Universo: <b>${cuantos(U.abs,F.uniLargo)}</b></span><a href="${F.link}" target="_blank" rel="noopener">${esc(F.cita)} ↗</a></p>
+    <p class="mide"><span class="pill">${esc(F.cuentaTxt)}</span><span>Entran en la barra: <b>${cuantos(U.abs,F.uniLargo)}</b></span><a href="${F.link}" target="_blank" rel="noopener">${esc(F.cita)} ↗</a></p>
     <h2 id="h2-${F.id}">${esc(T.titulo)}</h2>
     <p class="pregunta">${esc(T.pregunta_que_responde)}</p>
   </section>
-  <section class="queEs" aria-labelledby="qe-${F.id}"><h3 class="h4" id="qe-${F.id}">Qué es esta encuesta</h3>
-    <div class="qe-grid">${tarjetas.map(([t,x,extra],k)=>`<div class="qe"><p class="qe-n">${k+1}</p><h4>${esc(t)}</h4><p>${autolink(x||'')}</p>${extra}</div>`).join('')}</div>
-    ${F.id==='geih_patrones'?`<p class="aviso"><span><b>Universo de ${miles(U.n)} encuestas.</b> Cada segmento tiene entre ${miles(Math.min(...segs.map(s=>s.n)))} y ${miles(Math.max(...segs.map(s=>s.n)))}: cifras aproximadas.</span></p>`:''}
-    <p class="hallazgo">${esc(T.titular_hallazgo)}</p>
-  </section>`;
+  <section class="frase" aria-labelledby="ef-${F.id}"><h3 class="h4" id="ef-${F.id}">En una frase</h3>
+    <div class="ef-grid">
+      <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[0]}"></span>El más light · ${esc(apodo(F,segs[0]))}</p><p>${glosa(esc(EF.light || prim(TSl.retrato)))}</p></div>
+      <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[cols.length-1]}"></span>El más heavy · ${esc(apodo(F,segs[segs.length-1]))}</p><p>${glosa(esc(EF.heavy || prim(TSh.retrato)))}</p></div>
+    </div>
+    ${EF.por_que_ese_orden?`<p class="ef-orden"><b>¿Por qué este orden?</b> ${glosa(esc(EF.por_que_ese_orden))}</p>`:''}
+    <p class="hallazgo">${glosa(esc(T.titular_hallazgo))}</p>
+  </section>
+  <details class="metodo"><summary>Cómo se hizo y por qué confiar</summary>
+    <div class="qe-grid">${tarjetas.map(([t,x,extra],k)=>`<div class="qe"><p class="qe-n">${k+1}</p><h4>${esc(t)}</h4><p>${glosa(autolink(x||''))}</p>${extra}</div>`).join('')}</div>
+  </details>
+  ${F.id==='geih_patrones'?`<p class="aviso"><span>De los ${miles(U.n+(D.fuera&&D.fuera.n||0))} patrones encuestados, ${miles(U.n)} tienen algún producto en la casa y se reparten en ${segs.length} grupos de entre ${miles(Math.min(...segs.map(s=>s.n)))} y ${miles(Math.max(...segs.map(s=>s.n)))} encuestas: tome sus cifras como una pista.</span></p>`:''}`;
   // Espectro
-  h += `<section class="espectro" aria-label="Espectro de segmentos de light a heavy">`;
+  h += `<section class="espectro" aria-label="Barra de grupos de light a heavy">`;
   if(D.fuera){
     const cu = U.pct_adultos!=null?U.pct_adultos:U.pct_total, fu = D.fuera.pct_adultos!=null?D.fuera.pct_adultos:D.fuera.pct_total;
-    const totAbs = U.poblacion_adulta || U.abs_total;
+    const totAbs = U.poblacion_adulta || U.abs_total, totCorto = F.totLargo.replace(/ \(.*\)$/,'');
     const TF = typeof T.fuera==='string' ? T.fuera : (T.fuera && (T.fuera.texto||T.fuera.frase||T.fuera.franja));
-    const frase = TF ? esc(TF) : `<b>${cuantos(D.fuera.abs,F.totLargo)} (${pc(fu)})</b>: ${esc(D.fuera.nombre.replace(/\s*\(no se mid\w+\)\s*$/,''))}. No se miden aquí.`;
-    h += `<div class="ctx"><div class="ctx-bar" aria-hidden="true"><div class="ctx-out" style="width:${fu}%" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} ${F.totLargo.replace(/ \(.*\)$/,'')} · ${pc(fu)} ${F.totTxt}`)}"></div><div class="ctx-in" style="width:${cu}%;background:${cols[cols.length-1]}" data-tip="${esc(`<b>${esc(F.uniLargo)}</b><br>${miles(U.abs)} · ${pc(cu)} ${F.totTxt}<br><span class=tl>Es el universo de la barra de abajo</span>`)}"></div></div>
-      <div class="ctx-lab"><span>${frase}</span><span class="r"><b>${legible(U.abs).num} ${F.dentroTxt} (${pc(cu)})</b> = 100 % de la barra ↓${totAbs?`<br><span class="tot">Total: ${cuantos(totAbs,F.totLargo.replace(/ \(.*\)$/,''))}</span>`:''}</span></div></div>`;
+    const frase = TF ? glosa(esc(TF)) : `<b>${cuantos(D.fuera.abs,F.totLargo)} (${pc(fu)})</b>: ${esc(D.fuera.nombre.replace(/\s*\(no se mid\w+\)\s*$/,''))}. No se miden aquí.`;
+    const n10 = Math.round(cu/10);
+    h += `<div class="ctx"><p class="ctx-t"><b>De cada 10 ${esc(totCorto)}, ${n10} ${esc(F.dentroTxt)}.</b> La barra de colores de abajo reparte solo a esos ${n10}.${totAbs?` <span class="tot">(Total: ${cuantos(totAbs,totCorto)}.)</span>`:''}</p>
+      <div class="ctx-bar" aria-hidden="true"><div class="ctx-out" style="width:${fu}%" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} ${totCorto} · ${pc(fu)} ${F.totTxt}`)}"></div><div class="ctx-in" style="width:${cu}%;background:${cols[cols.length-1]}" data-tip="${esc(`<b>${esc(F.uniLargo)}</b><br>${miles(U.abs)} · ${pc(cu)} ${F.totTxt}<br><span class=tl>Son los que se reparten en la barra de abajo</span>`)}"></div></div>
+      <p class="ctx-lab"><span class="ctx-sw"></span><span>${frase}</span></p></div>`;
   }
   h += `<div class="spec-sticky"><div class="spec-ends"><span>← más light</span><span class="actual" aria-hidden="true"></span><span>más heavy →</span></div>
-    <div class="spec-bar">${segs.map((s,i)=>`<button class="seg" tabindex="-1" aria-hidden="true" data-seg="${i}" style="flex:${s.pct} 1 0;background:${cols[i]};color:${tintaSobre(cols[i])}" data-tip="${esc(tipSeg(F,s))}"><span class="lbl">${s.pct>=11?esc(s.nombre):''}</span></button>`).join('')}</div></div>
-    <div class="tiles" role="tablist" aria-label="Segmentos, de más light a más heavy" style="grid-template-columns:repeat(${segs.length},minmax(0,1fr))">${segs.map((s,i)=>`<button class="tile" role="tab" id="tile-${F.id}-${i}" data-seg="${i}" aria-controls="ficha-${F.id}">
-      <span class="sw" style="background:${cols[i]}"></span><span class="tn">${esc(s.nombre)}</span>
-      <span class="ta" title="${miles(s.abs)} ${F.unidad}">${legible(s.abs).num}</span>
-      <span class="tp">${pc(s.pct)} ${F.uniTxt}${(s.pct_adultos!=null?s.pct_adultos:s.pct_total)!=null?`<br>${pc((s.pct_adultos!=null?s.pct_adultos:s.pct_total))} ${F.totTxt}`:''}</span></button>`).join('')}</div>
+    <div class="spec-names" aria-hidden="true">${segs.map((s,i)=>{ const left = segs.slice(0,i).reduce((a,x)=>a+x.pct,0), c = left + s.pct/2; return `<span class="nm" data-i="${i}" data-c="${c}">${esc(s.nombre)}</span>`; }).join('')}</div>
+    <div class="spec-bar">${segs.map((s,i)=>`<button class="seg" tabindex="-1" aria-hidden="true" data-seg="${i}" style="flex:${s.pct} 1 0;background:${cols[i]};color:${tintaSobre(cols[i])}" data-tip="${esc(tipSeg(F,s))}"></button>`).join('')}</div></div>
+    <div class="tiles" role="tablist" aria-label="Grupos, de más light a más heavy" style="grid-template-columns:repeat(${segs.length},minmax(0,1fr))">${segs.map((s,i)=>`<button class="tile" role="tab" id="tile-${F.id}-${i}" data-seg="${i}" aria-controls="ficha-${F.id}" data-tip="${esc(tipSeg(F,s))}">
+      <span class="sw" style="background:${cols[i]}"></span><span class="tn">${esc(apodo(F,s))}</span>${apodo(F,s)!==s.nombre?`<span class="tt">${esc(s.nombre)}</span>`:''}
+      <span class="ta">${cuantos(s.abs,F.unidad)}</span>
+      <span class="tp">${pc(s.pct)} ${F.uniTxt}</span></button>`).join('')}</div>
   </section>`;
   h += `<article class="ficha" id="ficha-${F.id}" role="tabpanel" tabindex="-1"></article>`;
-  // Límites
-  h += `<details class="limites"><summary>Límites de esta fuente</summary><ul>${T.limites.map(l=>`<li>${autolink(l)}</li>`).join('')}</ul>
+  h += `<details class="limites"><summary>Límites de esta fuente</summary><ul>${T.limites.map(l=>`<li>${glosa(autolink(l))}</li>`).join('')}</ul>
     <p>Microdatos: <a href="${F.link}" target="_blank" rel="noopener">${F.link.replace(/^https?:\/\//,'')}</a>. Cálculos propios con los factores de expansión de la encuesta.</p></details>`;
   return h;
 }
+function etiquetarBarra(){
+  const box = $('.spec-names'); if(!box) return;
+  const W = box.clientWidth, nms = $$('.nm', box), filas = [];
+  nms.forEach(n=>{ n.style.top='0px'; n.style.left='0px'; });
+  nms.forEach(n=>{
+    const w = n.offsetWidth, c = +n.dataset.c/100*W; let L = Math.max(0, Math.min(W-w, c-w/2));
+    let f = 0; while(filas[f]!=null && filas[f] > L-10) f++;
+    filas[f] = L+w; n.style.left = L+'px'; n.style.top = (f*17)+'px';
+    n.style.setProperty('--guia', ((filas.length>1?0:0))+'px'); n.dataset.fila=f;
+    n.style.setProperty('--cx', (c-L)+'px');
+  });
+  const nf = filas.length; box.style.height = (nf*17+6)+'px';
+  nms.forEach(n=>{ const f=+n.dataset.fila; n.style.top=((nf-1-f)*17)+'px'; n.style.setProperty('--guia', (f*17+5)+'px'); });
+  const i = estado.seg[estado.tab]; nms.forEach(n=>n.classList.toggle('on', +n.dataset.i===i));
+}
+addEventListener('resize', ()=>etiquetarBarra());
 function filtroGeih(){
   const f = FICHAS.geih.filtro; if(!f) return '';
   return `<p>Filtro de tamaño (Decreto 957 de 2019): de ${miles(f.total)} trabajadores por cuenta propia y patrones, se excluyen ${miles(f.sin_dato)} sin dato de ingresos o de sector y ${miles(f.fuera)} cuyo ingreso supera el tope de pequeña empresa.</p>`;
@@ -585,43 +756,43 @@ function pintarFicha(F){
   const pequeña = s.muestra_pequena, cautela = !pequeña && s.n < 50;
   let h = '';
   const l = legible(s.abs);
+  const conf = TS.confianza && TS.confianza.nivel ? [{alto:'alta',medio:'media',bajo:'baja'}[TS.confianza.nivel]||TS.confianza.nivel, TS.confianza.texto||confianza(s.n)[1]] : confianza(s.n);
   h += `<header class="f-head"><div>
-      <p class="kicker"><span class="sw" style="background:${cols[i]}"></span>Segmento ${i+1} de ${N} · ${i===0?'el más light':i===N-1?'el más heavy':'intermedio'}</p>
-      <h3 id="h3-${F.id}">${esc(s.nombre)}</h3>
-      ${F.arq[s.nombre]?`<p class="arq">«${esc(F.arq[s.nombre])}»<span class="tag">nombre de trabajo</span></p>`:''}
+      <p class="kicker"><span class="sw" style="background:${cols[i]}"></span>Grupo ${i+1} de ${N} · ${i===0?'el más light':i===N-1?'el más heavy':'intermedio'}</p>
+      <h3 id="h3-${F.id}">${esc(TS.apodo||s.nombre)}</h3>
+      ${TS.apodo?`<p class="tecnico">Nombre del grupo en el análisis: ${esc(s.nombre)}</p>`:''}
     </div>
-    <div class="cifra" data-tip="${esc(`<b>${miles(s.abs)} ${F.unidad}</b><br><span class=tl>Cifra expandida con los factores de la encuesta</span>`)}">
-      <div class="big" title="${miles(s.abs)} ${F.unidad}">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
-      <p class="pcts"><b>${pc(s.pct)}</b> ${F.uniTxt}${(s.pct_adultos!=null?s.pct_adultos:s.pct_total)!=null?`<br><b>${pc((s.pct_adultos!=null?s.pct_adultos:s.pct_total))}</b> ${F.totTxt}`:''}</p>
+    <div class="cifra" data-tip="${esc(tipSeg(F,s))}">
+      <div class="big">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
+      <p class="pcts"><b>${pc(s.pct)}</b> ${F.uniTxt}</p>
     </div>
   </header>`;
-  // Retrato primero
   h += `<section class="retrato" aria-labelledby="ret-${F.id}">
       <h4 class="sr" id="ret-${F.id}">Retrato</h4>
-      ${TS.retrato?`<p class="rt">${esc(TS.retrato)}</p>`:''}
+      ${TS.retrato?`<p class="rt">${glosa(esc(TS.retrato))}</p>`:''}
       <div class="ret-sub">
-        ${TS.claves?`<div><p class="h4">Tres datos para reconocerlo</p><ul class="claves">${TS.claves.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:''}
-        ${TS.dato_destacado?`<div><p class="h4">Dato destacado</p><p class="destacado">${esc(TS.dato_destacado)}</p></div>`:''}
+        ${TS.claves?`<div><p class="h4">Para reconocerlo</p><ul class="claves">${TS.claves.map(c=>`<li>${glosa(esc(c))}</li>`).join('')}</ul></div>`:''}
+        ${TS.dato_destacado?`<div><p class="h4">Dato destacado</p><p class="destacado">${glosa(esc(TS.dato_destacado))}</p></div>`:''}
       </div>
-      <p class="lectura">El retrato es una lectura de las cifras de la encuesta, no una definición oficial.</p>
     </section>`;
-  // Metadatos discretos
-  h += `<section class="meta-f" aria-label="Cómo se armó y con cuántas encuestas">
-      ${F.regla[s.nombre]?`<p class="regla">${LOCK}<span><b>Cómo se armó este grupo:</b> ${esc(F.regla[s.nombre])}</span></p>`:''}
+  h += `<section class="meta-f" aria-label="Cómo se armó este grupo y qué tan confiables son sus cifras">
       <div class="meta-row">
-        <p class="nmuestra">Basado en ${miles(s.n)} ${F.muestra}${pequeña?'<span class="badge">Muestra pequeña</span>':''}${cautela?'<span class="badge">Leer con cautela</span>':''}</p>
-        <dl class="medianas">${(s.medianas||[]).map(m=>{ const r=(U.medianas||[]).find(x=>x.t===m.t); return `<div class="med"><dt>${esc(m.t)}</dt><dd>${medTxt(m)}${r?`<span>Todo el universo: ${medTxt(r)}</span>`:''}</dd></div>`; }).join('')}</dl>
+        <p class="sello sello-${conf[0]}" tabindex="0" data-tip="${esc(conf[1]+'<br><span class=tl>El retrato es una lectura de las cifras de la encuesta, no una definición oficial.</span>')}"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Confianza ${conf[0]}<small>${esc(conf[1])}</small></p>
+        ${F.regla[s.nombre]?`<p class="regla">${LOCK}<span><b>Quién entra en este grupo:</b> ${glosa(esc(F.regla[s.nombre]))}</span></p>`:''}
       </div>
+      <dl class="medianas">${(s.medianas||[]).map(m=>{ const r=(U.medianas||[]).find(x=>x.t===m.t); return `<div class="med"><dt>${esc(llano(m.t))}</dt><dd>${medTxt(m)}${r?`<span>En toda la pestaña: ${medTxt(r)}</span>`:''}</dd></div>`; }).join('')}</dl>
     </section>`;
-  // Lo que más lo distingue (compacto)
   const catNom = id => { const g = F.orden.find(o=>o.includes(id)); return g ? catInfo(F,D,g).nombre : ''; };
+  const leer = TEXTOS.pagina.como_leer_distingue || 'El punto es este grupo; la raya es el promedio de todos los que están en la barra. Mientras más larga la línea entre los dos, más distinto es el grupo en eso.';
   h += `<section class="distingue" aria-labelledby="dis-${F.id}">
-      <div class="sec-h"><h4 class="h4" id="dis-${F.id}">Lo que más lo distingue del promedio</h4>
-      <div class="dist-key"><span><i class="k-dot"></i>Este segmento</span><span><i class="k-ref"></i>Promedio ${esc(F.uniTxt)}</span></div></div>
+      <h4 class="h4" id="dis-${F.id}">En qué se diferencia de los demás</h4>
+      ${TS.explica_distingue?`<p class="explica">${glosa(esc(TS.explica_distingue))}</p>`:''}
+      <p class="como-leer-dg"><span class="lk"><i class="k-dot"></i>este grupo</span><span class="lk"><i class="k-ref"></i>el promedio</span><span>mientras más separados, más distinto</span><span class="kc up">● más que el promedio</span><span class="kc down">● menos</span></p>
+      <details class="leer-dg"><summary>¿Cómo leer este gráfico?</summary><p>${esc(leer)} «Mucho más» quiere decir más del doble del promedio; «mucho menos», menos de la mitad.</p></details>
       <div class="dg-grid">${(s.distingue||[]).map(d=>dgRow(F,s,d,catNom(d.cat),pequeña)).join('')}</div>
     </section>`;
   // Barra de herramientas de categorías
-  h += `<div class="cats-bar"><h4 class="h4">Por temas</h4><div class="f-tools">
+  h += `<div class="cats-bar"><div><h4 class="h4">Por temas</h4><p class="leg-ind">En el detalle, cada barra va de 0 a 100 % y la raya negra es el promedio. <span class="kc up">Naranja: bastante más que el promedio</span> · <span class="kc down">verde: bastante menos</span> · gris: parecido o es lo que define al grupo.</p></div><div class="f-tools">
       <button class="btn" data-accion="todos" ${estado.tabla?'hidden':''}>${todosAbiertos(F)?'Cerrar todos los detalles':'Abrir todos los detalles'}</button>
       <button class="btn" data-accion="tabla" aria-expanded="${estado.tabla}" aria-controls="tabla-${F.id}">${estado.tabla?'Ver por temas':'Ver como tabla'}</button></div></div>`;
   // Tabla o bloques
@@ -629,11 +800,13 @@ function pintarFicha(F){
   h += `<div class="tabla-wrap" id="tabla-${F.id}" ${estado.tabla?'':'hidden'}>${tabla(F,D,s)}</div>`;
   // Navegación
   const prev = D.segmentos[i-1], next = D.segmentos[i+1];
-  h += `<nav class="f-nav" aria-label="Recorrer el espectro">
-    ${prev?`<button class="btn" data-ir="${i-1}"><span aria-hidden="true">←</span><span>Anterior: ${esc(prev.nombre)}</span></button>`:'<span></span>'}
-    ${next?`<button class="btn" data-ir="${i+1}"><span>Siguiente: ${esc(next.nombre)}</span><span aria-hidden="true">→</span></button>`:'<span></span>'}
+  h += `<nav class="f-nav" aria-label="Recorrer la barra">
+    ${prev?`<button class="btn" data-ir="${i-1}"><span aria-hidden="true">←</span><span>Anterior: ${esc(apodo(F,prev))}</span></button>`:'<span></span>'}
+    ${next?`<button class="btn" data-ir="${i+1}"><span>Siguiente: ${esc(apodo(F,next))}</span><span aria-hidden="true">→</span></button>`:'<span></span>'}
   </nav>`;
   const el = $('#ficha-'+F.id); el.innerHTML = h; el.setAttribute('aria-labelledby','h3-'+F.id);
+  document.body.classList.toggle('modo-tabla', !!estado.tabla);
+  etiquetarBarra();
   // Estado de botones
   $$('.seg', $('#main')).forEach(b=>b.setAttribute('aria-current', +b.dataset.seg===i));
   $$('.tile', $('#main')).forEach(b=>{ const on=+b.dataset.seg===i; b.setAttribute('aria-selected',on); b.tabIndex=on?0:-1; });
@@ -643,9 +816,11 @@ function dgRow(F,s,d,catN,sinColor){
   const dir = d.dif>=0?'up':'down';
   const c = sinColor?'var(--muted)':`var(--${dir})`;
   const lo=Math.min(d.v,d.ref), hi=Math.max(d.v,d.ref);
-  const tip = `<b>${esc(d.t)}</b><br>Este segmento: ${pc(d.v)}<br>Promedio: ${pc(d.ref)}<br>Diferencia: ${pts(d.dif)}<br><span class=tl>Tema: ${esc(catN)}</span>`;
-  return `<div class="dg" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${d.t}: ${pc(d.v)} frente a ${pc(d.ref)} del promedio, ${pts(d.dif)}`)}">
-    <div class="dg-t"><span class="dg-l">${esc(d.t)}</span><span class="dg-n"><b>${pc(d.v)}</b> vs ${pc(d.ref)} <span class="d ${sinColor?'':dir}">${pts(d.dif)}</span></span></div>
+  const cual = calificar(d.v,d.ref);
+  const etq = etqDistingue(F,s,d);
+  const tip = `<b>${esc(etq)}</b><br>Este grupo: ${pc(d.v)}<br>Promedio de la pestaña: ${pc(d.ref)}<br><span class=tl>Tema: ${esc(catN)}</span>`;
+  return `<div class="dg" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${etq}: ${deCada10(d.v)}; promedio, ${deCada10(d.ref)}; ${cual}`)}">
+    <div class="dg-t"><span class="dg-l">${glosa(esc(etq))}</span><span class="dg-n"><b>${deCada10(d.v)}</b> <span class="pr">· promedio ${deCada10(d.ref)}</span> · <span class="d ${sinColor?'':dir}">${cual}</span></span></div>
     <div class="plot" aria-hidden="true"><span class="ax"></span>${[0,50,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
       <span class="cn" style="left:${lo}%;width:${hi-lo}%;background:${c};opacity:.45"></span>
       <span class="rf" style="left:${d.ref}%"></span><span class="dt" style="left:${d.v}%;background:${c}"></span></div>
@@ -670,18 +845,18 @@ function bloque(F,D,s,ids,sinColor){
   let cuerpo = out.join('');
   const todoDef = vals.length && vals.every(v=>v.def);
   if(todoDef){
-    cuerpo = `<p class="nota">${LOCK} Todo este bloque define los segmentos: ${esc(F.regla[s.nombre]||'')}</p>${cuerpo}`;
+    cuerpo = `<p class="nota">${LOCK} Todo este bloque define los grupos: ${esc(F.regla[s.nombre]||'')}</p>${cuerpo}`;
   }
   // Notas
   if(F.id==='emicron' && ids.includes('pago')){
     const ef = s.valores.find(v=>v.t==='Acepta efectivo');
-    if(ef) cuerpo += `<p class="nota">Acepta efectivo: ${pc(ef.v)} de este segmento (promedio: ${pc(ef.ref)}). Casi todos lo aceptan, por eso no se dibuja.</p>`;
+    if(ef) cuerpo += `<p class="nota">Acepta efectivo: ${pc(ef.v)} de este grupo (promedio: ${pc(ef.ref)}). Casi todos lo aceptan, por eso no se dibuja.</p>`;
   }
   if(F.id==='geih_patrones' && ids.includes('vida') && D.nota_registro) cuerpo += `<p class="nota">${esc(D.nota_registro)}</p>`;
   const clave = F.id+':'+ids.join('+'), abierto = estado.abiertos.has(clave), did = 'det-'+F.id+'-'+ids.join('-');
   const resumen = resumenCat(F,s,ids);
   return `<section class="cat"><div class="cat-h"><h4>${esc(nombre)}</h4><p>${esc(cuenta)}</p></div><div class="cat-b">
-    ${resumen?`<p class="resumen">${esc(resumen)}</p>`:''}
+    ${resumen?`<p class="resumen">${glosa(esc(resumen))}</p>`:''}
     <button class="btn ver" data-accion="detalle" data-clave="${clave}" aria-expanded="${abierto}" aria-controls="${did}">${abierto?'Ocultar detalle':'Ver detalle'}<span class="chev" aria-hidden="true"></span></button>
     <div class="detalle" id="${did}" ${abierto?'':'hidden'}>${cuerpo}</div></div></section>`;
 }
@@ -689,19 +864,19 @@ function dist(F,g,vv){
   const cs = coloresGrupo(g,vv.length);
   const sumV = vv.reduce((a,v)=>a+v.v,0), sumR = vv.reduce((a,v)=>a+v.ref,0);
   const restoV = sumV<99.5, restoR = sumR<99.5;
-  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${esc(g)}: ${esc(v.t)}</b><br>Este segmento: ${pc(v.v)}<br>Promedio: ${pc(v.ref)}`;
+  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>Este grupo: ${pc(v.v)}<br>Promedio: ${pc(v.ref)}`;
       return `<span style="flex:${w} 1 0;background:${cs[j]};color:${tintaSobre(cs[j])}" data-tip="${esc(tip)}">${cls==='seg-b'&&w>=9?dec(w,0)+' %':''}</span>`; }).join('')}${(key==='v'?restoV:restoR)?`<span class="rest" style="flex:${100-(key==='v'?sumV:sumR)} 1 0" data-tip="${esc('Otras respuestas o sin dato')}"></span>`:''}</div>`;
-  return `<div class="dist" role="group" aria-label="${esc(g)}"><p class="dist-h">${esc(g)}</p>
-    <div class="stk-row"><span class="rl">Segmento</span>${bar('v','seg-b')}</div>
+  return `<div class="dist" role="group" aria-label="${esc(etqGrupo(g))}"><p class="dist-h">${esc(etqGrupo(g))}</p>
+    <div class="stk-row"><span class="rl">Este grupo</span>${bar('v','seg-b')}</div>
     <div class="stk-row"><span class="rl">Promedio</span>${bar('ref','ref')}</div>
-    <ul class="leg">${vv.map((v,j)=>`<li><i style="background:${cs[j]}"></i><span class="lt">${esc(v.t)}</span><span class="lv">${pc(v.v)}<small>prom. ${pc(v.ref)}</small></span></li>`).join('')}${(restoV||restoR)?`<li class="rest-l"><i class="rest" style="background:repeating-linear-gradient(135deg,var(--rule-2) 0 2px,transparent 2px 4px)"></i><span class="lt">Otras respuestas o sin dato</span><span></span></li>`:''}</ul></div>`;
+    <ul class="leg">${vv.map((v,j)=>`<li><i style="background:${cs[j]}"></i><span class="lt">${esc(etqVal(v))}</span><span class="lv">${pc(v.v)}<small>prom. ${pc(v.ref)}</small></span></li>`).join('')}${(restoV||restoR)?`<li class="rest-l"><i class="rest" style="background:repeating-linear-gradient(135deg,var(--rule-2) 0 2px,transparent 2px 4px)"></i><span class="lt">Otras respuestas o sin dato</span><span></span></li>`:''}</ul>${g==='Ingreso del hogar (quintiles del país)'?`<p class="nota-q">${esc(NOTA_QUINT)}</p>`:''}</div>`;
 }
 function inds(F,vv,sinColor){
-  return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Indicador</span><span>0 a 100 % · la raya es el promedio</span><span>Este segmento</span></div>${vv.map(v=>{
+  return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Indicador</span><span>0 a 100 % · la raya es el promedio</span><span>Este grupo</span></div>${vv.map(v=>{
     const diff = v.v - v.ref; // solo para decidir el resaltado (umbral de 10 puntos); no se muestra
     let cls = v.def ? 'def' : (!sinColor && Math.abs(diff)>=10 ? (diff>0?'hi-up':'hi-down') : '');
-    const tip = v.def ? `<b>${esc(v.t)}</b><br>Este segmento: ${pc(v.v)}<br><span class=tl>Define el segmento: no es un hallazgo</span>` : `<b>${esc(v.t)}</b><br>Este segmento: ${pc(v.v)}<br>Promedio: ${pc(v.ref)}`;
-    return `<div class="ind ${cls}" data-tip="${esc(tip)}"><span class="it">${esc(v.t)}${v.def?`<span class="deftag">${LOCK.replace('width="14" height="14"','width="9" height="9"')} define el segmento</span>`:''}</span>
+    const tip = v.def ? `<b>${esc(v.t)}</b><br>Este grupo: ${pc(v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>Este grupo: ${pc(v.v)}<br>Promedio: ${pc(v.ref)}`;
+    return `<div class="ind ${cls}" data-tip="${esc(tip)}"><span class="it">${glosa(esc(llano(v.t)))}${v.def?`<span class="deftag">${LOCK.replace('width="14" height="14"','width="9" height="9"')} define el grupo</span>`:''}</span>
       <span class="trk" aria-hidden="true"><span class="bg"></span><span class="fl" style="width:${v.v}%"></span>${v.def?'':`<span class="rf" style="left:${v.ref}%"></span>`}</span>
       <span class="iv">${pc(v.v)}${v.def?'':`<small>prom. ${pc(v.ref)}</small>`}</span></div>`; }).join('')}</div>`;
 }
@@ -711,56 +886,57 @@ function tabla(F,D,s){
     const {nombre} = catInfo(F,D,ids);
     rows += `<tr class="tcat"><td colspan="3">${esc(nombre)}</td></tr>`;
     s.valores.filter(v=>ids.includes(v.cat) && (!F.omitir.includes(v.t) || v.t==='Acepta efectivo')).forEach(v=>{
-      rows += `<tr><td>${v.grupo?esc(v.grupo)+': ':''}${esc(v.t)}${v.def?' <span class="deftag">define el segmento</span>':''}</td><td class="n">${pc(v.v)}</td><td class="n">${v.def?'—':pc(v.ref)}</td></tr>`;
+      rows += `<tr><td>${v.grupo?esc(etqGrupo(v.grupo))+': ':''}${esc(etqVal(v))}${v.def?' <span class="deftag">define el grupo</span>':''}</td><td class="n">${pc(v.v)}</td><td class="n">${v.def?'—':pc(v.ref)}</td></tr>`;
     });
   });
   return `<table><caption>${esc(s.nombre)}: ${miles(s.abs)} ${F.unidad} (${pc(s.pct)} ${F.uniTxt}). Fuente: ${esc(F.cita)}.</caption>
-    <thead><tr><th scope="col">Variable</th><th scope="col" class="n">Este segmento</th><th scope="col" class="n">Promedio del universo</th></tr></thead><tbody>${rows}</tbody></table>`;
+    <thead><tr><th scope="col">Variable</th><th scope="col" class="n">Este grupo</th><th scope="col" class="n">Promedio de la pestaña</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 /* ---------- Comparativo ---------- */
 const REPITE = [
   {t:'Más estudios superiores hacia la punta heavy', items:[
-    {f:'findex',v:'Terciaria',l:'Educación terciaria'},{f:'geih_cuenta_propia',v:'Universitaria o posgrado',l:'Universitaria o posgrado'},
+    {f:'findex',v:'Terciaria',l:'Universidad o técnica'},{f:'geih_cuenta_propia',v:'Universitaria o posgrado',l:'Universitaria o posgrado'},
     {f:'geih_patrones',v:'Universitaria o posgrado',l:'Universitaria o posgrado'},{f:'emicron',na:'La EMICRON pública no trae el nivel educativo del dueño(a).'}]},
-  {t:'Menos campo hacia la punta heavy', items:[
-    {f:'findex',v:'Vive en zona rural',l:'Vive en zona rural (definición Findex)'},{f:'geih_cuenta_propia',v:'Vive en zona rural (resto)',l:'Vive en zona rural (resto)'},
-    {f:'geih_patrones',v:'Vive en zona rural (resto)',l:'Vive en zona rural (resto)'},{f:'emicron',na:'La EMICRON solo cubre 24 ciudades: no tiene zona rural.'}]},
+  {t:'En general, menos campo hacia la punta heavy', nota:'En personas con cuenta sube y baja: no es una línea recta.', items:[
+    {f:'findex',v:'Vive en zona rural',l:'Vive en zona rural (definición Findex)'},{f:'geih_cuenta_propia',v:'Vive en zona rural (resto)',l:'Vive en zona rural'},
+    {f:'geih_patrones',v:'Vive en zona rural (resto)',l:'Vive en zona rural'},{f:'emicron',na:'La EMICRON solo cubre 24 ciudades: no tiene zona rural.'}]},
   {t:'Más formalidad hacia la punta heavy', items:[
-    {f:'findex',na:'El Findex no pregunta por afiliación ni registro del negocio.'},{f:'geih_cuenta_propia',v:'Salud por régimen contributivo',l:'Salud por régimen contributivo'},
+    {f:'findex',na:'El Findex no pregunta por afiliación ni registro del negocio.'},{f:'geih_cuenta_propia',v:'Salud por régimen contributivo',l:'Paga su salud'},
     {f:'geih_patrones',v:'Su negocio está en Cámara de Comercio',l:'Su negocio está en Cámara de Comercio'},{f:'emicron',v:'Tiene RUT',l:'Tiene RUT'}]}
 ];
 function pintarComparativo(){
   const C = TEXTOS.comparativo;
   let h = `<section class="comp-intro"><h2>${esc(C.titulo)}</h2><p>${esc(C.texto)}</p>
-    <p class="advert">Son tres medidas distintas: no se suman ni se comparan cifra a cifra.</p></section>`;
+    <p class="advert">Son tres encuestas y cuatro grupos de gente medidos de forma distinta: no se suman ni se comparan cifra a cifra.</p></section>`;
   const ordenB = ['findex','geih_cuenta_propia','emicron','geih_patrones'];
   ordenB.forEach(id=>{
-    const F = fuente(id), D = F.data(), segs = D.segmentos, cols = rampa(segs.length, F.fam);
+    const F = fuente(id), D = F.data(), segs = D.segmentos, cols = rampa(segs.length, 'blue');
     const chica = id==='geih_patrones';
-    h += `<section class="banda ${chica?'chica':''}" aria-labelledby="b-${id}"><div class="banda-h"><h3 id="b-${id}">${esc(F.cita)}${id.startsWith('geih')?(id==='geih_patrones'?' · patrones':' · cuenta propia'):''}</h3>
-      <span class="meta">100 % = <b>${cuantos(D.universo.poblacion_adulta||D.universo.abs_total||D.universo.abs,F.totLargo)}</b> · Mide: ${esc(F.mide.toLowerCase())} · Verbo: «${esc(F.verbo)}»</span></div>
+    h += `<section class="banda ${chica?'chica':''}" aria-labelledby="b-${id}"><div class="banda-h"><h3 id="b-${id}">${esc(F.tab)} <small>${esc(F.cita)}</small></h3>
+      <span class="meta">Toda la barra = <b>${cuantos(D.universo.poblacion_adulta||D.universo.abs_total||D.universo.abs,F.totLargo)}</b> · ${esc(F.cuentaTxt)}</span></div>
       ${(()=>{ const fu=D.fuera?(D.fuera.pct_adultos!=null?D.fuera.pct_adultos:D.fuera.pct_total):0; const pt=s=>s.pct_adultos!=null?s.pct_adultos:(s.pct_total!=null?s.pct_total:s.pct);
         return `<div class="bbar">${D.fuera?`<span class="bfuera" style="flex:${fu} 1 0" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} · ${pc(fu)} ${F.totTxt}`)}"></span>`:''}${segs.map((s,i)=>`<button data-ir-fuente="${id}" data-ir="${i}" style="flex:${pt(s)} 1 0;background:${cols[i]}" aria-label="${esc(`${s.nombre}: ${legible(s.abs).num} ${F.unidad}, ${pc(pt(s))} ${F.totTxt}. Abrir ficha`)}" data-tip="${esc(tipSeg(F,s)+'<br><span class=tl>Clic para abrir su ficha</span>')}"></button>`).join('')}</div>
-      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>No se miden</b>${legible(D.fuera.abs).num} · ${pc(fu)}</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(s.nombre)}</b>${legible(s.abs).num} · ${pc(pt(s))}</div>`).join('')}</div>`; })()}
+      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>Quedan por fuera</b>${legible(D.fuera.abs).num} · ${pc(fu)}</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(s.nombre)}</b>${legible(s.abs).num} · ${pc(pt(s))}</div>`).join('')}</div>`; })()}
       <p class="pf">${esc(C.por_fuente[id]||'')}</p></section>`;
   });
-  h += `<section class="repite"><h3>Lo que se repite en las tres</h3><p>Lectura de las cifras. Cada mini gráfico va de su segmento más light (izquierda) al más heavy (derecha), en su propia escala de 0 a 100 %; no se comparan barras entre encuestas. Solo incluye a quienes entran en los segmentos. Es una tendencia general: no todos los segmentos la siguen de forma pareja.</p>`;
+  h += `<section class="repite"><h3>Lo que se repite en las cuatro miradas</h3><p>Lectura de las cifras. Cada mini gráfico va de su grupo más light (izquierda) al más heavy (derecha), en su propia escala de 0 a 100; no se comparan barras entre encuestas. Solo incluye a quienes entran en la barra. Es una tendencia general: no todos los grupos la siguen de forma pareja.</p>`;
   REPITE.forEach(r=>{
-    h += `<div class="rp"><h4>${esc(r.t)}</h4><div class="rp-grid">${r.items.map(it=>miniComp(it)).join('')}</div></div>`;
+    h += `<div class="rp"><h4>${esc(r.t)}</h4>${r.nota?`<p class="rp-nota">${esc(r.nota)}</p>`:''}<div class="rp-grid">${r.items.map(it=>miniComp(it)).join('')}</div></div>`;
   });
   h += `</section>`;
   return h;
 }
+function esDato(v){ return pc(v); }
 function miniComp(it){
-  const F = fuente(it.f), D = F.data(), segs = D.segmentos, cols = rampa(segs.length, F.fam);
-  const titulo = F.id==='geih_cuenta_propia'?'GEIH · cuenta propia':F.id==='geih_patrones'?'GEIH · patrones':F.tab;
+  const F = fuente(it.f), D = F.data(), segs = D.segmentos, cols = rampa(segs.length, 'blue');
+  const titulo = F.tab;
   if(it.na) return `<div class="mini"><h5>${esc(titulo)}</h5><p class="na">${esc(it.na)}</p></div>`;
   const vals = segs.map(s=> it.med!=null ? (s.medianas[it.med]||{}).v : (s.valores.find(v=>v.t===it.v)||{}).v);
   const esEdad = it.med!=null, max = esEdad? Math.max(...vals) : 100;
-  const fmt = x=> esEdad? dec(x,0) : pc(x);
+  const fmt = x=> esEdad? dec(x,0) : deCada10(x);
   return `<div class="mini"><h5>${esc(titulo)}</h5><p class="mv">${esc(it.l)}</p>
-    <div class="mbars" aria-hidden="true">${vals.map((v,i)=>`<span style="height:${(v/max)*100}%;background:${cols[i]}" data-tip="${esc(`<b>${esc(segs[i].nombre)}</b><br>${esc(it.l)}: ${fmt(v)}`)}"></span>`).join('')}</div>
+    <div class="mbars" aria-hidden="true">${vals.map((v,i)=>`<span style="height:${(v/max)*100}%;background:${cols[i]}" data-tip="${esc(`<b>${esc(segs[i].nombre)}</b><br>${esc(it.l)}: ${esDato(v)}`)}"></span>`).join('')}</div>
     <div class="mends"><span>${esc(segs[0].nombre)} <b>${fmt(vals[0])}</b></span><span style="text-align:right">${esc(segs[segs.length-1].nombre)} <b>${fmt(vals[vals.length-1])}</b></span></div>
     <span class="sr">${segs.map((s,i)=>`${s.nombre}: ${fmt(vals[i])}`).join('; ')}</span></div>`;
 }
@@ -778,8 +954,9 @@ function render(foco){
   if(foco) foco();
 }
 function pie(){
-  $('#pie').innerHTML = `<p><b>Fuentes:</b> <a href="https://microdata.worldbank.org/catalog/7885" target="_blank" rel="noopener">Banco Mundial, Global Findex 2025</a> · <a href="https://microdatos.dane.gov.co/index.php/catalog/900" target="_blank" rel="noopener">DANE, Gran Encuesta Integrada de Hogares, octubre 2026</a> · <a href="https://microdatos.dane.gov.co/index.php/catalog/914" target="_blank" rel="noopener">DANE, Encuesta de Micronegocios 2025</a>.</p>
-  <p>Cálculos propios con los microdatos y los factores de expansión de cada encuesta. Los retratos y los nombres de trabajo son una lectura de las cifras, no una definición oficial. Las cifras en número están redondeadas; el dato exacto aparece al pasar el cursor.</p>`;
+  const G = (TEXTOS.pagina||{}).glosario;
+  $('#pie').innerHTML = (G?`<details class="glosario"><summary>Glosario: qué significa cada término</summary><dl>${Object.entries(G).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></details>`:'') + `<p><b>Fuentes:</b> <a href="https://microdata.worldbank.org/catalog/7885" target="_blank" rel="noopener">Banco Mundial, Global Findex 2025</a> · <a href="https://microdatos.dane.gov.co/index.php/catalog/900" target="_blank" rel="noopener">DANE, Gran Encuesta Integrada de Hogares, octubre 2026</a> · <a href="https://microdatos.dane.gov.co/index.php/catalog/914" target="_blank" rel="noopener">DANE, Encuesta de Micronegocios 2025</a>.</p>
+  <p>Cálculos propios con los microdatos y los factores de expansión de cada encuesta. Los retratos y los apodos son una lectura de las cifras, no una definición oficial. Las cifras en número están redondeadas; el dato exacto aparece al pasar el cursor.</p>`;
 }
 function selSeg(i, opts){
   const F = fuente(estado.tab); const N = F.data().segmentos.length;
