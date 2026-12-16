@@ -82,7 +82,7 @@ def findex(ruta):
         {"id": "plata", "nombre": "Qué hace con la plata", "cuenta": "Cada cuánto mueve su cuenta y qué hace desde el celular o con tarjeta."},
         {"id": "ahorro", "nombre": "Cómo ahorra y se endeuda", "cuenta": "Dónde ahorró y a quién le pidió prestado en el último año."},
         {"id": "golpe", "nombre": "Qué tan resistente es a un golpe", "cuenta": "De dónde sacaría plata en una emergencia, qué tanto aguantaría y qué le preocupa."},
-        {"id": "confianza", "nombre": "Confianza y seguridad", "cuenta": "Estafas, claves en el celular y autonomía para usar la cuenta."},
+        {"id": "confianza", "nombre": "Confianza y seguridad", "cuenta": "Estafas y claves en el celular."},
     ]
     I = []
     I += [{"cat": "quien", "t": "Mujer", "f": y("female")}]
@@ -135,7 +135,7 @@ def findex(ruta):
     I += [{"cat": "confianza", "t": "Recibió mensajes o llamadas de estafa", "f": y("con21")},
           {"cat": "confianza", "t": "Le mandó plata a un estafador", "f": y("con22")},
           {"cat": "confianza", "t": "Tiene clave en el celular", "f": y("con18")},
-          {"cat": "confianza", "t": "Usa su cuenta sin ayuda", "f": y("fin11_2")}]
+          ]
     med = [("Edad mediana", lambda d: wmed(d.age, d[W]))]
     res = armar(u, W, "seg", ["Light", "Frecuente de rutina", "Ocasional resolutivo", "Heavy"], cats, I, med, abs_fn)
     res["universo"]["pct_adultos"] = round(100 * share_univ, 1)
@@ -208,8 +208,9 @@ def geih():
     I += dist("vida", "Dónde trabaja", None, [("En su vivienda", lambda x: x.P6880 == 1), ("Local fijo u oficina", lambda x: x.P6880 == 7), ("En la calle, kiosco o vehículo", lambda x: x.P6880.isin([3, 4, 6])), ("Puerta a puerta u otras viviendas", lambda x: x.P6880.isin([2, 5])), ("Campo, obra o mina", lambda x: x.P6880.isin([8, 9, 10]))])
     I += [{"cat": "vida", "t": "Trabaja solo", "f": lambda x: x.P3069 == 1},
           {"cat": "vida", "t": "Tiene empleados o ayudantes", "f": lambda x: x.P1800 == 1},
-          {"cat": "vida", "t": "Su negocio tiene RUT", "f": lambda x: x.P3045S2 == 1},
-          {"cat": "vida", "t": "Su negocio está en Cámara de Comercio", "f": lambda x: x.P3045S1 == 1},
+          {"cat": "vida", "t": "Su negocio tiene RUT", "f": lambda x: x.P3562 == 1},
+          {"cat": "vida", "t": "Lleva contabilidad", "f": lambda x: x.P6775 == 1},
+          {"cat": "vida", "t": "Su negocio está en Cámara de Comercio", "f": lambda x: x.P3067 == 1},
           {"cat": "vida", "t": "Cotiza a pensión", "f": lambda x: x.P6920 == 1},
           {"cat": "vida", "t": "Salud por régimen contributivo", "f": lambda x: x.P6100 == 1}]
     I += [{"cat": "otros", "t": "Recibió plata de otros hogares en Colombia", "f": lambda x: x.P7510S1 == 1},
@@ -226,9 +227,14 @@ def geih():
     out = {}
     for nombre, cod in [("cuenta_propia", 4), ("patrones", 5)]:
         x = d[d.P6430 == cod]
-        I2 = [i for i in I if i["cat"] != "vida" or not i.get("grupo") == "Posición"]
+        I2 = [i for i in I if i.get("grupo") != "Posición"]
+        if cod == 4:  # RUT, Cámara y contabilidad solo se preguntan a quien declara tener un negocio (10 % de cuenta propia)
+            I2 = [i for i in I2 if i["t"] not in ("Su negocio tiene RUT", "Su negocio está en Cámara de Comercio", "Lleva contabilidad")]
+        else:  # constantes por definición en patrones
+            I2 = [i for i in I2 if i["t"] not in ("Trabaja solo", "Tiene empleados o ayudantes")]
         out[nombre] = armar(x, W, "seg", orden, cats, I2, med, lambda sw: round(sw))
     out["filtro"] = {k: round(v) for k, v in filtro.items()}
+    out["patrones"]["nota_registro"] = "RUT, Cámara de Comercio y contabilidad solo se preguntan a quien declara tener un negocio (83 % de los patrones); el porcentaje es sobre todos los patrones del segmento."
     return out
 
 # ---------------------------------------------------------------- EMICRON

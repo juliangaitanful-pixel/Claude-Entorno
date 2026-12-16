@@ -44,7 +44,7 @@
    {
     "id": "confianza",
     "nombre": "Confianza y seguridad",
-    "cuenta": "Estafas, claves en el celular y autonomía para usar la cuenta."
+    "cuenta": "Estafas y claves en el celular."
    }
   ],
   "segmentos": [
@@ -580,14 +580,6 @@
       "t": "Tiene clave en el celular",
       "v": 60.5,
       "ref": 70.8,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "confianza",
-      "t": "Usa su cuenta sin ayuda",
-      "v": 0.0,
-      "ref": 0.0,
       "grupo": null,
       "def": false
      }
@@ -1178,14 +1170,6 @@
       "ref": 70.8,
       "grupo": null,
       "def": false
-     },
-     {
-      "cat": "confianza",
-      "t": "Usa su cuenta sin ayuda",
-      "v": 0.0,
-      "ref": 0.0,
-      "grupo": null,
-      "def": false
      }
     ],
     "distingue": [
@@ -1772,14 +1756,6 @@
       "t": "Tiene clave en el celular",
       "v": 90.1,
       "ref": 70.8,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "confianza",
-      "t": "Usa su cuenta sin ayuda",
-      "v": 0.0,
-      "ref": 0.0,
       "grupo": null,
       "def": false
      }
@@ -2370,14 +2346,6 @@
       "ref": 70.8,
       "grupo": null,
       "def": false
-     },
-     {
-      "cat": "confianza",
-      "t": "Usa su cuenta sin ayuda",
-      "v": 0.0,
-      "ref": 0.0,
-      "grupo": null,
-      "def": false
      }
     ],
     "distingue": [
@@ -2810,22 +2778,6 @@
        "t": "Tiene empleados o ayudantes",
        "v": 6.6,
        "ref": 6.7,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
        "grupo": null,
        "def": false
       },
@@ -3350,22 +3302,6 @@
       },
       {
        "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 3.5,
        "ref": 15.0,
@@ -3880,22 +3816,6 @@
        "t": "Tiene empleados o ayudantes",
        "v": 6.9,
        "ref": 6.7,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
        "grupo": null,
        "def": false
       },
@@ -4420,22 +4340,6 @@
       },
       {
        "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 21.5,
        "ref": 15.0,
@@ -4955,22 +4859,6 @@
       },
       {
        "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Cotiza a pensión",
        "v": 34.6,
        "ref": 15.0,
@@ -5485,22 +5373,6 @@
        "t": "Tiene empleados o ayudantes",
        "v": 8.0,
        "ref": 6.7,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
        "grupo": null,
        "def": false
       },
@@ -6067,33 +5939,25 @@
       },
       {
        "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 100.0,
-       "ref": 100.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 12.2,
+       "ref": 26.5,
+       "grupo": null,
+       "def": false
+      },
+      {
+       "cat": "vida",
+       "t": "Lleva contabilidad",
+       "v": 17.0,
+       "ref": 39.4,
        "grupo": null,
        "def": false
       },
       {
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 26.4,
+       "ref": 50.5,
        "grupo": null,
        "def": false
       },
@@ -6242,6 +6106,13 @@
        "cat": "quien"
       },
       {
+       "t": "Su negocio está en Cámara de Comercio",
+       "v": 26.4,
+       "ref": 50.5,
+       "dif": -24.1,
+       "cat": "vida"
+      },
+      {
        "t": "35 a 54",
        "v": 27.4,
        "ref": 50.0,
@@ -6256,17 +6127,10 @@
        "cat": "quien"
       },
       {
-       "t": "Vive en zona rural (resto)",
-       "v": 38.4,
-       "ref": 17.0,
-       "dif": 21.4,
-       "cat": "donde"
-      },
-      {
-       "t": "Cotiza a pensión",
-       "v": 10.3,
-       "ref": 31.3,
-       "dif": -21.0,
+       "t": "Lleva contabilidad",
+       "v": 17.0,
+       "ref": 39.4,
+       "dif": -22.4,
        "cat": "vida"
       }
      ],
@@ -6602,33 +6466,25 @@
       },
       {
        "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 100.0,
-       "ref": 100.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 25.1,
+       "ref": 26.5,
+       "grupo": null,
+       "def": false
+      },
+      {
+       "cat": "vida",
+       "t": "Lleva contabilidad",
+       "v": 11.0,
+       "ref": 39.4,
        "grupo": null,
        "def": false
       },
       {
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 22.5,
+       "ref": 50.5,
        "grupo": null,
        "def": false
       },
@@ -6770,6 +6626,20 @@
        "cat": "vida"
       },
       {
+       "t": "Lleva contabilidad",
+       "v": 11.0,
+       "ref": 39.4,
+       "dif": -28.4,
+       "cat": "vida"
+      },
+      {
+       "t": "Su negocio está en Cámara de Comercio",
+       "v": 22.5,
+       "ref": 50.5,
+       "dif": -28.0,
+       "cat": "vida"
+      },
+      {
        "t": "Cotiza a pensión",
        "v": 7.1,
        "ref": 31.3,
@@ -6789,20 +6659,6 @@
        "ref": 23.4,
        "dif": -21.7,
        "cat": "quien"
-      },
-      {
-       "t": "Estrato 4 o más",
-       "v": 0.0,
-       "ref": 19.4,
-       "dif": -19.4,
-       "cat": "donde"
-      },
-      {
-       "t": "Estrato 1",
-       "v": 36.3,
-       "ref": 18.9,
-       "dif": 17.4,
-       "cat": "donde"
       }
      ],
      "medianas": [
@@ -7137,33 +6993,25 @@
       },
       {
        "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 100.0,
-       "ref": 100.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 26.8,
+       "ref": 26.5,
+       "grupo": null,
+       "def": false
+      },
+      {
+       "cat": "vida",
+       "t": "Lleva contabilidad",
+       "v": 43.6,
+       "ref": 39.4,
        "grupo": null,
        "def": false
       },
       {
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 59.3,
+       "ref": 50.5,
        "grupo": null,
        "def": false
       },
@@ -7672,33 +7520,25 @@
       },
       {
        "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 100.0,
-       "ref": 100.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 28.2,
+       "ref": 26.5,
+       "grupo": null,
+       "def": false
+      },
+      {
+       "cat": "vida",
+       "t": "Lleva contabilidad",
+       "v": 42.1,
+       "ref": 39.4,
        "grupo": null,
        "def": false
       },
       {
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 52.0,
+       "ref": 50.5,
        "grupo": null,
        "def": false
       },
@@ -8207,33 +8047,25 @@
       },
       {
        "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 100.0,
-       "ref": 100.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 34.8,
+       "ref": 26.5,
+       "grupo": null,
+       "def": false
+      },
+      {
+       "cat": "vida",
+       "t": "Lleva contabilidad",
+       "v": 50.4,
+       "ref": 39.4,
        "grupo": null,
        "def": false
       },
       {
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 70.7,
+       "ref": 50.5,
        "grupo": null,
        "def": false
       },
@@ -8375,6 +8207,13 @@
        "cat": "donde"
       },
       {
+       "t": "Su negocio está en Cámara de Comercio",
+       "v": 70.7,
+       "ref": 50.5,
+       "dif": 20.2,
+       "cat": "vida"
+      },
+      {
        "t": "Salud por régimen contributivo",
        "v": 74.0,
        "ref": 53.8,
@@ -8396,18 +8235,11 @@
        "cat": "vivienda"
       },
       {
-       "t": "Estrato 3",
-       "v": 15.4,
-       "ref": 26.1,
-       "dif": -10.7,
-       "cat": "donde"
-      },
-      {
-       "t": "Recibe arriendos",
-       "v": 17.6,
-       "ref": 7.5,
-       "dif": 10.1,
-       "cat": "otros"
+       "t": "Lleva contabilidad",
+       "v": 50.4,
+       "ref": 39.4,
+       "dif": 11.0,
+       "cat": "vida"
       }
      ],
      "medianas": [
@@ -8742,33 +8574,25 @@
       },
       {
        "cat": "vida",
-       "t": "Trabaja solo",
-       "v": 0.0,
-       "ref": 0.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
-       "t": "Tiene empleados o ayudantes",
-       "v": 100.0,
-       "ref": 100.0,
-       "grupo": null,
-       "def": false
-      },
-      {
-       "cat": "vida",
        "t": "Su negocio tiene RUT",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 21.7,
+       "ref": 26.5,
+       "grupo": null,
+       "def": false
+      },
+      {
+       "cat": "vida",
+       "t": "Lleva contabilidad",
+       "v": 57.3,
+       "ref": 39.4,
        "grupo": null,
        "def": false
       },
       {
        "cat": "vida",
        "t": "Su negocio está en Cámara de Comercio",
-       "v": 0.0,
-       "ref": 0.0,
+       "v": 54.8,
+       "ref": 50.5,
        "grupo": null,
        "def": false
       },
@@ -8903,6 +8727,13 @@
      ],
      "distingue": [
       {
+       "t": "Lleva contabilidad",
+       "v": 57.3,
+       "ref": 39.4,
+       "dif": 17.9,
+       "cat": "vida"
+      },
+      {
        "t": "Universitaria o posgrado",
        "v": 40.0,
        "ref": 23.4,
@@ -8936,13 +8767,6 @@
        "ref": 19.4,
        "dif": 11.3,
        "cat": "donde"
-      },
-      {
-       "t": "55 o más",
-       "v": 23.9,
-       "ref": 35.0,
-       "dif": -11.1,
-       "cat": "quien"
       }
      ],
      "medianas": [
@@ -8986,7 +8810,8 @@
       "v": 3.0
      }
     ]
-   }
+   },
+   "nota_registro": "RUT, Cámara de Comercio y contabilidad solo se preguntan a quien declara tener un negocio (83 % de los patrones); el porcentaje es sobre todos los patrones del segmento."
   },
   "filtro": {
    "total": 10327918,
