@@ -1,604 +1,604 @@
 {
-  "pagina": {
-    "titulo": "Del light al heavy: quién usa servicios financieros digitales en Colombia",
-    "bajada": "Tres encuestas públicas permiten ordenar a personas y negocios desde quien usa poco los servicios financieros (light) hasta quien los usa para casi todo (heavy). Cada encuesta mira a gente distinta, por eso se muestran por separado.",
-    "como_leer": "Elija una pestaña. La barra va del grupo más light (izquierda) al más heavy (derecha), y el ancho de cada tramo dice qué tan grande es el grupo. Quien no usa nada aparece aparte, en gris. Haga clic en un tramo para ver quién es: primero una descripción en pocas frases, luego en qué se diferencia de los demás y al final el detalle por temas. Las descripciones son nuestra lectura de las cifras de cada encuesta.",
-    "que_es_light_heavy": "Light es quien usa poco los servicios financieros: los tiene, pero casi no los aprovecha. Heavy es quien los usa para casi todo en su día a día. Quien no tiene nada no es light: queda por fuera de la barra y se muestra aparte, en gris.",
-    "como_leer_distingue": "Cada fila compara a este grupo con el promedio de todos los de la pestaña. El punto es este grupo y la raya es el promedio: si el punto está a la derecha de la raya, el grupo lo tiene o lo hace más que el promedio; a la izquierda, menos. Mientras más larga la línea entre los dos, más distinto es el grupo en ese rasgo. La escala va de 0 a 100 de cada 100.",
-    "glosario": {
-      "Mediana": "El valor del medio: la mitad está por encima y la mitad por debajo. Aquí lo llamamos «lo típico».",
-      "Régimen contributivo (salud)": "La salud que se paga con aportes propios o del empleador, a diferencia de la subsidiada por el Estado.",
-      "Cotiza a pensión": "Aporta para su jubilación.",
-      "CDT": "Ahorro a plazo fijo en un banco.",
-      "Crédito de libre inversión": "Préstamo personal del banco, para lo que la persona quiera.",
-      "RUT": "Registro ante la DIAN para pagar impuestos.",
-      "Cámara de Comercio": "Donde se registran oficialmente los negocios.",
-      "Billetera": "Cuenta de plata en el celular, como Nequi o Daviplata.",
-      "Banca por internet": "Manejar la cuenta del banco desde la app o la página web.",
-      "Remesas digitales": "Plata enviada o recibida por app o internet, por ejemplo desde otro país.",
-      "Zona rural (resto)": "Fuera de los cascos urbanos de los municipios.",
-      "Estudios superiores (terciaria)": "Técnica, tecnológica o universitaria.",
-      "Fuerza laboral": "Quien trabaja o está buscando trabajo.",
-      "Gota a gota": "Préstamo informal que se paga a diario, por fuera de los bancos.",
-      "Hogares de ingresos bajos, medios y altos": "Bajos: los 4 de cada 10 hogares más pobres del país; medios: los 4 siguientes; altos: los 2 de cada 10 más ricos."
-    }
-  },
-  "comparativo": {
-    "titulo": "Tres encuestas, cuatro miradas: se ven lado a lado, no se suman",
-    "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La GEIH se divide en dos: trabajadores independientes y dueños de negocios con empleados, ordenados por los productos financieros que hay en su casa. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre encuestas. En las cuatro, la barra solo incluye a quien usa algo, aunque sea poco: el light es quien usa poco, no quien no usa nada.",
-    "por_fuente": {
-      "findex": "De cada 10 adultos, 4 tienen cuenta en el banco y entran en la barra; los otros 6 quedan por fuera. Entre quienes tienen cuenta, la mitad es light (unos 8 millones) y casi 1 de cada 4 es heavy (unos 3,6 millones).",
-      "geih_cuenta_propia": "De cada 10 independientes, 8 tienen algún producto financiero en su casa y entran en la barra. Entre ellos, el light (solo billetera) es el grupo más grande, casi 4 de cada 10 (casi 3 millones); el heavy (crédito + billetera) es menos de 1 de cada 10 (unos 687.000).",
-      "geih_patrones": "Casi todos los dueños con empleados tienen algún producto en su casa. Entre ellos, el light (solo billetera) y el heavy (crédito + billetera) pesan casi lo mismo, cerca de 1 de cada 6 cada uno (unos 92.000 y 85.000); el grupo más grande es el del medio, banco + billetera. La GEIH tiene 691 encuestas de dueños con empleados, 656 de ellos con algún producto: con tan pocas, las cifras son aproximadas.",
-      "emicron": "De cada 4 micronegocios de las grandes ciudades, 3 usan algo digital y entran en la barra. Entre ellos, 8 de cada 10 son light (unos 1,4 millones) y apenas 4 de cada 100 son heavy (unos 69.000)."
-    }
-  },
-  "fuentes": {
-    "findex": {
-      "titulo": "Global Findex 2025: quién usa su cuenta, y cada cuánto",
-      "pregunta_que_responde": "Entre los adultos que tienen cuenta en una entidad financiera, ¿quién la mueve cada semana, quién la usa para varias cosas desde el celular o con tarjeta, y cómo es cada grupo?",
-      "que_es": "Encuesta del Banco Mundial sobre cómo los adultos ahorran, se endeudan, pagan y enfrentan emergencias. En Colombia son 1.000 entrevistas a personas de 15 años o más. Microdatos: https://microdata.worldbank.org/catalog/7885",
-      "a_quien_mide": "A los adultos con cuenta en una entidad financiera: 38,6 % de los adultos, unos 16 millones de personas (366 entrevistas). El 61,4 % restante, unos 25,5 millones, no tiene esa cuenta y no responde las preguntas de frecuencia, así que no entra en los segmentos.",
-      "como_se_ordena": "Con dos ejes. Frecuencia: si saca o envía plata de su cuenta cada semana o no. Amplitud: cuántas de seis funciones digitales usa (consultar el saldo, pagar facturas, comprar en línea, pagar en tienda con celular o tarjeta, pedir un crédito por el celular, enviar o recibir remesas digitales); amplia es tres o más. Light: ni semanal ni amplia. Frecuente de rutina: semanal pero no amplia. Ocasional resolutivo: amplia pero no semanal. Heavy: semanal y amplia. Es la única de las tres encuestas que mide uso y frecuencia de la persona.",
-      "limites": [
-        "Muestra pequeña: 37 entrevistas en Frecuente de rutina, 60 en Ocasional resolutivo y 75 en Heavy. Las cifras de esos grupos son aproximadas y las diferencias de pocos puntos no son concluyentes.",
-        "No pregunta cada cuánto se usan billeteras como Nequi o Daviplata: quien solo tiene billetera y no cuenta en entidad financiera queda fuera del universo.",
-        "Es lo que la persona declara, no un registro de transacciones.",
-        "La zona rural es la que define el Findex, que no coincide con la del DANE.",
-        "El número de personas se calcula con la población de 15 años o más que trae la base (2023, Indicadores del Desarrollo Mundial), no con la de 2025."
-      ],
-      "titular_hallazgo": "Casi 1 de cada 10 adultos del país es heavy: usa su cuenta cada semana y hace de todo desde el celular. Son unos 3,6 millones de personas.",
-      "descripcion": {
-        "que_es": "El Global Findex es la encuesta del Banco Mundial sobre cómo la gente de muchos países ahorra, pide prestado, hace pagos y enfrenta emergencias. En la versión 2025 se entrevistó en Colombia a 1.000 personas de 15 años o más, con una muestra pensada para representar a todos los adultos del país. Los microdatos son públicos: https://microdata.worldbank.org/catalog/7885",
-        "que_mide": "Mide lo que cada persona dice que hace con su plata: si tiene cuenta en una entidad financiera o billetera, cada cuánto saca o envía plata, qué hace desde el celular o con tarjeta, dónde ahorra, a quién le pide prestado y qué tanto aguantaría una emergencia. Es la única de las tres encuestas que mide cada cuánto usa la persona sus servicios financieros.",
-        "como_lo_mide": "Los segmentos salen de dos preguntas. La primera: si saca o envía plata de su cuenta cada semana o con menos frecuencia. La segunda: cuántas de estas seis cosas hace: consultar el saldo por celular o internet, pagar facturas por celular o computador, comprar en línea, pagar en una tienda con el celular o con tarjeta, pedir un crédito por el celular y enviar o recibir remesas digitales (tres o más cuenta como uso amplio). La pregunta de frecuencia solo se le hizo a quien tiene cuenta en una entidad financiera: 366 entrevistas, que con los factores de expansión de la encuesta representan a unos 16 millones de adultos (38,6 %).",
-        "por_que_confiar": "Es la referencia internacional sobre inclusión financiera: usa las mismas preguntas en todos los países y su muestra representa a los adultos de Colombia. Su límite es el tamaño: los segmentos tienen entre 37 y 194 entrevistas, así que sus cifras son aproximadas y las diferencias de pocos puntos no son concluyentes. Además, es lo que la persona declara, no un registro de su app, y no pregunta cada cuánto usa billeteras como Nequi o Daviplata."
-      },
-      "fuera": "Quedan por fuera unos 25,5 millones de adultos (61,4 %) que no tienen cuenta en una entidad financiera: la encuesta no les pregunta cada cuánto la usan.",
-      "nombre_corto": "Personas con cuenta",
-      "en_una_frase": {
-        "light": "Tiene cuenta en el banco pero casi no la usa: no mueve plata cada semana y hace poco o nada desde el celular.",
-        "heavy": "Usa su cuenta todas las semanas y desde el celular hace de todo: paga, compra, revisa el saldo y ahorra.",
-        "por_que_ese_orden": "Se ordena por cuánto usa la persona su cuenta: cada cuánto mueve plata y cuántas cosas hace desde el celular o con tarjeta. Los dos grupos del medio cumplen solo una de las dos: uno mueve plata cada semana pero hace poco más; el otro hace muchas cosas, pero no cada semana."
-      }
-    },
-    "geih_cuenta_propia": {
-      "titulo": "GEIH: los trabajadores por cuenta propia y los productos financieros de su hogar",
-      "pregunta_que_responde": "Entre quienes trabajan por su cuenta con un negocio en rango de micro o pequeña empresa, ¿qué productos financieros hay en su hogar y cómo cambia el perfil de quien no tiene ninguno a quien tiene crédito y billetera?",
-      "que_es": "Gran Encuesta Integrada de Hogares del DANE, octubre de 2026: la encuesta oficial de empleo del país. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/900",
-      "a_quien_mide": "A 9,7 millones de trabajadores por cuenta propia cuyo negocio está en el rango de micro o pequeña empresa del Decreto 957 de 2019 (se excluyen unas 49.000 personas sin dato de ingresos). El espectro incluye a los 7,9 millones (80,8 %; 10.397 encuestas) que tienen en el hogar al menos un producto financiero.",
-      "como_se_ordena": "Solo entran quienes tienen en el hogar al menos un producto financiero. El light es Solo billetera: el único producto es una billetera como Nequi o Daviplata. El heavy es Crédito + billetera: hay algún crédito (o un CDT) y además billetera. En medio quedan Solo banco tradicional (cuenta de ahorros o corriente), Banco + billetera y Crédito sin billetera. Es una lectura de cuántos y qué productos tiene el hogar, no de cuánto los usa.",
-      "limites": [
-        "Los productos son del hogar, no de la persona: alguien de la casa usa el producto, no necesariamente el trabajador.",
-        "Mide tenencia, no uso ni frecuencia: tener billetera no dice cada cuánto se usa.",
-        "No tiene preguntas de celular ni de internet.",
-        "Las ventas solo se preguntan a quien dice tener un negocio; para los demás, el filtro de tamaño usa la ganancia.",
-        "Los segmentos de crédito incluyen hogares con CDT, que es un producto de ahorro.",
-        "El paso de Banco + billetera a Crédito sin billetera es una decisión de orden: no hay una escala única de más a menos digital."
-      ],
-      "titular_hallazgo": "Para casi 3 millones de independientes, la billetera es el único producto financiero de la casa: es el grupo más grande.",
-      "descripcion": {
-        "que_es": "La Gran Encuesta Integrada de Hogares (GEIH) es la encuesta del DANE con la que el país calcula cada mes el desempleo y la informalidad. Visita hogares en ciudades, pueblos y zonas rurales de todo el país. Aquí se usa la ronda de octubre de 2026: https://microdatos.dane.gov.co/index.php/catalog/900",
-        "que_mide": "Mide cómo trabaja la gente: en qué sector, dónde, cuántas horas, cuánto gana y si cotiza a salud y pensión, además de cómo es su hogar y su vivienda. También pregunta, para todo el hogar, qué productos financieros usa alguno de sus miembros. No pregunta por celular ni por internet.",
-        "como_lo_mide": "Un trabajador por cuenta propia es quien trabaja para sí mismo, en su propio negocio u oficio, sin patrón y sin pagarle a empleados (puede tener ayudantes sin pago, como un familiar). Solo entra quien tiene un negocio en rango de micro o pequeña empresa: sus ventas del año (o, si no declara un negocio, su ganancia) están por debajo del tope que fija el Decreto 957 de 2019 para su sector. Así quedan 9,7 millones de personas (12.231 encuestas), de las cuales 7,9 millones tienen algún producto financiero en el hogar; se dejan por fuera unas 49.000 sin dato de ingresos. Los segmentos salen de una sola pregunta del hogar: «¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?» (cuenta de ahorros, cuenta corriente, CDT, crédito de vivienda, de vehículo o de libre inversión, tarjeta de crédito, billetera como Nequi o Daviplata). Quien no tiene ningún producto queda por fuera. Los demás quedan, de light a heavy, en Solo billetera, Solo banco tradicional, Banco + billetera, Crédito sin billetera o Crédito + billetera; los dos de crédito incluyen también a quien tiene CDT.",
-        "por_que_confiar": "Es la encuesta oficial de empleo del país, con una muestra grande en todo el territorio y factores de expansión del DANE. En cuenta propia cada segmento tiene entre 788 y 3.860 encuestas, así que las cifras son sólidas. Hay que leerla sabiendo que los productos son del hogar y no necesariamente de la persona, que dice si los tiene y no cuánto los usa, y que el orden de los segmentos (por ejemplo, poner Crédito sin billetera después de Banco + billetera) es una decisión de lectura, no una escala oficial."
-      },
-      "fuera": "Quedan por fuera unos 1,9 millones de trabajadores por cuenta propia (19,2 % del total) en cuyo hogar nadie usa ningún producto financiero: ni cuenta de banco, ni billetera, ni crédito. Como no usan nada, se muestran aparte y no entran en la barra.",
-      "nombre_corto": "Independientes",
-      "en_una_frase": {
-        "light": "Trabaja por su cuenta y en su casa el único producto financiero es una billetera como Nequi o Daviplata.",
-        "heavy": "Trabaja por su cuenta y en su casa hay de todo: billetera, cuenta de banco y algún crédito, como una tarjeta de crédito.",
-        "por_que_ese_orden": "Aquí no se mide cuánto se usa, sino qué productos financieros hay en la casa, de cualquier miembro del hogar y no necesariamente del trabajador. El orden va de menos a más vínculo con el sistema financiero (es nuestra lectura, no una escala oficial): una billetera se abre desde el celular con pocos requisitos; una cuenta de banco pide más trámites; un crédito exige que el banco confíe en uno. Por eso tener solo billetera es el vínculo más liviano, aunque se use mucho."
-      }
-    },
-    "geih_patrones": {
-      "titulo": "GEIH: los patrones de micro y pequeña empresa y los productos financieros de su hogar",
-      "pregunta_que_responde": "Entre quienes emplean a otros en un negocio en rango de micro o pequeña empresa, ¿qué productos financieros hay en su hogar y cómo es cada grupo?",
-      "que_es": "Gran Encuesta Integrada de Hogares del DANE, octubre de 2026: la encuesta oficial de empleo del país. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/900",
-      "a_quien_mide": "A unos 563.000 dueños de negocios con empleados (patrones), con negocio en rango de micro o pequeña empresa. La GEIH tiene 691 encuestas de ellos; 656 tienen algún producto financiero en su casa y forman la barra (unos 530.000). Se muestran aparte de los independientes.",
-      "como_se_ordena": "Igual que en cuenta propia: solo entran quienes tienen en el hogar al menos un producto financiero. Light es Solo billetera y heavy es Crédito + billetera (\"crédito\" incluye también CDT); en medio, Solo banco tradicional, Banco + billetera y Crédito sin billetera. Es tenencia, no uso.",
-      "limites": [
-        "Muestras pequeñas: entre 108 y 176 encuestas por segmento. Las cifras son aproximadas y las diferencias de pocos puntos no son concluyentes.",
-        "Los productos son del hogar, no de la persona, y se mide tenencia, no uso ni frecuencia.",
-        "No tiene preguntas de celular ni de internet.",
-        "Las ventas solo se preguntan a quien dice tener un negocio; para los demás, el filtro de tamaño usa la ganancia.",
-        "Los segmentos de crédito incluyen hogares con CDT, que es un producto de ahorro."
-      ],
-      "titular_hallazgo": "Entre los dueños con empleados manda el medio: lo más común es combinar banco y billetera, y el light y el heavy pesan casi lo mismo.",
-      "descripcion": {
-        "que_es": "La Gran Encuesta Integrada de Hogares (GEIH) es la encuesta del DANE con la que el país calcula cada mes el desempleo y la informalidad. Visita hogares en ciudades, pueblos y zonas rurales de todo el país. Aquí se usa la ronda de octubre de 2026: https://microdatos.dane.gov.co/index.php/catalog/900",
-        "que_mide": "Mide cómo trabaja la gente: en qué sector, dónde, cuántas horas, cuánto gana y si cotiza a salud y pensión, además de cómo es su hogar y su vivienda. También pregunta, para todo el hogar, qué productos financieros usa alguno de sus miembros. No pregunta por celular ni por internet.",
-        "como_lo_mide": "Un patrón o empleador es el dueño de un negocio que contrata y le paga al menos a un trabajador. Solo entra quien tiene un negocio en rango de micro o pequeña empresa: sus ventas del año (o, si no declara un negocio, su ganancia) están por debajo del tope que fija el Decreto 957 de 2019 para su sector. Así quedan unos 563.000 patrones, que en la encuesta son 691 entrevistas; de ellas, 656 son de patrones con algún producto financiero en el hogar (unos 530.000), y esas son las que forman la barra, que se muestran aparte de los trabajadores por cuenta propia. Los segmentos salen de una sola pregunta del hogar: «¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?» (cuenta de ahorros, cuenta corriente, CDT, crédito de vivienda, de vehículo o de libre inversión, tarjeta de crédito, billetera como Nequi o Daviplata). Quien no tiene ningún producto queda por fuera. Los demás quedan, de light a heavy, en Solo billetera, Solo banco tradicional, Banco + billetera, Crédito sin billetera o Crédito + billetera; los dos de crédito incluyen también a quien tiene CDT.",
-        "por_que_confiar": "Es la encuesta oficial de empleo del país, con factores de expansión del DANE, pero los patrones son pocos dentro de la muestra: cada segmento tiene entre 108 y 176 encuestas. Por eso estas cifras son aproximadas y sirven para ver tendencias, no diferencias finas. Los productos son del hogar, se mide tenencia y no uso, y RUT, Cámara de Comercio y contabilidad solo se le preguntan a quien declara tener un negocio, así que esos porcentajes son un piso."
-      },
-      "fuera": "Quedan por fuera unos 33.000 patrones (5,8 % del total) en cuyo hogar nadie usa productos financieros. Son apenas 35 encuestas, así que no se describen en detalle.",
-      "nombre_corto": "Dueños con empleados",
-      "en_una_frase": {
-        "light": "Tiene un negocio con empleados y en su casa el único producto financiero es una billetera como Nequi o Daviplata.",
-        "heavy": "Tiene un negocio con empleados y en su casa hay de todo: billetera, cuenta de banco y algún crédito.",
-        "por_que_ese_orden": "Aquí no se mide cuánto se usa, sino qué productos financieros hay en la casa, de cualquier miembro del hogar y no necesariamente del dueño. El orden va de menos a más vínculo con el sistema financiero (es nuestra lectura, no una escala oficial): una billetera se abre desde el celular con pocos requisitos; una cuenta de banco pide más trámites; un crédito exige que el banco confíe en uno. Por eso tener solo billetera es el vínculo más liviano, aunque se use mucho."
-      }
-    },
-    "emicron": {
-      "titulo": "EMICRON 2025: los micronegocios urbanos y sus usos financieros digitales",
-      "pregunta_que_responde": "¿Cuántos micronegocios de las grandes ciudades cobran, ahorran, se endeudan o venden por canales financieros digitales, y en qué se diferencian los que no usan ninguno de los que usan varios?",
-      "que_es": "Encuesta de Micronegocios del DANE, 2025: negocios de hasta 9 personas ocupadas y sus dueños. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/914",
-      "a_quien_mide": "A 2,4 millones de micronegocios de las 24 ciudades principales y sus áreas metropolitanas. El espectro incluye a los 1,8 millones (74,5 %; 33.042 encuestas) que tienen al menos un uso financiero digital. Describe el negocio y a su dueño(a).",
-      "como_se_ordena": "Solo entran los negocios con al menos uno de seis usos financieros digitales: acepta transferencias o pagos por internet, acepta tarjeta débito o crédito, usa banca por internet, ahorró en una entidad financiera, pidió crédito a un banco o cooperativa y vende por internet. El light es Digital básico (uno o dos usos), en medio está Digital intermedio (tres) y el heavy es Digital amplio (cuatro o más). Los que no tienen ninguno, solo efectivo, quedan por fuera.",
-      "limites": [
-        "Cuenta usos del negocio, no frecuencia ni montos: aceptar transferencias no dice qué parte de las ventas entra así.",
-        "Solo ciudades: no hay micronegocios rurales.",
-        "La base pública no trae el nivel educativo del dueño(a).",
-        "Digital básico reúne a 8 de cada 10 negocios digitales, por eso su perfil se parece mucho al promedio y sus rasgos distintivos pesan poco."
-      ],
-      "titular_hallazgo": "La mayoría de los micronegocios digitales se queda en lo básico, recibir transferencias; apenas 4 de cada 100 usan casi todo.",
-      "descripcion": {
-        "que_es": "La Encuesta de Micronegocios (EMICRON) es la encuesta del DANE sobre los negocios de hasta 9 personas ocupadas: tiendas, talleres, peluquerías, vendedores en la calle, transportadores y oficios similares. La versión 2025 cubre las 24 ciudades principales y sus áreas metropolitanas, con 53.624 encuestas que, con los factores de expansión, representan a 2,4 millones de micronegocios. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/914",
-        "que_mide": "Mide cómo funciona el negocio: dónde opera, en qué sector, cuánto vende y cuánto le deja, si está registrado, si usa celular, computador e internet, cómo le pagan los clientes y si ahorró o pidió prestado para el negocio. Del dueño(a) trae sexo y edad.",
-        "como_lo_mide": "Se cuentan seis usos financieros digitales del negocio: aceptar transferencias o pagos por internet, aceptar tarjeta débito o crédito, usar banca por internet, haber ahorrado en una entidad financiera, haber pedido crédito a un banco o cooperativa y vender por internet. Los que no tienen ninguno (solo efectivo) quedan por fuera. Los demás van de light a heavy: Digital básico (uno o dos usos), Digital intermedio (tres) y Digital amplio (cuatro o más).",
-        "por_que_confiar": "Es la fuente oficial sobre micronegocios y tiene una muestra muy grande: hasta el segmento más pequeño, Digital amplio, tiene 1.154 encuestas. Sus límites: solo cubre ciudades, no el campo; dice si el negocio usa cada canal, no cuánto ni cada cuánto; y la base pública no trae el nivel educativo del dueño(a)."
-      },
-      "fuera": "Quedan por fuera unos 622.000 micronegocios (25,5 % del total) que no tienen ninguno de los seis usos financieros digitales: cobran solo en efectivo, no usan banca por internet y no ahorran ni se endeudan con un banco.",
-      "nombre_corto": "Micronegocios",
-      "en_una_frase": {
-        "light": "Recibe pagos por transferencia y revisa su plata en la banca por internet, pero no recibe tarjeta ni ahorra o pide préstamos en el banco.",
-        "heavy": "Usa casi todo: recibe transferencias y tarjeta, ahorra y tiene crédito en el banco, y a menudo vende por internet.",
-        "por_que_ese_orden": "Se ordena por cuántos de seis usos financieros digitales tiene el negocio: de uno o dos (light) a cuatro o más (heavy). Ojo: aquí el light ya es bastante digital, a diferencia del light de las personas con cuenta."
-      }
-    }
-  },
-  "segmentos": {
-    "findex": {
-      "Light": {
-        "retrato": "Es el light de esta pestaña: unos 8 millones de personas que tienen cuenta en el banco pero casi no la usan. No mueven plata cada semana y, como mucho, revisan el saldo de vez en cuando. Suelen pasar de los 35 años, haber estudiado hasta el bachillerato y vivir más en el campo y en hogares de ingresos bajos que el resto de quienes tienen cuenta. La mayoría tiene celular inteligente, pero no lo usa para manejar su plata; cuando le falta, le pide a la familia o a los amigos.",
-        "claves": [
-          "Tiene billetera (Nequi, Daviplata u otra): 4 de cada 10; en el promedio, 6 de cada 10.",
-          "Ahorra poco: 1 de cada 7 guardó plata en billetera y 1 de cada 8 en el banco; en el promedio, 1 de cada 3.",
-          "Paga cada semana en la tienda con el celular o la tarjeta: casi nadie; en el promedio, 1 de cada 5."
-        ],
-        "dato_destacado": "Cuando le falta plata, acude a la familia: 4 de cada 10 lo harían en una emergencia.",
-        "resumen_categorias": {
-          "quien": "Hay algo más de hombres que de mujeres. Suelen pasar de los 35 años y haber estudiado hasta el bachillerato. 1 de cada 3 vive en un hogar de ingresos bajos; entre todos los que tienen cuenta, es 1 de cada 4.",
-          "donde": "4 de cada 10 viven en el campo, más que el resto de quienes tienen cuenta (1 de cada 3).",
-          "vida": "Es el grupo que menos trabaja o busca trabajo, aunque son 7 de cada 10. Menos de la mitad recibió un sueldo en el último año.",
-          "conexion": "3 de cada 4 tienen celular inteligente y lo usan sobre todo para redes sociales; menos de la mitad lee noticias por internet.",
-          "productos": "La mayoría tiene tarjeta débito, pero apenas 4 de cada 10 tienen billetera y pocos tienen tarjeta de crédito.",
-          "plata": "No mueve plata cada semana (así se define el grupo). Lo que más hace desde el celular es revisar el saldo, y ni siquiera eso lo hace la mayoría: 3 de cada 10.",
-          "ahorro": "Ahorra poco en bancos o billeteras: menos de 1 de cada 7 lo hizo. Cuando pide prestado, acude más a familia o amigos que al banco.",
-          "golpe": "Es frágil ante un imprevisto: en una emergencia, 4 de cada 10 acudirían a familia o amigos y 1 de cada 3 dice que le sería muy difícil conseguir la plata. Le preocupan los gastos del mes y la vejez.",
-          "confianza": "Es el grupo que menos protege su celular con clave (6 de cada 10); 1 de cada 4 ha recibido mensajes o llamadas de estafa."
-        },
-        "apodo": "La cuenta quieta",
-        "explica_distingue": "Comparado con el resto de quienes tienen cuenta, tiene menos billetera y ahorra mucho menos, tanto en billetera como en el banco. También paga menos con el celular en la tienda, le consignan menos y lee menos noticias por internet.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 194 entrevistas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      },
-      "Frecuente de rutina": {
-        "retrato": "Son unos 1,6 millones de personas que mueven su cuenta cada semana, pero sobre todo para sacar, mandar o recibir plata, no para pagar desde el celular: pocos pagan así y casi ninguno compra por internet. Es el grupo más joven (la mitad tiene menos de 28 años) y vive sobre todo en ciudad. Son en su mayoría hombres, con bachillerato, que trabajan o buscan trabajo y tienen tarjeta débito.",
-        "claves": [
-          "Es joven: 4 de cada 10 tienen entre 15 y 24 años, el doble que en el promedio.",
-          "Le consignan plata cada semana: 3 de cada 10; en el promedio, menos de 1 de cada 5.",
-          "Pide prestado a familia o amigos: menos de 1 de cada 10; en el promedio, más de 1 de cada 5."
-        ],
-        "dato_destacado": "Casi todos trabajan o buscan trabajo: 9 de cada 10.",
-        "resumen_categorias": {
-          "quien": "Son sobre todo hombres y es el grupo más joven: 4 de cada 10 tienen entre 15 y 24 años. La mayoría estudió hasta el bachillerato.",
-          "donde": "Vive sobre todo en ciudad: menos de 1 de cada 5 está en el campo.",
-          "vida": "Casi todos trabajan o buscan trabajo (9 de cada 10); la mitad recibió un sueldo en el último año.",
-          "conexion": "Casi todos tienen celular inteligente y se conectan a diario, pero casi ninguno hace trámites del gobierno por internet.",
-          "productos": "8 de cada 10 tienen tarjeta débito y 6 de cada 10 billetera; muy pocos tienen tarjeta de crédito.",
-          "plata": "Saca o manda plata cada semana (así se define el grupo) y a 3 de cada 10 les consignan cada semana. Fuera de eso usa poco el celular para su plata: lo más común es revisar el saldo, y solo lo hacen 4 de cada 10.",
-          "ahorro": "1 de cada 3 ahorró en el banco y 1 de cada 4 en billetera. Pide poco prestado, ni al banco ni a conocidos.",
-          "golpe": "En una emergencia acudiría a familia o amigos, trabajaría más o usaría sus ahorros. Le preocupan los gastos del mes y la salud.",
-          "confianza": "2 de cada 3 protegen el celular con clave y 1 de cada 5 ha recibido intentos de estafa."
-        },
-        "apodo": "Mueve la cuenta, pero casi solo para sacar plata",
-        "explica_distingue": "Se distingue sobre todo por la edad: hay muchos más jóvenes de 15 a 24 años y muchos menos de 25 a 34 que en el resto. También le consignan más cada semana, vive menos en el campo y casi no hace trámites del gobierno por internet ni pide prestado a conocidos.",
-        "confianza": {
-          "nivel": "baja",
-          "texto": "Basado en 37 entrevistas: tómelo como una pista, no como un dato firme."
-        }
-      },
-      "Ocasional resolutivo": {
-        "retrato": "Son unos 2,6 millones de personas que hacen casi todo desde el celular (pagan recibos, revisan el saldo, pagan en la tienda, compran por internet), pero no mueven plata de su cuenta todas las semanas. Son sobre todo hombres adultos jóvenes, de unos 32 años, con bachillerato y empleo con sueldo: es el grupo que más recibe salario y el que más pide préstamos al banco. Usan internet para resolver cosas prácticas, como buscar trabajo o hacer trámites.",
-        "claves": [
-          "Tiene billetera: casi 9 de cada 10; en el promedio, 6 de cada 10.",
-          "Ahorró en billetera: 6 de cada 10; en el promedio, menos de 4 de cada 10.",
-          "Le pagan el sueldo en una cuenta: 6 de cada 10; en el promedio, 4 de cada 10."
-        ],
-        "dato_destacado": "Busca trabajo por internet más del doble que el promedio: casi 4 de cada 10.",
-        "resumen_categorias": {
-          "quien": "Son sobre todo hombres de 25 a 54 años; casi ninguno pasa de 55. La gran mayoría estudió hasta el bachillerato.",
-          "donde": "1 de cada 3 vive en el campo, igual que el promedio.",
-          "vida": "Es el grupo más asalariado: 7 de cada 10 recibieron un sueldo en el último año, y a la mayoría se lo consignan en una cuenta.",
-          "conexion": "Casi todos se conectan a diario y usan internet para cosas prácticas: es el que más busca trabajo y hace trámites del gobierno en línea.",
-          "productos": "Casi 9 de cada 10 tienen billetera y la mayoría tarjeta débito; es el grupo que más paga un seguro.",
-          "plata": "No mueve plata cada semana, pero usa casi todo desde el celular: 9 de cada 10 pagan recibos y revisan el saldo, y 3 de cada 4 compran por internet.",
-          "ahorro": "6 de cada 10 ahorraron en billetera y la mitad en el banco. Es el que más pide préstamos, tanto al banco como a billeteras.",
-          "golpe": "1 de cada 5 aguantaría menos de dos semanas sin su ingreso, más que en cualquier otro grupo; en una emergencia pediría prestado más que el resto.",
-          "confianza": "9 de cada 10 protegen el celular con clave, pero también es de los que más reciben intentos de estafa: más de 1 de cada 3."
-        },
-        "apodo": "Paga y compra con el celular, pero no cada semana",
-        "explica_distingue": "Comparado con el resto, tiene más billetera y ahorra más en ella, y es más asalariado: recibe sueldo y se lo consignan en una cuenta. También busca trabajo por internet y protege su celular con clave más que los demás.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 60 entrevistas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      },
-      "Heavy": {
-        "retrato": "Es el heavy de esta pestaña: unos 3,6 millones de personas, casi 1 de cada 10 adultos del país, que usan su cuenta todas las semanas y para casi todo: reciben consignaciones, sacan o mandan plata, pagan en la tienda con el celular o la tarjeta, pagan recibos, compran por internet y ahorran. Son sobre todo hombres adultos de ciudad, con trabajo; todos tienen celular inteligente y casi todos se conectan a diario. Viven en hogares de más ingresos que el resto y tienen más estudios técnicos o universitarios.",
-        "claves": [
-          "Ahorra en billetera: 7 de cada 10, el doble que el promedio.",
-          "Paga cada semana en la tienda con el celular o la tarjeta: casi 6 de cada 10; en el promedio, 1 de cada 5.",
-          "Ahorra en el banco: 7 de cada 10, el doble que el promedio."
-        ],
-        "dato_destacado": "A casi la mitad le consignan plata cada semana; en el promedio, a 1 de cada 6.",
-        "resumen_categorias": {
-          "quien": "Son sobre todo hombres de 25 a 54 años. Tienen más estudios técnicos o universitarios que el resto, y casi la mitad vive en hogares de ingresos altos.",
-          "donde": "Vive sobre todo en ciudad: menos de 1 de cada 5 está en el campo.",
-          "vida": "Casi todos trabajan o buscan trabajo, y es el grupo con más empleados del gobierno: 1 de cada 8.",
-          "conexion": "Todos tienen celular inteligente y casi todos se conectan a diario. Es el que más gana plata por internet: casi 1 de cada 5.",
-          "productos": "Casi todos tienen billetera, la mayoría tarjeta débito y más de 1 de cada 3 tarjeta de crédito, más que en cualquier otro grupo.",
-          "plata": "Mueve la cuenta cada semana y casi todo lo hace desde el celular: 9 de cada 10 pagan recibos, revisan el saldo y pagan en la tienda con el celular o la tarjeta.",
-          "ahorro": "7 de cada 10 ahorraron en billetera y otros tantos en el banco. 1 de cada 4 pidió prestado al banco.",
-          "golpe": "Es el más resistente: solo 1 de cada 10 dice que le costaría mucho conseguir plata en una emergencia; la sacaría trabajando o de sus ahorros.",
-          "confianza": "8 de cada 10 protegen el celular con clave; más de 1 de cada 3 ha recibido intentos de estafa."
-        },
-        "apodo": "El que paga con el celular cada semana",
-        "explica_distingue": "Hace de todo más que el resto: ahorra el doble, tanto en billetera como en el banco, paga mucho más con el celular en la tienda, recibe más consignaciones cada semana y casi todos tienen billetera. También se informa más por internet.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 75 entrevistas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      }
-    },
-    "geih_cuenta_propia": {
-      "Solo billetera": {
-        "retrato": "Es el light de esta pestaña y el grupo más grande: casi 3 millones de trabajadores independientes en cuya casa el único producto financiero es una billetera como Nequi o Daviplata; nadie tiene cuenta de banco ni crédito (y no sabemos si la billetera es suya o de alguien de su familia). Por lo que muestran las cifras, es el independiente del rebusque: la mayoría trabaja sola, muchas veces en la calle, un kiosco, un vehículo o el campo. Vive en estratos 1 y 2, estudió hasta el bachillerato y muchos están en la región Caribe. Casi ninguno paga su salud ni cotiza a pensión, y lo típico es que gane unos 900.000 pesos al mes.",
-        "claves": [
-          "Tiene salud pagada (salud como cotizante): 1 de cada 10; en el promedio, 1 de cada 3.",
-          "Vive en estrato 1: más de la mitad; en el promedio, 1 de cada 3.",
-          "Fue a la universidad: casi nadie; en el promedio, casi 1 de cada 5."
-        ],
-        "dato_destacado": "4 de cada 10 viven en la región Caribe, más que en cualquier otro grupo.",
-        "resumen_categorias": {
-          "quien": "6 de cada 10 son hombres. La mayoría estudió hasta el bachillerato y casi nadie fue a la universidad.",
-          "donde": "4 de cada 10 viven en la región Caribe, más que en cualquier otro grupo. La mayoría vive en estrato 1 o 2 y 1 de cada 3 en el campo.",
-          "vivienda": "Solo 1 de cada 4 tiene casa propia ya pagada; los demás pagan arriendo o viven en otra forma (usufructo, posesión o colectiva).",
-          "vida": "La mayoría trabaja sola, muchas veces en la calle, un kiosco, un vehículo o el campo. Casi ninguno paga su salud (salud como cotizante) ni cotiza a pensión.",
-          "otros": "1 de cada 10 recibe plata de otros hogares y algunos reciben ayudas de instituciones.",
-          "productos": "En su casa solo hay billetera (Nequi, Daviplata u otra): ni cuenta de banco, ni tarjeta de crédito, ni préstamos. Así se define el grupo."
-        },
-        "apodo": "El rebusque con Nequi",
-        "explica_distingue": "Frente a los demás independientes con algún producto, paga mucho menos salud y pensión, casi nadie fue a la universidad y vive mucho más en estrato 1 y en la región Caribe.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 3.860 encuestas: las cifras son firmes."
-        }
-      },
-      "Solo banco tradicional": {
-        "retrato": "Son unos 1,4 millones de independientes cuya casa tiene cuenta de ahorros en un banco, pero ni Nequi ni Daviplata ni crédito. Viven sobre todo en ciudad, en estratos 2 y 3, y más que el resto en Antioquia y el Valle del Cauca; muchos pagan arriendo. Trabajan sobre todo en servicios, en un local, en su casa o en la calle. Cerca de la mitad paga su salud, y lo típico es que ganen unos 1,4 millones de pesos al mes.",
-        "claves": [
-          "Tiene salud pagada (salud como cotizante): casi la mitad; en el promedio, 1 de cada 3.",
-          "Vive en estrato 1: 3 de cada 10; en el promedio, más de 1 de cada 3.",
-          "Vive en la región Caribe: 2 de cada 10; en el promedio, más de 1 de cada 4."
-        ],
-        "dato_destacado": "3 de cada 10 viven en Antioquia o el Valle del Cauca; en el promedio, 2 de cada 10.",
-        "resumen_categorias": {
-          "quien": "6 de cada 10 son hombres. Casi la mitad estudió hasta el bachillerato y 1 de cada 3 tiene estudios técnicos o universitarios.",
-          "donde": "Vive sobre todo en ciudad, en estratos 2 y 3, y más que el resto en Antioquia y el Valle del Cauca.",
-          "vivienda": "Casi la mitad paga arriendo y 1 de cada 3 tiene casa propia ya pagada.",
-          "vida": "Trabaja sobre todo en servicios, en un local, su casa o la calle. Casi la mitad paga su salud (salud como cotizante) y 1 de cada 5 cotiza a pensión.",
-          "otros": "Recibe pocos ingresos aparte de su trabajo; algunos tienen pensión.",
-          "productos": "En su casa hay cuenta de ahorros, pero ni billetera, ni tarjeta de crédito, ni préstamos. Así se define el grupo."
-        },
-        "apodo": "La cuenta de ahorros de siempre",
-        "explica_distingue": "Frente a los demás, paga algo más su salud, vive menos en estrato 1 y en el Caribe, y más en Antioquia y el Valle del Cauca. Sus diferencias con el promedio son moderadas.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 2.006 encuestas: las cifras son firmes."
-        }
-      },
-      "Banco + billetera": {
-        "retrato": "Son unos 1,9 millones de independientes cuya casa combina cuenta de banco y billetera (Nequi o Daviplata), pero no tiene crédito. Es el independiente típico de ciudad: trabaja en servicios, vive en estratos 2 y 3 y casi la mitad paga arriendo. Se parece mucho al promedio de los independientes con algún producto: no hay un rasgo que lo separe con fuerza. Lo típico es que gane unos 1,5 millones de pesos al mes.",
-        "claves": [
-          "Vive en el campo: 1 de cada 7; en el promedio, 1 de cada 5.",
-          "Vive en estrato 1: 3 de cada 10; en el promedio, más de 1 de cada 3.",
-          "Tiene salud pagada (salud como cotizante): 4 de cada 10; en el promedio, 1 de cada 3."
-        ],
-        "dato_destacado": "Es el grupo que más se parece al promedio: sus diferencias con los demás independientes son pequeñas.",
-        "resumen_categorias": {
-          "quien": "6 de cada 10 son hombres. Casi la mitad estudió hasta el bachillerato y casi 4 de cada 10 tienen estudios técnicos o universitarios.",
-          "donde": "Vive sobre todo en ciudad (1 de cada 7 en el campo), en estratos 2 y 3, en el Caribe, Bogotá o el centro del país.",
-          "vivienda": "Casi la mitad paga arriendo y 1 de cada 3 tiene casa propia ya pagada.",
-          "vida": "Trabaja sobre todo en servicios (casi 6 de cada 10) y la mayoría trabaja sola. 4 de cada 10 pagan su salud (salud como cotizante).",
-          "otros": "Casi no recibe ingresos aparte de su trabajo.",
-          "productos": "En su casa hay cuenta de ahorros y billetera, pero ni tarjeta de crédito ni préstamos. Así se define el grupo."
-        },
-        "apodo": "El independiente promedio de ciudad",
-        "explica_distingue": "Se parece mucho al promedio. Lo poco que lo distingue: vive menos en el campo y en estrato 1, más en estrato 2, paga algo más su salud y trabaja algo más en servicios.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 2.742 encuestas: las cifras son firmes."
-        }
-      },
-      "Crédito sin billetera": {
-        "retrato": "Son unos 863.000 independientes en cuya casa hay crédito (sobre todo tarjeta de crédito o un préstamo personal) o un CDT, pero nadie usa Nequi ni Daviplata. Más de la mitad tiene estudios técnicos o universitarios; viven en ciudad, en estratos medios y altos, sobre todo en Bogotá, Antioquia y el centro del país, y muchos trabajan desde su casa o en una oficina. La mayoría paga su salud y algunos están pagando su vivienda. Lo típico es que ganen unos 2 millones de pesos al mes.",
-        "claves": [
-          "Tiene salud pagada (salud como cotizante): 6 de cada 10; en el promedio, 1 de cada 3.",
-          "Fue a la universidad: más de 1 de cada 3, el doble que el promedio.",
-          "Vive en estrato 4 o más: 1 de cada 4, el triple que el promedio."
-        ],
-        "dato_destacado": "1 de cada 6 está pagando su casa; en el promedio, menos de 1 de cada 20.",
-        "resumen_categorias": {
-          "quien": "Hay casi tantas mujeres como hombres: 4 de cada 10 son mujeres. Más de la mitad tiene estudios técnicos o universitarios.",
-          "donde": "Vive sobre todo en ciudad y en estratos medios y altos: más de la mitad está en estrato 3 o en 4 o más. Se reparte entre Bogotá, Antioquia y el centro del país.",
-          "vivienda": "1 de cada 6 está pagando su casa, mucho más que el resto; otros pagan arriendo o ya tienen casa propia.",
-          "vida": "Trabaja sobre todo en servicios, desde su casa o en un local u oficina. 6 de cada 10 pagan su salud y 1 de cada 3 cotiza a pensión.",
-          "otros": "Algunos reciben plata por arrendar propiedades, el doble que el promedio.",
-          "productos": "En su casa hay algún crédito y nadie usa billetera. Lo más común es la tarjeta de crédito (6 de cada 10), seguida del préstamo personal (libre inversión). El grupo incluye también hogares con CDT, que es un ahorro a plazo fijo."
-        },
-        "apodo": "El profesional con tarjeta, sin Nequi",
-        "explica_distingue": "Frente a los demás, paga más salud y pensión, tiene más estudios universitarios y vive en estratos más altos; casi no está en estrato 1 ni en la región Caribe.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 1.001 encuestas: las cifras son firmes."
-        }
-      },
-      "Crédito + billetera": {
-        "retrato": "Es el heavy de esta pestaña: unos 687.000 independientes en cuya casa hay de todo, Nequi o Daviplata, cuenta de banco y crédito, sobre todo tarjeta de crédito. Por las cifras, es el profesional independiente de ciudad, muy concentrado en Bogotá: casi la mitad fue a la universidad, trabaja en servicios y muchos tienen local u oficina. Es el grupo con más mujeres (casi la mitad) y el que más paga salud y pensión. Lo típico es que gane unos 2,3 millones de pesos al mes, lo más alto entre los independientes.",
-        "claves": [
-          "Tiene salud pagada (salud como cotizante): 7 de cada 10, el doble que el promedio.",
-          "Fue a la universidad: casi la mitad; en el promedio, menos de 1 de cada 5.",
-          "Cotiza a pensión: casi la mitad; en el promedio, menos de 1 de cada 5."
-        ],
-        "dato_destacado": "1 de cada 3 vive en Bogotá, el doble que el promedio.",
-        "resumen_categorias": {
-          "quien": "Es el grupo más parejo: casi la mitad son mujeres. Casi la mitad fue a la universidad.",
-          "donde": "Casi nadie vive en el campo. 1 de cada 3 vive en Bogotá, y la mayoría en estrato 3 o en 4 o más.",
-          "vivienda": "1 de cada 5 está pagando su casa; casi 4 de cada 10 pagan arriendo.",
-          "vida": "Trabaja sobre todo en servicios y muchos tienen local u oficina; es el que menos trabaja solo. 7 de cada 10 pagan su salud y casi la mitad cotiza a pensión.",
-          "otros": "Recibe pocos ingresos aparte de su trabajo; algunos reciben arriendos o pensión.",
-          "productos": "En su casa hay de todo: billetera, cuenta de ahorros y crédito. 7 de cada 10 tienen tarjeta de crédito y 1 de cada 3 un préstamo personal."
-        },
-        "apodo": "El profesional independiente con todo",
-        "explica_distingue": "Es el que más se aleja del promedio: paga mucho más salud y pensión, tiene muchos más estudios universitarios y casi no vive en estrato 1 ni en la región Caribe.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 788 encuestas: las cifras son firmes."
-        }
-      }
-    },
-    "geih_patrones": {
-      "Solo billetera": {
-        "retrato": "Es el light de esta pestaña: unos 92.000 dueños de negocios con empleados en cuya casa solo se usa Nequi o Daviplata; nadie tiene cuenta de banco ni crédito. Son sobre todo hombres de mediana edad, con bachillerato, de estratos 1 y 2, y una parte importante vive en el campo. Sus negocios se reparten entre agro, industria, construcción y servicios; pocos llevan contabilidad, están en Cámara de Comercio o pagan su salud. Lo típico es que ganen unos 1,8 millones de pesos al mes, lo menos entre los dueños con empleados.",
-        "claves": [
-          "Tiene salud pagada (salud como cotizante): 1 de cada 7; en el promedio de los dueños, más de la mitad.",
-          "Lleva contabilidad: 1 de cada 10; en el promedio, 4 de cada 10.",
-          "Tiene el negocio en Cámara de Comercio: 1 de cada 5; en el promedio, la mitad."
-        ],
-        "dato_destacado": "Ninguno de los encuestados de este grupo vive en estrato 4 o más; en el promedio, 1 de cada 5.",
-        "resumen_categorias": {
-          "quien": "7 de cada 10 son hombres, la mayoría de mediana edad. 6 de cada 10 estudiaron hasta el bachillerato y casi nadie fue a la universidad.",
-          "donde": "Vive en estratos 1 y 2, y 3 de cada 10 en el campo. Ninguno de los encuestados vive en estrato 4 o más.",
-          "vivienda": "Pocos tienen casa propia pagada; la mayoría paga arriendo o vive en otra forma (usufructo, posesión o colectiva).",
-          "vida": "Su negocio se reparte entre agro, industria, construcción y servicios; 4 de cada 10 tienen local. Es poco formal: 1 de cada 10 lleva contabilidad y pocos pagan su salud.",
-          "otros": "Casi no recibe ingresos aparte de su negocio; 1 de cada 10 nació en otro país.",
-          "productos": "En su casa solo hay billetera (Nequi, Daviplata u otra). Así se define el grupo."
-        },
-        "apodo": "El empleador de barrio",
-        "explica_distingue": "Frente a los demás dueños con algún producto, su negocio es mucho menos formal: pocos llevan contabilidad o están en Cámara de Comercio, y pocos pagan salud o pensión. Casi nadie fue a la universidad.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 108 encuestas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      },
-      "Solo banco tradicional": {
-        "retrato": "Son unos 110.000 dueños con empleados cuya casa tiene cuenta de banco, pero ni Nequi ni crédito. Son sobre todo hombres mayores, con negocio de comercio o servicios en un local u oficina, y más presentes en Antioquia que el resto. La mayoría paga su salud, muchos viven en casa propia ya pagada y algunos ya reciben pensión. Lo típico es que ganen unos 3 millones de pesos al mes.",
-        "claves": [
-          "Tiene salud pagada (salud como cotizante): 7 de cada 10; en el promedio, algo más de la mitad.",
-          "Tiene 55 años o más: casi la mitad; en el promedio, 1 de cada 3.",
-          "Vive en Antioquia: 3 de cada 10; en el promedio, menos de 1 de cada 5."
-        ],
-        "dato_destacado": "Es el grupo de dueños que más recibe pensión: 1 de cada 8.",
-        "resumen_categorias": {
-          "quien": "Más de 8 de cada 10 son hombres y son mayores: casi la mitad pasa de 55 años. 1 de cada 3 fue a la universidad.",
-          "donde": "3 de cada 10 viven en Antioquia, más que en cualquier otro grupo. Se reparten entre estratos 2, 3 y 4 o más.",
-          "vivienda": "Casi la mitad vive en casa propia ya pagada, más que en cualquier otro grupo de dueños.",
-          "vida": "Atiende su negocio de comercio o servicios en un local u oficina (casi 2 de cada 3). 6 de cada 10 tienen el negocio en Cámara de Comercio y 7 de cada 10 pagan su salud.",
-          "otros": "1 de cada 8 recibe pensión, más que en cualquier otro grupo de dueños.",
-          "productos": "En su casa hay cuenta de ahorros, pero ni billetera ni crédito. Así se define el grupo."
-        },
-        "apodo": "El comerciante mayor con cuenta de ahorros",
-        "explica_distingue": "Frente a los demás, es mayor, paga más su salud, vive más en casa propia ya pagada y está mucho más en Antioquia. Tiene algo más de estudios universitarios.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 131 encuestas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      },
-      "Banco + billetera": {
-        "retrato": "Es el grupo más grande entre los dueños con empleados: unos 154.000 cuya casa combina cuenta de banco y Nequi o Daviplata, sin crédito. Son sobre todo hombres de mediana edad, de ciudad y de estrato 3, y casi la mitad tiene estudios técnicos o universitarios; más de la mitad paga arriendo. Tienen un negocio de servicios o comercio, la mayoría con local. Lo típico es que ganen unos 2,5 millones de pesos al mes.",
-        "claves": [
-          "Vive en estrato 3: 4 de cada 10; en el promedio, 1 de cada 4.",
-          "Tiene 55 años o más: 1 de cada 5; en el promedio, 1 de cada 3.",
-          "Estudió una carrera técnica o tecnológica: 1 de cada 4; en el promedio, 1 de cada 6."
-        ],
-        "dato_destacado": "Más de la mitad paga arriendo por su vivienda.",
-        "resumen_categorias": {
-          "quien": "7 de cada 10 son hombres, la mayoría de mediana edad. Casi la mitad tiene estudios técnicos o universitarios.",
-          "donde": "Casi todos viven en ciudad; 4 de cada 10 en estrato 3. Bogotá y el centro del país son sus regiones principales.",
-          "vivienda": "Más de la mitad paga arriendo y 1 de cada 3 tiene casa propia ya pagada.",
-          "vida": "Tiene un negocio de servicios o comercio, la mayoría con local. La mitad tiene el negocio en Cámara de Comercio y la mitad paga su salud.",
-          "otros": "Casi no recibe ingresos aparte de su negocio; algunos nacieron en otro país o reciben remesas.",
-          "productos": "En su casa hay cuenta de ahorros y billetera, pero no crédito. Así se define el grupo."
-        },
-        "apodo": "El dueño de local en estrato 3",
-        "explica_distingue": "Frente a los demás dueños, se concentra en estrato 3 (menos en estrato 2 y en 4 o más), es más joven, tiene más estudios técnicos y paga arriendo más a menudo.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 176 encuestas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      },
-      "Crédito sin billetera": {
-        "retrato": "Son unos 89.000 dueños con empleados en cuya casa hay crédito (sobre todo tarjeta de crédito o préstamo personal) y cuenta de banco, pero no Nequi ni Daviplata. Son los más acomodados y formales: muchos viven en estrato 4 o más y en casa propia, la mayoría tiene local y el negocio registrado en Cámara de Comercio, y son en su mayoría hombres maduros. Lo típico es que ganen unos 3,6 millones de pesos al mes, lo más alto entre los dueños con empleados, trabajando menos horas que el resto.",
-        "claves": [
-          "Vive en estrato 4 o más: 4 de cada 10, casi el doble que el promedio.",
-          "Tiene el negocio en Cámara de Comercio: 7 de cada 10; en el promedio, la mitad.",
-          "Tiene salud pagada (salud como cotizante): 3 de cada 4; en el promedio, algo más de la mitad."
-        ],
-        "dato_destacado": "Casi 1 de cada 5 recibe plata por arrendar propiedades, más del doble que el promedio.",
-        "resumen_categorias": {
-          "quien": "La mayoría son hombres maduros. Casi la mitad tiene estudios técnicos o universitarios.",
-          "donde": "Casi todos viven en ciudad y 4 de cada 10 en estrato 4 o más, casi el doble que el promedio. Están sobre todo en el centro del país, Antioquia y Bogotá.",
-          "vivienda": "Casi 6 de cada 10 tienen casa propia, pagada o pagándola; 1 de cada 3 paga arriendo.",
-          "vida": "Es el más formal: 7 de cada 10 tienen el negocio en Cámara de Comercio y 3 de cada 4 pagan su salud, más que en cualquier otro grupo. La mayoría tiene local.",
-          "otros": "Casi 1 de cada 5 recibe plata por arrendar propiedades, más que en cualquier otro grupo.",
-          "productos": "En su casa hay crédito y cuenta de banco, pero no billetera. Lo más común es la tarjeta de crédito (6 de cada 10) y el préstamo personal (4 de cada 10)."
-        },
-        "apodo": "El empleador acomodado",
-        "explica_distingue": "Es el dueño más acomodado y formal: vive en estratos altos, paga salud y pensión y tiene el negocio registrado más que el resto. Paga arriendo menos a menudo, porque muchos tienen casa propia.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 132 encuestas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      },
-      "Crédito + billetera": {
-        "retrato": "Es el heavy de esta pestaña: unos 85.000 dueños con empleados en cuya casa hay de todo, Nequi o Daviplata, cuenta de banco y crédito, sobre todo tarjeta de crédito y préstamo de vivienda. Son los dueños más jóvenes y con más estudios (muchos fueron a la universidad), viven en ciudad, sobre todo en Bogotá y el centro del país, y más que el resto están pagando su casa. Son los que más llevan contabilidad y los que más horas trabajan. Lo típico es que ganen unos 3 millones de pesos al mes.",
-        "claves": [
-          "Lleva contabilidad: casi 6 de cada 10; en el promedio, 4 de cada 10.",
-          "Fue a la universidad: 4 de cada 10; en el promedio, 1 de cada 4.",
-          "Está pagando su vivienda: 1 de cada 5; en el promedio, menos de 1 de cada 10."
-        ],
-        "dato_destacado": "3 de cada 10 viven en Bogotá, más que en cualquier otro grupo de dueños.",
-        "resumen_categorias": {
-          "quien": "7 de cada 10 son hombres y es el grupo de dueños más joven. 4 de cada 10 fueron a la universidad.",
-          "donde": "Casi todos viven en ciudad, sobre todo en Bogotá (3 de cada 10) y el centro del país. Se reparten entre estratos 2, 3 y 4 o más.",
-          "vivienda": "La mitad paga arriendo y 1 de cada 5 está pagando su casa, más que en cualquier otro grupo.",
-          "vida": "Tiene un negocio de servicios o comercio, la mitad con local. Es el que más lleva contabilidad (casi 6 de cada 10) y el que más horas trabaja.",
-          "otros": "Recibe pocos ingresos aparte de su negocio.",
-          "productos": "En su casa hay de todo: billetera, cuenta de banco y crédito. 7 de cada 10 tienen tarjeta de crédito y 1 de cada 3 un crédito de vivienda."
-        },
-        "apodo": "El empleador profesional que paga casa",
-        "explica_distingue": "Frente a los demás dueños, lleva más contabilidad, tiene más estudios universitarios y está más en Bogotá. Está pagando su casa más a menudo y casi no vive en estrato 1.",
-        "confianza": {
-          "nivel": "media",
-          "texto": "Basado en 109 encuestas: sirve para ver tendencias, no diferencias pequeñas."
-        }
-      }
-    },
-    "emicron": {
-      "Digital básico": {
-        "retrato": "Es el light de esta pestaña: unos 1,4 millones de micronegocios, la gran mayoría de los que usan algo digital. Ojo: este light ya es bastante digital, porque casi todos reciben pagos por transferencia y revisan su plata en la banca por internet; lo que no hacen es recibir tarjeta, ahorrar en el banco ni pedir préstamos. Son negocios de una sola persona, sobre todo de servicios y muchas veces sin local: trabajan desde la casa, puerta a puerta o en un vehículo, sobre todo en Bogotá y Medellín. Lo típico es que vendan unos 2,2 millones de pesos al mes.",
-        "claves": [
-          "Tiene RUT (registro para impuestos): 3 de cada 10; en el promedio, 4 de cada 10.",
-          "Usa computador en el negocio: 1 de cada 7; en el promedio, más de 1 de cada 5.",
-          "Tiene redes sociales del negocio: 1 de cada 5; en el promedio, 1 de cada 4."
-        ],
-        "dato_destacado": "Muchos trabajan sin local: 1 de cada 4 vende puerta a puerta y 1 de cada 5 desde un vehículo.",
-        "resumen_categorias": {
-          "quien": "6 de cada 10 dueños son hombres; casi la mitad tiene entre 35 y 54 años.",
-          "donde": "Está sobre todo en Bogotá y Medellín. Muchos trabajan sin local: desde la casa, puerta a puerta o en un vehículo; solo 1 de cada 6 tiene local, tienda u oficina.",
-          "negocio": "Casi todos trabajan solos y la mayoría en servicios. 3 de cada 10 tienen RUT (registro para impuestos) y muy pocos están en Cámara de Comercio.",
-          "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 1 de cada 4 lo hizo porque no tenía otra opción. La mayoría empezó con sus ahorros.",
-          "conexion": "Casi todos usan celular inteligente, internet y chat con clientes; pocos usan computador (1 de cada 7).",
-          "pago": "Casi todos reciben transferencias y efectivo; casi ninguno recibe tarjeta.",
-          "ahorro": "Casi no ahorra ni pide préstamos en el banco. 1 de cada 10 guarda plata en la casa y algunos acuden al gota a gota (préstamo informal que se paga a diario)."
-        },
-        "apodo": "El negocio del chat y la transferencia",
-        "explica_distingue": "Como es la gran mayoría de los negocios digitales, se parece mucho al promedio. Lo poco que lo separa: está menos formalizado (menos RUT, registro y nombre comercial) y usa menos computador y redes sociales.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 26.406 encuestas: las cifras son firmes."
-        }
-      },
-      "Digital intermedio": {
-        "retrato": "Son unos 298.000 micronegocios que, además de recibir transferencias y usar la banca por internet, ya ahorran en el banco o tienen un préstamo con él. Son negocios que se están formalizando: la mayoría tiene RUT (el registro para impuestos), muchos usan computador y tienen redes sociales del negocio, y funcionan en la casa o en un local. Sus dueños los montaron más por oportunidad que por necesidad. Lo típico es que vendan unos 3,6 millones de pesos al mes.",
-        "claves": [
-          "Tiene RUT: casi 7 de cada 10; en el promedio, 4 de cada 10.",
-          "Usa computador en el negocio: casi la mitad; en el promedio, 1 de cada 5.",
-          "El dueño paga salud o pensión: 1 de cada 3; en el promedio, 1 de cada 5."
-        ],
-        "dato_destacado": "4 de cada 10 tienen redes sociales del negocio; en el promedio, 1 de cada 4.",
-        "resumen_categorias": {
-          "quien": "6 de cada 10 dueños son hombres, la mitad de mediana edad.",
-          "donde": "Está sobre todo en Bogotá, Medellín y Cali, y funciona en la casa o en un local, tienda u oficina (1 de cada 3 en cada caso).",
-          "negocio": "Se está formalizando: casi 7 de cada 10 tienen RUT y 1 de cada 3 está en Cámara de Comercio. 3 de cada 10 tienen algún ayudante.",
-          "origen": "Casi la mitad lo montó porque vio una oportunidad; pocos por necesidad. Algunos empezaron con un préstamo del banco.",
-          "conexion": "Casi todos están conectados; la mitad usa computador y 4 de cada 10 tienen redes sociales del negocio.",
-          "pago": "Casi todos reciben transferencias; 1 de cada 10 recibe tarjeta.",
-          "ahorro": "La mitad ahorró en el banco y 1 de cada 4 pidió un préstamo al banco o a una cooperativa."
-        },
-        "apodo": "El negocio que se está formalizando",
-        "explica_distingue": "Frente al promedio, está más formalizado (más RUT, registro en Cámara de Comercio y nombre comercial) y su dueño paga más salud o pensión. También usa más computador y redes sociales.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 5.482 encuestas: las cifras son firmes."
-        }
-      },
-      "Digital amplio": {
-        "retrato": "Es el heavy de esta pestaña: unos 69.000 micronegocios, muy pocos, que usan casi todo: reciben transferencias y tarjeta, ahorran y tienen crédito en el banco, y muchos venden por internet. Son pequeños negocios formales, con local, nombre comercial, RUT y registro en Cámara de Comercio, y casi la mitad tiene algún ayudante; están sobre todo en Bogotá, Medellín y Cali. Lo típico es que vendan unos 6 millones de pesos al mes.",
-        "claves": [
-          "Usa computador en el negocio: 7 de cada 10; en el promedio, 1 de cada 5.",
-          "Tiene RUT: casi 9 de cada 10; en el promedio, 4 de cada 10.",
-          "Está registrado en Cámara de Comercio: 6 de cada 10; en el promedio, menos de 1 de cada 5."
-        ],
-        "dato_destacado": "Más de la mitad de los dueños paga salud o pensión; en el promedio, 1 de cada 5.",
-        "resumen_categorias": {
-          "quien": "Dos de cada tres dueños son hombres, la mayoría de mediana edad.",
-          "donde": "Está sobre todo en Bogotá, Medellín y Cali. La mayoría tiene local, tienda u oficina visible al público y paga arriendo por él.",
-          "negocio": "Es formal: casi 9 de cada 10 tienen RUT y 6 de cada 10 están en Cámara de Comercio y tienen nombre comercial. Casi la mitad tiene algún ayudante.",
-          "origen": "La mitad lo montó porque vio una oportunidad. 1 de cada 4 empezó con un préstamo del banco, más que en cualquier otro grupo.",
-          "conexion": "Todos usan internet; 7 de cada 10 usan computador y 2 de cada 3 tienen redes sociales del negocio. 1 de cada 5 tiene página web.",
-          "pago": "Casi todos reciben transferencias y efectivo, y más de la mitad recibe tarjeta débito o crédito.",
-          "ahorro": "Casi 8 de cada 10 ahorraron en el banco y casi la mitad pidió un préstamo al banco o a una cooperativa. Ninguno acudió al gota a gota."
-        },
-        "apodo": "El micronegocio formal y conectado",
-        "explica_distingue": "Es el que más se aleja del promedio en todo: mucho más formal (RUT, registro, nombre comercial), mucho más conectado (computador, redes sociales) y con un dueño que paga salud o pensión.",
-        "confianza": {
-          "nivel": "alta",
-          "texto": "Basado en 1.154 encuestas: las cifras son firmes."
-        }
-      }
-    }
-  },
-  "categorias": {
-    "findex": {
-      "quien": "Sexo, edad, estudios y en qué parte de la escala de ingresos del país está su hogar.",
-      "donde": "Si vive en zona rural, según la definición del Findex.",
-      "vida": "Si trabaja, cómo le pagan y si recibe plata del gobierno.",
-      "conexion": "Qué celular tiene, qué tan seguido se conecta y para qué usa internet.",
-      "productos": "Qué tiene además de la cuenta: billetera, tarjetas y seguro.",
-      "plata": "Cada cuánto mueve la cuenta y qué hace desde el celular o con tarjeta.",
-      "ahorro": "Dónde ahorró y a quién le pidió prestado en el último año.",
-      "golpe": "De dónde sacaría plata en una emergencia, cuánto aguantaría y qué le preocupa.",
-      "confianza": "Si le han intentado estafar y si protege el celular con clave."
-    },
-    "geih_cuenta_propia": {
-      "quien": "Sexo, edad, estudios, autorreconocimiento étnico y si es jefe(a) de hogar.",
-      "donde": "Región, zona rural o cabecera y estrato.",
-      "vivienda": "Si la vivienda es propia, la están pagando o es arrendada.",
-      "vida": "Sector, dónde trabaja, si trabaja solo y si cotiza a salud y pensión.",
-      "otros": "Plata que recibe aparte de su trabajo y si nació en otro país.",
-      "productos": "Productos financieros que usa alguien del hogar; con ellos se arman los segmentos."
-    },
-    "geih_patrones": {
-      "quien": "Sexo, edad, estudios, autorreconocimiento étnico y si es jefe(a) de hogar.",
-      "donde": "Región, zona rural o cabecera y estrato.",
-      "vivienda": "Si la vivienda es propia, la están pagando o es arrendada.",
-      "vida": "Sector, dónde trabaja, qué tan formal es su negocio y si cotiza a salud y pensión.",
-      "otros": "Plata que recibe aparte de su trabajo y si nació en otro país.",
-      "productos": "Productos financieros que usa alguien del hogar; con ellos se arman los segmentos."
-    },
-    "emicron": {
-      "quien": "Sexo y edad del dueño(a).",
-      "donde": "En qué ciudad está, dónde funciona y si paga arriendo por el sitio.",
-      "negocio": "Sector, años funcionando, si tiene ayudantes y qué tan formal es.",
-      "origen": "Por qué lo montó y con qué plata empezó.",
-      "conexion": "Celular, computador, internet y redes en el negocio.",
-      "pago": "Cómo le pueden pagar sus clientes.",
-      "ahorro": "Dónde ahorró y a quién le pidió prestado para el negocio en el último año."
-    }
+ "pagina": {
+  "titulo": "Del light al heavy: quién usa servicios financieros digitales en Colombia",
+  "bajada": "Tres encuestas públicas permiten ordenar a personas y negocios desde quien usa poco los servicios financieros (light) hasta quien los usa para casi todo (heavy). Cada encuesta mira a gente distinta, por eso se muestran por separado.",
+  "como_leer": "Elija una pestaña. La barra va del grupo más light (izquierda) al más heavy (derecha), y el ancho de cada tramo dice qué tan grande es el grupo. Quien no usa nada aparece aparte, en gris. Haga clic en un tramo para ver quién es: primero una descripción en pocas frases, luego en qué se diferencia de los demás y al final el detalle por temas. Las descripciones son nuestra lectura de las cifras de cada encuesta.",
+  "que_es_light_heavy": "Light es quien usa poco los servicios financieros: los tiene, pero casi no los aprovecha. Heavy es quien los usa para casi todo en su día a día. Quien no tiene nada no es light: queda por fuera de la barra y se muestra aparte, en gris.",
+  "como_leer_distingue": "Cada fila compara a este grupo con el promedio de todos los de la pestaña. El punto es este grupo y la raya es el promedio: si el punto está a la derecha de la raya, el grupo lo tiene o lo hace más que el promedio; a la izquierda, menos. Mientras más larga la línea entre los dos, más distinto es el grupo en ese rasgo. La escala va de 0 a 100 de cada 100.",
+  "glosario": {
+   "Mediana": "El valor del medio: la mitad está por encima y la mitad por debajo. Aquí lo llamamos «lo típico».",
+   "Régimen contributivo (salud)": "La salud que se paga con aportes propios o del empleador, a diferencia de la subsidiada por el Estado.",
+   "Cotiza a pensión": "Aporta para su jubilación.",
+   "CDT": "Ahorro a plazo fijo en un banco.",
+   "Crédito de libre inversión": "Préstamo personal del banco, para lo que la persona quiera.",
+   "RUT": "Registro ante la DIAN para pagar impuestos.",
+   "Cámara de Comercio": "Donde se registran oficialmente los negocios.",
+   "Billetera": "Cuenta de plata en el celular, como Nequi o Daviplata.",
+   "Banca por internet": "Manejar la cuenta del banco desde la app o la página web.",
+   "Remesas digitales": "Plata enviada o recibida por app o internet, por ejemplo desde otro país.",
+   "Zona rural (resto)": "Fuera de los cascos urbanos de los municipios.",
+   "Estudios superiores (terciaria)": "Técnica, tecnológica o universitaria.",
+   "Fuerza laboral": "Quien trabaja o está buscando trabajo.",
+   "Gota a gota": "Préstamo informal que se paga a diario, por fuera de los bancos.",
+   "Hogares de ingresos bajos, medios y altos": "Bajos: los 4 de cada 10 hogares más pobres del país; medios: los 4 siguientes; altos: los 2 de cada 10 más ricos."
   }
+ },
+ "comparativo": {
+  "titulo": "Tres encuestas, cuatro miradas: se ven lado a lado, no se suman",
+  "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La GEIH se divide en dos: trabajadores independientes y dueños de negocios con empleados, ordenados por los productos financieros que hay en su casa. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre encuestas. En las cuatro, la barra solo incluye a quien usa algo, aunque sea poco: el light es quien usa poco, no quien no usa nada.",
+  "por_fuente": {
+   "findex": "De cada 10 adultos, 4 tienen cuenta en el banco y entran en la barra; los otros 6 quedan por fuera. Entre quienes tienen cuenta, la mitad es light (unos 8 millones) y casi 1 de cada 4 es heavy (unos 3,6 millones).",
+   "geih_cuenta_propia": "De cada 10 independientes, 8 tienen algún producto financiero en su casa y entran en la barra. Entre ellos, el light (solo billetera) es el grupo más grande, casi 4 de cada 10 (casi 3 millones); el heavy (crédito + billetera) es menos de 1 de cada 10 (unos 687.000).",
+   "geih_patrones": "Casi todos los dueños con empleados tienen algún producto en su casa. Entre ellos, el light (solo billetera) y el heavy (crédito + billetera) pesan casi lo mismo, cerca de 1 de cada 6 cada uno (unos 92.000 y 85.000); el grupo más grande es el del medio, banco + billetera. La GEIH tiene 691 encuestas de dueños con empleados, 656 de ellos con algún producto: con tan pocas, las cifras son aproximadas.",
+   "emicron": "De cada 4 micronegocios de las grandes ciudades, 3 usan algo digital y entran en la barra. Entre ellos, 8 de cada 10 son light (unos 1,4 millones) y apenas 4 de cada 100 son heavy (unos 69.000)."
+  }
+ },
+ "fuentes": {
+  "findex": {
+   "titulo": "Global Findex 2025: quién usa su cuenta, y cada cuánto",
+   "pregunta_que_responde": "Entre los adultos que tienen cuenta en una entidad financiera, ¿quién la mueve cada semana, quién la usa para varias cosas desde el celular o con tarjeta, y cómo es cada grupo?",
+   "que_es": "Encuesta del Banco Mundial sobre cómo los adultos ahorran, se endeudan, pagan y enfrentan emergencias. En Colombia son 1.000 entrevistas a personas de 15 años o más. Microdatos: https://microdata.worldbank.org/catalog/7885",
+   "a_quien_mide": "A los adultos con cuenta en una entidad financiera: 38,6 % de los adultos, unos 16 millones de personas (366 entrevistas). El 61,4 % restante, unos 25,5 millones, no tiene esa cuenta y no responde las preguntas de frecuencia, así que no entra en los segmentos.",
+   "como_se_ordena": "Con dos ejes. Frecuencia: si saca o envía plata de su cuenta cada semana o no. Amplitud: cuántas de seis funciones digitales usa (consultar el saldo, pagar facturas, comprar en línea, pagar en tienda con celular o tarjeta, pedir un crédito por el celular, enviar o recibir remesas digitales); amplia es tres o más. Light: ni semanal ni amplia. Frecuente de rutina: semanal pero no amplia. Ocasional resolutivo: amplia pero no semanal. Heavy: semanal y amplia. Es la única de las tres encuestas que mide uso y frecuencia de la persona.",
+   "limites": [
+    "Muestra pequeña: 37 entrevistas en Frecuente de rutina, 60 en Ocasional resolutivo y 75 en Heavy. Las cifras de esos grupos son aproximadas y las diferencias de pocos puntos no son concluyentes.",
+    "No pregunta cada cuánto se usan billeteras como Nequi o Daviplata: quien solo tiene billetera y no cuenta en entidad financiera queda fuera del universo.",
+    "Es lo que la persona declara, no un registro de transacciones.",
+    "La zona rural es la que define el Findex, que no coincide con la del DANE.",
+    "El número de personas se calcula con la población de 15 años o más que trae la base (2023, Indicadores del Desarrollo Mundial), no con la de 2025."
+   ],
+   "titular_hallazgo": "Casi 1 de cada 10 adultos del país es heavy: usa su cuenta cada semana y hace de todo desde el celular. Son unos 3,6 millones de personas.",
+   "descripcion": {
+    "que_es": "El Global Findex es la encuesta del Banco Mundial sobre cómo la gente de muchos países ahorra, pide prestado, hace pagos y enfrenta emergencias. En la versión 2025 se entrevistó en Colombia a 1.000 personas de 15 años o más, con una muestra pensada para representar a todos los adultos del país. Los microdatos son públicos: https://microdata.worldbank.org/catalog/7885",
+    "que_mide": "Mide lo que cada persona dice que hace con su plata: si tiene cuenta en una entidad financiera o billetera, cada cuánto saca o envía plata, qué hace desde el celular o con tarjeta, dónde ahorra, a quién le pide prestado y qué tanto aguantaría una emergencia. Es la única de las tres encuestas que mide cada cuánto usa la persona sus servicios financieros.",
+    "como_lo_mide": "Los segmentos salen de dos preguntas. La primera: si saca o envía plata de su cuenta cada semana o con menos frecuencia. La segunda: cuántas de estas seis cosas hace: consultar el saldo por celular o internet, pagar facturas por celular o computador, comprar en línea, pagar en una tienda con el celular o con tarjeta, pedir un crédito por el celular y enviar o recibir remesas digitales (tres o más cuenta como uso amplio). La pregunta de frecuencia solo se le hizo a quien tiene cuenta en una entidad financiera: 366 entrevistas, que con los factores de expansión de la encuesta representan a unos 16 millones de adultos (38,6 %).",
+    "por_que_confiar": "Es la referencia internacional sobre inclusión financiera: usa las mismas preguntas en todos los países y su muestra representa a los adultos de Colombia. Su límite es el tamaño: los segmentos tienen entre 37 y 194 entrevistas, así que sus cifras son aproximadas y las diferencias de pocos puntos no son concluyentes. Además, es lo que la persona declara, no un registro de su app, y no pregunta cada cuánto usa billeteras como Nequi o Daviplata."
+   },
+   "fuera": "Quedan por fuera unos 25,5 millones de adultos (61,4 %) que no tienen cuenta en una entidad financiera: la encuesta no les pregunta cada cuánto la usan.",
+   "nombre_corto": "Personas con cuenta",
+   "en_una_frase": {
+    "light": "Tiene cuenta en el banco pero casi no la usa: no mueve plata cada semana y hace poco o nada desde el celular.",
+    "heavy": "Usa su cuenta todas las semanas y desde el celular hace de todo: paga, compra, revisa el saldo y ahorra.",
+    "por_que_ese_orden": "Se ordena por cuánto usa la persona su cuenta: cada cuánto mueve plata y cuántas cosas hace desde el celular o con tarjeta. Los dos grupos del medio cumplen solo una de las dos: uno mueve plata cada semana pero hace poco más; el otro hace muchas cosas, pero no cada semana."
+   }
+  },
+  "geih_cuenta_propia": {
+   "titulo": "GEIH: los trabajadores por cuenta propia y los productos financieros de su hogar",
+   "pregunta_que_responde": "Entre quienes trabajan por su cuenta con un negocio en rango de micro o pequeña empresa, ¿qué productos financieros hay en su hogar y cómo cambia el perfil de quien no tiene ninguno a quien tiene crédito y billetera?",
+   "que_es": "Gran Encuesta Integrada de Hogares del DANE, octubre de 2026: la encuesta oficial de empleo del país. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/900",
+   "a_quien_mide": "A 9,7 millones de trabajadores por cuenta propia cuyo negocio está en el rango de micro o pequeña empresa del Decreto 957 de 2019 (se excluyen unas 49.000 personas sin dato de ingresos). El espectro incluye a los 7,9 millones (80,8 %; 10.397 encuestas) que tienen en el hogar al menos un producto financiero.",
+   "como_se_ordena": "Solo entran quienes tienen en el hogar al menos un producto financiero. El light es Solo billetera: el único producto es una billetera como Nequi o Daviplata. El heavy es Crédito + billetera: hay algún crédito (o un CDT) y además billetera. En medio quedan Solo banco tradicional (cuenta de ahorros o corriente), Banco + billetera y Crédito sin billetera. Es una lectura de cuántos y qué productos tiene el hogar, no de cuánto los usa.",
+   "limites": [
+    "Los productos son del hogar, no de la persona: alguien de la casa usa el producto, no necesariamente el trabajador.",
+    "Mide tenencia, no uso ni frecuencia: tener billetera no dice cada cuánto se usa.",
+    "No tiene preguntas de celular ni de internet.",
+    "Las ventas solo se preguntan a quien dice tener un negocio; para los demás, el filtro de tamaño usa la ganancia.",
+    "Los segmentos de crédito incluyen hogares con CDT, que es un producto de ahorro.",
+    "El paso de Banco + billetera a Crédito sin billetera es una decisión de orden: no hay una escala única de más a menos digital."
+   ],
+   "titular_hallazgo": "Para casi 3 millones de independientes, la billetera es el único producto financiero de la casa: es el grupo más grande.",
+   "descripcion": {
+    "que_es": "La Gran Encuesta Integrada de Hogares (GEIH) es la encuesta del DANE con la que el país calcula cada mes el desempleo y la informalidad. Visita hogares en ciudades, pueblos y zonas rurales de todo el país. Aquí se usa la ronda de octubre de 2026: https://microdatos.dane.gov.co/index.php/catalog/900",
+    "que_mide": "Mide cómo trabaja la gente: en qué sector, dónde, cuántas horas, cuánto gana y si cotiza a salud y pensión, además de cómo es su hogar y su vivienda. También pregunta, para todo el hogar, qué productos financieros usa alguno de sus miembros. No pregunta por celular ni por internet.",
+    "como_lo_mide": "Un trabajador por cuenta propia es quien trabaja para sí mismo, en su propio negocio u oficio, sin patrón y sin pagarle a empleados (puede tener ayudantes sin pago, como un familiar). Solo entra quien tiene un negocio en rango de micro o pequeña empresa: sus ventas del año (o, si no declara un negocio, su ganancia) están por debajo del tope que fija el Decreto 957 de 2019 para su sector. Así quedan 9,7 millones de personas (12.231 encuestas), de las cuales 7,9 millones tienen algún producto financiero en el hogar; se dejan por fuera unas 49.000 sin dato de ingresos. Los segmentos salen de una sola pregunta del hogar: «¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?» (cuenta de ahorros, cuenta corriente, CDT, crédito de vivienda, de vehículo o de libre inversión, tarjeta de crédito, billetera como Nequi o Daviplata). Quien no tiene ningún producto queda por fuera. Los demás quedan, de light a heavy, en Solo billetera, Solo banco tradicional, Banco + billetera, Crédito sin billetera o Crédito + billetera; los dos de crédito incluyen también a quien tiene CDT.",
+    "por_que_confiar": "Es la encuesta oficial de empleo del país, con una muestra grande en todo el territorio y factores de expansión del DANE. En cuenta propia cada segmento tiene entre 788 y 3.860 encuestas, así que las cifras son sólidas. Hay que leerla sabiendo que los productos son del hogar y no necesariamente de la persona, que dice si los tiene y no cuánto los usa, y que el orden de los segmentos (por ejemplo, poner Crédito sin billetera después de Banco + billetera) es una decisión de lectura, no una escala oficial."
+   },
+   "fuera": "Quedan por fuera unos 1,9 millones de trabajadores por cuenta propia (19,2 % del total) en cuyo hogar nadie usa ningún producto financiero: ni cuenta de banco, ni billetera, ni crédito. Como no usan nada, se muestran aparte y no entran en la barra.",
+   "nombre_corto": "Independientes",
+   "en_una_frase": {
+    "light": "Trabaja por su cuenta y en su casa el único producto financiero es una billetera como Nequi o Daviplata.",
+    "heavy": "Trabaja por su cuenta y en su casa hay de todo: billetera, cuenta de banco y algún crédito, como una tarjeta de crédito.",
+    "por_que_ese_orden": "Aquí no se mide cuánto se usa, sino qué productos financieros hay en la casa, de cualquier miembro del hogar y no necesariamente del trabajador. El orden va de menos a más vínculo con el sistema financiero (es nuestra lectura, no una escala oficial): una billetera se abre desde el celular con pocos requisitos; una cuenta de banco pide más trámites; un crédito exige que el banco confíe en uno. Por eso tener solo billetera es el vínculo más liviano, aunque se use mucho."
+   }
+  },
+  "geih_patrones": {
+   "titulo": "GEIH: los patrones de micro y pequeña empresa y los productos financieros de su hogar",
+   "pregunta_que_responde": "Entre quienes emplean a otros en un negocio en rango de micro o pequeña empresa, ¿qué productos financieros hay en su hogar y cómo es cada grupo?",
+   "que_es": "Gran Encuesta Integrada de Hogares del DANE, octubre de 2026: la encuesta oficial de empleo del país. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/900",
+   "a_quien_mide": "A unos 563.000 dueños de negocios con empleados (patrones), con negocio en rango de micro o pequeña empresa. La GEIH tiene 691 encuestas de ellos; 656 tienen algún producto financiero en su casa y forman la barra (unos 530.000). Se muestran aparte de los independientes.",
+   "como_se_ordena": "Igual que en cuenta propia: solo entran quienes tienen en el hogar al menos un producto financiero. Light es Solo billetera y heavy es Crédito + billetera (\"crédito\" incluye también CDT); en medio, Solo banco tradicional, Banco + billetera y Crédito sin billetera. Es tenencia, no uso.",
+   "limites": [
+    "Muestras pequeñas: entre 108 y 176 encuestas por segmento. Las cifras son aproximadas y las diferencias de pocos puntos no son concluyentes.",
+    "Los productos son del hogar, no de la persona, y se mide tenencia, no uso ni frecuencia.",
+    "No tiene preguntas de celular ni de internet.",
+    "Las ventas solo se preguntan a quien dice tener un negocio; para los demás, el filtro de tamaño usa la ganancia.",
+    "Los segmentos de crédito incluyen hogares con CDT, que es un producto de ahorro."
+   ],
+   "titular_hallazgo": "Entre los dueños con empleados manda el medio: lo más común es combinar banco y billetera, y el light y el heavy pesan casi lo mismo.",
+   "descripcion": {
+    "que_es": "La Gran Encuesta Integrada de Hogares (GEIH) es la encuesta del DANE con la que el país calcula cada mes el desempleo y la informalidad. Visita hogares en ciudades, pueblos y zonas rurales de todo el país. Aquí se usa la ronda de octubre de 2026: https://microdatos.dane.gov.co/index.php/catalog/900",
+    "que_mide": "Mide cómo trabaja la gente: en qué sector, dónde, cuántas horas, cuánto gana y si cotiza a salud y pensión, además de cómo es su hogar y su vivienda. También pregunta, para todo el hogar, qué productos financieros usa alguno de sus miembros. No pregunta por celular ni por internet.",
+    "como_lo_mide": "Un patrón o empleador es el dueño de un negocio que contrata y le paga al menos a un trabajador. Solo entra quien tiene un negocio en rango de micro o pequeña empresa: sus ventas del año (o, si no declara un negocio, su ganancia) están por debajo del tope que fija el Decreto 957 de 2019 para su sector. Así quedan unos 563.000 patrones, que en la encuesta son 691 entrevistas; de ellas, 656 son de patrones con algún producto financiero en el hogar (unos 530.000), y esas son las que forman la barra, que se muestran aparte de los trabajadores por cuenta propia. Los segmentos salen de una sola pregunta del hogar: «¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?» (cuenta de ahorros, cuenta corriente, CDT, crédito de vivienda, de vehículo o de libre inversión, tarjeta de crédito, billetera como Nequi o Daviplata). Quien no tiene ningún producto queda por fuera. Los demás quedan, de light a heavy, en Solo billetera, Solo banco tradicional, Banco + billetera, Crédito sin billetera o Crédito + billetera; los dos de crédito incluyen también a quien tiene CDT.",
+    "por_que_confiar": "Es la encuesta oficial de empleo del país, con factores de expansión del DANE, pero los patrones son pocos dentro de la muestra: cada segmento tiene entre 108 y 176 encuestas. Por eso estas cifras son aproximadas y sirven para ver tendencias, no diferencias finas. Los productos son del hogar, se mide tenencia y no uso, y RUT, Cámara de Comercio y contabilidad solo se le preguntan a quien declara tener un negocio, así que esos porcentajes son un piso."
+   },
+   "fuera": "Quedan por fuera unos 33.000 patrones (5,8 % del total) en cuyo hogar nadie usa productos financieros. Son apenas 35 encuestas, así que no se describen en detalle.",
+   "nombre_corto": "Dueños con empleados",
+   "en_una_frase": {
+    "light": "Tiene un negocio con empleados y en su casa el único producto financiero es una billetera como Nequi o Daviplata.",
+    "heavy": "Tiene un negocio con empleados y en su casa hay de todo: billetera, cuenta de banco y algún crédito.",
+    "por_que_ese_orden": "Aquí no se mide cuánto se usa, sino qué productos financieros hay en la casa, de cualquier miembro del hogar y no necesariamente del dueño. El orden va de menos a más vínculo con el sistema financiero (es nuestra lectura, no una escala oficial): una billetera se abre desde el celular con pocos requisitos; una cuenta de banco pide más trámites; un crédito exige que el banco confíe en uno. Por eso tener solo billetera es el vínculo más liviano, aunque se use mucho."
+   }
+  },
+  "emicron": {
+   "titulo": "EMICRON 2025: los micronegocios urbanos y sus usos financieros digitales",
+   "pregunta_que_responde": "¿Cuántos micronegocios de las grandes ciudades cobran, ahorran, se endeudan o venden por canales financieros digitales, y en qué se diferencian los que no usan ninguno de los que usan varios?",
+   "que_es": "Encuesta de Micronegocios del DANE, 2025: negocios de hasta 9 personas ocupadas y sus dueños. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/914",
+   "a_quien_mide": "A 2,4 millones de micronegocios de las 24 ciudades principales y sus áreas metropolitanas. El espectro incluye a los 1,8 millones (74,5 %; 33.042 encuestas) que tienen al menos un uso financiero digital. Describe el negocio y a su dueño(a).",
+   "como_se_ordena": "Solo entran los negocios con al menos uno de seis usos financieros digitales: acepta transferencias o pagos por internet, acepta tarjeta débito o crédito, usa banca por internet, ahorró en una entidad financiera, pidió crédito a un banco o cooperativa y vende por internet. El light es Digital básico (uno o dos usos), en medio está Digital intermedio (tres) y el heavy es Digital amplio (cuatro o más). Los que no tienen ninguno, solo efectivo, quedan por fuera.",
+   "limites": [
+    "Cuenta usos del negocio, no frecuencia ni montos: aceptar transferencias no dice qué parte de las ventas entra así.",
+    "Solo ciudades: no hay micronegocios rurales.",
+    "La base pública no trae el nivel educativo del dueño(a).",
+    "Digital básico reúne a 8 de cada 10 negocios digitales, por eso su perfil se parece mucho al promedio y sus rasgos distintivos pesan poco."
+   ],
+   "titular_hallazgo": "La mayoría de los micronegocios digitales se queda en lo básico, recibir transferencias; apenas 4 de cada 100 usan casi todo.",
+   "descripcion": {
+    "que_es": "La Encuesta de Micronegocios (EMICRON) es la encuesta del DANE sobre los negocios de hasta 9 personas ocupadas: tiendas, talleres, peluquerías, vendedores en la calle, transportadores y oficios similares. La versión 2025 cubre las 24 ciudades principales y sus áreas metropolitanas, con 53.624 encuestas que, con los factores de expansión, representan a 2,4 millones de micronegocios. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/914",
+    "que_mide": "Mide cómo funciona el negocio: dónde opera, en qué sector, cuánto vende y cuánto le deja, si está registrado, si usa celular, computador e internet, cómo le pagan los clientes y si ahorró o pidió prestado para el negocio. Del dueño(a) trae sexo y edad.",
+    "como_lo_mide": "Se cuentan seis usos financieros digitales del negocio: aceptar transferencias o pagos por internet, aceptar tarjeta débito o crédito, usar banca por internet, haber ahorrado en una entidad financiera, haber pedido crédito a un banco o cooperativa y vender por internet. Los que no tienen ninguno (solo efectivo) quedan por fuera. Los demás van de light a heavy: Digital básico (uno o dos usos), Digital intermedio (tres) y Digital amplio (cuatro o más).",
+    "por_que_confiar": "Es la fuente oficial sobre micronegocios y tiene una muestra muy grande: hasta el segmento más pequeño, Digital amplio, tiene 1.154 encuestas. Sus límites: solo cubre ciudades, no el campo; dice si el negocio usa cada canal, no cuánto ni cada cuánto; y la base pública no trae el nivel educativo del dueño(a)."
+   },
+   "fuera": "Quedan por fuera unos 622.000 micronegocios (25,5 % del total) que no tienen ninguno de los seis usos financieros digitales: cobran solo en efectivo, no usan banca por internet y no ahorran ni se endeudan con un banco.",
+   "nombre_corto": "Micronegocios",
+   "en_una_frase": {
+    "light": "Recibe pagos por transferencia y revisa su plata en la banca por internet, pero no recibe tarjeta ni ahorra o pide préstamos en el banco.",
+    "heavy": "Usa casi todo: recibe transferencias y tarjeta, ahorra y tiene crédito en el banco, y a menudo vende por internet.",
+    "por_que_ese_orden": "Se ordena por cuántos de seis usos financieros digitales tiene el negocio: de uno o dos (light) a cuatro o más (heavy). Ojo: aquí el light ya es bastante digital, a diferencia del light de las personas con cuenta."
+   }
+  }
+ },
+ "segmentos": {
+  "findex": {
+   "Light": {
+    "retrato": "Unos 8 millones de personas que tienen cuenta en el banco pero casi no la usan. No mueven plata cada semana y, como mucho, revisan el saldo de vez en cuando. Suelen pasar de los 35 años, haber estudiado hasta el bachillerato y vivir más en el campo y en hogares de ingresos bajos que el resto de quienes tienen cuenta. La mayoría tiene celular inteligente, pero no lo usa para manejar su plata; cuando le falta, le pide a la familia o a los amigos.",
+    "claves": [
+     "Tiene billetera (Nequi, Daviplata u otra): 4 de cada 10; en el promedio, 6 de cada 10.",
+     "Ahorra poco: 1 de cada 7 guardó plata en billetera y 1 de cada 8 en el banco; en el promedio, 1 de cada 3.",
+     "Paga cada semana en la tienda con el celular o la tarjeta: casi nadie; en el promedio, 1 de cada 5."
+    ],
+    "dato_destacado": "Cuando le falta plata, acude a la familia: 4 de cada 10 lo harían en una emergencia.",
+    "resumen_categorias": {
+     "quien": "Hay algo más de hombres que de mujeres. Suelen pasar de los 35 años y haber estudiado hasta el bachillerato. 1 de cada 3 vive en un hogar de ingresos bajos; entre todos los que tienen cuenta, es 1 de cada 4.",
+     "donde": "4 de cada 10 viven en el campo, más que el resto de quienes tienen cuenta (1 de cada 3).",
+     "vida": "Es el grupo que menos trabaja o busca trabajo, aunque son 7 de cada 10. Menos de la mitad recibió un sueldo en el último año.",
+     "conexion": "3 de cada 4 tienen celular inteligente y lo usan sobre todo para redes sociales; menos de la mitad lee noticias por internet.",
+     "productos": "La mayoría tiene tarjeta débito, pero apenas 4 de cada 10 tienen billetera y pocos tienen tarjeta de crédito.",
+     "plata": "No mueve plata cada semana (así se define el grupo). Lo que más hace desde el celular es revisar el saldo, y ni siquiera eso lo hace la mayoría: 3 de cada 10.",
+     "ahorro": "Ahorra poco en bancos o billeteras: menos de 1 de cada 7 lo hizo. Cuando pide prestado, acude más a familia o amigos que al banco.",
+     "golpe": "Es frágil ante un imprevisto: en una emergencia, 4 de cada 10 acudirían a familia o amigos y 1 de cada 3 dice que le sería muy difícil conseguir la plata. Le preocupan los gastos del mes y la vejez.",
+     "confianza": "Es el grupo que menos protege su celular con clave (6 de cada 10); 1 de cada 4 ha recibido mensajes o llamadas de estafa."
+    },
+    "apodo": "La cuenta quieta",
+    "explica_distingue": "Comparado con el resto de quienes tienen cuenta, tiene menos billetera y ahorra mucho menos, tanto en billetera como en el banco. También paga menos con el celular en la tienda, le consignan menos y lee menos noticias por internet.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 194 entrevistas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   },
+   "Frecuente de rutina": {
+    "retrato": "Son unos 1,6 millones de personas que mueven su cuenta cada semana, pero sobre todo para sacar, mandar o recibir plata, no para pagar desde el celular: pocos pagan así y casi ninguno compra por internet. Es el grupo más joven (la mitad tiene menos de 28 años) y vive sobre todo en ciudad. Son en su mayoría hombres, con bachillerato, que trabajan o buscan trabajo y tienen tarjeta débito.",
+    "claves": [
+     "Es joven: 4 de cada 10 tienen entre 15 y 24 años, el doble que en el promedio.",
+     "Le consignan plata cada semana: 3 de cada 10; en el promedio, menos de 1 de cada 5.",
+     "Pide prestado a familia o amigos: menos de 1 de cada 10; en el promedio, más de 1 de cada 5."
+    ],
+    "dato_destacado": "Casi todos trabajan o buscan trabajo: 9 de cada 10.",
+    "resumen_categorias": {
+     "quien": "Son sobre todo hombres y es el grupo más joven: 4 de cada 10 tienen entre 15 y 24 años. La mayoría estudió hasta el bachillerato.",
+     "donde": "Vive sobre todo en ciudad: menos de 1 de cada 5 está en el campo.",
+     "vida": "Casi todos trabajan o buscan trabajo (9 de cada 10); la mitad recibió un sueldo en el último año.",
+     "conexion": "Casi todos tienen celular inteligente y se conectan a diario, pero casi ninguno hace trámites del gobierno por internet.",
+     "productos": "8 de cada 10 tienen tarjeta débito y 6 de cada 10 billetera; muy pocos tienen tarjeta de crédito.",
+     "plata": "Saca o manda plata cada semana (así se define el grupo) y a 3 de cada 10 les consignan cada semana. Fuera de eso usa poco el celular para su plata: lo más común es revisar el saldo, y solo lo hacen 4 de cada 10.",
+     "ahorro": "1 de cada 3 ahorró en el banco y 1 de cada 4 en billetera. Pide poco prestado, ni al banco ni a conocidos.",
+     "golpe": "En una emergencia acudiría a familia o amigos, trabajaría más o usaría sus ahorros. Le preocupan los gastos del mes y la salud.",
+     "confianza": "2 de cada 3 protegen el celular con clave y 1 de cada 5 ha recibido intentos de estafa."
+    },
+    "apodo": "Mueve la cuenta, pero casi solo para sacar plata",
+    "explica_distingue": "Se distingue sobre todo por la edad: hay muchos más jóvenes de 15 a 24 años y muchos menos de 25 a 34 que en el resto. También le consignan más cada semana, vive menos en el campo y casi no hace trámites del gobierno por internet ni pide prestado a conocidos.",
+    "confianza": {
+     "nivel": "baja",
+     "texto": "Basado en 37 entrevistas: tómelo como una pista, no como un dato firme."
+    }
+   },
+   "Ocasional resolutivo": {
+    "retrato": "Son unos 2,6 millones de personas que hacen casi todo desde el celular (pagan recibos, revisan el saldo, pagan en la tienda, compran por internet), pero no mueven plata de su cuenta todas las semanas. Son sobre todo hombres adultos jóvenes, de unos 32 años, con bachillerato y empleo con sueldo: es el grupo que más recibe salario y el que más pide préstamos al banco. Usan internet para resolver cosas prácticas, como buscar trabajo o hacer trámites.",
+    "claves": [
+     "Tiene billetera: casi 9 de cada 10; en el promedio, 6 de cada 10.",
+     "Ahorró en billetera: 6 de cada 10; en el promedio, menos de 4 de cada 10.",
+     "Le pagan el sueldo en una cuenta: 6 de cada 10; en el promedio, 4 de cada 10."
+    ],
+    "dato_destacado": "Busca trabajo por internet más del doble que el promedio: casi 4 de cada 10.",
+    "resumen_categorias": {
+     "quien": "Son sobre todo hombres de 25 a 54 años; casi ninguno pasa de 55. La gran mayoría estudió hasta el bachillerato.",
+     "donde": "1 de cada 3 vive en el campo, igual que el promedio.",
+     "vida": "Es el grupo más asalariado: 7 de cada 10 recibieron un sueldo en el último año, y a la mayoría se lo consignan en una cuenta.",
+     "conexion": "Casi todos se conectan a diario y usan internet para cosas prácticas: es el que más busca trabajo y hace trámites del gobierno en línea.",
+     "productos": "Casi 9 de cada 10 tienen billetera y la mayoría tarjeta débito; es el grupo que más paga un seguro.",
+     "plata": "No mueve plata cada semana, pero usa casi todo desde el celular: 9 de cada 10 pagan recibos y revisan el saldo, y 3 de cada 4 compran por internet.",
+     "ahorro": "6 de cada 10 ahorraron en billetera y la mitad en el banco. Es el que más pide préstamos, tanto al banco como a billeteras.",
+     "golpe": "1 de cada 5 aguantaría menos de dos semanas sin su ingreso, más que en cualquier otro grupo; en una emergencia pediría prestado más que el resto.",
+     "confianza": "9 de cada 10 protegen el celular con clave, pero también es de los que más reciben intentos de estafa: más de 1 de cada 3."
+    },
+    "apodo": "Paga y compra con el celular, pero no cada semana",
+    "explica_distingue": "Comparado con el resto, tiene más billetera y ahorra más en ella, y es más asalariado: recibe sueldo y se lo consignan en una cuenta. También busca trabajo por internet y protege su celular con clave más que los demás.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 60 entrevistas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   },
+   "Heavy": {
+    "retrato": "Unos 3,6 millones de personas, casi 1 de cada 10 adultos del país, que usan su cuenta todas las semanas y para casi todo: reciben consignaciones, sacan o mandan plata, pagan en la tienda con el celular o la tarjeta, pagan recibos, compran por internet y ahorran. Son sobre todo hombres adultos de ciudad, con trabajo; todos tienen celular inteligente y casi todos se conectan a diario. Viven en hogares de más ingresos que el resto y tienen más estudios técnicos o universitarios.",
+    "claves": [
+     "Ahorra en billetera: 7 de cada 10, el doble que el promedio.",
+     "Paga cada semana en la tienda con el celular o la tarjeta: casi 6 de cada 10; en el promedio, 1 de cada 5.",
+     "Ahorra en el banco: 7 de cada 10, el doble que el promedio."
+    ],
+    "dato_destacado": "A casi la mitad le consignan plata cada semana; en el promedio, a 1 de cada 6.",
+    "resumen_categorias": {
+     "quien": "Son sobre todo hombres de 25 a 54 años. Tienen más estudios técnicos o universitarios que el resto, y casi la mitad vive en hogares de ingresos altos.",
+     "donde": "Vive sobre todo en ciudad: menos de 1 de cada 5 está en el campo.",
+     "vida": "Casi todos trabajan o buscan trabajo, y es el grupo con más empleados del gobierno: 1 de cada 8.",
+     "conexion": "Todos tienen celular inteligente y casi todos se conectan a diario. Es el que más gana plata por internet: casi 1 de cada 5.",
+     "productos": "Casi todos tienen billetera, la mayoría tarjeta débito y más de 1 de cada 3 tarjeta de crédito, más que en cualquier otro grupo.",
+     "plata": "Mueve la cuenta cada semana y casi todo lo hace desde el celular: 9 de cada 10 pagan recibos, revisan el saldo y pagan en la tienda con el celular o la tarjeta.",
+     "ahorro": "7 de cada 10 ahorraron en billetera y otros tantos en el banco. 1 de cada 4 pidió prestado al banco.",
+     "golpe": "Es el más resistente: solo 1 de cada 10 dice que le costaría mucho conseguir plata en una emergencia; la sacaría trabajando o de sus ahorros.",
+     "confianza": "8 de cada 10 protegen el celular con clave; más de 1 de cada 3 ha recibido intentos de estafa."
+    },
+    "apodo": "El que paga con el celular cada semana",
+    "explica_distingue": "Hace de todo más que el resto: ahorra el doble, tanto en billetera como en el banco, paga mucho más con el celular en la tienda, recibe más consignaciones cada semana y casi todos tienen billetera. También se informa más por internet.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 75 entrevistas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   }
+  },
+  "geih_cuenta_propia": {
+   "Solo billetera": {
+    "retrato": "Casi 3 millones de trabajadores independientes, el grupo más grande, en cuya casa el único producto financiero es una billetera como Nequi o Daviplata; nadie tiene cuenta de banco ni crédito (y no sabemos si la billetera es suya o de alguien de su familia). Por lo que muestran las cifras, es el independiente del rebusque: la mayoría trabaja sola, muchas veces en la calle, un kiosco, un vehículo o el campo. Vive en estratos 1 y 2, estudió hasta el bachillerato y muchos están en la región Caribe. Casi ninguno paga su salud ni cotiza a pensión, y lo típico es que gane unos 900.000 pesos al mes.",
+    "claves": [
+     "Tiene salud pagada (salud como cotizante): 1 de cada 10; en el promedio, 1 de cada 3.",
+     "Vive en estrato 1: más de la mitad; en el promedio, 1 de cada 3.",
+     "Fue a la universidad: casi nadie; en el promedio, casi 1 de cada 5."
+    ],
+    "dato_destacado": "4 de cada 10 viven en la región Caribe, más que en cualquier otro grupo.",
+    "resumen_categorias": {
+     "quien": "6 de cada 10 son hombres. La mayoría estudió hasta el bachillerato y casi nadie fue a la universidad.",
+     "donde": "4 de cada 10 viven en la región Caribe, más que en cualquier otro grupo. La mayoría vive en estrato 1 o 2 y 1 de cada 3 en el campo.",
+     "vivienda": "Solo 1 de cada 4 tiene casa propia ya pagada; los demás pagan arriendo o viven en otra forma (usufructo, posesión o colectiva).",
+     "vida": "La mayoría trabaja sola, muchas veces en la calle, un kiosco, un vehículo o el campo. Casi ninguno paga su salud (salud como cotizante) ni cotiza a pensión.",
+     "otros": "1 de cada 10 recibe plata de otros hogares y algunos reciben ayudas de instituciones.",
+     "productos": "En su casa solo hay billetera (Nequi, Daviplata u otra): ni cuenta de banco, ni tarjeta de crédito, ni préstamos. Así se define el grupo."
+    },
+    "apodo": "El rebusque con Nequi",
+    "explica_distingue": "Frente a los demás independientes con algún producto, paga mucho menos salud y pensión, casi nadie fue a la universidad y vive mucho más en estrato 1 y en la región Caribe.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 3.860 encuestas: las cifras son firmes."
+    }
+   },
+   "Solo banco tradicional": {
+    "retrato": "Son unos 1,4 millones de independientes cuya casa tiene cuenta de ahorros en un banco, pero ni Nequi ni Daviplata ni crédito. Viven sobre todo en ciudad, en estratos 2 y 3, y más que el resto en Antioquia y el Valle del Cauca; muchos pagan arriendo. Trabajan sobre todo en servicios, en un local, en su casa o en la calle. Cerca de la mitad paga su salud, y lo típico es que ganen unos 1,4 millones de pesos al mes.",
+    "claves": [
+     "Tiene salud pagada (salud como cotizante): casi la mitad; en el promedio, 1 de cada 3.",
+     "Vive en estrato 1: 3 de cada 10; en el promedio, más de 1 de cada 3.",
+     "Vive en la región Caribe: 2 de cada 10; en el promedio, más de 1 de cada 4."
+    ],
+    "dato_destacado": "3 de cada 10 viven en Antioquia o el Valle del Cauca; en el promedio, 2 de cada 10.",
+    "resumen_categorias": {
+     "quien": "6 de cada 10 son hombres. Casi la mitad estudió hasta el bachillerato y 1 de cada 3 tiene estudios técnicos o universitarios.",
+     "donde": "Vive sobre todo en ciudad, en estratos 2 y 3, y más que el resto en Antioquia y el Valle del Cauca.",
+     "vivienda": "Casi la mitad paga arriendo y 1 de cada 3 tiene casa propia ya pagada.",
+     "vida": "Trabaja sobre todo en servicios, en un local, su casa o la calle. Casi la mitad paga su salud (salud como cotizante) y 1 de cada 5 cotiza a pensión.",
+     "otros": "Recibe pocos ingresos aparte de su trabajo; algunos tienen pensión.",
+     "productos": "En su casa hay cuenta de ahorros, pero ni billetera, ni tarjeta de crédito, ni préstamos. Así se define el grupo."
+    },
+    "apodo": "La cuenta de ahorros de siempre",
+    "explica_distingue": "Frente a los demás, paga algo más su salud, vive menos en estrato 1 y en el Caribe, y más en Antioquia y el Valle del Cauca. Sus diferencias con el promedio son moderadas.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 2.006 encuestas: las cifras son firmes."
+    }
+   },
+   "Banco + billetera": {
+    "retrato": "Son unos 1,9 millones de independientes cuya casa combina cuenta de banco y billetera (Nequi o Daviplata), pero no tiene crédito. Es el independiente típico de ciudad: trabaja en servicios, vive en estratos 2 y 3 y casi la mitad paga arriendo. Se parece mucho al promedio de los independientes con algún producto: no hay un rasgo que lo separe con fuerza. Lo típico es que gane unos 1,5 millones de pesos al mes.",
+    "claves": [
+     "Vive en el campo: 1 de cada 7; en el promedio, 1 de cada 5.",
+     "Vive en estrato 1: 3 de cada 10; en el promedio, más de 1 de cada 3.",
+     "Tiene salud pagada (salud como cotizante): 4 de cada 10; en el promedio, 1 de cada 3."
+    ],
+    "dato_destacado": "Es el grupo que más se parece al promedio: sus diferencias con los demás independientes son pequeñas.",
+    "resumen_categorias": {
+     "quien": "6 de cada 10 son hombres. Casi la mitad estudió hasta el bachillerato y casi 4 de cada 10 tienen estudios técnicos o universitarios.",
+     "donde": "Vive sobre todo en ciudad (1 de cada 7 en el campo), en estratos 2 y 3, en el Caribe, Bogotá o el centro del país.",
+     "vivienda": "Casi la mitad paga arriendo y 1 de cada 3 tiene casa propia ya pagada.",
+     "vida": "Trabaja sobre todo en servicios (casi 6 de cada 10) y la mayoría trabaja sola. 4 de cada 10 pagan su salud (salud como cotizante).",
+     "otros": "Casi no recibe ingresos aparte de su trabajo.",
+     "productos": "En su casa hay cuenta de ahorros y billetera, pero ni tarjeta de crédito ni préstamos. Así se define el grupo."
+    },
+    "apodo": "El independiente promedio de ciudad",
+    "explica_distingue": "Se parece mucho al promedio. Lo poco que lo distingue: vive menos en el campo y en estrato 1, más en estrato 2, paga algo más su salud y trabaja algo más en servicios.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 2.742 encuestas: las cifras son firmes."
+    }
+   },
+   "Crédito sin billetera": {
+    "retrato": "Son unos 863.000 independientes en cuya casa hay crédito (sobre todo tarjeta de crédito o un préstamo personal) o un CDT, pero nadie usa Nequi ni Daviplata. Más de la mitad tiene estudios técnicos o universitarios; viven en ciudad, en estratos medios y altos, sobre todo en Bogotá, Antioquia y el centro del país, y muchos trabajan desde su casa o en una oficina. La mayoría paga su salud y algunos están pagando su vivienda. Lo típico es que ganen unos 2 millones de pesos al mes.",
+    "claves": [
+     "Tiene salud pagada (salud como cotizante): 6 de cada 10; en el promedio, 1 de cada 3.",
+     "Fue a la universidad: más de 1 de cada 3, el doble que el promedio.",
+     "Vive en estrato 4 o más: 1 de cada 4, el triple que el promedio."
+    ],
+    "dato_destacado": "1 de cada 6 está pagando su casa; en el promedio, menos de 1 de cada 20.",
+    "resumen_categorias": {
+     "quien": "Hay casi tantas mujeres como hombres: 4 de cada 10 son mujeres. Más de la mitad tiene estudios técnicos o universitarios.",
+     "donde": "Vive sobre todo en ciudad y en estratos medios y altos: más de la mitad está en estrato 3 o en 4 o más. Se reparte entre Bogotá, Antioquia y el centro del país.",
+     "vivienda": "1 de cada 6 está pagando su casa, mucho más que el resto; otros pagan arriendo o ya tienen casa propia.",
+     "vida": "Trabaja sobre todo en servicios, desde su casa o en un local u oficina. 6 de cada 10 pagan su salud y 1 de cada 3 cotiza a pensión.",
+     "otros": "Algunos reciben plata por arrendar propiedades, el doble que el promedio.",
+     "productos": "En su casa hay algún crédito y nadie usa billetera. Lo más común es la tarjeta de crédito (6 de cada 10), seguida del préstamo personal (libre inversión). El grupo incluye también hogares con CDT, que es un ahorro a plazo fijo."
+    },
+    "apodo": "El profesional con tarjeta, sin Nequi",
+    "explica_distingue": "Frente a los demás, paga más salud y pensión, tiene más estudios universitarios y vive en estratos más altos; casi no está en estrato 1 ni en la región Caribe.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 1.001 encuestas: las cifras son firmes."
+    }
+   },
+   "Crédito + billetera": {
+    "retrato": "Unos 687.000 independientes en cuya casa hay de todo, Nequi o Daviplata, cuenta de banco y crédito, sobre todo tarjeta de crédito. Por las cifras, es el profesional independiente de ciudad, muy concentrado en Bogotá: casi la mitad fue a la universidad, trabaja en servicios y muchos tienen local u oficina. Es el grupo con más mujeres (casi la mitad) y el que más paga salud y pensión. Lo típico es que gane unos 2,3 millones de pesos al mes, lo más alto entre los independientes.",
+    "claves": [
+     "Tiene salud pagada (salud como cotizante): 7 de cada 10, el doble que el promedio.",
+     "Fue a la universidad: casi la mitad; en el promedio, menos de 1 de cada 5.",
+     "Cotiza a pensión: casi la mitad; en el promedio, menos de 1 de cada 5."
+    ],
+    "dato_destacado": "1 de cada 3 vive en Bogotá, el doble que el promedio.",
+    "resumen_categorias": {
+     "quien": "Es el grupo más parejo: casi la mitad son mujeres. Casi la mitad fue a la universidad.",
+     "donde": "Casi nadie vive en el campo. 1 de cada 3 vive en Bogotá, y la mayoría en estrato 3 o en 4 o más.",
+     "vivienda": "1 de cada 5 está pagando su casa; casi 4 de cada 10 pagan arriendo.",
+     "vida": "Trabaja sobre todo en servicios y muchos tienen local u oficina; es el que menos trabaja solo. 7 de cada 10 pagan su salud y casi la mitad cotiza a pensión.",
+     "otros": "Recibe pocos ingresos aparte de su trabajo; algunos reciben arriendos o pensión.",
+     "productos": "En su casa hay de todo: billetera, cuenta de ahorros y crédito. 7 de cada 10 tienen tarjeta de crédito y 1 de cada 3 un préstamo personal."
+    },
+    "apodo": "El profesional independiente con todo",
+    "explica_distingue": "Es el que más se aleja del promedio: paga mucho más salud y pensión, tiene muchos más estudios universitarios y casi no vive en estrato 1 ni en la región Caribe.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 788 encuestas: las cifras son firmes."
+    }
+   }
+  },
+  "geih_patrones": {
+   "Solo billetera": {
+    "retrato": "Unos 92.000 dueños de negocios con empleados en cuya casa solo se usa Nequi o Daviplata; nadie tiene cuenta de banco ni crédito. Son sobre todo hombres de mediana edad, con bachillerato, de estratos 1 y 2, y una parte importante vive en el campo. Sus negocios se reparten entre agro, industria, construcción y servicios; pocos llevan contabilidad, están en Cámara de Comercio o pagan su salud. Lo típico es que ganen unos 1,8 millones de pesos al mes, lo menos entre los dueños con empleados.",
+    "claves": [
+     "Tiene salud pagada (salud como cotizante): 1 de cada 7; en el promedio de los dueños, más de la mitad.",
+     "Lleva contabilidad: 1 de cada 10; en el promedio, 4 de cada 10.",
+     "Tiene el negocio en Cámara de Comercio: 1 de cada 5; en el promedio, la mitad."
+    ],
+    "dato_destacado": "Ninguno de los encuestados de este grupo vive en estrato 4 o más; en el promedio, 1 de cada 5.",
+    "resumen_categorias": {
+     "quien": "7 de cada 10 son hombres, la mayoría de mediana edad. 6 de cada 10 estudiaron hasta el bachillerato y casi nadie fue a la universidad.",
+     "donde": "Vive en estratos 1 y 2, y 3 de cada 10 en el campo. Ninguno de los encuestados vive en estrato 4 o más.",
+     "vivienda": "Pocos tienen casa propia pagada; la mayoría paga arriendo o vive en otra forma (usufructo, posesión o colectiva).",
+     "vida": "Su negocio se reparte entre agro, industria, construcción y servicios; 4 de cada 10 tienen local. Es poco formal: 1 de cada 10 lleva contabilidad y pocos pagan su salud.",
+     "otros": "Casi no recibe ingresos aparte de su negocio; 1 de cada 10 nació en otro país.",
+     "productos": "En su casa solo hay billetera (Nequi, Daviplata u otra). Así se define el grupo."
+    },
+    "apodo": "El empleador de barrio",
+    "explica_distingue": "Frente a los demás dueños con algún producto, su negocio es mucho menos formal: pocos llevan contabilidad o están en Cámara de Comercio, y pocos pagan salud o pensión. Casi nadie fue a la universidad.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 108 encuestas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   },
+   "Solo banco tradicional": {
+    "retrato": "Son unos 110.000 dueños con empleados cuya casa tiene cuenta de banco, pero ni Nequi ni crédito. Son sobre todo hombres mayores, con negocio de comercio o servicios en un local u oficina, y más presentes en Antioquia que el resto. La mayoría paga su salud, muchos viven en casa propia ya pagada y algunos ya reciben pensión. Lo típico es que ganen unos 3 millones de pesos al mes.",
+    "claves": [
+     "Tiene salud pagada (salud como cotizante): 7 de cada 10; en el promedio, algo más de la mitad.",
+     "Tiene 55 años o más: casi la mitad; en el promedio, 1 de cada 3.",
+     "Vive en Antioquia: 3 de cada 10; en el promedio, menos de 1 de cada 5."
+    ],
+    "dato_destacado": "Es el grupo de dueños que más recibe pensión: 1 de cada 8.",
+    "resumen_categorias": {
+     "quien": "Más de 8 de cada 10 son hombres y son mayores: casi la mitad pasa de 55 años. 1 de cada 3 fue a la universidad.",
+     "donde": "3 de cada 10 viven en Antioquia, más que en cualquier otro grupo. Se reparten entre estratos 2, 3 y 4 o más.",
+     "vivienda": "Casi la mitad vive en casa propia ya pagada, más que en cualquier otro grupo de dueños.",
+     "vida": "Atiende su negocio de comercio o servicios en un local u oficina (casi 2 de cada 3). 6 de cada 10 tienen el negocio en Cámara de Comercio y 7 de cada 10 pagan su salud.",
+     "otros": "1 de cada 8 recibe pensión, más que en cualquier otro grupo de dueños.",
+     "productos": "En su casa hay cuenta de ahorros, pero ni billetera ni crédito. Así se define el grupo."
+    },
+    "apodo": "El comerciante mayor con cuenta de ahorros",
+    "explica_distingue": "Frente a los demás, es mayor, paga más su salud, vive más en casa propia ya pagada y está mucho más en Antioquia. Tiene algo más de estudios universitarios.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 131 encuestas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   },
+   "Banco + billetera": {
+    "retrato": "Es el grupo más grande entre los dueños con empleados: unos 154.000 cuya casa combina cuenta de banco y Nequi o Daviplata, sin crédito. Son sobre todo hombres de mediana edad, de ciudad y de estrato 3, y casi la mitad tiene estudios técnicos o universitarios; más de la mitad paga arriendo. Tienen un negocio de servicios o comercio, la mayoría con local. Lo típico es que ganen unos 2,5 millones de pesos al mes.",
+    "claves": [
+     "Vive en estrato 3: 4 de cada 10; en el promedio, 1 de cada 4.",
+     "Tiene 55 años o más: 1 de cada 5; en el promedio, 1 de cada 3.",
+     "Estudió una carrera técnica o tecnológica: 1 de cada 4; en el promedio, 1 de cada 6."
+    ],
+    "dato_destacado": "Más de la mitad paga arriendo por su vivienda.",
+    "resumen_categorias": {
+     "quien": "7 de cada 10 son hombres, la mayoría de mediana edad. Casi la mitad tiene estudios técnicos o universitarios.",
+     "donde": "Casi todos viven en ciudad; 4 de cada 10 en estrato 3. Bogotá y el centro del país son sus regiones principales.",
+     "vivienda": "Más de la mitad paga arriendo y 1 de cada 3 tiene casa propia ya pagada.",
+     "vida": "Tiene un negocio de servicios o comercio, la mayoría con local. La mitad tiene el negocio en Cámara de Comercio y la mitad paga su salud.",
+     "otros": "Casi no recibe ingresos aparte de su negocio; algunos nacieron en otro país o reciben remesas.",
+     "productos": "En su casa hay cuenta de ahorros y billetera, pero no crédito. Así se define el grupo."
+    },
+    "apodo": "El dueño de local en estrato 3",
+    "explica_distingue": "Frente a los demás dueños, se concentra en estrato 3 (menos en estrato 2 y en 4 o más), es más joven, tiene más estudios técnicos y paga arriendo más a menudo.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 176 encuestas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   },
+   "Crédito sin billetera": {
+    "retrato": "Son unos 89.000 dueños con empleados en cuya casa hay crédito (sobre todo tarjeta de crédito o préstamo personal) y cuenta de banco, pero no Nequi ni Daviplata. Son los más acomodados y formales: muchos viven en estrato 4 o más y en casa propia, la mayoría tiene local y el negocio registrado en Cámara de Comercio, y son en su mayoría hombres maduros. Lo típico es que ganen unos 3,6 millones de pesos al mes, lo más alto entre los dueños con empleados, trabajando menos horas que el resto.",
+    "claves": [
+     "Vive en estrato 4 o más: 4 de cada 10, casi el doble que el promedio.",
+     "Tiene el negocio en Cámara de Comercio: 7 de cada 10; en el promedio, la mitad.",
+     "Tiene salud pagada (salud como cotizante): 3 de cada 4; en el promedio, algo más de la mitad."
+    ],
+    "dato_destacado": "Casi 1 de cada 5 recibe plata por arrendar propiedades, más del doble que el promedio.",
+    "resumen_categorias": {
+     "quien": "La mayoría son hombres maduros. Casi la mitad tiene estudios técnicos o universitarios.",
+     "donde": "Casi todos viven en ciudad y 4 de cada 10 en estrato 4 o más, casi el doble que el promedio. Están sobre todo en el centro del país, Antioquia y Bogotá.",
+     "vivienda": "Casi 6 de cada 10 tienen casa propia, pagada o pagándola; 1 de cada 3 paga arriendo.",
+     "vida": "Es el más formal: 7 de cada 10 tienen el negocio en Cámara de Comercio y 3 de cada 4 pagan su salud, más que en cualquier otro grupo. La mayoría tiene local.",
+     "otros": "Casi 1 de cada 5 recibe plata por arrendar propiedades, más que en cualquier otro grupo.",
+     "productos": "En su casa hay crédito y cuenta de banco, pero no billetera. Lo más común es la tarjeta de crédito (6 de cada 10) y el préstamo personal (4 de cada 10)."
+    },
+    "apodo": "El empleador acomodado",
+    "explica_distingue": "Es el dueño más acomodado y formal: vive en estratos altos, paga salud y pensión y tiene el negocio registrado más que el resto. Paga arriendo menos a menudo, porque muchos tienen casa propia.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 132 encuestas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   },
+   "Crédito + billetera": {
+    "retrato": "Unos 85.000 dueños con empleados en cuya casa hay de todo, Nequi o Daviplata, cuenta de banco y crédito, sobre todo tarjeta de crédito y préstamo de vivienda. Son los dueños más jóvenes y con más estudios (muchos fueron a la universidad), viven en ciudad, sobre todo en Bogotá y el centro del país, y más que el resto están pagando su casa. Son los que más llevan contabilidad y los que más horas trabajan. Lo típico es que ganen unos 3 millones de pesos al mes.",
+    "claves": [
+     "Lleva contabilidad: casi 6 de cada 10; en el promedio, 4 de cada 10.",
+     "Fue a la universidad: 4 de cada 10; en el promedio, 1 de cada 4.",
+     "Está pagando su vivienda: 1 de cada 5; en el promedio, menos de 1 de cada 10."
+    ],
+    "dato_destacado": "3 de cada 10 viven en Bogotá, más que en cualquier otro grupo de dueños.",
+    "resumen_categorias": {
+     "quien": "7 de cada 10 son hombres y es el grupo de dueños más joven. 4 de cada 10 fueron a la universidad.",
+     "donde": "Casi todos viven en ciudad, sobre todo en Bogotá (3 de cada 10) y el centro del país. Se reparten entre estratos 2, 3 y 4 o más.",
+     "vivienda": "La mitad paga arriendo y 1 de cada 5 está pagando su casa, más que en cualquier otro grupo.",
+     "vida": "Tiene un negocio de servicios o comercio, la mitad con local. Es el que más lleva contabilidad (casi 6 de cada 10) y el que más horas trabaja.",
+     "otros": "Recibe pocos ingresos aparte de su negocio.",
+     "productos": "En su casa hay de todo: billetera, cuenta de banco y crédito. 7 de cada 10 tienen tarjeta de crédito y 1 de cada 3 un crédito de vivienda."
+    },
+    "apodo": "El empleador profesional que paga casa",
+    "explica_distingue": "Frente a los demás dueños, lleva más contabilidad, tiene más estudios universitarios y está más en Bogotá. Está pagando su casa más a menudo y casi no vive en estrato 1.",
+    "confianza": {
+     "nivel": "media",
+     "texto": "Basado en 109 encuestas: sirve para ver tendencias, no diferencias pequeñas."
+    }
+   }
+  },
+  "emicron": {
+   "Digital básico": {
+    "retrato": "Unos 1,4 millones de micronegocios, la gran mayoría de los que usan algo digital. Ojo: este light ya es bastante digital, porque casi todos reciben pagos por transferencia y revisan su plata en la banca por internet; lo que no hacen es recibir tarjeta, ahorrar en el banco ni pedir préstamos. Son negocios de una sola persona, sobre todo de servicios y muchas veces sin local: trabajan desde la casa, puerta a puerta o en un vehículo, sobre todo en Bogotá y Medellín. Lo típico es que vendan unos 2,2 millones de pesos al mes.",
+    "claves": [
+     "Tiene RUT (registro para impuestos): 3 de cada 10; en el promedio, 4 de cada 10.",
+     "Usa computador en el negocio: 1 de cada 7; en el promedio, más de 1 de cada 5.",
+     "Tiene redes sociales del negocio: 1 de cada 5; en el promedio, 1 de cada 4."
+    ],
+    "dato_destacado": "Muchos trabajan sin local: 1 de cada 4 vende puerta a puerta y 1 de cada 5 desde un vehículo.",
+    "resumen_categorias": {
+     "quien": "6 de cada 10 dueños son hombres; casi la mitad tiene entre 35 y 54 años.",
+     "donde": "Está sobre todo en Bogotá y Medellín. Muchos trabajan sin local: desde la casa, puerta a puerta o en un vehículo; solo 1 de cada 6 tiene local, tienda u oficina.",
+     "negocio": "Casi todos trabajan solos y la mayoría en servicios. 3 de cada 10 tienen RUT (registro para impuestos) y muy pocos están en Cámara de Comercio.",
+     "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 1 de cada 4 lo hizo porque no tenía otra opción. La mayoría empezó con sus ahorros.",
+     "conexion": "Casi todos usan celular inteligente, internet y chat con clientes; pocos usan computador (1 de cada 7).",
+     "pago": "Casi todos reciben transferencias y efectivo; casi ninguno recibe tarjeta.",
+     "ahorro": "Casi no ahorra ni pide préstamos en el banco. 1 de cada 10 guarda plata en la casa y algunos acuden al gota a gota (préstamo informal que se paga a diario)."
+    },
+    "apodo": "El negocio del chat y la transferencia",
+    "explica_distingue": "Como es la gran mayoría de los negocios digitales, se parece mucho al promedio. Lo poco que lo separa: está menos formalizado (menos RUT, registro y nombre comercial) y usa menos computador y redes sociales.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 26.406 encuestas: las cifras son firmes."
+    }
+   },
+   "Digital intermedio": {
+    "retrato": "Son unos 298.000 micronegocios que, además de recibir transferencias y usar la banca por internet, ya ahorran en el banco o tienen un préstamo con él. Son negocios que se están formalizando: la mayoría tiene RUT (el registro para impuestos), muchos usan computador y tienen redes sociales del negocio, y funcionan en la casa o en un local. Sus dueños los montaron más por oportunidad que por necesidad. Lo típico es que vendan unos 3,6 millones de pesos al mes.",
+    "claves": [
+     "Tiene RUT: casi 7 de cada 10; en el promedio, 4 de cada 10.",
+     "Usa computador en el negocio: casi la mitad; en el promedio, 1 de cada 5.",
+     "El dueño paga salud o pensión: 1 de cada 3; en el promedio, 1 de cada 5."
+    ],
+    "dato_destacado": "4 de cada 10 tienen redes sociales del negocio; en el promedio, 1 de cada 4.",
+    "resumen_categorias": {
+     "quien": "6 de cada 10 dueños son hombres, la mitad de mediana edad.",
+     "donde": "Está sobre todo en Bogotá, Medellín y Cali, y funciona en la casa o en un local, tienda u oficina (1 de cada 3 en cada caso).",
+     "negocio": "Se está formalizando: casi 7 de cada 10 tienen RUT y 1 de cada 3 está en Cámara de Comercio. 3 de cada 10 tienen algún ayudante.",
+     "origen": "Casi la mitad lo montó porque vio una oportunidad; pocos por necesidad. Algunos empezaron con un préstamo del banco.",
+     "conexion": "Casi todos están conectados; la mitad usa computador y 4 de cada 10 tienen redes sociales del negocio.",
+     "pago": "Casi todos reciben transferencias; 1 de cada 10 recibe tarjeta.",
+     "ahorro": "La mitad ahorró en el banco y 1 de cada 4 pidió un préstamo al banco o a una cooperativa."
+    },
+    "apodo": "El negocio que se está formalizando",
+    "explica_distingue": "Frente al promedio, está más formalizado (más RUT, registro en Cámara de Comercio y nombre comercial) y su dueño paga más salud o pensión. También usa más computador y redes sociales.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 5.482 encuestas: las cifras son firmes."
+    }
+   },
+   "Digital amplio": {
+    "retrato": "Unos 69.000 micronegocios, muy pocos, que usan casi todo: reciben transferencias y tarjeta, ahorran y tienen crédito en el banco, y muchos venden por internet. Son pequeños negocios formales, con local, nombre comercial, RUT y registro en Cámara de Comercio, y casi la mitad tiene algún ayudante; están sobre todo en Bogotá, Medellín y Cali. Lo típico es que vendan unos 6 millones de pesos al mes.",
+    "claves": [
+     "Usa computador en el negocio: 7 de cada 10; en el promedio, 1 de cada 5.",
+     "Tiene RUT: casi 9 de cada 10; en el promedio, 4 de cada 10.",
+     "Está registrado en Cámara de Comercio: 6 de cada 10; en el promedio, menos de 1 de cada 5."
+    ],
+    "dato_destacado": "Más de la mitad de los dueños paga salud o pensión; en el promedio, 1 de cada 5.",
+    "resumen_categorias": {
+     "quien": "Dos de cada tres dueños son hombres, la mayoría de mediana edad.",
+     "donde": "Está sobre todo en Bogotá, Medellín y Cali. La mayoría tiene local, tienda u oficina visible al público y paga arriendo por él.",
+     "negocio": "Es formal: casi 9 de cada 10 tienen RUT y 6 de cada 10 están en Cámara de Comercio y tienen nombre comercial. Casi la mitad tiene algún ayudante.",
+     "origen": "La mitad lo montó porque vio una oportunidad. 1 de cada 4 empezó con un préstamo del banco, más que en cualquier otro grupo.",
+     "conexion": "Todos usan internet; 7 de cada 10 usan computador y 2 de cada 3 tienen redes sociales del negocio. 1 de cada 5 tiene página web.",
+     "pago": "Casi todos reciben transferencias y efectivo, y más de la mitad recibe tarjeta débito o crédito.",
+     "ahorro": "Casi 8 de cada 10 ahorraron en el banco y casi la mitad pidió un préstamo al banco o a una cooperativa. Ninguno acudió al gota a gota."
+    },
+    "apodo": "El micronegocio formal y conectado",
+    "explica_distingue": "Es el que más se aleja del promedio en todo: mucho más formal (RUT, registro, nombre comercial), mucho más conectado (computador, redes sociales) y con un dueño que paga salud o pensión.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 1.154 encuestas: las cifras son firmes."
+    }
+   }
+  }
+ },
+ "categorias": {
+  "findex": {
+   "quien": "Sexo, edad, estudios y en qué parte de la escala de ingresos del país está su hogar.",
+   "donde": "Si vive en zona rural, según la definición del Findex.",
+   "vida": "Si trabaja, cómo le pagan y si recibe plata del gobierno.",
+   "conexion": "Qué celular tiene, qué tan seguido se conecta y para qué usa internet.",
+   "productos": "Qué tiene además de la cuenta: billetera, tarjetas y seguro.",
+   "plata": "Cada cuánto mueve la cuenta y qué hace desde el celular o con tarjeta.",
+   "ahorro": "Dónde ahorró y a quién le pidió prestado en el último año.",
+   "golpe": "De dónde sacaría plata en una emergencia, cuánto aguantaría y qué le preocupa.",
+   "confianza": "Si le han intentado estafar y si protege el celular con clave."
+  },
+  "geih_cuenta_propia": {
+   "quien": "Sexo, edad, estudios, autorreconocimiento étnico y si es jefe(a) de hogar.",
+   "donde": "Región, zona rural o cabecera y estrato.",
+   "vivienda": "Si la vivienda es propia, la están pagando o es arrendada.",
+   "vida": "Sector, dónde trabaja, si trabaja solo y si cotiza a salud y pensión.",
+   "otros": "Plata que recibe aparte de su trabajo y si nació en otro país.",
+   "productos": "Productos financieros que usa alguien del hogar; con ellos se arman los segmentos."
+  },
+  "geih_patrones": {
+   "quien": "Sexo, edad, estudios, autorreconocimiento étnico y si es jefe(a) de hogar.",
+   "donde": "Región, zona rural o cabecera y estrato.",
+   "vivienda": "Si la vivienda es propia, la están pagando o es arrendada.",
+   "vida": "Sector, dónde trabaja, qué tan formal es su negocio y si cotiza a salud y pensión.",
+   "otros": "Plata que recibe aparte de su trabajo y si nació en otro país.",
+   "productos": "Productos financieros que usa alguien del hogar; con ellos se arman los segmentos."
+  },
+  "emicron": {
+   "quien": "Sexo y edad del dueño(a).",
+   "donde": "En qué ciudad está, dónde funciona y si paga arriendo por el sitio.",
+   "negocio": "Sector, años funcionando, si tiene ayudantes y qué tan formal es.",
+   "origen": "Por qué lo montó y con qué plata empezó.",
+   "conexion": "Celular, computador, internet y redes en el negocio.",
+   "pago": "Cómo le pueden pagar sus clientes.",
+   "ahorro": "Dónde ahorró y a quién le pidió prestado para el negocio en el último año."
+  }
+ }
 }
