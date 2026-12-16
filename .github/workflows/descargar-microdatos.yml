@@ -21,6 +21,14 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - run: python investigacion/heavy-light-banca/scripts/descargar_microdatos.py
+      - name: Encuesta de Demanda 2022 (enlaces directos citados por la Superfinanciera)
+        run: |
+          d=investigacion/heavy-light-banca/datos/edif_2022
+          mkdir -p "$d"
+          curl -fL --retry 3 -A "Mozilla/5.0" -o "$d/Encuesta_demanda_2022_microdatos.xlsx" "https://www.bancadelasoportunidades.gov.co/sites/default/files/2022-10/Encuesta_demanda_2022_microdatos.xlsx" || echo "fallo microdatos"
+          curl -fL --retry 3 -A "Mozilla/5.0" -o "$d/Formulario_Encuesta_de_Demanda_2021.pdf" "https://www.bancadelasoportunidades.gov.co/sites/default/files/2022-08/Formulario%20Encuesta%20de%20Demanda%202021_1.pdf" || echo "fallo formulario"
+          curl -fL --retry 3 -A "Mozilla/5.0" -o "$d/Informe_Encuesta_de_demanda_2022.pdf" "https://www.bancadelasoportunidades.gov.co/sites/default/files/2022-12/Encuesta%20de%20demanda%202022%20VF.pdf" || echo "fallo informe"
+          ls -la "$d"
       - name: Guardar resultados en la rama
         run: |
           git config user.name "github-actions"
