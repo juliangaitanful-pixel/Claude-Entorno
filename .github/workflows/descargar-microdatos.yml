@@ -30,6 +30,7 @@ jobs:
           curl -sSL --retry 3 -A "Mozilla/5.0" -o "$d/Informe_Encuesta_de_demanda_2022.pdf" "https://www.bancadelasoportunidades.gov.co/sites/default/files/2022-12/Encuesta%20de%20demanda%202022%20VF.pdf" -w "informe HTTP %{http_code} %{size_download}\n" >> "$d/log.txt" || echo "fallo informe $?" >> "$d/log.txt"
           ls -la "$d"
       - run: python investigacion/heavy-light-banca/scripts/descargar_emicron.py || true
+      - run: pip install pandas && python investigacion/heavy-light-banca/scripts/descargar_geih2025_cruce.py || true
       - name: Guardar resultados en la rama
         run: |
           git config user.name "github-actions"
