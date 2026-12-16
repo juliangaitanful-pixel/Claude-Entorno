@@ -18,3 +18,16 @@ Segmentación a priori con dos ejes:
 Segmentos: Heavy (frecuencia alta + amplitud amplia), Frecuente de rutina (alta + estrecha), Ocasional resolutivo (baja + amplia), Light (baja + estrecha).
 
 Límites: muestra pequeña (75 entrevistas en el segmento heavy); uso declarado por la persona; las billeteras móviles no tienen pregunta de frecuencia propia en Colombia.
+
+## Visual interactiva (`index.html`)
+
+Tres lentes, sin mezclarlas, cada una ordenada de light a heavy:
+
+| Fuente | Unidad | Qué mide | Script |
+|---|---|---|---|
+| [Global Findex 2025](https://microdata.worldbank.org/catalog/7885) (Banco Mundial) | Personas con cuenta en entidad financiera | Frecuencia y amplitud de uso | `scripts/segmentacion_findex.py` |
+| [GEIH octubre 2026](https://microdatos.dane.gov.co/index.php/catalog/900) (DANE) | Hogares, descritos por su jefe(a) | Tenencia de productos (P5222) | `scripts/segmentacion_geih.py` |
+| [EMICRON 2025](https://microdatos.dane.gov.co/index.php/catalog/914) (DANE) | Micronegocios de 24 ciudades | Usos financieros digitales del negocio | `scripts/segmentacion_emicron.py` |
+
+`scripts/construir_visual.py` toma las tablas de `resultados/` y arma `index.html` con `scripts/plantilla_visual.html`.
+La EMICRON se descarga con `scripts/descargar_emicron.py` (lo corre la tarea de GitHub).
