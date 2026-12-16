@@ -1,0 +1,38 @@
+# Registro EMICRON 2025
+
+Página get-microdata: 42881 bytes
+- omitido BDATOS-EMICRON-Modulo_Capital_Social-2025.zip
+- BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025.zip (catalog/914/download/24776) → HTTP 200, 2111408 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025/
+  - contiene BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025/Módulo de características del micronegocio.csv
+  - contiene BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025/Módulo de características del micronegocio.dta
+  - contiene BDATOS-EMICRON-Modulo_Caracteristicas_Micronegocios-2025/Módulo de características del micronegocio.sav
+- omitido BDATOS-EMICRON-Modulo_Costos_Gastos_Activos-2025.zip
+- omitido BDATOS-EMICRON-Modulo_Emprendimiento-2025.zip
+- BDATOS-EMICRON-Modulo_Identificacion-2025.zip (catalog/914/download/24779) → HTTP 200, 3249669 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Identificacion-2025/
+  - contiene BDATOS-EMICRON-Modulo_Identificacion-2025/Módulo de identificación.csv
+  - contiene BDATOS-EMICRON-Modulo_Identificacion-2025/Módulo de identificación.dta
+  - contiene BDATOS-EMICRON-Modulo_Identificacion-2025/Módulo de identificación.sav
+- BDATOS-EMICRON-Modulo_Inclusion_Financiera-2025.zip (catalog/914/download/24780) → HTTP 200, 2456414 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Inclusion_Financiera-2025/
+  - contiene BDATOS-EMICRON-Modulo_Inclusion_Financiera-2025/Módulo de inclusión financiera.csv
+  - contiene BDATOS-EMICRON-Modulo_Inclusion_Financiera-2025/Módulo de inclusión financiera.dta
+  - contiene BDATOS-EMICRON-Modulo_Inclusion_Financiera-2025/Módulo de inclusión financiera.sav
+- BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025.zip (catalog/914/download/24781) → HTTP 200, 2207152 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025/
+  - contiene BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025/Módulo personal ocupado (propietario(a)).csv
+  - contiene BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025/Módulo personal ocupado (propietario(a)).dta
+  - contiene BDATOS-EMICRON-Modulo_Personal_Ocupado_(propietario(a))-2025/Módulo personal ocupado (propietario(a)).sav
+- omitido BDATOS-EMICRON-Modulo_Personal_Ocupado-2025.zip
+- omitido BDATOS-EMICRON-Modulo_Sitio_Ubicacion-2025.zip
+- BDATOS-EMICRON-Modulo_TIC-2025.zip (catalog/914/download/24784) → HTTP 200, 2493259 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_TIC-2025/
+  - contiene BDATOS-EMICRON-Modulo_TIC-2025/Módulo de TIC.csv
+  - contiene BDATOS-EMICRON-Modulo_TIC-2025/Módulo de TIC.dta
+  - contiene BDATOS-EMICRON-Modulo_TIC-2025/Módulo de TIC.sav
+- BDATOS-EMICRON-Modulo_Ventas_Ingresos-2025.zip (catalog/914/download/24785) → HTTP 200, 6190733 bytes, application/octet-stream
+  - contiene BDATOS-EMICRON-Modulo_Ventas_Ingresos-2025/
+  - contiene BDATOS-EMICRON-Modulo_Ventas_Ingresos-2025/Módulo de ventas o ingresos.csv
+  - contiene BDATOS-EMICRON-Modulo_Ventas_Ingresos-2025/Módulo de ventas o ingresos.dta
+  - contiene BDATOS-EMICRON-Modulo_Ventas_Ingresos-2025/Módulo de ventas o ingresos.sav
