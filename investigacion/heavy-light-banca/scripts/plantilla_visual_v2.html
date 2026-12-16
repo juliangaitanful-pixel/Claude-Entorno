@@ -28,6 +28,7 @@
   }
 }
 *{box-sizing:border-box}
+[hidden]{display:none !important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);font-feature-settings:"tnum" 1}
 a{color:var(--accent);text-underline-offset:2px}
@@ -305,6 +306,63 @@ footer p{margin:0 0 6px;max-width:80ch}
   .ctx-lab .r{text-align:left}
   .f-nav .btn{font-size:12px;padding:7px 9px}
 }
+
+/* v2.1: qué es la encuesta, retrato primero, resúmenes plegables */
+.fuente-head{display:block;padding:28px 0 4px}
+.queEs{margin:14px 0 0}
+.qe-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.qe{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 16px 16px;font-size:14px;color:var(--ink-2);line-height:1.5}
+.qe h4{font:700 16px/1.25 var(--serif);color:var(--ink);margin:0 0 6px}
+.qe p{margin:0 0 6px}
+.qe .qe-n{font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:.06em;margin:0 0 4px}
+.queEs .hallazgo{max-width:none}
+.queEs .aviso{margin:0 0 14px}
+.f-head{grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px 32px}
+.cifra{text-align:right}
+.cifra .pcts{margin:8px 0 0;font-size:14px}
+.retrato{padding:22px 0 20px;border-bottom:1px solid var(--rule)}
+.retrato p.rt{font:400 22px/1.55 var(--serif);margin:0 0 20px;max-width:62ch}
+.ret-sub{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.ret-sub .h4{margin-bottom:8px}
+.lectura{margin:14px 0 0}
+.meta-f{padding:14px 0;border-bottom:1px solid var(--rule)}
+.meta-f .regla{margin:0 0 10px;font-size:13px;background:none;padding:0}
+.meta-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 32px;align-items:center}
+.meta-row .nmuestra{margin:0}
+.meta-f .med dd{font-size:15px}
+.distingue{padding:20px 0;border-bottom:1px solid var(--rule)}
+.sec-h{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.sec-h .h4{margin:0}.sec-h .dist-key{margin:0}
+.dg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.dg{padding:8px 0;border-top:1px solid var(--rule);gap:2px}
+.dg:first-of-type{border-top:1px solid var(--rule)}
+.dg-t{font-size:14px}
+.dg-l{min-width:0}
+.dg-n{font-size:12.5px;white-space:nowrap;text-align:right}
+.dg-n b{font-size:13px}
+.dg-n .d{display:inline;font-weight:700;margin-left:4px}
+.plot{height:18px}
+.plot .ax{top:8px}.plot .tk{top:4px}.plot .cn{top:7px}.plot .rf{top:1px}.plot .dt{top:2px;width:13px;height:13px;margin-left:-6.5px}
+.cats-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0 4px;flex-wrap:wrap}
+.cats-bar .h4{margin:0}
+.cat{padding:18px 0}
+.cat-b{gap:10px}
+.resumen{margin:0;font-size:16px;line-height:1.55;max-width:70ch}
+.btn.ver{justify-self:start;font-size:13px;padding:6px 10px}
+.chev{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 4px}
+.btn.ver[aria-expanded="true"] .chev{transform:rotate(-135deg);margin-top:3px}
+.detalle{display:grid;gap:22px;padding-top:12px}
+@media (max-width:1080px){ .qe-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .dg-grid{grid-template-columns:1fr} }
+@media (max-width:640px){
+  .qe-grid{grid-template-columns:1fr}
+  .f-head{grid-template-columns:1fr}
+  .cifra{text-align:left}
+  .retrato p.rt{font-size:18px}
+  .ret-sub{grid-template-columns:1fr;gap:18px}
+  .meta-row{grid-template-columns:1fr}
+  .dg-t{flex-direction:column;gap:0}
+  .dg-n{text-align:left}
+}
 @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important}}
 @media (forced-colors: active){.seg,.stk span,.fl{forced-color-adjust:none}}
 </style>
@@ -434,7 +492,13 @@ const FUENTES = [
 const NOMBRES_FUSION = {'donde+vivienda':'Dónde y cómo vive','quien+donde':'Quién es y dónde vive'};
 
 /* ---------- Estado ---------- */
-const estado = { tab:'findex', seg:{findex:0,geih_cuenta_propia:0,geih_patrones:0,emicron:0}, tabla:false };
+const estado = { tab:'findex', seg:{findex:0,geih_cuenta_propia:0,geih_patrones:0,emicron:0}, tabla:false, abiertos:new Set() };
+function resumenCat(F,s,ids){
+  const RC = (((TEXTOS.segmentos[F.id]||{})[s.nombre])||{}).resumen_categorias || {};
+  if(RC[ids.join('+')]) return RC[ids.join('+')];
+  return ids.map(id=>RC[id]).filter(Boolean).join(' ');
+}
+function todosAbiertos(F){ return F.orden.every(ids=>estado.abiertos.has(F.id+':'+ids.join('+'))); }
 const $ = (s,el)=>(el||document).querySelector(s);
 const $$ = (s,el)=>[...(el||document).querySelectorAll(s)];
 function fuente(id){ return FUENTES.find(f=>f.id===id); }
@@ -456,17 +520,23 @@ function pintarFuente(F){
   const segs = D.segmentos, cols = rampa(segs.length, 'blue');
   let h = '';
   // Cabeza
-  h += `<section class="fuente-head" aria-labelledby="h2-${F.id}"><div>
+  const DS = T.descripcion || {};
+  const tarjetas = [
+    ['Qué es', DS.que_es || T.que_es, ''],
+    ['Qué mide', DS.que_mide || T.a_quien_mide, ''],
+    ['Cómo lo mide', DS.como_lo_mide || T.como_se_ordena, F.id.startsWith('geih')?filtroGeih():''],
+    ['Por qué confiar, y hasta dónde', DS.por_que_confiar || F.rec, '']
+  ];
+  h += `<section class="fuente-head" aria-labelledby="h2-${F.id}">
     <p class="mide"><span class="pill">Mide: ${esc(F.mide)}</span><span>Universo: <b>${cuantos(U.abs,F.uniLargo)}</b></span><a href="${F.link}" target="_blank" rel="noopener">${esc(F.cita)} ↗</a></p>
     <h2 id="h2-${F.id}">${esc(T.titulo)}</h2>
     <p class="pregunta">${esc(T.pregunta_que_responde)}</p>
-    <p class="hallazgo">${esc(T.titular_hallazgo)}</p>
-  </div><aside class="aside-fuente">
-    <p class="rec">${esc(F.rec)}</p>
-    <p>${autolink(T.a_quien_mide)}</p>
-    <details><summary>Cómo se armaron los segmentos</summary><p>${autolink(T.como_se_ordena)}</p><p>${autolink(T.que_es)}</p>${F.id.startsWith('geih')?filtroGeih():''}</details>
+  </section>
+  <section class="queEs" aria-labelledby="qe-${F.id}"><h3 class="h4" id="qe-${F.id}">Qué es esta encuesta</h3>
+    <div class="qe-grid">${tarjetas.map(([t,x,extra],k)=>`<div class="qe"><p class="qe-n">${k+1}</p><h4>${esc(t)}</h4><p>${autolink(x||'')}</p>${extra}</div>`).join('')}</div>
     ${F.id==='geih_patrones'?`<p class="aviso"><span><b>Universo de ${miles(U.n)} encuestas.</b> Cada segmento tiene entre ${miles(Math.min(...segs.map(s=>s.n)))} y ${miles(Math.max(...segs.map(s=>s.n)))}: cifras aproximadas.</span></p>`:''}
-  </aside></section>`;
+    <p class="hallazgo">${esc(T.titular_hallazgo)}</p>
+  </section>`;
   // Espectro
   h += `<section class="espectro" aria-label="Espectro de segmentos de light a heavy">`;
   if(D.fuera){
@@ -509,36 +579,46 @@ function pintarFicha(F){
   const U = D.universo;
   const pequeña = s.muestra_pequena, cautela = !pequeña && s.n < 50;
   let h = '';
+  const l = legible(s.abs);
   h += `<header class="f-head"><div>
       <p class="kicker"><span class="sw" style="background:${cols[i]}"></span>Segmento ${i+1} de ${N} · ${i===0?'el más light':i===N-1?'el más heavy':'intermedio'}</p>
       <h3 id="h3-${F.id}">${esc(s.nombre)}</h3>
       ${F.arq[s.nombre]?`<p class="arq">«${esc(F.arq[s.nombre])}»<span class="tag">nombre de trabajo</span></p>`:''}
     </div>
-    <div class="f-tools"><button class="btn" data-accion="tabla" aria-expanded="${estado.tabla}" aria-controls="tabla-${F.id}">${estado.tabla?'Ver como gráficos':'Ver como tabla'}</button></div>
-    ${F.regla[s.nombre]?`<p class="regla">${LOCK}<span><b>Cómo se armó este grupo:</b> ${esc(F.regla[s.nombre])}</span></p>`:''}
-  </header>`;
-  // Cuántos son
-  const l = legible(s.abs);
-  h += `<section class="cuantos" aria-label="Cuántos son"><div>
-      <div class="big" title="${miles(s.abs)} ${F.unidad}" data-tip="${esc(`<b>${miles(s.abs)} ${F.unidad}</b><br><span class=tl>Cifra expandida con los factores de la encuesta</span>`)}">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
-      <p class="pcts"><b>${pc(s.pct)}</b> ${F.uniTxt}${s.pct_adultos!=null?` · <b>${pc(s.pct_adultos)}</b> de todos los adultos`:''}</p>
-      <p class="nmuestra">Basado en ${miles(s.n)} ${F.muestra}${pequeña?'<span class="badge">Muestra pequeña</span>':''}${cautela?'<span class="badge">Leer con cautela</span>':''}</p>
+    <div class="cifra" data-tip="${esc(`<b>${miles(s.abs)} ${F.unidad}</b><br><span class=tl>Cifra expandida con los factores de la encuesta</span>`)}">
+      <div class="big" title="${miles(s.abs)} ${F.unidad}">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
+      <p class="pcts"><b>${pc(s.pct)}</b> ${F.uniTxt}${s.pct_adultos!=null?`<br><b>${pc(s.pct_adultos)}</b> de todos los adultos`:''}</p>
     </div>
-    <dl class="medianas">${(s.medianas||[]).map(m=>{ const r=(U.medianas||[]).find(x=>x.t===m.t); return `<div class="med"><dt>${esc(m.t)}</dt><dd>${medTxt(m)}${r?`<span>Mediana de todo el universo: ${medTxt(r)}</span>`:''}</dd></div>`; }).join('')}</dl>
-  </section>`;
-  // Retrato + distingue
+  </header>`;
+  // Retrato primero
+  h += `<section class="retrato" aria-labelledby="ret-${F.id}">
+      <h4 class="sr" id="ret-${F.id}">Retrato</h4>
+      ${TS.retrato?`<p class="rt">${esc(TS.retrato)}</p>`:''}
+      <div class="ret-sub">
+        ${TS.claves?`<div><p class="h4">Tres datos para reconocerlo</p><ul class="claves">${TS.claves.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:''}
+        ${TS.dato_destacado?`<div><p class="h4">Dato destacado</p><p class="destacado">${esc(TS.dato_destacado)}</p></div>`:''}
+      </div>
+      <p class="lectura">El retrato es una lectura de las cifras de la encuesta, no una definición oficial.</p>
+    </section>`;
+  // Metadatos discretos
+  h += `<section class="meta-f" aria-label="Cómo se armó y con cuántas encuestas">
+      ${F.regla[s.nombre]?`<p class="regla">${LOCK}<span><b>Cómo se armó este grupo:</b> ${esc(F.regla[s.nombre])}</span></p>`:''}
+      <div class="meta-row">
+        <p class="nmuestra">Basado en ${miles(s.n)} ${F.muestra}${pequeña?'<span class="badge">Muestra pequeña</span>':''}${cautela?'<span class="badge">Leer con cautela</span>':''}</p>
+        <dl class="medianas">${(s.medianas||[]).map(m=>{ const r=(U.medianas||[]).find(x=>x.t===m.t); return `<div class="med"><dt>${esc(m.t)}</dt><dd>${medTxt(m)}${r?`<span>Todo el universo: ${medTxt(r)}</span>`:''}</dd></div>`; }).join('')}</dl>
+      </div>
+    </section>`;
+  // Lo que más lo distingue (compacto)
   const catNom = id => { const g = F.orden.find(o=>o.includes(id)); return g ? catInfo(F,D,g).nombre : ''; };
-  h += `<div class="intro"><section class="retrato" aria-labelledby="ret-${F.id}">
-      <h4 class="h4" id="ret-${F.id}">Retrato</h4>
-      ${TS.retrato?`<p class="rt">${esc(TS.retrato)}</p><p class="lectura">Lectura de las cifras, no una definición oficial.</p>`:''}
-      ${TS.claves?`<ul class="claves">${TS.claves.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>`:''}
-      ${TS.dato_destacado?`<p class="destacado">${esc(TS.dato_destacado)}</p>`:''}
-    </section>
-    <section class="distingue" aria-labelledby="dis-${F.id}">
-      <h4 class="h4" id="dis-${F.id}">Lo que más lo distingue</h4>
-      <div class="dist-key"><span><i class="k-dot"></i>Este segmento</span><span><i class="k-ref"></i>Promedio ${esc(F.uniTxt.replace(/^de /,'de '))}</span><span>A la derecha: diferencia en puntos</span></div>
-      ${(s.distingue||[]).map(d=>dgRow(F,s,d,catNom(d.cat),pequeña)).join('')}
-    </section></div>`;
+  h += `<section class="distingue" aria-labelledby="dis-${F.id}">
+      <div class="sec-h"><h4 class="h4" id="dis-${F.id}">Lo que más lo distingue del promedio</h4>
+      <div class="dist-key"><span><i class="k-dot"></i>Este segmento</span><span><i class="k-ref"></i>Promedio ${esc(F.uniTxt)}</span></div></div>
+      <div class="dg-grid">${(s.distingue||[]).map(d=>dgRow(F,s,d,catNom(d.cat),pequeña)).join('')}</div>
+    </section>`;
+  // Barra de herramientas de categorías
+  h += `<div class="cats-bar"><h4 class="h4">Por temas</h4><div class="f-tools">
+      <button class="btn" data-accion="todos" ${estado.tabla?'hidden':''}>${todosAbiertos(F)?'Cerrar todos los detalles':'Abrir todos los detalles'}</button>
+      <button class="btn" data-accion="tabla" aria-expanded="${estado.tabla}" aria-controls="tabla-${F.id}">${estado.tabla?'Ver por temas':'Ver como tabla'}</button></div></div>`;
   // Tabla o bloques
   h += `<div class="cats" ${estado.tabla?'hidden':''}>${F.orden.map(ids=>bloque(F,D,s,ids,pequeña)).join('')}</div>`;
   h += `<div class="tabla-wrap" id="tabla-${F.id}" ${estado.tabla?'':'hidden'}>${tabla(F,D,s)}</div>`;
@@ -558,13 +638,12 @@ function dgRow(F,s,d,catN,sinColor){
   const dir = d.dif>=0?'up':'down';
   const c = sinColor?'var(--muted)':`var(--${dir})`;
   const lo=Math.min(d.v,d.ref), hi=Math.max(d.v,d.ref);
-  const tip = `<b>${esc(d.t)}</b><br>Este segmento: ${pc(d.v)}<br>Promedio: ${pc(d.ref)}<br>Diferencia: ${pts(d.dif)}`;
+  const tip = `<b>${esc(d.t)}</b><br>Este segmento: ${pc(d.v)}<br>Promedio: ${pc(d.ref)}<br>Diferencia: ${pts(d.dif)}<br><span class=tl>Tema: ${esc(catN)}</span>`;
   return `<div class="dg" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${d.t}: ${pc(d.v)} frente a ${pc(d.ref)} del promedio, ${pts(d.dif)}`)}">
-    <div class="dg-t"><span>${esc(d.t)}</span><small>${esc(catN)}</small></div>
-    <div class="dg-row"><div class="plot" aria-hidden="true"><span class="ax"></span>${[0,25,50,75,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
+    <div class="dg-t"><span class="dg-l">${esc(d.t)}</span><span class="dg-n"><b>${pc(d.v)}</b> vs ${pc(d.ref)} <span class="d ${sinColor?'':dir}">${pts(d.dif)}</span></span></div>
+    <div class="plot" aria-hidden="true"><span class="ax"></span>${[0,50,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
       <span class="cn" style="left:${lo}%;width:${hi-lo}%;background:${c};opacity:.45"></span>
       <span class="rf" style="left:${d.ref}%"></span><span class="dt" style="left:${d.v}%;background:${c}"></span></div>
-      <div class="dg-n"><b>${pc(d.v)}</b> vs ${pc(d.ref)}<span class="d ${sinColor?'':dir}">${pts(d.dif)}</span></div></div>
   </div>`;
 }
 function bloque(F,D,s,ids,sinColor){
@@ -586,7 +665,7 @@ function bloque(F,D,s,ids,sinColor){
   let cuerpo = out.join('');
   const todoDef = vals.length && vals.every(v=>v.def);
   if(todoDef){
-    cuerpo = `<p class="nota">${LOCK} Todo este bloque define los segmentos: ${esc(F.regla[s.nombre]||'')}</p><details class="defs"><summary>Ver los ${vals.length} productos</summary>${cuerpo}</details>`;
+    cuerpo = `<p class="nota">${LOCK} Todo este bloque define los segmentos: ${esc(F.regla[s.nombre]||'')}</p>${cuerpo}`;
   }
   // Notas
   if(F.id==='emicron' && ids.includes('pago')){
@@ -594,7 +673,12 @@ function bloque(F,D,s,ids,sinColor){
     if(ef) cuerpo += `<p class="nota">Acepta efectivo: ${pc(ef.v)} de este segmento (promedio: ${pc(ef.ref)}). Casi todos lo aceptan, por eso no se dibuja.</p>`;
   }
   if(F.id==='geih_patrones' && ids.includes('vida') && D.nota_registro) cuerpo += `<p class="nota">${esc(D.nota_registro)}</p>`;
-  return `<section class="cat"><div class="cat-h"><h4>${esc(nombre)}</h4><p>${esc(cuenta)}</p></div><div class="cat-b">${cuerpo}</div></section>`;
+  const clave = F.id+':'+ids.join('+'), abierto = estado.abiertos.has(clave), did = 'det-'+F.id+'-'+ids.join('-');
+  const resumen = resumenCat(F,s,ids);
+  return `<section class="cat"><div class="cat-h"><h4>${esc(nombre)}</h4><p>${esc(cuenta)}</p></div><div class="cat-b">
+    ${resumen?`<p class="resumen">${esc(resumen)}</p>`:''}
+    <button class="btn ver" data-accion="detalle" data-clave="${clave}" aria-expanded="${abierto}" aria-controls="${did}">${abierto?'Ocultar detalle':'Ver detalle'}<span class="chev" aria-hidden="true"></span></button>
+    <div class="detalle" id="${did}" ${abierto?'':'hidden'}>${cuerpo}</div></div></section>`;
 }
 function dist(F,g,vv){
   const cs = coloresGrupo(g,vv.length);
@@ -719,6 +803,14 @@ document.addEventListener('click', e=>{
   const seg = e.target.closest('.seg, .tile'); if(seg){ selSeg(+seg.dataset.seg, {scroll: seg.classList.contains('seg')?'si':false}); return; }
   const ir = e.target.closest('[data-ir]');
   if(ir){ if(ir.dataset.irFuente){ estado.seg[ir.dataset.irFuente]=+ir.dataset.ir; selTab(ir.dataset.irFuente); scrollTo({top:$('#main').offsetTop-4}); } else selSeg(+ir.dataset.ir,{scroll:'siempre'}); return; }
+  const det = e.target.closest('[data-accion="detalle"]');
+  if(det){ const k=det.dataset.clave, on=!estado.abiertos.has(k); on?estado.abiertos.add(k):estado.abiertos.delete(k);
+    det.setAttribute('aria-expanded',on); det.firstChild.textContent = on?'Ocultar detalle':'Ver detalle';
+    document.getElementById(det.getAttribute('aria-controls')).hidden=!on;
+    const F=fuente(estado.tab), b=$('[data-accion="todos"]'); if(b) b.textContent = todosAbiertos(F)?'Cerrar todos los detalles':'Abrir todos los detalles'; return; }
+  const tod = e.target.closest('[data-accion="todos"]');
+  if(tod){ const F=fuente(estado.tab), abrir=!todosAbiertos(F); F.orden.forEach(ids=>{ const k=F.id+':'+ids.join('+'); abrir?estado.abiertos.add(k):estado.abiertos.delete(k); });
+    const y=scrollY; pintarFicha(F); scrollTo(0,y); const b=$('[data-accion="todos"]'); b&&b.focus(); return; }
   const acc = e.target.closest('[data-accion="tabla"]');
   if(acc){ estado.tabla=!estado.tabla; pintarFicha(fuente(estado.tab)); const b=$('[data-accion="tabla"]'); b&&b.focus(); }
 });
