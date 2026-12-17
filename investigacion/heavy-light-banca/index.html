@@ -945,7 +945,7 @@ function pintarFicha(F){
       <h4 class="h4" id="act-${F.id}">A qué se dedican</h4>
       <p class="explica">Las cinco actividades más comunes de este grupo y cuánto pesan dentro de él.</p>
       <ul class="actv-l">${A.top.map(a=>`<li><span class="actv-n">${esc(a.nombre)}</span><span class="actv-b"><span style="width:${(a.pct/mx*100).toFixed(1)}%"></span></span><span class="actv-v"><b>${a.abs!=null?legible(a.abs).num:''}</b>${a.abs!=null&&legible(a.abs).de?' de':''} ${esc(F.unidad)} · ${pc100(a.pct)}</span></li>`).join('')}
-        <li class="actv-otras"><span class="actv-n">Otras actividades</span><span class="actv-b"></span><span class="actv-v">${A.otras_abs!=null?`<b>${legible(A.otras_abs).num}</b>${legible(A.otras_abs).de?' de':''} ${esc(F.unidad)} · `:''}${pc100(A.otras_pct)}</span></li></ul>
+        </ul>
       <p class="pr">Actividad del negocio según la GEIH 2025, con los nombres oficiales de la clasificación CIIU Rev. 4 A.C. del DANE. Se conoce para los negocios que se pudieron cruzar con la GEIH.</p>
     </section>`; } }
   { const falta=[]; // Bloque "Lo que le falta" retirado a pedido del usuario
