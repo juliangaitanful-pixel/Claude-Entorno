@@ -8528,10 +8528,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 87.5,
-      "ref": 83.4,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 88.2,
+      "ref": 84.2,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 7.9,
+      "ref": 9.4,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 3.9,
+      "ref": 6.4,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -8776,14 +8792,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.1,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 1.6,
       "ref": 1.5,
@@ -8811,14 +8819,6 @@
       "t": "Pidió crédito a proveedores",
       "v": 0.3,
       "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.3,
-      "ref": 0.2,
       "grupo": null,
       "def": false
      },
@@ -9091,10 +9091,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 71.2,
-      "ref": 83.4,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 72.6,
+      "ref": 84.2,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 14.9,
+      "ref": 9.4,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 12.5,
+      "ref": 6.4,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -9339,14 +9355,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.2,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 0.9,
       "ref": 1.5,
@@ -9374,14 +9382,6 @@
       "t": "Pidió crédito a proveedores",
       "v": 1.0,
       "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.1,
-      "ref": 0.2,
       "grupo": null,
       "def": false
      },
@@ -9695,10 +9695,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 51.6,
-      "ref": 83.4,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 52.8,
+      "ref": 84.2,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 16.2,
+      "ref": 9.4,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 31.0,
+      "ref": 6.4,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -9943,14 +9959,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.0,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 0.6,
       "ref": 1.5,
@@ -9983,14 +9991,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.0,
-      "ref": 0.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Pidió al gota a gota",
       "v": 0.0,
       "ref": 3.8,
@@ -10008,11 +10008,11 @@
     ],
     "le_falta": [
      {
-      "t": "Trabaja solo(a), sin ayudantes",
-      "etiqueta": "Trabaja solo(a), sin ayudantes",
-      "v": 51.6,
-      "ref": 83.4,
-      "dif": -31.8,
+      "t": "Solo el dueño(a)",
+      "etiqueta": "Cuántas personas trabajan en el negocio: Solo el dueño(a)",
+      "v": 52.8,
+      "ref": 84.2,
+      "dif": -31.4,
       "cat": "negocio"
      },
      {
@@ -10320,14 +10320,6 @@
      },
      {
       "cat": "donde",
-      "t": "Paga arriendo por el sitio del negocio",
-      "v": 25.3,
-      "ref": 27.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 47.4,
       "ref": 46.4,
@@ -10392,10 +10384,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 88.2,
-      "ref": 85.0,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 88.6,
+      "ref": 85.6,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 8.3,
+      "ref": 8.8,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 3.1,
+      "ref": 5.5,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -10640,14 +10648,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.0,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 0.6,
       "ref": 1.2,
@@ -10667,22 +10667,6 @@
       "t": "Pidió crédito a banco o cooperativa",
       "v": 4.3,
       "ref": 5.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a proveedores",
-      "v": 0.5,
-      "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.2,
-      "ref": 0.2,
       "grupo": null,
       "def": false
      },
@@ -11040,14 +11024,6 @@
      },
      {
       "cat": "donde",
-      "t": "Paga arriendo por el sitio del negocio",
-      "v": 26.1,
-      "ref": 27.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 48.4,
       "ref": 46.4,
@@ -11112,10 +11088,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 86.1,
-      "ref": 85.0,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 87.0,
+      "ref": 85.6,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 7.9,
+      "ref": 8.8,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 5.1,
+      "ref": 5.5,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -11360,14 +11352,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.1,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 1.2,
       "ref": 1.2,
@@ -11387,22 +11371,6 @@
       "t": "Pidió crédito a banco o cooperativa",
       "v": 4.9,
       "ref": 5.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a proveedores",
-      "v": 0.4,
-      "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.2,
-      "ref": 0.2,
       "grupo": null,
       "def": false
      },
@@ -11712,14 +11680,6 @@
      },
      {
       "cat": "donde",
-      "t": "Paga arriendo por el sitio del negocio",
-      "v": 27.5,
-      "ref": 27.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 47.0,
       "ref": 46.4,
@@ -11784,10 +11744,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 85.1,
-      "ref": 85.0,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 86.0,
+      "ref": 85.6,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 8.7,
+      "ref": 8.8,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 5.3,
+      "ref": 5.5,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -12032,14 +12008,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.1,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 1.5,
       "ref": 1.2,
@@ -12059,22 +12027,6 @@
       "t": "Pidió crédito a banco o cooperativa",
       "v": 6.0,
       "ref": 5.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a proveedores",
-      "v": 0.3,
-      "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.2,
-      "ref": 0.2,
       "grupo": null,
       "def": false
      },
@@ -12367,14 +12319,6 @@
      },
      {
       "cat": "donde",
-      "t": "Paga arriendo por el sitio del negocio",
-      "v": 30.5,
-      "ref": 27.2,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "donde",
       "t": "El negocio es visible al público",
       "v": 42.4,
       "ref": 46.4,
@@ -12439,10 +12383,26 @@
      },
      {
       "cat": "negocio",
-      "t": "Trabaja solo(a), sin ayudantes",
-      "v": 79.7,
-      "ref": 85.0,
-      "grupo": null,
+      "t": "Solo el dueño(a)",
+      "v": 80.1,
+      "ref": 85.6,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "2 personas",
+      "v": 10.7,
+      "ref": 8.8,
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "def": false
+     },
+     {
+      "cat": "negocio",
+      "t": "3 o más personas",
+      "v": 9.2,
+      "ref": 5.5,
+      "grupo": "Cuántas personas trabajan en el negocio",
       "def": false
      },
      {
@@ -12687,14 +12647,6 @@
      },
      {
       "cat": "ahorro",
-      "t": "Ahorró en cooperativa o fondo de empleados",
-      "v": 0.2,
-      "ref": 0.1,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
       "t": "Ahorró en natillera o cadena",
       "v": 1.4,
       "ref": 1.2,
@@ -12714,22 +12666,6 @@
       "t": "Pidió crédito a banco o cooperativa",
       "v": 8.2,
       "ref": 5.7,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a proveedores",
-      "v": 0.4,
-      "ref": 0.4,
-      "grupo": null,
-      "def": false
-     },
-     {
-      "cat": "ahorro",
-      "t": "Pidió crédito a una ONG de microcrédito",
-      "v": 0.3,
-      "ref": 0.2,
       "grupo": null,
       "def": false
      },

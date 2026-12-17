@@ -366,7 +366,7 @@
      "pago": "Casi todos reciben efectivo y 6 de cada 10 transferencias; casi nadie recibe tarjeta.",
      "ahorro": "Casi no ahorra en el banco (4 de cada 100); 1 de cada 10 guardan plata en la casa y 9 de cada 100 acudieron al gota a gota, más que el promedio.",
      "productos": "En la casa del dueño solo hay billetera (Nequi, Daviplata u otra): ni cuenta de banco ni crédito. Así se define el grupo.",
-     "digital": "Tiene en promedio 1,3 de los 6 usos digitales, lo más bajo. 3 de cada 10 no tienen ninguno (solo efectivo) y 7 de cada 100 tienen tres o más."
+     "digital": "Un negocio típico de este grupo usa poco más de 1 de los 6 usos digitales (es un promedio: unos usan más y otros menos), lo más bajo. 3 de cada 10 no tienen ninguno (solo efectivo) y 7 de cada 100 tienen tres o más."
     },
     "confianza": {
      "nivel": "alta",
@@ -389,7 +389,7 @@
      "pago": "Casi todos reciben efectivo y 8 de cada 10 transferencias, parecido al promedio; 3 de cada 100 reciben tarjeta.",
      "ahorro": "1 de cada 10 ahorraron en el banco; 2 de cada 100 acudieron al gota a gota.",
      "productos": "En la casa del dueño hay cuenta de ahorros, pero ni billetera ni crédito. Así se define el grupo.",
-     "digital": "Tiene en promedio 1,7 de los 6 usos digitales, igual que el promedio. 6 de cada 10 tienen uno o dos, y 2 de cada 10 tres o más."
+     "digital": "Un negocio típico de este grupo usa casi 2 de los 6 usos digitales (es un promedio: unos usan más y otros menos), igual que el promedio. 6 de cada 10 tienen uno o dos, y 2 de cada 10 tres o más."
     },
     "confianza": {
      "nivel": "alta",
@@ -412,7 +412,7 @@
      "pago": "Casi todos reciben efectivo y 8 de cada 10 transferencias; 2 de cada 100 reciben tarjeta.",
      "ahorro": "9 de cada 100 ahorraron en el banco y 1 de cada 10 en la casa; 5 de cada 100 acudieron al gota a gota.",
      "productos": "En la casa del dueño hay cuenta de banco y billetera, pero no crédito. Así se define el grupo.",
-     "digital": "Tiene en promedio 1,7 de los 6 usos digitales, igual que el promedio. 7 de cada 10 tienen uno o dos, y 2 de cada 10 tres o más."
+     "digital": "Un negocio típico de este grupo usa casi 2 de los 6 usos digitales (es un promedio: unos usan más y otros menos), igual que el promedio. 7 de cada 10 tienen uno o dos, y 2 de cada 10 tres o más."
     },
     "confianza": {
      "nivel": "alta",
@@ -435,7 +435,7 @@
      "pago": "9 de cada 10 reciben transferencias, más que el promedio; 7 de cada 100 reciben tarjeta.",
      "ahorro": "2 de cada 10 ahorraron en el banco, más que el promedio (1 de cada 10); casi nadie acudió al gota a gota.",
      "productos": "En la casa del dueño hay un crédito o un CDT: 7 de cada 10 tienen tarjeta de crédito y 4 de cada 10 un préstamo personal. 9 de cada 10 tienen también cuenta de ahorros y 6 de cada 10 billetera. El CDT es un ahorro a plazo fijo; aquí cuenta junto al crédito porque también exige más confianza del banco.",
-     "digital": "Tiene en promedio 2,1 de los 6 usos digitales, lo más alto. 3 de cada 10 tienen tres o más; en el promedio, 2 de cada 10."
+     "digital": "Un negocio típico de este grupo usa unos 2 de los 6 usos digitales (es un promedio: unos usan más y otros menos), lo más alto. 3 de cada 10 tienen tres o más; en el promedio, 2 de cada 10."
     },
     "confianza": {
      "nivel": "alta",

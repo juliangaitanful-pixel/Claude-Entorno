@@ -65,6 +65,16 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
     for it in items:
         m = it["f"](df).fillna(False).astype(bool)
         ref[it["t"]] = 100 * df[w][m].sum() / tot
+    planos = set()
+    for it in items:
+        if it.get("grupo") or it.get("def"): continue
+        textos = {regla(ref[it["t"]])}
+        for s_ in orden:
+            d_ = df[df[seg_col] == s_]; sw_ = d_[w].sum()
+            m_ = it["f"](d_).fillna(False).astype(bool)
+            textos.add(regla(100 * d_[w][m_].sum() / sw_ if sw_ else 0))
+        if len(textos) == 1: planos.add(it["t"])
+    items = [it for it in items if it["t"] not in planos]
     segs = []
     for s in orden:
         d = df[df[seg_col] == s]
@@ -338,7 +348,8 @@ def emicron(cruce=False):
           {"cat": "donde", "t": "El negocio es visible al público", "f": lambda x: x.P469 == 1}]
     I += dist("negocio", "Sector", None, [("Comercio", lambda x: x.GRUPOS4 == 3), ("Servicios", lambda x: x.GRUPOS4 == 4), ("Industria", lambda x: x.GRUPOS4 == 2), ("Agro", lambda x: x.GRUPOS4 == 1)])
     I += dist("negocio", "Tiempo funcionando", None, [("Menos de 3 años", lambda x: x.P639.isin([1, 2])), ("3 a 10 años", lambda x: x.P639.isin([3, 4])), ("10 años o más", lambda x: x.P639 == 5)])
-    I += [{"cat": "negocio", "t": "Trabaja solo(a), sin ayudantes", "f": lambda x: x.P3031 == 2},
+    I += dist("negocio", "Cuántas personas trabajan en el negocio", None, [("Solo el dueño(a)", lambda x: x.P3091 == 1), ("2 personas", lambda x: x.P3091 == 2), ("3 o más personas", lambda x: x.P3091 >= 3)])
+    I += [
           {"cat": "negocio", "t": "Tiene RUT", "f": lambda x: x.P1633 == 1},
           {"cat": "negocio", "t": "Registrado en Cámara de Comercio", "f": lambda x: x.P1055 == 1},
           {"cat": "negocio", "t": "El dueño pagó salud o pensión el mes pasado", "f": lambda x: x.P3088 == 1},
