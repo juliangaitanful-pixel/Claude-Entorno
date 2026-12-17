@@ -138,6 +138,29 @@ def con_fuera(df, w, seg_col, excluido, orden, cats, items, med, nombre_fuera):
         x["pct_total"] = round(100 * x["abs"] / tot, 1)
     return res
 
+
+def nombres_ciiu():
+    x = pd.read_excel(B / "datos" / "geih_2025_cruce" / "CIIU_Rev4AC_2022_estructura.xlsx", header=None, dtype=str)
+    x = x[x[2].notna() & x[2].str.fullmatch(r"\d{4}")]
+    return {int(c): d.strip() for c, d in zip(x[2], x[3])}
+
+def actividades(d, w, seg_col, orden, abs_seg, n_top=5):
+    """Top de actividades económicas (CIIU Rev. 4 A.C., 4 dígitos, de la GEIH 2025) por grupo."""
+    nom = nombres_ciiu()
+    out = {}
+    for s_ in orden + ["__todos__"]:
+        x = d if s_ == "__todos__" else d[d[seg_col] == s_]
+        x = x[x.RAMA4D_R4.notna()]
+        if x.empty: continue
+        tot = x[w].sum()
+        g = (x.groupby("RAMA4D_R4")[w].sum() / tot * 100).sort_values(ascending=False)
+        base = abs_seg.get(s_)
+        filas = [{"codigo": f"{int(c):04d}", "nombre": nom.get(int(c), f"Actividad {int(c):04d}"), "pct": round(v, 1),
+                  "abs": round(base * v / 100) if base else None} for c, v in g.head(n_top).items()]
+        resto = round(100 - sum(f["pct"] for f in filas), 1)
+        out[s_] = {"top": filas, "otras_pct": resto, "otras_abs": round(base * resto / 100) if base else None, "n_con_dato": int(len(x))}
+    return out
+
 # ---------------------------------------------------------------- Global Findex
 def findex(ruta):
     import pyreadstat
@@ -339,7 +362,7 @@ def emicron(cruce=False):
         # Cruce con la GEIH 2025: la EMICRON sale de la muestra de la GEIH. Mismo DIRECTORIO, SECUENCIA_P y
         # ORDEN (= SECUENCIA_ENCUESTA); el mes de referencia de la EMICRON es el mes siguiente a la entrevista GEIH.
         g = pd.read_csv(B / "datos" / "geih_2025_cruce" / "duenos_productos.csv")
-        g = g.drop(columns=["MES_REF", "FEX_C18", "P6430"]).rename(columns={"ORDEN": "SECUENCIA_ENCUESTA"})
+        g = g.drop(columns=["MES_REF", "FEX_C18", "P6430", "RAMA2D_R4"], errors="ignore").rename(columns={"ORDEN": "SECUENCIA_ENCUESTA"})
         total = d.F_EXP.sum()
         d = d.merge(g, on=K, how="inner").copy()
         d["F_EXP"] = d.F_EXP * total / d.F_EXP.sum()  # se reescala al total de micronegocios de la EMICRON
@@ -413,11 +436,17 @@ def emicron(cruce=False):
                ("Usos financieros digitales del negocio (promedio, de 6)", lambda x: round(float((x.indice * x[W]).sum() / x[W].sum()), 1))]
         res = con_fuera(d, W, "seg", "Sin productos", ["Sin productos", "Solo billetera", "Solo banco tradicional", "Banco + billetera", "Con crédito o CDT"], cats, I, med,
                         "Sin productos financieros en el hogar (no se miden)")
+        res["actividades"] = actividades(d[d.seg != "Sin productos"], W, "seg", [x["nombre"] for x in res["segmentos"]], {**{x["nombre"]: x["abs"] for x in res["segmentos"]}, "__todos__": res["universo"]["abs"]})
         res["cruce"] = {"n_cruzados": int(len(d)), "n_emicron": 53624, "nota": "Se cruzan los micronegocios de la EMICRON 2025 con la GEIH 2025 (mismo hogar y persona; la EMICRON se refiere al mes siguiente a la entrevista de la GEIH). No se cruzan los de enero, que vienen de la GEIH de diciembre de 2024. Los factores de expansión se reescalan al total de micronegocios de la EMICRON."}
         return res
     med = [("Edad mediana del dueño(a)", lambda x: wmed(x.P241, x[W])), ("Ventas al mes (mediana)", lambda x: wmed(x.VENTAS_MES_ANTERIOR, x[W])),
            ("Lo que le deja el negocio al mes (mediana)", lambda x: wmed(x.P3072, x[W]))]
-    return con_fuera(d, W, "seg", "Solo efectivo", ["Solo efectivo", "Digital básico", "Digital intermedio", "Digital amplio"], cats, I, med, "Solo efectivo: ningún uso financiero digital (no se miden)")
+    ga = pd.read_csv(B / "datos" / "geih_2025_cruce" / "duenos_productos.csv")[["DIRECTORIO", "SECUENCIA_P", "ORDEN", "RAMA4D_R4"]].rename(columns={"ORDEN": "SECUENCIA_ENCUESTA"})
+    ga = ga.drop_duplicates(K)
+    res = con_fuera(d, W, "seg", "Solo efectivo", ["Solo efectivo", "Digital básico", "Digital intermedio", "Digital amplio"], cats, I, med, "Solo efectivo: ningún uso financiero digital (no se miden)")
+    da = d.merge(ga, on=K, how="left")
+    res["actividades"] = actividades(da[da.seg != "Solo efectivo"], W, "seg", [x["nombre"] for x in res["segmentos"]], {**{x["nombre"]: x["abs"] for x in res["segmentos"]}, "__todos__": res["universo"]["abs"]})
+    return res
 
 if __name__ == "__main__":
     res = {"findex": findex(sys.argv[1]), "geih": geih(), "emicron": emicron(), "micro_cruce": emicron(cruce=True)}

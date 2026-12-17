@@ -533,6 +533,14 @@ table.cal td{color:var(--ink-2);line-height:1.45}
 }
 .comunes{margin-top:16px;padding:14px 16px;border:1px solid var(--line,#ddd);border-radius:10px;background:var(--surface,#fff)}
 .comunes ul{margin:8px 0 0;padding-left:18px}.comunes li{margin:4px 0;overflow-wrap:anywhere}.comunes-n{margin:2px 0 0;font-size:14px;opacity:.8}
+.actividades{margin-top:18px}
+.act-l{list-style:none;margin:8px 0 6px;padding:0}
+.act-l li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 270px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line,#e5e5e5)}
+.act-n{font-size:14px;overflow-wrap:anywhere}.act-v{font-size:13px;white-space:nowrap;text-align:right}
+.act-b{height:10px;background:var(--line,#ececec);border-radius:4px;overflow:hidden}.act-b span{display:block;height:100%;background:var(--accent,#257de0);border-radius:0 4px 4px 0}
+.act-otras .act-b{background:transparent}.act-otras{opacity:.8}
+.actividades > p.pr{font-size:13px;opacity:.75;margin-top:6px}
+@media (max-width:600px){.act-l li{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.act-b{grid-column:1 / -1;grid-row:2}.act-v{white-space:normal}}
 </style>
 </head>
 <body>
@@ -917,6 +925,16 @@ function pintarFicha(F){
         if(!filas.length) return TS.explica_distingue ? '' : `<p class="destaca-vacio">Este grupo se parece al promedio ${enF(F)}: no hay un rasgo que lo separe del resto.</p>`;
         return `<ul class="destaca">${filas.map(d=>`<li>${fraseDestaca(d,F)}</li>`).join('')}</ul>`; })()}
     </section>`;
+  { const A=(D.actividades||{})[s.nombre];
+    if(A && A.top && A.top.length){ const mx=Math.max(...A.top.map(a=>a.pct));
+      const pc100=v=>`${Math.max(1,Math.round(v))} de cada 100`;
+      h += `<section class="actividades" aria-labelledby="act-${F.id}">
+      <h4 class="h4" id="act-${F.id}">A qué se dedican</h4>
+      <p class="explica">Las cinco actividades más comunes de este grupo y cuánto pesan dentro de él.</p>
+      <ul class="act-l">${A.top.map(a=>`<li><span class="act-n">${esc(a.nombre)}</span><span class="act-b"><span style="width:${(a.pct/mx*100).toFixed(1)}%"></span></span><span class="act-v"><b>${a.abs!=null?legible(a.abs).num:''}</b>${a.abs!=null&&legible(a.abs).de?' de':''} ${esc(F.unidad)} · ${pc100(a.pct)}</span></li>`).join('')}
+        <li class="act-otras"><span class="act-n">Otras actividades</span><span class="act-b"></span><span class="act-v">${A.otras_abs!=null?`<b>${legible(A.otras_abs).num}</b>${legible(A.otras_abs).de?' de':''} ${esc(F.unidad)} · `:''}${pc100(A.otras_pct)}</span></li></ul>
+      <p class="pr">Actividad del negocio según la GEIH 2025, con los nombres oficiales de la clasificación CIIU Rev. 4 A.C. del DANE. Se conoce para los negocios que se pudieron cruzar con la GEIH.</p>
+    </section>`; } }
   { const falta=[]; // Bloque "Lo que le falta" retirado a pedido del usuario
     if(falta.length) h += `<section class="distingue falta" aria-labelledby="fal-${F.id}">
       <h4 class="h4" id="fal-${F.id}">Lo que le falta frente a los demás</h4>

@@ -32,7 +32,7 @@ for mes, rec in MESES.items():
         oc = leer(z, "OCUPADOS.CSV", True)
         h = leer(z, "DATOS DEL HOGAR")
         k = ["DIRECTORIO", "SECUENCIA_P"]
-        o = oc[oc.P6430.isin([4, 5])][k + ["ORDEN", "P6430", "FEX_C18"]]
+        o = oc[oc.P6430.isin([4, 5])][k + ["ORDEN", "P6430", "FEX_C18"] + [c for c in ("RAMA4D_R4", "RAMA2D_R4") if c in oc.columns]]
         cols = [c for c in h.columns if c.startswith("P5222")]
         d = o.merge(h[k + cols], on=k, how="left")
         d["MES_REF"] = mes
@@ -42,5 +42,12 @@ for mes, rec in MESES.items():
         log.append(f"- {mes}: ERROR {e!r}")
 if partes:
     pd.concat(partes).to_csv(B / "duenos_productos.csv", index=False)
+try:
+    req = urllib.request.Request("https://www.dane.gov.co/files/sen/nomenclatura/ciiu/Estructura-detallada-CIIU-4AC-2022.xlsx", headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        (B / "CIIU_Rev4AC_2022_estructura.xlsx").write_bytes(r.read())
+    log.append("- CIIU Rev. 4 A.C. 2022 (DANE): descargada")
+except Exception as e:
+    log.append(f"- CIIU: ERROR {e!r}")
 (B / "registro.md").write_text("\n".join(log) + "\n", encoding="utf-8")
 print("\n".join(log))
