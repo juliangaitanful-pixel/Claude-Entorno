@@ -23,6 +23,40 @@ def wmed(x, w):
     o = np.argsort(x.values); cw = np.cumsum(w.values[o])
     return float(x.values[o][np.searchsorted(cw, cw[-1] / 2)])
 
+
+# Etiquetas legibles para "En qué se destaca": las opciones de una distribución llevan su pregunta.
+PREFIJO = {"Edad": "Tiene", "Educación": "Estudió", "Ingreso del hogar (quintiles del país)": "Su hogar está en el",
+           "De dónde sacaría plata en una emergencia": "En una emergencia sacaría la plata de", "Su mayor preocupación con la plata": "Lo que más le preocupa es",
+           "Sexo": "Son", "Sexo del dueño(a)": "Son", "Ciudad": "Está en", "Dónde funciona": "El negocio funciona", "Sector": "Su negocio es de",
+           "Tiempo funcionando": "El negocio lleva", "Por qué lo montó": "Lo montó porque", "Con qué plata empezó": "Lo empezó con",
+           "Usos financieros digitales del negocio (de 6)": "", "Región": "Vive en", "Estrato": "Vive en", "La vivienda es": "Su vivienda es"}
+RELABEL = {"Le sería muy difícil conseguir esa plata": "Le sería muy difícil conseguir plata para una emergencia",
+           "Ninguno: solo efectivo": "el negocio cobra solo en efectivo", "No tenía otra opción de ingresos": "no tenía otra opción de ingresos",
+           "Otras 19 ciudades": "una ciudad distinta a las cinco más grandes", "40 % más pobre": "40 % de hogares con menos ingresos del país",
+           "Familia o amigos": "familia o amigos", "Salud": "la salud", "Vejez": "la vejez", "Gastos del mes": "los gastos del mes", "Estudio": "el estudio", "Su negocio": "su negocio",
+           "Tarjeta débito": "Tiene tarjeta débito", "Tarjeta de crédito": "Tiene tarjeta de crédito", "Billetera (cuenta de dinero móvil)": "Tiene billetera (Nequi, Daviplata u otra)",
+           "Está en la fuerza laboral": "Trabaja o busca trabajo", "Paga un seguro": "Tiene un seguro",
+           "Paga digital en tienda cada semana": "Paga cada semana en tiendas con el celular o con tarjeta",
+           "Registrado en Cámara de Comercio": "Su negocio está registrado en la Cámara de Comercio",
+           "El dueño pagó salud o pensión el mes pasado": "El dueño paga su salud o su pensión",
+           "Medellín y área metropolitana": "Medellín o su área metropolitana", "Barranquilla y área metropolitana": "Barranquilla o su área metropolitana",
+           "Cali y área metropolitana": "Cali o su área metropolitana", "Bucaramanga y área metropolitana": "Bucaramanga o su área metropolitana"}
+def regla(v):
+    """Misma regla de cifras que la página (regla_cifras.md)."""
+    if v >= 95: return "casi todos"
+    if v >= 10: return f"{int(v / 10 + 0.5)} de cada 10"
+    if v >= 1: return f"{max(1, int(v + 0.5))} de cada 100"
+    return "casi nadie"
+
+def etiqueta(x):
+    t = RELABEL.get(x["t"], x["t"])
+    g = x.get("grupo")
+    if not g: return t
+    p = PREFIJO.get(g, g + ":")
+    if p == "": return t[0].upper() + t[1:]
+    if g in ("Edad",) and not t.endswith("años"): t = t + " años"
+    return f"{p} {t[0].lower() + t[1:] if p and not p.endswith(':') and t[:1].isupper() and t.split()[0] not in ('Bogotá','Medellín','Cali','Barranquilla','Bucaramanga') else t}"
+
 def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
     """items: lista de dict(cat, t, f=mask fn, def=bool, grupo=None para distribuciones).
     Devuelve segmentos con valores, referencia del universo y rasgos que más distinguen."""
@@ -41,12 +75,14 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
             v = 100 * d[w][m].sum() / sw if sw else 0
             vals.append({"cat": it["cat"], "t": it["t"], "v": round(v, 1), "ref": round(ref[it["t"]], 1),
                          "grupo": it.get("grupo"), "def": bool(it.get("def", False))})
-        cand = [x for x in vals if not x["def"]]
-        top = sorted(cand, key=lambda x: -abs(x["v"] - x["ref"]))[:6]
+        # Solo rasgos en los que el grupo está POR ENCIMA del promedio (lo que lo caracteriza),
+        # con al menos 1 de cada 10 del grupo y 5 puntos por encima; lo que hace "menos" no se presenta como rasgo.
+        cand = [x for x in vals if not x["def"] and x["v"] >= 10 and x["v"] - x["ref"] >= 5 and regla(x["v"]) != regla(x["ref"])]
+        top = sorted(cand, key=lambda x: -(x["v"] - x["ref"]))[:5]
         segs.append({"nombre": s, "pct": round(100 * sw / tot, 1), "abs": abs_fn(sw), "n": int(len(d)),
                      "muestra_pequena": len(d) < n_min,
                      "valores": vals,
-                     "distingue": [{"t": x["t"], "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]} for x in top],
+                     "distingue": [{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]} for x in top],
                      "medianas": [{"t": k, "v": fn(d)} for k, fn in medianas]})
     univ = {"abs": abs_fn(tot), "n": int(len(df)), "medianas": [{"t": k, "v": fn(df)} for k, fn in medianas]}
     return {"categorias": cats, "segmentos": segs, "universo": univ}
@@ -99,7 +135,7 @@ def findex(ruta):
         {"id": "confianza", "nombre": "Confianza y seguridad", "cuenta": "Estafas y claves en el celular."},
     ]
     I = []
-    I += [{"cat": "quien", "t": "Mujer", "f": y("female")}]
+    I += dist("quien", "Sexo", None, [("Hombres", lambda d: d.female != 1), ("Mujeres", lambda d: d.female == 1)])
     I += dist("quien", "Edad", None, [("15 a 24 años", lambda d: d.age < 25), ("25 a 34", lambda d: d.age.between(25, 34)), ("35 a 54", lambda d: d.age.between(35, 54)), ("55 o más", lambda d: d.age >= 55)])
     I += dist("quien", "Educación", None, [("Primaria o menos", lambda d: d.educ == 1), ("Secundaria", lambda d: d.educ == 2), ("Terciaria", lambda d: d.educ == 3)])
     I += dist("quien", "Ingreso del hogar (quintiles del país)", None, [("40 % más pobre", lambda d: d.inc_q <= 2), ("40 % del medio", lambda d: d.inc_q.isin([3, 4])), ("20 % más rico", lambda d: d.inc_q == 5)])
@@ -207,7 +243,7 @@ def geih():
         {"id": "otros", "nombre": "Otros ingresos y origen", "cuenta": "Remesas, ayudas, arriendos o pensiones que recibe, y si nació en otro país."},
         {"id": "productos", "nombre": "Qué productos tiene el hogar", "cuenta": "Productos financieros que usa alguien del hogar. Con esto se arman los segmentos."},
     ]
-    I = [{"cat": "quien", "t": "Mujer", "f": lambda x: x.P3271 == 2}]
+    I = dist("quien", "Sexo", None, [("Hombres", lambda x: x.P3271 == 1), ("Mujeres", lambda x: x.P3271 == 2)])
     I += dist("quien", "Edad", None, [("Menos de 35 años", lambda x: x.P6040 < 35), ("35 a 54", lambda x: x.P6040.between(35, 54)), ("55 o más", lambda x: x.P6040 >= 55)])
     I += dist("quien", "Educación", None, [("Primaria o menos", lambda x: x.P3042.isin([1, 2, 3])), ("Bachillerato", lambda x: x.P3042.isin([4, 5, 6])), ("Técnica o tecnológica", lambda x: x.P3042.isin([7, 8, 9])), ("Universitaria o posgrado", lambda x: x.P3042.isin([10, 11, 12, 13]))])
     I += [{"cat": "quien", "t": "Se reconoce afrodescendiente, negro(a) o mulato(a)", "f": lambda x: x.P6080 == 5},
@@ -252,7 +288,7 @@ def geih():
     return out
 
 # ---------------------------------------------------------------- EMICRON
-def emicron():
+def emicron(cruce=False):
     D = B / "datos" / "emicron_2025"
     K = ["DIRECTORIO", "SECUENCIA_P", "SECUENCIA_ENCUESTA"]
     rd = lambda n, drop=True: pd.read_csv(D / n, sep=None, engine="python").drop(columns=(["CLASE_TE", "COD_DEPTO", "AREA", "F_EXP"] if drop else []))
@@ -265,6 +301,20 @@ def emicron():
     d["f_banca"] = d.P1006_2 == 1; d["f_ahorro"] = d.P1771 == 1; d["f_credito"] = d.P1569 == 1; d["f_online"] = d.P1006_7 == 1
     d["indice"] = d[["f_transfer", "f_tarjeta", "f_banca", "f_ahorro", "f_credito", "f_online"]].sum(axis=1)
     d["seg"] = np.select([d.indice == 0, d.indice.between(1, 2), d.indice == 3], ["Solo efectivo", "Digital básico", "Digital intermedio"], "Digital amplio")
+    if cruce:
+        # Cruce con la GEIH 2025: la EMICRON sale de la muestra de la GEIH. Mismo DIRECTORIO, SECUENCIA_P y
+        # ORDEN (= SECUENCIA_ENCUESTA); el mes de referencia de la EMICRON es el mes siguiente a la entrevista GEIH.
+        g = pd.read_csv(B / "datos" / "geih_2025_cruce" / "duenos_productos.csv")
+        g = g.drop(columns=["MES_REF", "FEX_C18", "P6430"]).rename(columns={"ORDEN": "SECUENCIA_ENCUESTA"})
+        total = d.F_EXP.sum()
+        d = d.merge(g, on=K, how="inner").copy()
+        d["F_EXP"] = d.F_EXP * total / d.F_EXP.sum()  # se reescala al total de micronegocios de la EMICRON
+        Pp = {"corriente": 1, "ahorros": 2, "cdt": 3, "cred_viv": 4, "cred_veh": 5, "libre": 6, "tc": 7, "movil": 11}
+        for k, v in Pp.items(): d["h_" + k] = d[f"P5222S{v}"] == 1
+        cuenta = d.h_corriente | d.h_ahorros
+        credito = d.h_cred_viv | d.h_cred_veh | d.h_libre | d.h_tc | d.h_cdt
+        d["seg"] = np.select([~(cuenta | credito | d.h_movil), d.h_movil & ~cuenta & ~credito, cuenta & ~d.h_movil & ~credito, cuenta & d.h_movil & ~credito],
+                             ["Sin productos", "Solo billetera", "Solo banco tradicional", "Banco + billetera"], "Con crédito o CDT")
     area = pd.to_numeric(d.AREA, errors="coerce")
     ciudad = {11: "Bogotá", 5: "Medellín y área metropolitana", 76: "Cali y área metropolitana", 8: "Barranquilla y área metropolitana", 68: "Bucaramanga y área metropolitana"}
     d["ciudad"] = area.map(ciudad).fillna("Otras 19 ciudades")
@@ -277,7 +327,7 @@ def emicron():
         {"id": "pago", "nombre": "Cómo le pagan", "cuenta": "Formas de pago que acepta. Transferencias y tarjeta definen los segmentos."},
         {"id": "ahorro", "nombre": "Cómo ahorra y se endeuda", "cuenta": "Dónde ahorró y a quién le pidió prestado para el negocio en el último año."},
     ]
-    I = [{"cat": "quien", "t": "Mujer", "f": lambda x: x.P35 == 2}]
+    I = dist("quien", "Sexo del dueño(a)", None, [("Hombres", lambda x: x.P35 == 1), ("Mujeres", lambda x: x.P35 == 2)])
     I += dist("quien", "Edad", None, [("Menos de 35 años", lambda x: x.P241 < 35), ("35 a 54", lambda x: x.P241.between(35, 54)), ("55 o más", lambda x: x.P241 >= 55)])
     I += dist("donde", "Ciudad", None, [(c, (lambda x, c=c: x.ciudad == c)) for c in ["Bogotá", "Medellín y área metropolitana", "Cali y área metropolitana", "Barranquilla y área metropolitana", "Bucaramanga y área metropolitana", "Otras 19 ciudades"]])
     I += dist("donde", "Dónde funciona", None, [("En la vivienda", lambda x: x.P3053 == 1), ("Local, tienda u oficina", lambda x: x.P3053 == 2), ("Puerta a puerta", lambda x: x.P3053 == 3), ("Ambulante o en la calle", lambda x: x.P3053 == 4), ("En un vehículo", lambda x: x.P3053 == 5), ("Obra, finca u otro", lambda x: x.P3053.isin([6, 7, 8]))])
@@ -317,15 +367,28 @@ def emicron():
           {"cat": "ahorro", "t": "Pidió al gota a gota", "f": lambda x: x.P1569 == 5},
           {"cat": "ahorro", "t": "Pidió prestado a familia o amigos", "f": lambda x: x.P1569 == 6}]
     W = "F_EXP"
+    if cruce:
+        for it in I: it["def"] = False
+        cats = cats + [{"id": "productos", "nombre": "Qué productos financieros hay en su hogar", "cuenta": "Productos que usa alguien del hogar del dueño, según la GEIH. Con esto se arman los grupos."},
+                       {"id": "digital", "nombre": "Cuánto usa lo digital en el negocio", "cuenta": "Cuántos de seis usos financieros digitales tiene el negocio, según la EMICRON."}]
+        I += [{"cat": "productos", "t": t, "f": (lambda x, k=k: x["h_" + k]), "def": True} for t, k in [("Cuenta de ahorros", "ahorros"), ("Cuenta corriente", "corriente"), ("Billetera (Nequi, Daviplata, etc.)", "movil"), ("Tarjeta de crédito", "tc"), ("Crédito de libre inversión", "libre"), ("Crédito de vivienda", "cred_viv"), ("Crédito de vehículo", "cred_veh"), ("CDT", "cdt")]]
+        I += dist("digital", "Usos financieros digitales del negocio (de 6)", None, [("Ninguno: solo efectivo", lambda x: x.indice == 0), ("1 o 2", lambda x: x.indice.between(1, 2)), ("3", lambda x: x.indice == 3), ("4 o más", lambda x: x.indice >= 4)])
+        med = [("Edad mediana del dueño(a)", lambda x: wmed(x.P241, x[W])), ("Ventas al mes (mediana)", lambda x: wmed(x.VENTAS_MES_ANTERIOR, x[W])),
+               ("Lo que le deja el negocio al mes (mediana)", lambda x: wmed(x.P3072, x[W])),
+               ("Usos financieros digitales del negocio (promedio, de 6)", lambda x: round(float((x.indice * x[W]).sum() / x[W].sum()), 1))]
+        res = con_fuera(d, W, "seg", "Sin productos", ["Sin productos", "Solo billetera", "Solo banco tradicional", "Banco + billetera", "Con crédito o CDT"], cats, I, med,
+                        "Sin productos financieros en el hogar (no se miden)")
+        res["cruce"] = {"n_cruzados": int(len(d)), "n_emicron": 53624, "nota": "Se cruzan los micronegocios de la EMICRON 2025 con la GEIH 2025 (mismo hogar y persona; la EMICRON se refiere al mes siguiente a la entrevista de la GEIH). No se cruzan los de enero, que vienen de la GEIH de diciembre de 2024. Los factores de expansión se reescalan al total de micronegocios de la EMICRON."}
+        return res
     med = [("Edad mediana del dueño(a)", lambda x: wmed(x.P241, x[W])), ("Ventas al mes (mediana)", lambda x: wmed(x.VENTAS_MES_ANTERIOR, x[W])),
            ("Lo que le deja el negocio al mes (mediana)", lambda x: wmed(x.P3072, x[W]))]
     return con_fuera(d, W, "seg", "Solo efectivo", ["Solo efectivo", "Digital básico", "Digital intermedio", "Digital amplio"], cats, I, med, "Solo efectivo: ningún uso financiero digital (no se miden)")
 
 if __name__ == "__main__":
-    res = {"findex": findex(sys.argv[1]), "geih": geih(), "emicron": emicron()}
+    res = {"findex": findex(sys.argv[1]), "geih": geih(), "emicron": emicron(), "micro_cruce": emicron(cruce=True)}
     OUT.mkdir(exist_ok=True)
     (OUT / "fichas.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-    for k in ["findex", "emicron"]:
+    for k in ["findex", "emicron", "micro_cruce"]:
         print(k, [(s["nombre"], s["pct"], s["abs"], s["n"]) for s in res[k]["segmentos"]])
     for k in ["cuenta_propia", "patrones"]:
         print(k, [(s["nombre"], s["pct"], s["abs"], s["n"]) for s in res["geih"][k]["segmentos"]])
