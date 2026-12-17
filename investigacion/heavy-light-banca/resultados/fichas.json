@@ -649,7 +649,11 @@
       "v": 19.7,
       "ref": 12.6,
       "dif": 7.1,
-      "cat": "quien"
+      "cat": "quien",
+      "grupo": "Educación",
+      "es_mayor": false,
+      "mayor": "Secundaria",
+      "mayor_v": 71.2
      },
      {
       "t": "Vejez",
@@ -657,7 +661,11 @@
       "v": 25.9,
       "ref": 20.3,
       "dif": 5.6,
-      "cat": "golpe"
+      "cat": "golpe",
+      "grupo": "Su mayor preocupación con la plata",
+      "es_mayor": false,
+      "mayor": "los gastos del mes",
+      "mayor_v": 44.1
      }
     ],
     "medianas": [
@@ -1227,7 +1235,11 @@
       "v": 10.1,
       "ref": 25.7,
       "dif": -15.6,
-      "cat": "quien"
+      "cat": "quien",
+      "grupo": "Edad",
+      "es_mayor": false,
+      "mayor": "15 a 24 años",
+      "mayor_v": 42.3
      },
      {
       "t": "Pidió prestado a familia o amigos",
@@ -1253,7 +1265,11 @@
       "v": 42.3,
       "ref": 21.2,
       "dif": 21.1,
-      "cat": "quien"
+      "cat": "quien",
+      "grupo": "Edad",
+      "es_mayor": true,
+      "mayor": "15 a 24 años",
+      "mayor_v": 42.3
      },
      {
       "t": "Le consignan cada semana",
@@ -1285,7 +1301,11 @@
       "v": 29.2,
       "ref": 18.0,
       "dif": 11.2,
-      "cat": "golpe"
+      "cat": "golpe",
+      "grupo": "Su mayor preocupación con la plata",
+      "es_mayor": false,
+      "mayor": "los gastos del mes",
+      "mayor_v": 37.8
      }
     ],
     "medianas": [
@@ -1855,7 +1875,11 @@
       "v": 1.7,
       "ref": 12.6,
       "dif": -10.9,
-      "cat": "quien"
+      "cat": "quien",
+      "grupo": "Educación",
+      "es_mayor": false,
+      "mayor": "Secundaria",
+      "mayor_v": 83.9
      },
      {
       "t": "55 o más",
@@ -1863,7 +1887,11 @@
       "v": 6.5,
       "ref": 17.2,
       "dif": -10.7,
-      "cat": "quien"
+      "cat": "quien",
+      "grupo": "Edad",
+      "es_mayor": false,
+      "mayor": "25 a 34",
+      "mayor_v": 42.6
      }
     ],
     "distingue": [
@@ -2467,7 +2495,11 @@
       "v": 9.8,
       "ref": 25.5,
       "dif": -15.7,
-      "cat": "quien"
+      "cat": "quien",
+      "grupo": "Ingreso del hogar (quintiles del país)",
+      "es_mayor": false,
+      "mayor": "20 % más rico",
+      "mayor_v": 46.1
      },
      {
       "t": "Le sería muy difícil conseguir esa plata",
@@ -2491,7 +2523,11 @@
       "v": 23.4,
       "ref": 35.1,
       "dif": -11.7,
-      "cat": "golpe"
+      "cat": "golpe",
+      "grupo": "De dónde sacaría plata en una emergencia",
+      "es_mayor": false,
+      "mayor": "Trabajando",
+      "mayor_v": 30.6
      }
     ],
     "distingue": [
@@ -3086,7 +3122,11 @@
        "v": 3.5,
        "ref": 18.2,
        "dif": -14.7,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": false,
+       "mayor": "Bachillerato",
+       "mayor_v": 59.4
       },
       {
        "t": "Cotiza a pensión",
@@ -3102,7 +3142,11 @@
        "v": 7.5,
        "ref": 19.4,
        "dif": -11.9,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 1",
+       "mayor_v": 54.0
       }
      ],
      "distingue": [
@@ -3112,7 +3156,11 @@
        "v": 54.0,
        "ref": 35.8,
        "dif": 18.2,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": true,
+       "mayor": "Estrato 1",
+       "mayor_v": 54.0
       },
       {
        "t": "Caribe",
@@ -3120,7 +3168,11 @@
        "v": 39.9,
        "ref": 26.8,
        "dif": 13.1,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": true,
+       "mayor": "Caribe",
+       "mayor_v": 39.9
       },
       {
        "t": "Vive en zona rural (resto)",
@@ -3136,7 +3188,11 @@
        "v": 35.5,
        "ref": 24.4,
        "dif": 11.1,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": false,
+       "mayor": "En arriendo",
+       "mayor_v": 38.2
       },
       {
        "t": "Bachillerato",
@@ -3144,7 +3200,11 @@
        "v": 59.4,
        "ref": 48.5,
        "dif": 10.9,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": true,
+       "mayor": "Bachillerato",
+       "mayor_v": 59.4
       }
      ],
      "medianas": [
@@ -3638,7 +3698,11 @@
        "v": 10.3,
        "ref": 15.8,
        "dif": -5.5,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Caribe",
+       "mayor_v": 20.4
       }
      ],
      "distingue": [
@@ -3656,7 +3720,11 @@
        "v": 14.6,
        "ref": 8.2,
        "dif": 6.4,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Caribe",
+       "mayor_v": 20.4
       },
       {
        "t": "Antioquia",
@@ -3664,7 +3732,11 @@
        "v": 17.0,
        "ref": 10.9,
        "dif": 6.1,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Caribe",
+       "mayor_v": 20.4
       },
       {
        "t": "Estrato 2",
@@ -3672,7 +3744,11 @@
        "v": 38.3,
        "ref": 33.1,
        "dif": 5.2,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": true,
+       "mayor": "Estrato 2",
+       "mayor_v": 38.3
       }
      ],
      "medianas": [
@@ -4174,7 +4250,11 @@
        "v": 10.2,
        "ref": 15.8,
        "dif": -5.6,
-       "cat": "vida"
+       "cat": "vida",
+       "grupo": "Dónde trabaja",
+       "es_mayor": false,
+       "mayor": "Local fijo u oficina",
+       "mayor_v": 27.0
       },
       {
        "t": "Agro y minería",
@@ -4182,7 +4262,11 @@
        "v": 8.3,
        "ref": 13.7,
        "dif": -5.4,
-       "cat": "vida"
+       "cat": "vida",
+       "grupo": "Sector",
+       "es_mayor": false,
+       "mayor": "Servicios",
+       "mayor_v": 57.7
       }
      ],
      "distingue": [
@@ -4200,7 +4284,11 @@
        "v": 39.6,
        "ref": 33.1,
        "dif": 6.5,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": true,
+       "mayor": "Estrato 2",
+       "mayor_v": 39.6
       },
       {
        "t": "Servicios",
@@ -4208,7 +4296,11 @@
        "v": 57.7,
        "ref": 51.8,
        "dif": 5.9,
-       "cat": "vida"
+       "cat": "vida",
+       "grupo": "Sector",
+       "es_mayor": true,
+       "mayor": "Servicios",
+       "mayor_v": 57.7
       }
      ],
      "medianas": [
@@ -4702,7 +4794,11 @@
        "v": 17.1,
        "ref": 35.8,
        "dif": -18.7,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 3",
+       "mayor_v": 33.2
       },
       {
        "t": "Caribe",
@@ -4710,7 +4806,11 @@
        "v": 10.0,
        "ref": 26.8,
        "dif": -16.8,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Centro y Eje Cafetero",
+       "mayor_v": 20.2
       },
       {
        "t": "Bachillerato",
@@ -4718,7 +4818,11 @@
        "v": 34.2,
        "ref": 48.5,
        "dif": -14.3,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": false,
+       "mayor": "Universitaria o posgrado",
+       "mayor_v": 35.9
       },
       {
        "t": "Primaria o menos",
@@ -4726,7 +4830,11 @@
        "v": 10.7,
        "ref": 21.3,
        "dif": -10.6,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": false,
+       "mayor": "Universitaria o posgrado",
+       "mayor_v": 35.9
       }
      ],
      "distingue": [
@@ -4744,7 +4852,11 @@
        "v": 35.9,
        "ref": 18.2,
        "dif": 17.7,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": true,
+       "mayor": "Universitaria o posgrado",
+       "mayor_v": 35.9
       },
       {
        "t": "Cotiza a pensión",
@@ -4760,7 +4872,11 @@
        "v": 23.4,
        "ref": 7.7,
        "dif": 15.7,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 3",
+       "mayor_v": 33.2
       },
       {
        "t": "Estrato 3",
@@ -4768,7 +4884,11 @@
        "v": 33.2,
        "ref": 19.4,
        "dif": 13.8,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": true,
+       "mayor": "Estrato 3",
+       "mayor_v": 33.2
       }
      ],
      "medianas": [
@@ -5262,7 +5382,11 @@
        "v": 13.1,
        "ref": 35.8,
        "dif": -22.7,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 3",
+       "mayor_v": 33.1
       },
       {
        "t": "Caribe",
@@ -5270,7 +5394,11 @@
        "v": 4.8,
        "ref": 26.8,
        "dif": -22.0,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Bogotá",
+       "mayor_v": 35.1
       },
       {
        "t": "Bachillerato",
@@ -5278,7 +5406,11 @@
        "v": 28.2,
        "ref": 48.5,
        "dif": -20.3,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": false,
+       "mayor": "Universitaria o posgrado",
+       "mayor_v": 47.7
       },
       {
        "t": "Vive en zona rural (resto)",
@@ -5304,7 +5436,11 @@
        "v": 47.7,
        "ref": 18.2,
        "dif": 29.5,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": true,
+       "mayor": "Universitaria o posgrado",
+       "mayor_v": 47.7
       },
       {
        "t": "Cotiza a pensión",
@@ -5320,7 +5456,11 @@
        "v": 35.1,
        "ref": 15.8,
        "dif": 19.3,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": true,
+       "mayor": "Bogotá",
+       "mayor_v": 35.1
       },
       {
        "t": "Estrato 4 o más",
@@ -5328,7 +5468,11 @@
        "v": 25.4,
        "ref": 7.7,
        "dif": 17.7,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 3",
+       "mayor_v": 33.1
       }
      ],
      "medianas": [
@@ -5946,7 +6090,11 @@
        "v": 62.7,
        "ref": 39.5,
        "dif": 23.2,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": true,
+       "mayor": "Bachillerato",
+       "mayor_v": 62.7
       },
       {
        "t": "Estrato 1",
@@ -5954,7 +6102,11 @@
        "v": 36.3,
        "ref": 18.0,
        "dif": 18.3,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 2",
+       "mayor_v": 45.9
       },
       {
        "t": "Otra (usufructo, posesión, colectiva)",
@@ -5962,7 +6114,11 @@
        "v": 28.4,
        "ref": 11.1,
        "dif": 17.3,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": false,
+       "mayor": "En arriendo",
+       "mayor_v": 42.8
       },
       {
        "t": "Campo, obra o mina",
@@ -5970,7 +6126,11 @@
        "v": 34.6,
        "ref": 19.8,
        "dif": 14.8,
-       "cat": "vida"
+       "cat": "vida",
+       "grupo": "Dónde trabaja",
+       "es_mayor": false,
+       "mayor": "Local fijo u oficina",
+       "mayor_v": 40.0
       },
       {
        "t": "Vive en zona rural (resto)",
@@ -6480,7 +6640,11 @@
        "v": 11.3,
        "ref": 19.7,
        "dif": -8.4,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Antioquia",
+       "mayor_v": 30.6
       },
       {
        "t": "Centro y Eje Cafetero",
@@ -6488,7 +6652,11 @@
        "v": 12.3,
        "ref": 20.4,
        "dif": -8.1,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Antioquia",
+       "mayor_v": 30.6
       },
       {
        "t": "Mujeres",
@@ -6496,7 +6664,11 @@
        "v": 17.7,
        "ref": 25.6,
        "dif": -7.9,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Sexo",
+       "es_mayor": false,
+       "mayor": "Hombres",
+       "mayor_v": 82.3
       }
      ],
      "distingue": [
@@ -6514,7 +6686,11 @@
        "v": 45.7,
        "ref": 32.9,
        "dif": 12.8,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Edad",
+       "es_mayor": true,
+       "mayor": "55 o más",
+       "mayor_v": 45.7
       },
       {
        "t": "Antioquia",
@@ -6522,7 +6698,11 @@
        "v": 30.6,
        "ref": 18.1,
        "dif": 12.5,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": true,
+       "mayor": "Antioquia",
+       "mayor_v": 30.6
       },
       {
        "t": "Propia, pagada",
@@ -6530,7 +6710,11 @@
        "v": 46.7,
        "ref": 36.6,
        "dif": 10.1,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": true,
+       "mayor": "Propia, pagada",
+       "mayor_v": 46.7
       },
       {
        "t": "Universitaria o posgrado",
@@ -6538,7 +6722,11 @@
        "v": 33.0,
        "ref": 23.9,
        "dif": 9.1,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": false,
+       "mayor": "Bachillerato",
+       "mayor_v": 34.9
       }
      ],
      "medianas": [
@@ -7040,7 +7228,11 @@
        "v": 22.6,
        "ref": 32.9,
        "dif": -10.3,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Edad",
+       "es_mayor": false,
+       "mayor": "35 a 54",
+       "mayor_v": 56.0
       },
       {
        "t": "Estrato 4 o más",
@@ -7048,7 +7240,11 @@
        "v": 10.5,
        "ref": 20.5,
        "dif": -10.0,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 3",
+       "mayor_v": 41.4
       },
       {
        "t": "Vive en zona rural (resto)",
@@ -7064,7 +7260,11 @@
        "v": 11.1,
        "ref": 16.1,
        "dif": -5.0,
-       "cat": "vida"
+       "cat": "vida",
+       "grupo": "Sector",
+       "es_mayor": false,
+       "mayor": "Servicios",
+       "mayor_v": 40.8
       }
      ],
      "distingue": [
@@ -7074,7 +7274,11 @@
        "v": 41.4,
        "ref": 26.6,
        "dif": 14.8,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": true,
+       "mayor": "Estrato 3",
+       "mayor_v": 41.4
       },
       {
        "t": "Técnica o tecnológica",
@@ -7082,7 +7286,11 @@
        "v": 26.0,
        "ref": 17.0,
        "dif": 9.0,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": false,
+       "mayor": "Bachillerato",
+       "mayor_v": 33.5
       },
       {
        "t": "En arriendo",
@@ -7090,7 +7298,11 @@
        "v": 52.8,
        "ref": 44.1,
        "dif": 8.7,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": true,
+       "mayor": "En arriendo",
+       "mayor_v": 52.8
       },
       {
        "t": "En la calle, kiosco o vehículo",
@@ -7098,7 +7310,11 @@
        "v": 11.5,
        "ref": 6.1,
        "dif": 5.4,
-       "cat": "vida"
+       "cat": "vida",
+       "grupo": "Dónde trabaja",
+       "es_mayor": false,
+       "mayor": "Local fijo u oficina",
+       "mayor_v": 56.8
       }
      ],
      "medianas": [
@@ -7600,7 +7816,11 @@
        "v": 32.2,
        "ref": 44.1,
        "dif": -11.9,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": false,
+       "mayor": "Propia, pagada",
+       "mayor_v": 45.8
       },
       {
        "t": "Estrato 3",
@@ -7608,7 +7828,11 @@
        "v": 15.4,
        "ref": 26.6,
        "dif": -11.2,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 4 o más",
+       "mayor_v": 39.9
       },
       {
        "t": "Estrato 1",
@@ -7616,7 +7840,11 @@
        "v": 10.8,
        "ref": 18.0,
        "dif": -7.2,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 4 o más",
+       "mayor_v": 39.9
       },
       {
        "t": "Menos de 35 años",
@@ -7624,7 +7852,11 @@
        "v": 8.9,
        "ref": 15.7,
        "dif": -6.8,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Edad",
+       "es_mayor": false,
+       "mayor": "35 a 54",
+       "mayor_v": 47.5
       }
      ],
      "distingue": [
@@ -7634,7 +7866,11 @@
        "v": 39.9,
        "ref": 20.5,
        "dif": 19.4,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": true,
+       "mayor": "Estrato 4 o más",
+       "mayor_v": 39.9
       },
       {
        "t": "Salud por régimen contributivo",
@@ -7666,7 +7902,11 @@
        "v": 43.6,
        "ref": 32.9,
        "dif": 10.7,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Edad",
+       "es_mayor": false,
+       "mayor": "35 a 54",
+       "mayor_v": 47.5
       }
      ],
      "medianas": [
@@ -8168,7 +8408,11 @@
        "v": 23.6,
        "ref": 36.6,
        "dif": -13.0,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": false,
+       "mayor": "En arriendo",
+       "mayor_v": 51.2
       },
       {
        "t": "Estrato 1",
@@ -8176,7 +8420,11 @@
        "v": 6.7,
        "ref": 18.0,
        "dif": -11.3,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 2",
+       "mayor_v": 32.0
       },
       {
        "t": "Caribe",
@@ -8184,7 +8432,11 @@
        "v": 3.9,
        "ref": 13.3,
        "dif": -9.4,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": false,
+       "mayor": "Bogotá",
+       "mayor_v": 30.1
       },
       {
        "t": "55 o más",
@@ -8192,7 +8444,11 @@
        "v": 23.9,
        "ref": 32.9,
        "dif": -9.0,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Edad",
+       "es_mayor": false,
+       "mayor": "35 a 54",
+       "mayor_v": 51.7
       }
      ],
      "distingue": [
@@ -8210,7 +8466,11 @@
        "v": 40.0,
        "ref": 23.9,
        "dif": 16.1,
-       "cat": "quien"
+       "cat": "quien",
+       "grupo": "Educación",
+       "es_mayor": true,
+       "mayor": "Universitaria o posgrado",
+       "mayor_v": 40.0
       },
       {
        "t": "Propia, la están pagando",
@@ -8218,7 +8478,11 @@
        "v": 20.6,
        "ref": 8.3,
        "dif": 12.3,
-       "cat": "vivienda"
+       "cat": "vivienda",
+       "grupo": "La vivienda es",
+       "es_mayor": false,
+       "mayor": "En arriendo",
+       "mayor_v": 51.2
       },
       {
        "t": "Bogotá",
@@ -8226,7 +8490,11 @@
        "v": 30.1,
        "ref": 19.7,
        "dif": 10.4,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Región",
+       "es_mayor": true,
+       "mayor": "Bogotá",
+       "mayor_v": 30.1
       },
       {
        "t": "Estrato 4 o más",
@@ -8234,7 +8502,11 @@
        "v": 30.7,
        "ref": 20.5,
        "dif": 10.2,
-       "cat": "donde"
+       "cat": "donde",
+       "grupo": "Estrato",
+       "es_mayor": false,
+       "mayor": "Estrato 2",
+       "mayor_v": 32.0
       }
      ],
      "medianas": [
@@ -9450,7 +9722,11 @@
       "v": 12.5,
       "ref": 23.9,
       "dif": -11.4,
-      "cat": "origen"
+      "cat": "origen",
+      "grupo": "Por qué lo montó",
+      "es_mayor": false,
+      "mayor": "Vio una oportunidad de negocio",
+      "mayor_v": 45.7
      },
      {
       "t": "En un vehículo",
@@ -9458,7 +9734,11 @@
       "v": 9.2,
       "ref": 17.0,
       "dif": -7.8,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Dónde funciona",
+      "es_mayor": false,
+      "mayor": "En la vivienda",
+      "mayor_v": 34.1
      }
     ],
     "distingue": [
@@ -10054,7 +10334,11 @@
       "v": 52.8,
       "ref": 84.2,
       "dif": -31.4,
-      "cat": "negocio"
+      "cat": "negocio",
+      "grupo": "Cuántas personas trabajan en el negocio",
+      "es_mayor": true,
+      "mayor": "el dueño trabaja solo, sin nadie más",
+      "mayor_v": 52.8
      },
      {
       "t": "No tenía otra opción de ingresos",
@@ -10062,7 +10346,11 @@
       "v": 6.6,
       "ref": 23.9,
       "dif": -17.3,
-      "cat": "origen"
+      "cat": "origen",
+      "grupo": "Por qué lo montó",
+      "es_mayor": false,
+      "mayor": "Vio una oportunidad de negocio",
+      "mayor_v": 53.3
      },
      {
       "t": "Servicios",
@@ -10070,7 +10358,11 @@
       "v": 44.2,
       "ref": 61.2,
       "dif": -17.0,
-      "cat": "negocio"
+      "cat": "negocio",
+      "grupo": "Sector",
+      "es_mayor": true,
+      "mayor": "Servicios",
+      "mayor_v": 44.2
      },
      {
       "t": "Puerta a puerta",
@@ -10078,7 +10370,11 @@
       "v": 9.3,
       "ref": 24.6,
       "dif": -15.3,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Dónde funciona",
+      "es_mayor": false,
+      "mayor": "Local, tienda u oficina",
+      "mayor_v": 57.2
      }
     ],
     "distingue": [
@@ -10906,7 +11202,11 @@
       "v": 7.1,
       "ref": 18.4,
       "dif": -11.3,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "una ciudad distinta a las cinco más grandes",
+      "mayor_v": 41.8
      }
     ],
     "distingue": [
@@ -10916,7 +11216,11 @@
       "v": 33.5,
       "ref": 21.6,
       "dif": 11.9,
-      "cat": "digital"
+      "cat": "digital",
+      "grupo": "Usos financieros digitales del negocio (de 6)",
+      "es_mayor": false,
+      "mayor": "tiene 1 o 2 usos financieros digitales",
+      "mayor_v": 59.3
      },
      {
       "t": "No tenía otra opción de ingresos",
@@ -10924,7 +11228,11 @@
       "v": 39.7,
       "ref": 27.9,
       "dif": 11.8,
-      "cat": "origen"
+      "cat": "origen",
+      "grupo": "Por qué lo montó",
+      "es_mayor": true,
+      "mayor": "no tenía otra opción de ingresos",
+      "mayor_v": 39.7
      },
      {
       "t": "Otras 19 ciudades",
@@ -10932,7 +11240,11 @@
       "v": 41.8,
       "ref": 30.6,
       "dif": 11.2,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": true,
+      "mayor": "una ciudad distinta a las cinco más grandes",
+      "mayor_v": 41.8
      },
      {
       "t": "Barranquilla y área metropolitana",
@@ -10940,7 +11252,11 @@
       "v": 18.1,
       "ref": 10.3,
       "dif": 7.8,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "una ciudad distinta a las cinco más grandes",
+      "mayor_v": 41.8
      },
      {
       "t": "Ambulante o en la calle",
@@ -10948,7 +11264,11 @@
       "v": 17.3,
       "ref": 10.1,
       "dif": 7.2,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Dónde funciona",
+      "es_mayor": false,
+      "mayor": "En la vivienda",
+      "mayor_v": 27.1
      }
     ],
     "medianas": [
@@ -11586,7 +11906,11 @@
       "v": 17.5,
       "ref": 26.4,
       "dif": -8.9,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "Medellín o su área metropolitana",
+      "mayor_v": 38.2
      },
      {
       "t": "Barranquilla y área metropolitana",
@@ -11594,7 +11918,11 @@
       "v": 3.1,
       "ref": 10.3,
       "dif": -7.2,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "Medellín o su área metropolitana",
+      "mayor_v": 38.2
      }
     ],
     "distingue": [
@@ -11604,7 +11932,11 @@
       "v": 38.2,
       "ref": 18.4,
       "dif": 19.8,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": true,
+      "mayor": "Medellín o su área metropolitana",
+      "mayor_v": 38.2
      }
     ],
     "medianas": [
@@ -12242,7 +12574,11 @@
       "v": 13.0,
       "ref": 18.4,
       "dif": -5.4,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "una ciudad distinta a las cinco más grandes",
+      "mayor_v": 31.9
      }
     ],
     "distingue": [],
@@ -12881,7 +13217,11 @@
       "v": 15.2,
       "ref": 27.9,
       "dif": -12.7,
-      "cat": "origen"
+      "cat": "origen",
+      "grupo": "Por qué lo montó",
+      "es_mayor": false,
+      "mayor": "Vio una oportunidad de negocio",
+      "mayor_v": 43.1
      },
      {
       "t": "Ninguno: solo efectivo",
@@ -12889,7 +13229,11 @@
       "v": 10.2,
       "ref": 21.6,
       "dif": -11.4,
-      "cat": "digital"
+      "cat": "digital",
+      "grupo": "Usos financieros digitales del negocio (de 6)",
+      "es_mayor": false,
+      "mayor": "tiene 1 o 2 usos financieros digitales",
+      "mayor_v": 61.2
      },
      {
       "t": "Otras 19 ciudades",
@@ -12897,7 +13241,11 @@
       "v": 20.0,
       "ref": 30.6,
       "dif": -10.6,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "Bogotá",
+      "mayor_v": 45.2
      },
      {
       "t": "Barranquilla y área metropolitana",
@@ -12905,7 +13253,11 @@
       "v": 3.9,
       "ref": 10.3,
       "dif": -6.4,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": false,
+      "mayor": "Bogotá",
+      "mayor_v": 45.2
      }
     ],
     "distingue": [
@@ -12931,7 +13283,11 @@
       "v": 45.2,
       "ref": 26.4,
       "dif": 18.8,
-      "cat": "donde"
+      "cat": "donde",
+      "grupo": "Ciudad",
+      "es_mayor": true,
+      "mayor": "Bogotá",
+      "mayor_v": 45.2
      },
      {
       "t": "El dueño pagó salud o pensión el mes pasado",

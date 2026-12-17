@@ -99,13 +99,24 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
         # con al menos 1 de cada 10 del grupo y 5 puntos por encima; lo que hace "menos" no se presenta como rasgo.
         cand = [x for x in vals if not x["def"] and x["v"] >= 10 and x["v"] - x["ref"] >= 5 and regla(x["v"]) != regla(x["ref"])]
         top = sorted(cand, key=lambda x: -(x["v"] - x["ref"]))[:5]
+        def ctx(lista):
+            # Para opciones de una distribución (sector, edad, ciudad...): cuál es la opción más común del grupo
+            out = []
+            for x in lista:
+                v = next(y for y in vals if y["t"] == x["t"])
+                if v["grupo"]:
+                    g = [y for y in vals if y["grupo"] == v["grupo"]]
+                    top = max(g, key=lambda y: y["v"])
+                    x = dict(x, grupo=v["grupo"], es_mayor=top["t"] == x["t"], mayor=RELABEL.get(top["t"], top["t"]), mayor_v=top["v"])
+                out.append(x)
+            return out
         segs.append({"nombre": s, "pct": round(100 * sw / tot, 1), "abs": abs_fn(sw), "n": int(len(d)),
                      "muestra_pequena": len(d) < n_min,
                      "valores": vals,
-                     "le_falta": [{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]}
+                     "le_falta": ctx([{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]}
                                   for x in sorted([y for y in vals if not y["def"] and y["ref"] >= 10 and y["ref"] - y["v"] >= 5 and regla(y["v"]) != regla(y["ref"]) and y["v"] <= 0.75 * y["ref"]],
-                                                  key=lambda y: -(y["ref"] - y["v"]))[:4]],
-                     "distingue": [{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]} for x in top],
+                                                  key=lambda y: -(y["ref"] - y["v"]))[:4]]),
+                     "distingue": ctx([{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]} for x in top]),
                      "medianas": [{"t": k, "v": fn(d)} for k, fn in medianas]})
     univ = {"abs": abs_fn(tot), "n": int(len(df)), "medianas": [{"t": k, "v": fn(df)} for k, fn in medianas]}
     return {"categorias": cats, "segmentos": segs, "universo": univ, "comunes": sorted(comunes, key=lambda c: -c["ref"])}

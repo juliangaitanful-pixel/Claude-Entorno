@@ -917,7 +917,7 @@ function pintarFicha(F){
         if(!filas.length) return TS.explica_distingue ? '' : `<p class="destaca-vacio">Este grupo se parece al promedio ${enF(F)}: no hay un rasgo que lo separe del resto.</p>`;
         return `<ul class="destaca">${filas.map(d=>`<li>${fraseDestaca(d,F)}</li>`).join('')}</ul>`; })()}
     </section>`;
-  { const falta=(s.le_falta||[]).filter(d=>!esParecido(d.v,d.ref));
+  { const falta=[]; // Bloque "Lo que le falta" retirado a pedido del usuario
     if(falta.length) h += `<section class="distingue falta" aria-labelledby="fal-${F.id}">
       <h4 class="h4" id="fal-${F.id}">Lo que le falta frente a los demás</h4>
       ${TS.explica_falta?`<p class="explica">${glosa(esc(TS.explica_falta))}</p>`:''}
