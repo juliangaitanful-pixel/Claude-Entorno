@@ -10512,6 +10512,156 @@
    "pct_total": 25.5,
    "abs": 621908,
    "n": 20582
+  },
+  "actividades": {
+   "Digital básico": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 14.3,
+      "abs": 206861
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 7.9,
+      "abs": 114257
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 6.0,
+      "abs": 86669
+     },
+     {
+      "codigo": "4111",
+      "nombre": "Construcción de edificios residenciales",
+      "pct": 4.1,
+      "abs": 58843
+     },
+     {
+      "codigo": "5320",
+      "nombre": "Actividades de mensajería",
+      "pct": 3.4,
+      "abs": 49440
+     }
+    ],
+    "otras_pct": 64.3,
+    "otras_abs": 929319,
+    "n_con_dato": 24095
+   },
+   "Digital intermedio": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 6.4,
+      "abs": 19089
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 4.8,
+      "abs": 14273
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 3.6,
+      "abs": 10840
+     },
+     {
+      "codigo": "6910",
+      "nombre": "Actividades jurídicas",
+      "pct": 3.4,
+      "abs": 10187
+     },
+     {
+      "codigo": "4771",
+      "nombre": "Comercio al por menor de prendas de vestir y sus accesorios (incluye artículos de piel) en establecimientos especializados",
+      "pct": 3.4,
+      "abs": 10044
+     }
+    ],
+    "otras_pct": 78.4,
+    "otras_abs": 233893,
+    "n_con_dato": 5010
+   },
+   "Digital amplio": {
+    "top": [
+     {
+      "codigo": "4791",
+      "nombre": "Comercio al por menor realizado a través de internet",
+      "pct": 4.5,
+      "abs": 3121
+     },
+     {
+      "codigo": "4771",
+      "nombre": "Comercio al por menor de prendas de vestir y sus accesorios (incluye artículos de piel) en establecimientos especializados",
+      "pct": 3.8,
+      "abs": 2633
+     },
+     {
+      "codigo": "4773",
+      "nombre": "Comercio al por menor de productos farmacéuticos y medicinales, cosméticos y artículos de tocador en establecimientos especializados",
+      "pct": 3.5,
+      "abs": 2444
+     },
+     {
+      "codigo": "3110",
+      "nombre": "Fabricación de muebles",
+      "pct": 3.1,
+      "abs": 2124
+     },
+     {
+      "codigo": "1410",
+      "nombre": "Confección de prendas de vestir, excepto prendas de piel",
+      "pct": 3.0,
+      "abs": 2078
+     }
+    ],
+    "otras_pct": 82.1,
+    "otras_abs": 56989,
+    "n_con_dato": 1061
+   },
+   "__todos__": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 12.5,
+      "abs": 227257
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 7.2,
+      "abs": 130561
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 5.5,
+      "abs": 99361
+     },
+     {
+      "codigo": "4111",
+      "nombre": "Construcción de edificios residenciales",
+      "pct": 3.5,
+      "abs": 63314
+     },
+     {
+      "codigo": "5320",
+      "nombre": "Actividades de mensajería",
+      "pct": 3.0,
+      "abs": 54500
+     }
+    ],
+    "otras_pct": 68.3,
+    "otras_abs": 1238302,
+    "n_con_dato": 30166
+   }
   }
  },
  "micro_cruce": {
@@ -13414,6 +13564,193 @@
    "pct_total": 9.9,
    "abs": 240635,
    "n": 6680
+  },
+  "actividades": {
+   "Solo billetera": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 16.5,
+      "abs": 95425
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 11.1,
+      "abs": 64343
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 6.8,
+      "abs": 39535
+     },
+     {
+      "codigo": "4111",
+      "nombre": "Construcción de edificios residenciales",
+      "pct": 5.2,
+      "abs": 30222
+     },
+     {
+      "codigo": "4781",
+      "nombre": "Comercio al por menor de alimentos, bebidas y tabaco, en puestos de venta móviles",
+      "pct": 4.8,
+      "abs": 27583
+     }
+    ],
+    "otras_pct": 55.6,
+    "otras_abs": 321238,
+    "n_con_dato": 13811
+   },
+   "Solo banco tradicional": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 11.4,
+      "abs": 61562
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 6.9,
+      "abs": 37225
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 5.6,
+      "abs": 30253
+     },
+     {
+      "codigo": "4111",
+      "nombre": "Construcción de edificios residenciales",
+      "pct": 3.4,
+      "abs": 18547
+     },
+     {
+      "codigo": "4711",
+      "nombre": "Comercio al por menor en establecimientos no especializados con surtido compuesto principalmente por alimentos, bebidas (alcohólicas y no alcohólicas) o tabaco",
+      "pct": 3.2,
+      "abs": 17249
+     }
+    ],
+    "otras_pct": 69.5,
+    "otras_abs": 374945,
+    "n_con_dato": 9887
+   },
+   "Banco + billetera": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 14.5,
+      "abs": 85883
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 6.9,
+      "abs": 40827
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 6.7,
+      "abs": 39301
+     },
+     {
+      "codigo": "4111",
+      "nombre": "Construcción de edificios residenciales",
+      "pct": 4.2,
+      "abs": 24888
+     },
+     {
+      "codigo": "4711",
+      "nombre": "Comercio al por menor en establecimientos no especializados con surtido compuesto principalmente por alimentos, bebidas (alcohólicas y no alcohólicas) o tabaco",
+      "pct": 2.9,
+      "abs": 16924
+     }
+    ],
+    "otras_pct": 64.8,
+    "otras_abs": 382831,
+    "n_con_dato": 11467
+   },
+   "Con crédito o CDT": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 9.3,
+      "abs": 44992
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 5.1,
+      "abs": 24948
+     },
+     {
+      "codigo": "6920",
+      "nombre": "Actividades de contabilidad, teneduría de libros, auditoría financiera y asesoría tributaria",
+      "pct": 3.5,
+      "abs": 16813
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 3.3,
+      "abs": 15968
+     },
+     {
+      "codigo": "6910",
+      "nombre": "Actividades jurídicas",
+      "pct": 2.7,
+      "abs": 13303
+     }
+    ],
+    "otras_pct": 76.1,
+    "otras_abs": 370046,
+    "n_con_dato": 6926
+   },
+   "__todos__": {
+    "top": [
+     {
+      "codigo": "4921",
+      "nombre": "Transporte de pasajeros",
+      "pct": 13.1,
+      "abs": 287862
+     },
+     {
+      "codigo": "5619",
+      "nombre": "Otros tipos de expendio de comidas preparadas n.c.p.",
+      "pct": 6.8,
+      "abs": 149865
+     },
+     {
+      "codigo": "9602",
+      "nombre": "Peluquería y otros tratamientos de belleza",
+      "pct": 6.5,
+      "abs": 142536
+     },
+     {
+      "codigo": "4111",
+      "nombre": "Construcción de edificios residenciales",
+      "pct": 3.8,
+      "abs": 82690
+     },
+     {
+      "codigo": "4711",
+      "nombre": "Comercio al por menor en establecimientos no especializados con surtido compuesto principalmente por alimentos, bebidas (alcohólicas y no alcohólicas) o tabaco",
+      "pct": 3.1,
+      "abs": 68953
+     }
+    ],
+    "otras_pct": 66.7,
+    "otras_abs": 1463603,
+    "n_con_dato": 42091
+   }
   },
   "cruce": {
    "n_cruzados": 48771,
