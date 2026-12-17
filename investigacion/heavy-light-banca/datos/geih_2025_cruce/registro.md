@@ -12,3 +12,4 @@
 - OCTUBRE: 30807 ocupados, 14087 cuenta propia o patrones, columnas P5222: 12
 - NOVIEMBRE: 30939 ocupados, 14089 cuenta propia o patrones, columnas P5222: 12
 - DICIEMBRE: 29611 ocupados, 13187 cuenta propia o patrones, columnas P5222: 12
+- CIIU Rev. 4 A.C. 2022 (DANE): descargada
