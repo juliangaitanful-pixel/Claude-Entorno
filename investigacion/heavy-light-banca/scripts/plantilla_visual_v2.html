@@ -644,6 +644,19 @@ function tamano(pct){ // tamaño de un tramo de la barra: siempre de cada 100, p
   if(pct>=99.5) return 'casi todos'; if(pct<0.5) return 'menos de 1 de cada 100';
   return redondear(pct)+' de cada 100';
 }
+function par(v,ref){ // dos cifras que se comparan van con la misma base
+  const medio = x => x>=9.5 && x<95;
+  if((medio(v)&&medio(ref)) || v==null || ref==null) return [cifra(v),cifra(ref)];
+  return [c100(v),c100(ref)];
+}
+const c100 = x => x==null?'':x>=99.5?'casi todos':x<0.5?'casi nadie':Math.max(1,redondear(x))+' de cada 100';
+function veces(v,ref){ // cuántas veces más, en palabras, solo si la diferencia es grande
+  if(!(ref>0) || !(v>0)) return '';
+  const r=v/ref;
+  if(r>=1.8){ if(r<2.25) return 'el doble'; if(r<2.75) return 'más del doble'; if(r<3.5) return 'el triple'; return `unas ${Math.round(r)} veces más`; }
+  if(r<=0.55){ if(r>=0.4) return 'la mitad'; if(r>=0.28) return 'la tercera parte'; return 'mucho menos de la mitad'; }
+  return '';
+}
 const deCada10 = cifra;
 function calificar(v,ref){ // misma regla para texto y gráfico
   if(cifra(v)===cifra(ref)) return 'parecido al promedio';
@@ -653,7 +666,7 @@ function calificar(v,ref){ // misma regla para texto y gráfico
   return (r<=0.5 && rw<=0.5) ? 'mucho menos' : 'menos';
 }
 const esParecido = (v,ref) => calificar(v,ref)==='parecido al promedio';
-const REGLA_TXT = 'Cómo se escriben las cifras: 95 % o más es «casi todos»; de 9,5 % a 94 %, «N de cada 10»; de 1 % a 9,4 %, «N de cada 100»; menos de 1 %, «casi nadie». El tamaño de cada grupo se escribe «N de cada 100», para no empatar grupos distintos. Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos». «Mucho» solo se usa si también se ve en las cifras escritas.';
+const REGLA_TXT = 'Cómo se escriben las cifras: 95 % o más es «casi todos»; de 9,5 % a 94 %, «N de cada 10»; de 1 % a 9,4 %, «N de cada 100»; menos de 1 %, «casi nadie». El tamaño de cada grupo se escribe «N de cada 100», para no empatar grupos distintos. Cuando se comparan dos cifras y una es menor de 10 de cada 100, las dos se escriben «de cada 100», y si la diferencia es grande se dice cuántas veces más (el doble, el triple). Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos». «Mucho» solo se usa si también se ve en las cifras escritas.';
 const LLANO = {'Salud por régimen contributivo':'Paga su salud','Cotiza a pensión':'Ahorra para su pensión','Terciaria':'Universidad o técnica','Educación terciaria':'Universidad o técnica',
   'Está en la fuerza laboral':'Trabaja o busca trabajo','Vive en zona rural (resto)':'Vive en zona rural',
   'Edad mediana':'Edad típica','Ganancia mensual mediana':'Lo que gana en un mes típico','Horas de trabajo a la semana (mediana)':'Horas de trabajo en una semana típica',
@@ -864,8 +877,8 @@ function usosDigitales(F){
   // pares de grupos vecinos que se escriben igual con la regla
   const iguales = []; for(let i=1;i<segs.length;i++) if(cifra(vals[i])===cifra(vals[i-1])) iguales.push(`${rol(F,segs[i-1])} y ${rol(F,segs[i])}`);
   return `<div class="usos" role="group" aria-label="Negocios con 3 o más usos financieros digitales, por grupo">
-    <p class="usos-t"><b>La prueba: negocios con 3 o más usos digitales.</b> De 6 posibles: aceptar transferencias, aceptar tarjeta, banca por internet, ahorro en banco, crédito en banco y vender por internet. ${enFC(F)}: ${cifra(prom)}.</p>
-    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${cifra(v)}<br>Promedio ${enF(F)}: ${cifra(prom)}<br><span class=tl>En promedio, En promedio, ${usosTxt(media(s)||0)} usos</span>`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${cifra(v)}</span></div>`; }).join('')}</div>
+    <p class="usos-t"><b>La prueba: negocios con 3 o más usos digitales.</b> De 6 posibles: aceptar transferencias, aceptar tarjeta, banca por internet, ahorro en banco, crédito en banco y vender por internet. ${enFC(F)}: ${c100(prom)}.</p>
+    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${c100(v)}<br>Promedio ${enF(F)}: ${c100(prom)}<br><span class=tl>En promedio, ${usosTxt(media(s)||0)} usos</span>`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${c100(v)}</span></div>`; }).join('')}</div>
     <p class="usos-k">La raya negra es el promedio ${enF(F)}; la barra completa es el 100 %.${iguales.length?` <b>${esc(iguales.join('; '))} quedan iguales:</b> el orden se cumple en las puntas, no en el medio.`:''}</p></div>`;
 }
 
@@ -965,10 +978,11 @@ function pintarFicha(F){
 function fraseDestaca(d,F){
   const e = (d.etiqueta || d.t || '').trim();
   const min = e.charAt(0).toLowerCase()+e.slice(1);
-  const n = `<b>${cifra(d.v)}</b>`;
+  const [cv,cr]=par(d.v,d.ref), vz=veces(d.v,d.ref);
+  const n = `<b>${cv}</b>`;
   // Si la etiqueta empieza con su propio sujeto («El negocio…», «Su hogar…», «Lo que más…»), se antepone «En»
   const cuerpo = /^(El |La |Su |Lo que )/.test(e) ? `En ${n}, ${glosa(esc(min))}` : `${n} ${glosa(esc(min))}`;
-  return `${cuerpo} <span class="pr">— ${enF(F)}, ${cifra(d.ref)}</span>`;
+  return `${cuerpo} <span class="pr">— ${enF(F)}, ${cr}${vz?` (${vz})`:''}</span>`;
 }
 function dgRow(F,s,d,catN,sinColor){
   const dir = d.dif>=0?'up':'down';
@@ -977,7 +991,7 @@ function dgRow(F,s,d,catN,sinColor){
   const lo=Math.min(d.v,d.ref), hi=Math.max(d.v,d.ref);
   const cual = calificar(d.v,d.ref);
   const etq = etqDistingue(F,s,d);
-  const tip = `<b>${esc(etq)}</b><br>Este grupo: ${cifra(d.v)}<br>Promedio ${enF(F)}: ${cifra(d.ref)}<br>${cual}<br><span class=tl>Tema: ${esc(catN)}</span>`;
+  const tip = `<b>${esc(etq)}</b><br>Este grupo: ${par(d.v,d.ref)[0]}<br>Promedio ${enF(F)}: ${par(d.v,d.ref)[1]}<br>${cual}${veces(d.v,d.ref)?' ('+veces(d.v,d.ref)+')':''}<br><span class=tl>Tema: ${esc(catN)}</span>`;
   return `<div class="dg${par?' dg-par':''}" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${etq}: ${deCada10(d.v)}; promedio, ${deCada10(d.ref)}; ${cual}`)}">
     <div class="dg-t"><span class="dg-l">${glosa(esc(etq))}</span><span class="dg-n"><b>${deCada10(d.v)}</b> <span class="pr">· promedio ${deCada10(d.ref)}</span> · <span class="d ${(sinColor||par)?'':dir}">${cual}</span></span></div>
     <div class="plot" aria-hidden="true"><span class="ax"></span>${[0,50,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
@@ -1022,21 +1036,21 @@ function dist(F,g,vv){
   const cs = coloresGrupo(g,vv.length);
   const sumV = vv.reduce((a,v)=>a+v.v,0), sumR = vv.reduce((a,v)=>a+v.ref,0);
   const restoV = sumV<99.5, restoR = sumR<99.5;
-  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>Este grupo: ${cifra(v.v)}<br>Promedio: ${cifra(v.ref)}`;
+  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>Este grupo: ${par(v.v,v.ref)[0]}<br>Promedio: ${par(v.v,v.ref)[1]}`;
       return `<span style="flex:${w} 1 0;background:${cs[j]};color:${tintaSobre(cs[j])}" data-tip="${esc(tip)}"></span>`; }).join('')}${(key==='v'?restoV:restoR)?`<span class="rest" style="flex:${100-(key==='v'?sumV:sumR)} 1 0" data-tip="${esc('Otras respuestas o sin dato')}"></span>`:''}</div>`;
   return `<div class="dist" role="group" aria-label="${esc(etqGrupo(g))}"><p class="dist-h">${esc(etqGrupo(g))}</p>
     <div class="stk-row"><span class="rl">Este grupo</span>${bar('v','seg-b')}</div>
     <div class="stk-row"><span class="rl">Promedio</span>${bar('ref','ref')}</div>
-    <ul class="leg">${vv.map((v,j)=>`<li><i style="background:${cs[j]}"></i><span class="lt">${esc(etqVal(v))}</span><span class="lv">${cifra(v.v)}<small>prom. ${cifra(v.ref)}</small></span></li>`).join('')}${(restoV||restoR)?`<li class="rest-l"><i class="rest" style="background:repeating-linear-gradient(135deg,var(--rule-2) 0 2px,transparent 2px 4px)"></i><span class="lt">Otras respuestas o sin dato</span><span></span></li>`:''}</ul>${g==='Ingreso del hogar (quintiles del país)'?`<p class="nota-q">${esc(NOTA_QUINT)}</p>`:''}</div>`;
+    <ul class="leg">${vv.map((v,j)=>`<li><i style="background:${cs[j]}"></i><span class="lt">${esc(etqVal(v))}</span><span class="lv">${par(v.v,v.ref)[0]}<small>prom. ${par(v.v,v.ref)[1]}</small></span></li>`).join('')}${(restoV||restoR)?`<li class="rest-l"><i class="rest" style="background:repeating-linear-gradient(135deg,var(--rule-2) 0 2px,transparent 2px 4px)"></i><span class="lt">Otras respuestas o sin dato</span><span></span></li>`:''}</ul>${g==='Ingreso del hogar (quintiles del país)'?`<p class="nota-q">${esc(NOTA_QUINT)}</p>`:''}</div>`;
 }
 function inds(F,vv,sinColor){
   return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio ${enF(F)}</span><span>De cada 10 en este grupo</span></div>${vv.map(v=>{
     const cal = calificar(v.v,v.ref);
     let cls = v.def ? 'def' : (!sinColor && cal!=='parecido al promedio' ? (v.v>v.ref?'hi-up':'hi-down') : '');
-    const tip = v.def ? `<b>${esc(v.t)}</b><br>Este grupo: ${cifra(v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>Este grupo: ${cifra(v.v)}<br>Promedio: ${cifra(v.ref)}<br>${cal}`;
+    const tip = v.def ? `<b>${esc(v.t)}</b><br>Este grupo: ${cifra(v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>Este grupo: ${par(v.v,v.ref)[0]}<br>Promedio: ${par(v.v,v.ref)[1]}<br>${cal}`;
     return `<div class="ind ${cls}" data-tip="${esc(tip)}"><span class="it">${glosa(esc(llano(v.t)))}${v.def?`<span class="deftag">${LOCK.replace('width="14" height="14"','width="9" height="9"')} define el grupo</span>`:''}</span>
       <span class="trk" aria-hidden="true"><span class="bg"></span><span class="fl" style="width:${v.v}%"></span>${v.def?'':`<span class="rf" style="left:${v.ref}%"></span>`}</span>
-      <span class="iv">${cifra(v.v)}${v.def?'':`<small>prom. ${cifra(v.ref)}</small>`}</span></div>`; }).join('')}</div>`;
+      <span class="iv">${v.def?cifra(v.v):par(v.v,v.ref)[0]}${v.def?'':`<small>prom. ${par(v.v,v.ref)[1]}</small>`}</span></div>`; }).join('')}</div>`;
 }
 function tabla(F,D,s){
   let rows='';
