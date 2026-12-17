@@ -592,6 +592,40 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "Billetera (cuenta de dinero móvil)",
+      "etiqueta": "Tiene billetera (Nequi, Daviplata u otra)",
+      "v": 36.8,
+      "ref": 59.9,
+      "dif": -23.1,
+      "cat": "productos"
+     },
+     {
+      "t": "Ahorró en billetera",
+      "etiqueta": "Ahorró en billetera",
+      "v": 13.6,
+      "ref": 36.4,
+      "dif": -22.8,
+      "cat": "ahorro"
+     },
+     {
+      "t": "Ahorró en banco o entidad financiera",
+      "etiqueta": "Ahorró en banco o entidad financiera",
+      "v": 12.1,
+      "ref": 33.6,
+      "dif": -21.5,
+      "cat": "ahorro"
+     },
+     {
+      "t": "Paga digital en tienda cada semana",
+      "etiqueta": "Paga cada semana en tiendas con el celular o con tarjeta",
+      "v": 2.9,
+      "ref": 21.7,
+      "dif": -18.8,
+      "cat": "plata"
+     }
+    ],
     "distingue": [
      {
       "t": "Vive en zona rural",
@@ -1176,6 +1210,40 @@
       "ref": 70.8,
       "grupo": null,
       "def": false
+     }
+    ],
+    "le_falta": [
+     {
+      "t": "Hace trámites del gobierno en línea",
+      "etiqueta": "Hace trámites del gobierno en línea",
+      "v": 2.2,
+      "ref": 20.2,
+      "dif": -18.0,
+      "cat": "conexion"
+     },
+     {
+      "t": "25 a 34",
+      "etiqueta": "Tiene 25 a 34 años",
+      "v": 10.1,
+      "ref": 25.7,
+      "dif": -15.6,
+      "cat": "quien"
+     },
+     {
+      "t": "Pidió prestado a familia o amigos",
+      "etiqueta": "Pidió prestado a familia o amigos",
+      "v": 7.7,
+      "ref": 22.6,
+      "dif": -14.9,
+      "cat": "ahorro"
+     },
+     {
+      "t": "Vive en zona rural",
+      "etiqueta": "Vive en zona rural",
+      "v": 17.6,
+      "ref": 32.0,
+      "dif": -14.4,
+      "cat": "donde"
      }
     ],
     "distingue": [
@@ -1772,6 +1840,32 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "Le consignan cada semana",
+      "etiqueta": "Le consignan cada semana",
+      "v": 4.1,
+      "ref": 16.5,
+      "dif": -12.4,
+      "cat": "plata"
+     },
+     {
+      "t": "Primaria o menos",
+      "etiqueta": "Estudió primaria o menos",
+      "v": 1.7,
+      "ref": 12.6,
+      "dif": -10.9,
+      "cat": "quien"
+     },
+     {
+      "t": "55 o más",
+      "etiqueta": "Tiene 55 o más años",
+      "v": 6.5,
+      "ref": 17.2,
+      "dif": -10.7,
+      "cat": "quien"
+     }
+    ],
     "distingue": [
      {
       "t": "Billetera (cuenta de dinero móvil)",
@@ -2366,6 +2460,40 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "40 % más pobre",
+      "etiqueta": "Su hogar está en el 40 % de hogares con menos ingresos del país",
+      "v": 9.8,
+      "ref": 25.5,
+      "dif": -15.7,
+      "cat": "quien"
+     },
+     {
+      "t": "Le sería muy difícil conseguir esa plata",
+      "etiqueta": "Le sería muy difícil conseguir plata para una emergencia",
+      "v": 11.0,
+      "ref": 26.0,
+      "dif": -15.0,
+      "cat": "golpe"
+     },
+     {
+      "t": "Vive en zona rural",
+      "etiqueta": "Vive en zona rural",
+      "v": 17.7,
+      "ref": 32.0,
+      "dif": -14.3,
+      "cat": "donde"
+     },
+     {
+      "t": "Familia o amigos",
+      "etiqueta": "En una emergencia sacaría la plata de familia o amigos",
+      "v": 23.4,
+      "ref": 35.1,
+      "dif": -11.7,
+      "cat": "golpe"
+     }
+    ],
     "distingue": [
      {
       "t": "Ahorró en billetera",
@@ -2934,6 +3062,40 @@
        "def": true
       }
      ],
+     "le_falta": [
+      {
+       "t": "Salud por régimen contributivo",
+       "etiqueta": "Salud por régimen contributivo",
+       "v": 9.9,
+       "ref": 34.7,
+       "dif": -24.8,
+       "cat": "vida"
+      },
+      {
+       "t": "Universitaria o posgrado",
+       "etiqueta": "Estudió universitaria o posgrado",
+       "v": 3.5,
+       "ref": 18.2,
+       "dif": -14.7,
+       "cat": "quien"
+      },
+      {
+       "t": "Cotiza a pensión",
+       "etiqueta": "Cotiza a pensión",
+       "v": 3.5,
+       "ref": 18.2,
+       "dif": -14.7,
+       "cat": "vida"
+      },
+      {
+       "t": "Estrato 3",
+       "etiqueta": "Vive en estrato 3",
+       "v": 7.5,
+       "ref": 19.4,
+       "dif": -11.9,
+       "cat": "donde"
+      }
+     ],
      "distingue": [
       {
        "t": "Estrato 1",
@@ -3460,6 +3622,16 @@
        "def": true
       }
      ],
+     "le_falta": [
+      {
+       "t": "Bogotá",
+       "etiqueta": "Vive en Bogotá",
+       "v": 10.3,
+       "ref": 15.8,
+       "dif": -5.5,
+       "cat": "donde"
+      }
+     ],
      "distingue": [
       {
        "t": "Salud por régimen contributivo",
@@ -3978,6 +4150,32 @@
        "def": true
       }
      ],
+     "le_falta": [
+      {
+       "t": "Vive en zona rural (resto)",
+       "etiqueta": "Vive en zona rural (resto)",
+       "v": 13.5,
+       "ref": 20.9,
+       "dif": -7.4,
+       "cat": "donde"
+      },
+      {
+       "t": "Campo, obra o mina",
+       "etiqueta": "Dónde trabaja: Campo, obra o mina",
+       "v": 10.2,
+       "ref": 15.8,
+       "dif": -5.6,
+       "cat": "vida"
+      },
+      {
+       "t": "Agro y minería",
+       "etiqueta": "Su negocio es de agro y minería",
+       "v": 8.3,
+       "ref": 13.7,
+       "dif": -5.4,
+       "cat": "vida"
+      }
+     ],
      "distingue": [
       {
        "t": "Salud por régimen contributivo",
@@ -4486,6 +4684,40 @@
        "ref": 1.2,
        "grupo": null,
        "def": true
+      }
+     ],
+     "le_falta": [
+      {
+       "t": "Estrato 1",
+       "etiqueta": "Vive en estrato 1",
+       "v": 17.1,
+       "ref": 35.8,
+       "dif": -18.7,
+       "cat": "donde"
+      },
+      {
+       "t": "Caribe",
+       "etiqueta": "Vive en caribe",
+       "v": 10.0,
+       "ref": 26.8,
+       "dif": -16.8,
+       "cat": "donde"
+      },
+      {
+       "t": "Bachillerato",
+       "etiqueta": "Estudió bachillerato",
+       "v": 34.2,
+       "ref": 48.5,
+       "dif": -14.3,
+       "cat": "quien"
+      },
+      {
+       "t": "Primaria o menos",
+       "etiqueta": "Estudió primaria o menos",
+       "v": 10.7,
+       "ref": 21.3,
+       "dif": -10.6,
+       "cat": "quien"
       }
      ],
      "distingue": [
@@ -5012,6 +5244,40 @@
        "ref": 1.2,
        "grupo": null,
        "def": true
+      }
+     ],
+     "le_falta": [
+      {
+       "t": "Estrato 1",
+       "etiqueta": "Vive en estrato 1",
+       "v": 13.1,
+       "ref": 35.8,
+       "dif": -22.7,
+       "cat": "donde"
+      },
+      {
+       "t": "Caribe",
+       "etiqueta": "Vive en caribe",
+       "v": 4.8,
+       "ref": 26.8,
+       "dif": -22.0,
+       "cat": "donde"
+      },
+      {
+       "t": "Bachillerato",
+       "etiqueta": "Estudió bachillerato",
+       "v": 28.2,
+       "ref": 48.5,
+       "dif": -20.3,
+       "cat": "quien"
+      },
+      {
+       "t": "Vive en zona rural (resto)",
+       "etiqueta": "Vive en zona rural (resto)",
+       "v": 6.5,
+       "ref": 20.9,
+       "dif": -14.4,
+       "cat": "donde"
       }
      ],
      "distingue": [
@@ -5614,6 +5880,40 @@
        "def": true
       }
      ],
+     "le_falta": [
+      {
+       "t": "Salud por régimen contributivo",
+       "etiqueta": "Salud por régimen contributivo",
+       "v": 14.8,
+       "ref": 54.6,
+       "dif": -39.8,
+       "cat": "vida"
+      },
+      {
+       "t": "Lleva contabilidad",
+       "etiqueta": "Lleva contabilidad",
+       "v": 11.0,
+       "ref": 40.8,
+       "dif": -29.8,
+       "cat": "vida"
+      },
+      {
+       "t": "Su negocio está en Cámara de Comercio",
+       "etiqueta": "Su negocio está en Cámara de Comercio",
+       "v": 22.5,
+       "ref": 52.0,
+       "dif": -29.5,
+       "cat": "vida"
+      },
+      {
+       "t": "Cotiza a pensión",
+       "etiqueta": "Cotiza a pensión",
+       "v": 7.1,
+       "ref": 32.6,
+       "dif": -25.5,
+       "cat": "vida"
+      }
+     ],
      "distingue": [
       {
        "t": "Bachillerato",
@@ -6146,6 +6446,32 @@
        "ref": 0.8,
        "grupo": null,
        "def": true
+      }
+     ],
+     "le_falta": [
+      {
+       "t": "Bogotá",
+       "etiqueta": "Vive en Bogotá",
+       "v": 11.3,
+       "ref": 19.7,
+       "dif": -8.4,
+       "cat": "donde"
+      },
+      {
+       "t": "Centro y Eje Cafetero",
+       "etiqueta": "Vive en centro y Eje Cafetero",
+       "v": 12.3,
+       "ref": 20.4,
+       "dif": -8.1,
+       "cat": "donde"
+      },
+      {
+       "t": "Mujeres",
+       "etiqueta": "Son mujeres",
+       "v": 17.7,
+       "ref": 25.6,
+       "dif": -7.9,
+       "cat": "quien"
       }
      ],
      "distingue": [
@@ -6682,6 +7008,40 @@
        "def": true
       }
      ],
+     "le_falta": [
+      {
+       "t": "55 o más",
+       "etiqueta": "Tiene 55 o más años",
+       "v": 22.6,
+       "ref": 32.9,
+       "dif": -10.3,
+       "cat": "quien"
+      },
+      {
+       "t": "Estrato 4 o más",
+       "etiqueta": "Vive en estrato 4 o más",
+       "v": 10.5,
+       "ref": 20.5,
+       "dif": -10.0,
+       "cat": "donde"
+      },
+      {
+       "t": "Vive en zona rural (resto)",
+       "etiqueta": "Vive en zona rural (resto)",
+       "v": 9.4,
+       "ref": 15.7,
+       "dif": -6.3,
+       "cat": "donde"
+      },
+      {
+       "t": "Agro y minería",
+       "etiqueta": "Su negocio es de agro y minería",
+       "v": 11.1,
+       "ref": 16.1,
+       "dif": -5.0,
+       "cat": "vida"
+      }
+     ],
      "distingue": [
       {
        "t": "Estrato 3",
@@ -7206,6 +7566,40 @@
        "ref": 0.8,
        "grupo": null,
        "def": true
+      }
+     ],
+     "le_falta": [
+      {
+       "t": "En arriendo",
+       "etiqueta": "Su vivienda es en arriendo",
+       "v": 32.2,
+       "ref": 44.1,
+       "dif": -11.9,
+       "cat": "vivienda"
+      },
+      {
+       "t": "Estrato 3",
+       "etiqueta": "Vive en estrato 3",
+       "v": 15.4,
+       "ref": 26.6,
+       "dif": -11.2,
+       "cat": "donde"
+      },
+      {
+       "t": "Estrato 1",
+       "etiqueta": "Vive en estrato 1",
+       "v": 10.8,
+       "ref": 18.0,
+       "dif": -7.2,
+       "cat": "donde"
+      },
+      {
+       "t": "Menos de 35 años",
+       "etiqueta": "Tiene menos de 35 años",
+       "v": 8.9,
+       "ref": 15.7,
+       "dif": -6.8,
+       "cat": "quien"
       }
      ],
      "distingue": [
@@ -7740,6 +8134,40 @@
        "ref": 0.8,
        "grupo": null,
        "def": true
+      }
+     ],
+     "le_falta": [
+      {
+       "t": "Propia, pagada",
+       "etiqueta": "Su vivienda es propia, pagada",
+       "v": 23.6,
+       "ref": 36.6,
+       "dif": -13.0,
+       "cat": "vivienda"
+      },
+      {
+       "t": "Estrato 1",
+       "etiqueta": "Vive en estrato 1",
+       "v": 6.7,
+       "ref": 18.0,
+       "dif": -11.3,
+       "cat": "donde"
+      },
+      {
+       "t": "Caribe",
+       "etiqueta": "Vive en caribe",
+       "v": 3.9,
+       "ref": 13.3,
+       "dif": -9.4,
+       "cat": "donde"
+      },
+      {
+       "t": "55 o más",
+       "etiqueta": "Tiene 55 o más años",
+       "v": 23.9,
+       "ref": 32.9,
+       "dif": -9.0,
+       "cat": "quien"
       }
      ],
      "distingue": [
@@ -8411,6 +8839,24 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "Registrado en Cámara de Comercio",
+      "etiqueta": "Su negocio está registrado en la Cámara de Comercio",
+      "v": 10.9,
+      "ref": 16.1,
+      "dif": -5.2,
+      "cat": "negocio"
+     },
+     {
+      "t": "El dueño pagó salud o pensión el mes pasado",
+      "etiqueta": "El dueño paga su salud o su pensión",
+      "v": 14.0,
+      "ref": 19.2,
+      "dif": -5.2,
+      "cat": "negocio"
+     }
+    ],
     "distingue": [],
     "medianas": [
      {
@@ -8954,6 +9400,24 @@
       "ref": 2.4,
       "grupo": null,
       "def": false
+     }
+    ],
+    "le_falta": [
+     {
+      "t": "No tenía otra opción de ingresos",
+      "etiqueta": "Lo montó porque no tenía otra opción de ingresos",
+      "v": 12.5,
+      "ref": 23.9,
+      "dif": -11.4,
+      "cat": "origen"
+     },
+     {
+      "t": "En un vehículo",
+      "etiqueta": "El negocio funciona en un vehículo",
+      "v": 9.2,
+      "ref": 17.0,
+      "dif": -7.8,
+      "cat": "donde"
      }
     ],
     "distingue": [
@@ -9540,6 +10004,40 @@
       "ref": 2.4,
       "grupo": null,
       "def": false
+     }
+    ],
+    "le_falta": [
+     {
+      "t": "Trabaja solo(a), sin ayudantes",
+      "etiqueta": "Trabaja solo(a), sin ayudantes",
+      "v": 51.6,
+      "ref": 83.4,
+      "dif": -31.8,
+      "cat": "negocio"
+     },
+     {
+      "t": "No tenía otra opción de ingresos",
+      "etiqueta": "Lo montó porque no tenía otra opción de ingresos",
+      "v": 6.6,
+      "ref": 23.9,
+      "dif": -17.3,
+      "cat": "origen"
+     },
+     {
+      "t": "Servicios",
+      "etiqueta": "Su negocio es de servicios",
+      "v": 44.2,
+      "ref": 61.2,
+      "dif": -17.0,
+      "cat": "negocio"
+     },
+     {
+      "t": "Puerta a puerta",
+      "etiqueta": "El negocio funciona puerta a puerta",
+      "v": 9.3,
+      "ref": 24.6,
+      "dif": -15.3,
+      "cat": "donde"
      }
     ],
     "distingue": [
@@ -10301,6 +10799,40 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "Tiene RUT",
+      "etiqueta": "Tiene RUT",
+      "v": 14.6,
+      "ref": 33.7,
+      "dif": -19.1,
+      "cat": "negocio"
+     },
+     {
+      "t": "Usa computador en el negocio",
+      "etiqueta": "Usa computador en el negocio",
+      "v": 4.6,
+      "ref": 18.4,
+      "dif": -13.8,
+      "cat": "conexion"
+     },
+     {
+      "t": "El dueño pagó salud o pensión el mes pasado",
+      "etiqueta": "El dueño paga su salud o su pensión",
+      "v": 3.9,
+      "ref": 16.0,
+      "dif": -12.1,
+      "cat": "negocio"
+     },
+     {
+      "t": "Medellín y área metropolitana",
+      "etiqueta": "Está en Medellín o su área metropolitana",
+      "v": 7.1,
+      "ref": 18.4,
+      "dif": -11.3,
+      "cat": "donde"
+     }
+    ],
     "distingue": [
      {
       "t": "Ninguno: solo efectivo",
@@ -10987,6 +11519,24 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "Bogotá",
+      "etiqueta": "Está en Bogotá",
+      "v": 17.5,
+      "ref": 26.4,
+      "dif": -8.9,
+      "cat": "donde"
+     },
+     {
+      "t": "Barranquilla y área metropolitana",
+      "etiqueta": "Está en Barranquilla o su área metropolitana",
+      "v": 3.1,
+      "ref": 10.3,
+      "dif": -7.2,
+      "cat": "donde"
+     }
+    ],
     "distingue": [
      {
       "t": "Medellín y área metropolitana",
@@ -11641,6 +12191,16 @@
       "def": false
      }
     ],
+    "le_falta": [
+     {
+      "t": "Medellín y área metropolitana",
+      "etiqueta": "Está en Medellín o su área metropolitana",
+      "v": 13.0,
+      "ref": 18.4,
+      "dif": -5.4,
+      "cat": "donde"
+     }
+    ],
     "distingue": [],
     "medianas": [
      {
@@ -12284,6 +12844,40 @@
       "ref": 3.1,
       "grupo": "Usos financieros digitales del negocio (de 6)",
       "def": false
+     }
+    ],
+    "le_falta": [
+     {
+      "t": "No tenía otra opción de ingresos",
+      "etiqueta": "Lo montó porque no tenía otra opción de ingresos",
+      "v": 15.2,
+      "ref": 27.9,
+      "dif": -12.7,
+      "cat": "origen"
+     },
+     {
+      "t": "Ninguno: solo efectivo",
+      "etiqueta": "El negocio cobra solo en efectivo",
+      "v": 10.2,
+      "ref": 21.6,
+      "dif": -11.4,
+      "cat": "digital"
+     },
+     {
+      "t": "Otras 19 ciudades",
+      "etiqueta": "Está en una ciudad distinta a las cinco más grandes",
+      "v": 20.0,
+      "ref": 30.6,
+      "dif": -10.6,
+      "cat": "donde"
+     },
+     {
+      "t": "Barranquilla y área metropolitana",
+      "etiqueta": "Está en Barranquilla o su área metropolitana",
+      "v": 3.9,
+      "ref": 10.3,
+      "dif": -6.4,
+      "cat": "donde"
      }
     ],
     "distingue": [

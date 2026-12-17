@@ -44,7 +44,7 @@ RELABEL = {"Le sería muy difícil conseguir esa plata": "Le sería muy difícil
 def regla(v):
     """Misma regla de cifras que la página (regla_cifras.md)."""
     if v >= 95: return "casi todos"
-    if v >= 10: return f"{int(v / 10 + 0.5)} de cada 10"
+    if v >= 9.5: return f"{int(v / 10 + 0.5)} de cada 10"
     if v >= 1: return f"{max(1, int(v + 0.5))} de cada 100"
     return "casi nadie"
 
@@ -82,6 +82,9 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
         segs.append({"nombre": s, "pct": round(100 * sw / tot, 1), "abs": abs_fn(sw), "n": int(len(d)),
                      "muestra_pequena": len(d) < n_min,
                      "valores": vals,
+                     "le_falta": [{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]}
+                                  for x in sorted([y for y in vals if not y["def"] and y["ref"] >= 10 and y["ref"] - y["v"] >= 5 and regla(y["v"]) != regla(y["ref"]) and y["v"] <= 0.75 * y["ref"]],
+                                                  key=lambda y: -(y["ref"] - y["v"]))[:4]],
                      "distingue": [{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]} for x in top],
                      "medianas": [{"t": k, "v": fn(d)} for k, fn in medianas]})
     univ = {"abs": abs_fn(tot), "n": int(len(df)), "medianas": [{"t": k, "v": fn(df)} for k, fn in medianas]}

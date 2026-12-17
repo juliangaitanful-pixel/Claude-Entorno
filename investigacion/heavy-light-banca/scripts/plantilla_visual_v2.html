@@ -297,7 +297,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   .dg-row{grid-template-columns:1fr;gap:2px}
   .dg-n .d{display:inline;margin-left:8px}
   .inds-head{display:none}
-  .ind{grid-template-columns:minmax(0,1fr) 78px;grid-template-areas:"t v" "b v";gap:4px 12px}
+  .ind{grid-template-columns:minmax(0,1fr) 104px;grid-template-areas:"t v" "b v";gap:4px 12px}
   .ind .it{grid-area:t}.ind .trk{grid-area:b}.ind .iv{grid-area:v}
   .stk-row{grid-template-columns:64px minmax(0,1fr)}
   .leg{margin-left:0;grid-template-columns:1fr}
@@ -510,6 +510,18 @@ table.cal td{color:var(--ink-2);line-height:1.45}
 .destaca b{font-weight:700}
 .destaca .pr{color:var(--ink-3);font-size:14px}
 .destaca-vacio{font-size:16px;color:var(--ink-2);margin:6px 0 0}
+
+.destaca.menos li::before{background:var(--down)}
+.distingue.falta{padding-top:14px}
+@media (max-width:640px){
+  .cat-b,.detalle,.dist,.inds,.ind,.stk-row,.ficha,.retrato,.cifra{min-width:0}
+  .leg li{white-space:normal;flex-wrap:wrap}
+  .leg .lv{white-space:nowrap}
+  .resumen,.dist-h,.it,.lt,.explica,.destaca li{overflow-wrap:anywhere}
+  .stk{min-width:0}
+  .tabla-wrap{overflow-x:auto;max-width:100%}
+  .ind .iv,.ind .iv small{white-space:normal}
+}
 @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important}}
 @media (forced-colors: active){.seg,.stk span,.fl{forced-color-adjust:none}}
 </style>
@@ -604,18 +616,27 @@ const redondear = x => Math.floor(x + 0.5 + 1e-9); // 0,5 sube
 function cifra(v){
   if(v==null || isNaN(v)) return '';
   if(v>=95) return 'casi todos';
-  if(v>=10) return redondear(v/10)+' de cada 10';
+  if(v>=9.5) return redondear(v/10)+' de cada 10';
   if(v>=1) return Math.max(1,redondear(v))+' de cada 100';
   return 'casi nadie';
+}
+function valorEscrito(v){ // el número que el lector ve, de 0 a 100
+  if(v>=95) return 100; if(v>=9.5) return redondear(v/10)*10; if(v>=1) return Math.max(1,redondear(v)); return 0;
+}
+function tamano(pct){ // tamaño de un tramo de la barra: siempre de cada 100, para no empatar grupos
+  if(pct>=99.5) return 'casi todos'; if(pct<0.5) return 'menos de 1 de cada 100';
+  return redondear(pct)+' de cada 100';
 }
 const deCada10 = cifra;
 function calificar(v,ref){ // misma regla para texto y gráfico
   if(cifra(v)===cifra(ref)) return 'parecido al promedio';
-  if(ref<=0) return 'mucho más';
-  const r = v/ref; return r>=2?'mucho más':r>1?'más':r<=0.5?'mucho menos':'menos';
+  const r = ref>0 ? v/ref : Infinity;
+  const ve = valorEscrito(v), re = valorEscrito(ref), rw = re>0 ? ve/re : Infinity; // «mucho» solo si también se cumple con las cifras escritas
+  if(r>1) return (r>=2 && rw>=2) ? 'mucho más' : 'más';
+  return (r<=0.5 && rw<=0.5) ? 'mucho menos' : 'menos';
 }
 const esParecido = (v,ref) => calificar(v,ref)==='parecido al promedio';
-const REGLA_TXT = 'Cómo se escriben las cifras: 95 % o más es «casi todos»; de 10 % a 94 %, «N de cada 10»; de 1 % a 9,9 %, «N de cada 100»; menos de 1 %, «casi nadie». Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos».';
+const REGLA_TXT = 'Cómo se escriben las cifras: 95 % o más es «casi todos»; de 9,5 % a 94 %, «N de cada 10»; de 1 % a 9,4 %, «N de cada 100»; menos de 1 %, «casi nadie». El tamaño de cada grupo se escribe «N de cada 100», para no empatar grupos distintos. Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos». «Mucho» solo se usa si también se ve en las cifras escritas.';
 const LLANO = {'Salud por régimen contributivo':'Paga su salud','Cotiza a pensión':'Ahorra para su pensión','Terciaria':'Universidad o técnica','Educación terciaria':'Universidad o técnica',
   'Está en la fuerza laboral':'Trabaja o busca trabajo','Vive en zona rural (resto)':'Vive en zona rural',
   'Edad mediana':'Edad típica','Ganancia mensual mediana':'Lo que gana en un mes típico','Horas de trabajo a la semana (mediana)':'Horas de trabajo en una semana típica',
@@ -626,6 +647,8 @@ const REGION_ART = {'Caribe':'el Caribe','Pacífico':'el Pacífico','Valle del C
 function rol(F,s){ const g=F.data().segmentos, i=g.findIndex(x=>x.nombre===s.nombre), n=g.length;
   if(i===0) return 'Light user'; if(i===n-1) return 'Heavy user';
   return n>3 ? `Intermedio ${i}` : 'Intermedio'; }
+function enF(F){ return ({findex:'en el Global Findex',emicron:'en la EMICRON',micro_cruce:'en el cruce GEIH–EMICRON'})[F&&F.id]||'en el promedio'; }
+function enFC(F){ const t=enF(F); return t[0].toUpperCase()+t.slice(1); }
 function apodo(F,s){ return (((TEXTOS.segmentos[F.id]||{})[s.nombre])||{}).apodo || s.nombre; }
 function pctTot(s){ return s.pct_adultos!=null?s.pct_adultos:s.pct_total; }
 function autolink(s){ return esc(s).replace(/https?:\/\/[^\s)]+[^\s).,;]/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//,'')}</a>`); }
@@ -763,9 +786,9 @@ function pintarFuente(F){
       <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[0]}"></span>Light user</p><p>${glosa(esc(EF.light || prim(TSl.retrato)))}</p></div>
       <div class="ef"><p class="ef-k"><span class="sw" style="background:${cols[cols.length-1]}"></span>Heavy user</p><p>${glosa(esc(EF.heavy || prim(TSh.retrato)))}</p></div>
     </div>
-    ${usosDigitales(F)}
+    ${(()=>{ const u=usosDigitales(F); F._prueba=!!u; return u; })()}
     ${EF.por_que_ese_orden?`<p class="ef-orden"><b>¿Por qué este orden?</b> ${glosa(esc(EF.por_que_ese_orden))}</p>`:''}
-    <p class="hallazgo">${glosa(esc(T.titular_hallazgo))}</p>
+    ${F._prueba?'':`<p class="hallazgo">${glosa(esc(T.titular_hallazgo))}</p>`}
   </section>
   <details class="metodo"><summary>Cómo se hizo y por qué confiar</summary>
     <div class="qe-grid">${tarjetas.map(([t,x,extra],k)=>`<div class="qe"><p class="qe-n">${k+1}</p><h4>${esc(t)}</h4><p>${glosa(autolink(x||''))}</p>${extra}</div>`).join('')}</div>
@@ -788,7 +811,7 @@ function pintarFuente(F){
     <div class="tiles" role="tablist" aria-label="Grupos, de más light a más heavy" style="grid-template-columns:repeat(${segs.length},minmax(0,1fr))">${segs.map((s,i)=>`<button class="tile" role="tab" id="tile-${F.id}-${i}" data-seg="${i}" aria-controls="ficha-${F.id}" data-tip="${esc(tipSeg(F,s))}">
       <span class="sw" style="background:${cols[i]}"></span><span class="tn">${esc(rol(F,s))}</span><span class="tt">${esc(apodo(F,s))}</span>
       <span class="ta">${cuantos(s.abs,F.unidad)}</span>
-      <span class="tp">${cifra(s.pct)} ${F.uniTxt}</span></button>`).join('')}</div>
+      <span class="tp">${tamano(s.pct)} ${F.uniTxt}</span></button>`).join('')}</div>
   </section>`;
   h += `<article class="ficha" id="ficha-${F.id}" role="tabpanel" tabindex="-1"></article>`;
   h += `<details class="limites"><summary>Límites de esta fuente</summary><ul>${T.limites.map(l=>`<li>${glosa(autolink(l))}</li>`).join('')}</ul>
@@ -821,15 +844,15 @@ function usosDigitales(F){
   // pares de grupos vecinos que se escriben igual con la regla
   const iguales = []; for(let i=1;i<segs.length;i++) if(cifra(vals[i])===cifra(vals[i-1])) iguales.push(`${rol(F,segs[i-1])} y ${rol(F,segs[i])}`);
   return `<div class="usos" role="group" aria-label="Negocios con 3 o más usos financieros digitales, por grupo">
-    <p class="usos-t"><b>La prueba: negocios con 3 o más usos digitales.</b> De 6 posibles: aceptar transferencias, aceptar tarjeta, banca por internet, ahorro en banco, crédito en banco y vender por internet. En toda la pestaña: ${cifra(prom)}.</p>
-    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${cifra(v)}<br>Promedio de la pestaña: ${cifra(prom)}<br><span class=tl>En promedio, ${dec(media(s)||0,1)} de 6 usos</span>`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${cifra(v)}</span></div>`; }).join('')}</div>
-    <p class="usos-k">La raya negra es el promedio de la pestaña; la barra completa es el 100 %.${iguales.length?` <b>${esc(iguales.join('; '))} quedan iguales:</b> el orden se cumple en las puntas, no en el medio.`:''}</p></div>`;
+    <p class="usos-t"><b>La prueba: negocios con 3 o más usos digitales.</b> De 6 posibles: aceptar transferencias, aceptar tarjeta, banca por internet, ahorro en banco, crédito en banco y vender por internet. ${enFC(F)}: ${cifra(prom)}.</p>
+    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${cifra(v)}<br>Promedio ${enF(F)}: ${cifra(prom)}<br><span class=tl>En promedio, ${dec(media(s)||0,1)} de 6 usos</span>`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${cifra(v)}</span></div>`; }).join('')}</div>
+    <p class="usos-k">La raya negra es el promedio ${enF(F)}; la barra completa es el 100 %.${iguales.length?` <b>${esc(iguales.join('; '))} quedan iguales:</b> el orden se cumple en las puntas, no en el medio.`:''}</p></div>`;
 }
 
 
 function tipSeg(F,s){
   const pt = pctTot(s);
-  return `<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br><span class=tl>Grupo en el análisis: ${esc(s.nombre)}</span><br>${miles(s.abs)} ${F.unidad}<br>${cifra(s.pct)} ${F.uniTxt}${pt!=null?`<br>${cifra(pt)} ${F.totTxt}`:''}<br><span class=tl>${miles(s.n)} ${F.muestra}</span>`;
+  return `<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br><span class=tl>Grupo en el análisis: ${esc(s.nombre)}</span><br>${miles(s.abs)} ${F.unidad}<br>${tamano(s.pct)} ${F.uniTxt}${pt!=null?`<br>${tamano(pt)} ${F.totTxt}`:''}<br><span class=tl>${miles(s.n)} ${F.muestra}</span>`;
 }
 
 
@@ -856,15 +879,14 @@ function pintarFicha(F){
     </div>
     <div class="cifra" data-tip="${esc(tipSeg(F,s))}">
       <div class="big">${l.num}<span class="u">${l.de?'de ':''}${F.unidad}</span></div>
-      <p class="pcts"><b>${cifra(s.pct)}</b> ${F.uniTxt}</p>
+      <p class="pcts"><b>${tamano(s.pct)}</b> ${F.uniTxt}</p>
     </div>
   </header>`;
   h += `<section class="retrato" aria-labelledby="ret-${F.id}">
       <h4 class="sr" id="ret-${F.id}">Retrato</h4>
       ${TS.retrato?`<p class="rt">${glosa(esc(TS.retrato))}</p>`:''}
       <div class="ret-sub">
-        ${(TS.claves&&TS.claves.length)?`<div><p class="h4">Para reconocerlo</p><ul class="claves">${TS.claves.map(c=>`<li>${glosa(esc(c))}</li>`).join('')}</ul></div>`:''}
-        ${TS.dato_destacado?`<div><p class="h4">Dato destacado</p><p class="destacado">${glosa(esc(TS.dato_destacado))}</p></div>`:''}
+        ${(TS.dato_destacado||'').trim()?`<div><p class="h4">Dato destacado</p><p class="destacado">${glosa(esc(TS.dato_destacado))}</p></div>`:''}
       </div>
     </section>`;
   h += `<section class="meta-f" aria-label="Cómo se armó este grupo y qué tan confiables son sus cifras">
@@ -872,7 +894,7 @@ function pintarFicha(F){
         <p class="sello sello-${conf[0]}" tabindex="0" data-tip="${esc(conf[1]+'<br><span class=tl>El retrato es una lectura de las cifras de la encuesta, no una definición oficial.</span>')}"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Confianza ${conf[0]}<small>${esc(conf[1])}</small></p>
         ${F.regla[s.nombre]?`<p class="regla">${LOCK}<span><b>Quién entra en este grupo:</b> ${glosa(esc(F.regla[s.nombre]))}</span></p>`:''}
       </div>
-      <dl class="medianas">${(s.medianas||[]).map(m=>{ const r=(U.medianas||[]).find(x=>x.t===m.t); return `<div class="med"><dt>${esc(llano(m.t))}</dt><dd>${medTxt(m)}${r?`<span>${/promedio/.test(m.t)?'Promedio de':'En'} toda la pestaña: ${medTxt(r)}</span>`:''}</dd></div>`; }).join('')}</dl>
+      <dl class="medianas">${(s.medianas||[]).map(m=>{ const r=(U.medianas||[]).find(x=>x.t===m.t); return `<div class="med"><dt>${esc(llano(m.t))}</dt><dd>${medTxt(m)}${r?`<span>${/promedio/.test(m.t)?'Promedio '+enF(F):enFC(F)}: ${medTxt(r)}</span>`:''}</dd></div>`; }).join('')}</dl>
     </section>`;
   const catNom = id => { const g = F.orden.find(o=>o.includes(id)); return g ? catInfo(F,D,g).nombre : ''; };
   const leer = TEXTOS.pagina.como_leer_distingue || 'El punto es este grupo; la raya es el promedio de todos los que están en la barra. Mientras más larga la línea entre los dos, más distinto es el grupo en eso.';
@@ -880,9 +902,15 @@ function pintarFicha(F){
       <h4 class="h4" id="dis-${F.id}">En qué se destaca frente a los demás</h4>
       ${TS.explica_distingue?`<p class="explica">${glosa(esc(TS.explica_distingue))}</p>`:''}
       ${(()=>{ const filas=(s.distingue||[]).filter(d=>!esParecido(d.v,d.ref));
-        if(!filas.length) return TS.explica_distingue ? '' : `<p class="destaca-vacio">Este grupo se parece al promedio de la pestaña: no hay un rasgo que lo separe del resto.</p>`;
-        return `<ul class="destaca">${filas.map(d=>`<li>${fraseDestaca(d)}</li>`).join('')}</ul>`; })()}
+        if(!filas.length) return TS.explica_distingue ? '' : `<p class="destaca-vacio">Este grupo se parece al promedio ${enF(F)}: no hay un rasgo que lo separe del resto.</p>`;
+        return `<ul class="destaca">${filas.map(d=>`<li>${fraseDestaca(d,F)}</li>`).join('')}</ul>`; })()}
     </section>`;
+  { const falta=(s.le_falta||[]).filter(d=>!esParecido(d.v,d.ref));
+    if(falta.length) h += `<section class="distingue falta" aria-labelledby="fal-${F.id}">
+      <h4 class="h4" id="fal-${F.id}">Lo que le falta frente a los demás</h4>
+      ${TS.explica_falta?`<p class="explica">${glosa(esc(TS.explica_falta))}</p>`:''}
+      <ul class="destaca menos">${falta.map(d=>`<li>${fraseDestaca(d,F)}</li>`).join('')}</ul>
+    </section>`; }
   // Barra de herramientas de categorías
   h += `<div class="cats-bar"><div><h4 class="h4">Por temas</h4><p class="leg-ind">En el detalle, cada barra va de 0 a 100 % y la raya negra es el promedio. <span class="kc up">Naranja: más que el promedio</span> · <span class="kc down">verde: menos</span> · gris: parecido al promedio o es lo que define al grupo.</p><details class="leer-dg"><summary>¿Cómo se escriben las cifras?</summary><p>${esc(REGLA_TXT)}</p></details></div><div class="f-tools">
       <button class="btn" data-accion="todos" ${estado.tabla?'hidden':''}>${todosAbiertos(F)?'Cerrar todos los detalles':'Abrir todos los detalles'}</button>
@@ -902,15 +930,15 @@ function pintarFicha(F){
   // Estado de botones
   $$('.seg', $('#main')).forEach(b=>b.setAttribute('aria-current', +b.dataset.seg===i));
   $$('.tile', $('#main')).forEach(b=>{ const on=+b.dataset.seg===i; b.setAttribute('aria-selected',on); b.tabIndex=on?0:-1; });
-  const act = $('.spec-ends .actual'); if(act) act.innerHTML = `${esc(rol(F,s))}<span class="act-l"> · ${legible(s.abs).num} ${l.de?'de ':''}${F.unidad} · ${cifra(s.pct)} ${F.uniTxt}</span><span class="act-c"> · ${legible(s.abs).num.replace(' millones',' M').replace(' millón',' M')}</span>`;
+  const act = $('.spec-ends .actual'); if(act) act.innerHTML = `${esc(rol(F,s))}<span class="act-l"> · ${legible(s.abs).num} ${l.de?'de ':''}${F.unidad} · ${tamano(s.pct)} ${F.uniTxt}</span><span class="act-c"> · ${legible(s.abs).num.replace(' millones',' M').replace(' millón',' M')}</span>`;
 }
-function fraseDestaca(d){
+function fraseDestaca(d,F){
   const e = (d.etiqueta || d.t || '').trim();
   const min = e.charAt(0).toLowerCase()+e.slice(1);
   const n = `<b>${cifra(d.v)}</b>`;
   // Si la etiqueta empieza con su propio sujeto («El negocio…», «Su hogar…», «Lo que más…»), se antepone «En»
   const cuerpo = /^(El |La |Su |Lo que )/.test(e) ? `En ${n}, ${glosa(esc(min))}` : `${n} ${glosa(esc(min))}`;
-  return `${cuerpo} <span class="pr">— en toda la pestaña, ${cifra(d.ref)}</span>`;
+  return `${cuerpo} <span class="pr">— ${enF(F)}, ${cifra(d.ref)}</span>`;
 }
 function dgRow(F,s,d,catN,sinColor){
   const dir = d.dif>=0?'up':'down';
@@ -919,7 +947,7 @@ function dgRow(F,s,d,catN,sinColor){
   const lo=Math.min(d.v,d.ref), hi=Math.max(d.v,d.ref);
   const cual = calificar(d.v,d.ref);
   const etq = etqDistingue(F,s,d);
-  const tip = `<b>${esc(etq)}</b><br>Este grupo: ${cifra(d.v)}<br>Promedio de la pestaña: ${cifra(d.ref)}<br>${cual}<br><span class=tl>Tema: ${esc(catN)}</span>`;
+  const tip = `<b>${esc(etq)}</b><br>Este grupo: ${cifra(d.v)}<br>Promedio ${enF(F)}: ${cifra(d.ref)}<br>${cual}<br><span class=tl>Tema: ${esc(catN)}</span>`;
   return `<div class="dg${par?' dg-par':''}" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${etq}: ${deCada10(d.v)}; promedio, ${deCada10(d.ref)}; ${cual}`)}">
     <div class="dg-t"><span class="dg-l">${glosa(esc(etq))}</span><span class="dg-n"><b>${deCada10(d.v)}</b> <span class="pr">· promedio ${deCada10(d.ref)}</span> · <span class="d ${(sinColor||par)?'':dir}">${cual}</span></span></div>
     <div class="plot" aria-hidden="true"><span class="ax"></span>${[0,50,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
@@ -972,7 +1000,7 @@ function dist(F,g,vv){
     <ul class="leg">${vv.map((v,j)=>`<li><i style="background:${cs[j]}"></i><span class="lt">${esc(etqVal(v))}</span><span class="lv">${cifra(v.v)}<small>prom. ${cifra(v.ref)}</small></span></li>`).join('')}${(restoV||restoR)?`<li class="rest-l"><i class="rest" style="background:repeating-linear-gradient(135deg,var(--rule-2) 0 2px,transparent 2px 4px)"></i><span class="lt">Otras respuestas o sin dato</span><span></span></li>`:''}</ul>${g==='Ingreso del hogar (quintiles del país)'?`<p class="nota-q">${esc(NOTA_QUINT)}</p>`:''}</div>`;
 }
 function inds(F,vv,sinColor){
-  return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio de la pestaña</span><span>De cada 10 en este grupo</span></div>${vv.map(v=>{
+  return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio ${enF(F)}</span><span>De cada 10 en este grupo</span></div>${vv.map(v=>{
     const cal = calificar(v.v,v.ref);
     let cls = v.def ? 'def' : (!sinColor && cal!=='parecido al promedio' ? (v.v>v.ref?'hi-up':'hi-down') : '');
     const tip = v.def ? `<b>${esc(v.t)}</b><br>Este grupo: ${cifra(v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>Este grupo: ${cifra(v.v)}<br>Promedio: ${cifra(v.ref)}<br>${cal}`;
@@ -990,7 +1018,7 @@ function tabla(F,D,s){
     });
   });
   return `<table><caption>${esc(s.nombre)}: ${miles(s.abs)} ${F.unidad} (${pc(s.pct)} ${F.uniTxt}). Fuente: ${esc(F.cita)}.</caption>
-    <thead><tr><th scope="col">Qué se pregunta</th><th scope="col" class="n">Este grupo (cifra exacta)</th><th scope="col" class="n">Promedio de la pestaña (cifra exacta)</th></tr></thead><tbody>${rows}</tbody></table>`;
+    <thead><tr><th scope="col">Qué se pregunta</th><th scope="col" class="n">Este grupo (cifra exacta)</th><th scope="col" class="n">Promedio ${enF(F)} (cifra exacta)</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 /* ---------- Comparativo ---------- */
@@ -1015,8 +1043,8 @@ function pintarComparativo(){
     h += `<section class="banda ${chica?'chica':''}" aria-labelledby="b-${id}"><div class="banda-h"><h3 id="b-${id}">${esc(nombreCorto(F))} <small>${esc(F.cita)}</small></h3>
       <span class="meta">Toda la barra = <b>${cuantos(D.universo.poblacion_adulta||D.universo.abs_total||D.universo.abs,F.totLargo)}</b> · ${esc(F.cuentaTxt)}</span></div>
       ${(()=>{ const fu=D.fuera?(D.fuera.pct_adultos!=null?D.fuera.pct_adultos:D.fuera.pct_total):0; const pt=s=>s.pct_adultos!=null?s.pct_adultos:(s.pct_total!=null?s.pct_total:s.pct);
-        return `<div class="bbar">${D.fuera?`<span class="bfuera" style="flex:${fu} 1 0" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} · ${cifra(fu)} ${F.totTxt}`)}"></span>`:''}${segs.map((s,i)=>`<button data-ir-fuente="${id}" data-ir="${i}" style="flex:${pt(s)} 1 0;background:${cols[i]}" aria-label="${esc(`${rol(F,s)}: ${legible(s.abs).num} ${F.unidad}, ${cifra(pt(s))} ${F.totTxt}. Abrir ficha`)}" data-tip="${esc(tipSeg(F,s)+'<br><span class=tl>Clic para abrir su ficha</span>')}"></button>`).join('')}</div>
-      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>Quedan por fuera</b>${legible(D.fuera.abs).num} · ${cifra(fu)}</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(rol(F,s))}</b>${legible(s.abs).num} · ${cifra(pt(s))}</div>`).join('')}</div>`; })()}
+        return `<div class="bbar">${D.fuera?`<span class="bfuera" style="flex:${fu} 1 0" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} · ${tamano(fu)} ${F.totTxt}`)}"></span>`:''}${segs.map((s,i)=>`<button data-ir-fuente="${id}" data-ir="${i}" style="flex:${pt(s)} 1 0;background:${cols[i]}" aria-label="${esc(`${rol(F,s)}: ${legible(s.abs).num} ${F.unidad}, ${tamano(pt(s))} ${F.totTxt}. Abrir ficha`)}" data-tip="${esc(tipSeg(F,s)+'<br><span class=tl>Clic para abrir su ficha</span>')}"></button>`).join('')}</div>
+      <div class="blabs" style="grid-template-columns:repeat(${segs.length+(D.fuera?1:0)},minmax(0,1fr))">${D.fuera?`<div class="blab bl-fuera"><b>Quedan por fuera</b>${legible(D.fuera.abs).num} · ${tamano(fu)} del total</div>`:''}${segs.map((s,i)=>`<div class="blab" style="border-top-color:${cols[i]}"><b>${esc(rol(F,s))}</b>${legible(s.abs).num} · ${tamano(s.pct)} de los que entran</div>`).join('')}</div>`; })()}
       <p class="pf">${esc(C.por_fuente[id]||'')}</p></section>`;
   });
   h += `<section class="repite"><h3>Lo que se repite en las tres miradas</h3><p>Lectura de las cifras. Cada mini gráfico va de su grupo más light (izquierda) al más heavy (derecha), en su propia escala de 0 a 100; no se comparan barras entre encuestas. Solo incluye a quienes entran en la barra. Es una tendencia general: no todos los grupos la siguen de forma pareja.</p>`;
