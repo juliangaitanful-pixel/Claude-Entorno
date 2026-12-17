@@ -27,7 +27,7 @@
  },
  "comparativo": {
   "titulo": "Tres miradas: se ven lado a lado, no se suman",
-  "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. «Microemprendedores según los productos de su hogar» mira esos mismos micronegocios, pero los ordena por los productos financieros que hay en la casa del dueño, y usa lo digital del negocio como prueba. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre miradas. En las tres, la barra solo incluye a quien usa o tiene algo: el light es quien usa poco, no quien no usa nada.",
+  "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. «Productos y uso digital» mira esos mismos micronegocios, pero los ordena por los productos financieros que hay en la casa del dueño, y usa lo digital del negocio como prueba. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre miradas. En las tres, la barra solo incluye a quien usa o tiene algo: el light es quien usa poco, no quien no usa nada.",
   "por_fuente": {
    "findex": "4 de cada 10 adultos tienen cuenta en el banco y entran en la barra; los otros 6 de cada 10 quedan por fuera. La barra reparte solo a quienes tienen cuenta: el light son unos 8,2 millones (51 de cada 100 de quienes tienen cuenta) y el heavy, unos 3,6 millones (23 de cada 100 de quienes tienen cuenta).",
    "emicron": "De 2,4 millones de micronegocios, 1,8 millones usan algo digital y entran en la barra; unos 622.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,4 millones (80 de cada 100) y el heavy, unos 69.000 (4 de cada 100).",
@@ -72,7 +72,7 @@
      "Decir que el crédito causa lo digital, ni atribuir los productos al dueño o al negocio: son de la casa."
     ]
    },
-   "lectura": "Para entender a la persona y cuánto usa su cuenta, use «Personas con cuenta», sabiendo que sus grupos son pequeños. Para decidir sobre micronegocios, use «Micronegocios» para ver qué tan digital es el negocio y «Microemprendedores según los productos de su hogar» para saber qué productos financieros acompañan a los más digitales."
+   "lectura": "Para entender a la persona y cuánto usa su cuenta, use «Personas con cuenta», sabiendo que sus grupos son pequeños. Para decidir sobre micronegocios, use «Micronegocios» para ver qué tan digital es el negocio y «Productos y uso digital» para saber qué productos financieros acompañan a los más digitales."
   },
   "guia": [
    {
@@ -89,7 +89,7 @@
    },
    {
     "pregunta": "¿Quiero saber qué producto financiero acompaña a los micronegocios más digitales?",
-    "fuente": "Use «Microemprendedores según los productos de su hogar» (GEIH + EMICRON)."
+    "fuente": "Use «Productos y uso digital» (GEIH + EMICRON)."
    },
    {
     "pregunta": "¿Quiero saber algo del campo o de pueblos pequeños?",
@@ -151,7 +151,7 @@
     "por_que_confiar": "Es la fuente oficial sobre micronegocios y tiene una muestra muy grande: hasta el segmento más pequeño, Digital amplio, tiene 1.154 encuestas. Sus límites: solo cubre ciudades, no el campo; dice si el negocio usa cada canal, no cuánto ni cada cuánto; y la base pública no trae el nivel educativo del dueño(a)."
    },
    "fuera": "Quedan por fuera unos 622.000 micronegocios (3 de cada 10) que no tienen ninguno de los seis usos financieros digitales: cobran solo en efectivo, no usan banca por internet y no ahorran ni se endeudan con un banco.",
-   "nombre_corto": "Microemprendedores según su uso digital",
+   "nombre_corto": "Negocios digitales",
    "en_una_frase": {
     "light": "Recibe pagos por transferencia y revisa su plata en la banca por internet, pero no recibe tarjeta ni ahorra o pide préstamos en el banco.",
     "heavy": "Usa casi todo: recibe transferencias y tarjeta, ahorra y tiene crédito en el banco, y a menudo vende por internet.",
@@ -161,7 +161,7 @@
   },
   "micro_cruce": {
    "titulo": "Micronegocios: los productos financieros de la casa del dueño y lo digital del negocio",
-   "nombre_corto": "Microemprendedores según los productos de su hogar",
+   "nombre_corto": "Productos y uso digital",
    "pregunta_que_responde": "¿Los micronegocios cuyo dueño tiene más productos financieros en su casa usan más lo digital en el negocio?",
    "que_es": "Un cruce de dos encuestas del DANE de 2025 que entrevistan a las mismas personas: la GEIH, la encuesta de empleo, que pregunta qué productos financieros hay en el hogar (https://microdatos.dane.gov.co/index.php/catalog/853), y la EMICRON, la de micronegocios, que pregunta cómo funciona el negocio (https://microdatos.dane.gov.co/index.php/catalog/914).",
    "a_quien_mide": "A los micronegocios (hasta 9 personas) de las 24 ciudades principales y sus áreas metropolitanas cuyo dueño se encontró en las dos encuestas. La barra incluye a unos 2,2 millones, 9 de cada 10, cuyo dueño tiene algún producto financiero en su casa (42.091 encuestas).",
