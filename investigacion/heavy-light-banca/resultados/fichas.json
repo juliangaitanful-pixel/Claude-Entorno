@@ -2557,6 +2557,15 @@
    "pct_adultos": 38.6,
    "poblacion_adulta": 41544122
   },
+  "comunes": [
+   {
+    "t": "Hombres",
+    "etiqueta": "Son hombres",
+    "ref": 60.7,
+    "min": 55.6,
+    "max": 67.0
+   }
+  ],
   "fuera": {
    "nombre": "Sin cuenta en entidad financiera (no medidos)",
    "pct_adultos": 61.4,
@@ -5367,6 +5376,22 @@
     "pct_total": 80.8,
     "abs_total": 9716535
    },
+   "comunes": [
+    {
+     "t": "Hombres",
+     "etiqueta": "Son hombres",
+     "ref": 59.8,
+     "min": 52.0,
+     "max": 61.8
+    },
+    {
+     "t": "Es jefe(a) de su hogar",
+     "etiqueta": "Es jefe(a) de su hogar",
+     "ref": 55.6,
+     "min": 48.1,
+     "max": 61.2
+    }
+   ],
    "fuera": {
     "nombre": "Sin productos financieros en el hogar (no se miden)",
     "pct_total": 19.2,
@@ -8257,6 +8282,22 @@
     "pct_total": 94.2,
     "abs_total": 562516
    },
+   "comunes": [
+    {
+     "t": "Hombres",
+     "etiqueta": "Son hombres",
+     "ref": 74.4,
+     "min": 68.4,
+     "max": 82.3
+    },
+    {
+     "t": "Es jefe(a) de su hogar",
+     "etiqueta": "Es jefe(a) de su hogar",
+     "ref": 74.2,
+     "min": 68.2,
+     "max": 79.0
+    }
+   ],
    "fuera": {
     "nombre": "Sin productos financieros en el hogar (no se miden)",
     "pct_total": 5.8,
@@ -10009,7 +10050,7 @@
     "le_falta": [
      {
       "t": "Solo el dueño(a)",
-      "etiqueta": "Cuántas personas trabajan en el negocio: Solo el dueño(a)",
+      "etiqueta": "El dueño trabaja solo, sin nadie más",
       "v": 52.8,
       "ref": 84.2,
       "dif": -31.4,
@@ -10119,6 +10160,57 @@
    "pct_total": 74.5,
    "abs_total": 2434942
   },
+  "comunes": [
+   {
+    "t": "Usa celular en el negocio",
+    "etiqueta": "Usa celular en el negocio",
+    "ref": 95.8,
+    "min": 94.9,
+    "max": 99.6
+   },
+   {
+    "t": "Usa smartphone en el negocio",
+    "etiqueta": "Usa smartphone en el negocio",
+    "ref": 95.6,
+    "min": 94.8,
+    "max": 99.2
+   },
+   {
+    "t": "Usa internet en el negocio",
+    "etiqueta": "Usa internet en el negocio",
+    "ref": 94.0,
+    "min": 92.5,
+    "max": 100.0
+   },
+   {
+    "t": "Acepta efectivo",
+    "etiqueta": "Acepta efectivo",
+    "ref": 94.0,
+    "min": 87.9,
+    "max": 95.3
+   },
+   {
+    "t": "Usa chat o mensajería con clientes o proveedores",
+    "etiqueta": "Usa chat o mensajería con clientes o proveedores",
+    "ref": 92.7,
+    "min": 91.2,
+    "max": 98.6
+   },
+   {
+    "t": "Hombres",
+    "etiqueta": "Son hombres",
+    "ref": 62.9,
+    "min": 60.7,
+    "max": 66.5
+   },
+   {
+    "t": "Ahorros personales",
+    "etiqueta": "Lo empezó con ahorros personales",
+    "ref": 59.5,
+    "min": 56.5,
+    "max": 59.9
+   }
+  ],
   "fuera": {
    "nombre": "Solo efectivo: ningún uso financiero digital (no se miden)",
    "pct_total": 25.5,
@@ -12903,6 +12995,64 @@
    "pct_total": 90.1,
    "abs_total": 2434942
   },
+  "comunes": [
+   {
+    "t": "Acepta efectivo",
+    "etiqueta": "Acepta efectivo",
+    "ref": 95.4,
+    "min": 89.6,
+    "max": 99.5
+   },
+   {
+    "t": "Usa celular en el negocio",
+    "etiqueta": "Usa celular en el negocio",
+    "ref": 86.1,
+    "min": 80.7,
+    "max": 92.8
+   },
+   {
+    "t": "Solo el dueño(a)",
+    "etiqueta": "El dueño trabaja solo, sin nadie más",
+    "ref": 85.6,
+    "min": 80.1,
+    "max": 88.6
+   },
+   {
+    "t": "Usa smartphone en el negocio",
+    "etiqueta": "Usa smartphone en el negocio",
+    "ref": 85.4,
+    "min": 79.7,
+    "max": 92.6
+   },
+   {
+    "t": "Hombres",
+    "etiqueta": "Son hombres",
+    "ref": 62.6,
+    "min": 59.9,
+    "max": 63.5
+   },
+   {
+    "t": "1 o 2",
+    "etiqueta": "Tiene 1 o 2 usos financieros digitales",
+    "ref": 62.1,
+    "min": 59.3,
+    "max": 66.1
+   },
+   {
+    "t": "Ahorros personales",
+    "etiqueta": "Lo empezó con ahorros personales",
+    "ref": 60.8,
+    "min": 56.8,
+    "max": 62.4
+   },
+   {
+    "t": "Servicios",
+    "etiqueta": "Su negocio es de servicios",
+    "ref": 59.7,
+    "min": 58.5,
+    "max": 60.4
+   }
+  ],
   "fuera": {
    "nombre": "Sin productos financieros en el hogar (no se miden)",
    "pct_total": 9.9,

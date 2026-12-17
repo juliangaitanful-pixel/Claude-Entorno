@@ -29,12 +29,12 @@ PREFIJO = {"Edad": "Tiene", "Educación": "Estudió", "Ingreso del hogar (quinti
            "De dónde sacaría plata en una emergencia": "En una emergencia sacaría la plata de", "Su mayor preocupación con la plata": "Lo que más le preocupa es",
            "Sexo": "Son", "Sexo del dueño(a)": "Son", "Ciudad": "Está en", "Dónde funciona": "El negocio funciona", "Sector": "Su negocio es de",
            "Tiempo funcionando": "El negocio lleva", "Por qué lo montó": "Lo montó porque", "Con qué plata empezó": "Lo empezó con",
-           "Usos financieros digitales del negocio (de 6)": "", "Región": "Vive en", "Estrato": "Vive en", "La vivienda es": "Su vivienda es"}
+           "Usos financieros digitales del negocio (de 6)": "", "Cuántas personas trabajan en el negocio": "", "Región": "Vive en", "Estrato": "Vive en", "La vivienda es": "Su vivienda es"}
 RELABEL = {"Le sería muy difícil conseguir esa plata": "Le sería muy difícil conseguir plata para una emergencia",
            "Ninguno: solo efectivo": "el negocio cobra solo en efectivo", "No tenía otra opción de ingresos": "no tenía otra opción de ingresos",
            "Otras 19 ciudades": "una ciudad distinta a las cinco más grandes", "40 % más pobre": "40 % de hogares con menos ingresos del país",
            "Familia o amigos": "familia o amigos", "Salud": "la salud", "Vejez": "la vejez", "Gastos del mes": "los gastos del mes", "Estudio": "el estudio", "Su negocio": "su negocio",
-           "Tarjeta débito": "Tiene tarjeta débito", "Tarjeta de crédito": "Tiene tarjeta de crédito", "Billetera (cuenta de dinero móvil)": "Tiene billetera (Nequi, Daviplata u otra)",
+           "Tarjeta débito": "Tiene tarjeta débito", "Solo el dueño(a)": "el dueño trabaja solo, sin nadie más", "1 o 2": "tiene 1 o 2 usos financieros digitales", "Tarjeta de crédito": "Tiene tarjeta de crédito", "Billetera (cuenta de dinero móvil)": "Tiene billetera (Nequi, Daviplata u otra)",
            "Está en la fuerza laboral": "Trabaja o busca trabajo", "Paga un seguro": "Tiene un seguro",
            "Paga digital en tienda cada semana": "Paga cada semana en tiendas con el celular o con tarjeta",
            "Registrado en Cámara de Comercio": "Su negocio está registrado en la Cámara de Comercio",
@@ -74,6 +74,16 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
             m_ = it["f"](d_).fillna(False).astype(bool)
             textos.add(regla(100 * d_[w][m_].sum() / sw_ if sw_ else 0))
         if len(textos) == 1: planos.add(it["t"])
+    # Lo que tienen en común todos los grupos: rasgos de la mayoría (la mitad o más) que cambian poco entre grupos.
+    comunes = []
+    for it in items:
+        if it.get("def") or ref[it["t"]] < 50: continue
+        vs = []
+        for s_ in orden:
+            d_ = df[df[seg_col] == s_]; sw_ = d_[w].sum()
+            vs.append(100 * d_[w][it["f"](d_).fillna(False).astype(bool)].sum() / sw_ if sw_ else 0)
+        if max(vs) - min(vs) <= 15:
+            comunes.append({"t": it["t"], "etiqueta": etiqueta(it), "ref": round(ref[it["t"]], 1), "min": round(min(vs), 1), "max": round(max(vs), 1)})
     items = [it for it in items if it["t"] not in planos]
     segs = []
     for s in orden:
@@ -98,7 +108,7 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
                      "distingue": [{"t": x["t"], "etiqueta": etiqueta(x), "v": x["v"], "ref": x["ref"], "dif": round(x["v"] - x["ref"], 1), "cat": x["cat"]} for x in top],
                      "medianas": [{"t": k, "v": fn(d)} for k, fn in medianas]})
     univ = {"abs": abs_fn(tot), "n": int(len(df)), "medianas": [{"t": k, "v": fn(df)} for k, fn in medianas]}
-    return {"categorias": cats, "segmentos": segs, "universo": univ}
+    return {"categorias": cats, "segmentos": segs, "universo": univ, "comunes": sorted(comunes, key=lambda c: -c["ref"])}
 
 def dist(cat, grupo, col_fn, etiquetas):
     return [{"cat": cat, "grupo": grupo, "t": lab, "f": (lambda d, fn=fn: fn(d))} for lab, fn in etiquetas]

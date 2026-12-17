@@ -531,6 +531,8 @@ table.cal td{color:var(--ink-2);line-height:1.45}
   .medianas{grid-template-columns:minmax(0,1fr)!important}
   .medianas *, .destaca li, .ef p, .regla span{min-width:0;overflow-wrap:anywhere}
 }
+.comunes{margin-top:16px;padding:14px 16px;border:1px solid var(--line,#ddd);border-radius:10px;background:var(--surface,#fff)}
+.comunes ul{margin:8px 0 0;padding-left:18px}.comunes li{margin:4px 0;overflow-wrap:anywhere}.comunes-n{margin:2px 0 0;font-size:14px;opacity:.8}
 </style>
 </head>
 <body>
@@ -717,7 +719,7 @@ const FUENTES = [
           'Ocasional resolutivo':'usa 3 o más de las 6 funciones digitales, pero no saca ni envía plata de su cuenta cada semana.',
           'Heavy':'saca o envía plata de su cuenta cada semana y usa 3 o más de las 6 funciones digitales.'},
    fam:'blue' },
- { id:'emicron', tab:'Micronegocios', sub:'EMICRON 2025', corto:'EMICRON', data:()=>FICHAS.emicron,
+ { id:'emicron', tab:'Microemprendedores según su uso digital', sub:'EMICRON 2025', corto:'EMICRON', data:()=>FICHAS.emicron,
    unidad:'micronegocios', unidad1:'micronegocio', muestra:'encuestas', mide:'Usos del negocio', verbo:'acepta o usa',
    uniTxt:'de los que usan algún servicio digital', uniLargo:'micronegocios de 24 ciudades con al menos un uso financiero digital', cuentaTxt:'Aquí cuenta usar servicios digitales en el negocio', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con al menos un uso digital',
    rec:'Solo las 24 ciudades principales y sus áreas metropolitanas: no hay zona rural.',
@@ -729,7 +731,7 @@ const FUENTES = [
           'Digital intermedio':'tiene 3 de los 6 usos financieros digitales.',
           'Digital amplio':'tiene 4 o más de los 6 usos financieros digitales.'},
    fam:'aqua' },
- { id:'micro_cruce', tab:'Micronegocios y su hogar', sub:'EMICRON + GEIH 2025', corto:'EMICRON + GEIH', data:()=>FICHAS.micro_cruce,
+ { id:'micro_cruce', tab:'Microemprendedores según los productos de su hogar', sub:'EMICRON + GEIH 2025', corto:'EMICRON + GEIH', data:()=>FICHAS.micro_cruce,
    unidad:'micronegocios', unidad1:'micronegocio', muestra:'encuestas', mide:'Productos del hogar del dueño', verbo:'tiene',
    uniTxt:'de los que tienen algún producto en el hogar', uniLargo:'micronegocios cuyo dueño tiene algún producto financiero en el hogar', cuentaTxt:'Aquí cuenta lo que hay en la casa del dueño; lo digital del negocio es la prueba', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con algún producto financiero en el hogar del dueño',
    rec:'Cruce de dos encuestas del DANE: el negocio (EMICRON) y los productos del hogar del dueño (GEIH).',
@@ -798,6 +800,7 @@ function pintarFuente(F){
     ${(()=>{ const u=usosDigitales(F); F._prueba=!!u; return u; })()}
     ${EF.por_que_ese_orden?`<p class="ef-orden"><b>¿Por qué este orden?</b> ${glosa(esc(EF.por_que_ese_orden))}</p>`:''}
     ${F._prueba?'':`<p class="hallazgo">${glosa(esc(T.titular_hallazgo))}</p>`}
+    ${(D.comunes&&D.comunes.length)?`<div class="comunes"><p class="h4">Lo que tienen en común todos los grupos</p><p class="comunes-n">Esto es igual de cierto del light al heavy, así que no sirve para distinguirlos, pero describe a casi todos:</p><ul>${D.comunes.map(c=>`<li><b>${cifra(c.ref)}</b> · ${glosa(esc(c.etiqueta[0].toLowerCase()+c.etiqueta.slice(1)))} <span class="pr">(${cifra(c.min)===cifra(c.max)?'igual en todos los grupos':`en cada grupo, entre ${cifra(c.min)} y ${cifra(c.max)}`})</span></li>`).join('')}</ul></div>`:''}
   </section>
   <details class="metodo"><summary>Cómo se hizo y por qué confiar</summary>
     <div class="qe-grid">${tarjetas.map(([t,x,extra],k)=>`<div class="qe"><p class="qe-n">${k+1}</p><h4>${esc(t)}</h4><p>${glosa(autolink(x||''))}</p>${extra}</div>`).join('')}</div>
