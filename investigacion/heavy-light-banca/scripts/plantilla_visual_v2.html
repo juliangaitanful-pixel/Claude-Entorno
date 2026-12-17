@@ -524,6 +524,13 @@ table.cal td{color:var(--ink-2);line-height:1.45}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important}}
 @media (forced-colors: active){.seg,.stk span,.fl{forced-color-adjust:none}}
+@media (max-width:600px){
+  .cats-bar>*{min-width:0;max-width:100%}
+  .btn{min-width:0;max-width:100%;white-space:normal;text-align:left}
+  .btn span{min-width:0;white-space:normal}
+  .medianas{grid-template-columns:minmax(0,1fr)!important}
+  .medianas *, .destaca li, .ef p, .regla span{min-width:0;overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
@@ -652,13 +659,15 @@ function enFC(F){ const t=enF(F); return t[0].toUpperCase()+t.slice(1); }
 function apodo(F,s){ return (((TEXTOS.segmentos[F.id]||{})[s.nombre])||{}).apodo || s.nombre; }
 function pctTot(s){ return s.pct_adultos!=null?s.pct_adultos:s.pct_total; }
 function autolink(s){ return esc(s).replace(/https?:\/\/[^\s)]+[^\s).,;]/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//,'')}</a>`); }
+function usosTxt(v){ const n=Math.floor(v), f=v-n;
+  return (f<0.15?`unos ${n}`:f<0.5?`poco más de ${n}`:f<0.85?`casi ${n+1}`:`unos ${n+1}`)+' de 6'; }
 function medTxt(m){
   const t=m.t.toLowerCase();
   if(/ganancia|ventas|deja/.test(t)) return pesos(m.v);
   if(/edad/.test(t)) return dec(m.v,0)+' años';
   if(/horas/.test(t)) return dec(m.v,0)+' horas';
   if(/personas/.test(t)) return dec(m.v,0)+' personas';
-  if(/de 6/.test(t)) return dec(m.v,1)+' de 6';
+  if(/de 6/.test(t)) return usosTxt(m.v);
   return dec(m.v,0);
 }
 
@@ -845,7 +854,7 @@ function usosDigitales(F){
   const iguales = []; for(let i=1;i<segs.length;i++) if(cifra(vals[i])===cifra(vals[i-1])) iguales.push(`${rol(F,segs[i-1])} y ${rol(F,segs[i])}`);
   return `<div class="usos" role="group" aria-label="Negocios con 3 o más usos financieros digitales, por grupo">
     <p class="usos-t"><b>La prueba: negocios con 3 o más usos digitales.</b> De 6 posibles: aceptar transferencias, aceptar tarjeta, banca por internet, ahorro en banco, crédito en banco y vender por internet. ${enFC(F)}: ${cifra(prom)}.</p>
-    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${cifra(v)}<br>Promedio ${enF(F)}: ${cifra(prom)}<br><span class=tl>En promedio, ${dec(media(s)||0,1)} de 6 usos</span>`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${cifra(v)}</span></div>`; }).join('')}</div>
+    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${cifra(v)}<br>Promedio ${enF(F)}: ${cifra(prom)}<br><span class=tl>En promedio, En promedio, ${usosTxt(media(s)||0)} usos</span>`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${cifra(v)}</span></div>`; }).join('')}</div>
     <p class="usos-k">La raya negra es el promedio ${enF(F)}; la barra completa es el 100 %.${iguales.length?` <b>${esc(iguales.join('; '))} quedan iguales:</b> el orden se cumple en las puntas, no en el medio.`:''}</p></div>`;
 }
 
