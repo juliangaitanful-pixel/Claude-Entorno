@@ -541,6 +541,8 @@ table.cal td{color:var(--ink-2);line-height:1.45}
 .actv-otras .actv-b{background:transparent}.actv-otras{opacity:.8}
 .actividades > p.pr{font-size:13px;opacity:.75;margin-top:6px}
 @media (max-width:600px){.actv-l li{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.actv-b{grid-column:1 / -1;grid-row:2}.actv-v{white-space:normal}}
+.enc-intro{display:block;max-width:1000px}.enc-t{margin:10px 0 4px}.enc-l{margin:0;padding-left:18px;columns:2;column-gap:28px}.enc-l li{margin:3px 0;break-inside:avoid;overflow-wrap:anywhere}
+@media (max-width:700px){.enc-l{columns:1}}
 </style>
 </head>
 <body>
@@ -811,7 +813,7 @@ function pintarFuente(F){
   h += `<section class="fuente-head" aria-labelledby="h2-${F.id}">
     <p class="mide"><span class="pill">${esc(F.cuentaTxt)}</span><span>Entran en la barra: <b>${cuantos(U.abs,F.uniLargo)}</b></span><a href="${F.link}" target="_blank" rel="noopener">${esc(F.cita)} ↗</a></p>
     <h2 id="h2-${F.id}">${esc(T.titulo)}</h2>
-    <p class="pregunta">${esc(T.pregunta_que_responde)}</p>
+    ${T.intro?`<div class="enc-intro"><p class="pregunta">${glosa(esc(T.intro.texto))}</p><p class="h4 enc-t">Qué datos trae</p><ul class="enc-l">${T.intro.trae.map(x=>`<li>${glosa(esc(x))}</li>`).join('')}</ul></div>`:`<p class="pregunta">${esc(T.pregunta_que_responde)}</p>`}
   </section>
   <section class="frase" aria-labelledby="ef-${F.id}"><h3 class="h4" id="ef-${F.id}">En una frase</h3>
     <div class="ef-grid">

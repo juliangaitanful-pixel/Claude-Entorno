@@ -129,7 +129,18 @@
     "heavy": "Usa su cuenta todas las semanas y desde el celular hace de todo: paga, compra, revisa el saldo y ahorra.",
     "por_que_ese_orden": "Se ordena por cuánto usa la persona su cuenta: cada cuánto mueve plata y cuántas cosas hace desde el celular o con tarjeta. Los dos grupos del medio cumplen solo una de las dos: uno mueve plata cada semana pero hace poco más; el otro hace muchas cosas, pero no cada semana."
    },
-   "aqui_cuenta": "Aquí cuenta usar la cuenta y cada cuánto."
+   "aqui_cuenta": "Aquí cuenta usar la cuenta y cada cuánto.",
+   "intro": {
+    "texto": "El Global Findex es la encuesta del Banco Mundial, hecha con Gallup, que mide cómo la gente de más de 140 países usa los servicios financieros. En Colombia entrevistó a 1.000 personas de 15 años o más, levantadas en 2024 y representativas del país. Es la única de las tres fuentes que pregunta a la persona cada cuánto usa su cuenta.",
+    "trae": [
+     "Si tiene cuenta en banco o billetera",
+     "Cada cuánto saca o recibe plata",
+     "Qué hace desde el celular: saldo, facturas, compras, pagos en tienda",
+     "Cómo ahorra y a quién le pide prestado",
+     "Qué tan preparado está para una emergencia",
+     "Edad, sexo, estudios, ingresos y conexión a internet"
+    ]
+   }
   },
   "emicron": {
    "titulo": "EMICRON 2025: los micronegocios urbanos y sus usos financieros digitales",
@@ -157,7 +168,18 @@
     "heavy": "Usa casi todo: recibe transferencias y tarjeta, ahorra y tiene crédito en el banco, y a menudo vende por internet.",
     "por_que_ese_orden": "Se ordena por cuántos de seis usos financieros digitales tiene el negocio: de uno o dos (light) a cuatro o más (heavy). Ojo: aquí el light ya es bastante digital, a diferencia del light de las personas con cuenta."
    },
-   "aqui_cuenta": "Aquí cuenta cuántos servicios financieros digitales usa el negocio."
+   "aqui_cuenta": "Aquí cuenta cuántos servicios financieros digitales usa el negocio.",
+   "intro": {
+    "texto": "La EMICRON es la Encuesta de Micronegocios del DANE: entrevista a los dueños de negocios de hasta 9 personas. La base pública de 2025 tiene 53.624 negocios de las 24 ciudades principales y sus áreas metropolitanas, que representan a unos 2,4 millones de micronegocios. Aquí los grupos se arman por cuántos servicios financieros digitales usa el negocio.",
+    "trae": [
+     "Quién es el dueño: sexo y edad",
+     "Dónde funciona el negocio y en qué ciudad",
+     "Sector, años funcionando, RUT y Cámara de Comercio",
+     "Celular, computador, internet y para qué los usa",
+     "Cómo le pagan: efectivo, transferencias, tarjeta",
+     "Dónde ahorra, a quién le pide crédito y cuánto vende"
+    ]
+   }
   },
   "micro_cruce": {
    "titulo": "Micronegocios: los productos financieros de la casa del dueño y lo digital del negocio",
@@ -187,7 +209,16 @@
     "por_que_ese_orden": "Se ordena por los productos financieros de la casa del dueño, de menos a más vínculo con el sistema financiero: billetera, cuenta de banco, las dos, y por último un producto que exige más confianza del banco, un crédito o un CDT. El orden se cumple en las puntas: el heavy es el que usa más funciones digitales en su negocio, y tener crédito o CDT es la señal que más lo acompaña; en el medio, los dos grupos son iguales. Ojo: aquí el light puede incluir negocios que cobran solo en efectivo, porque lo que lo hace light es lo que hay en la casa del dueño, no lo que usa el negocio. Por qué pasa es una hipótesis: puede ser que quien tiene crédito lo maneje desde el celular y eso lo acerque a lo digital, o que quien ya es más digital consiga crédito más fácil."
    },
    "fuera": "Quedan por fuera unos 241.000 micronegocios (1 de cada 10) cuyo dueño no tiene ningún producto financiero en su casa.",
-   "aqui_cuenta": "Aquí cuenta lo que hay en la casa del dueño; lo digital del negocio es la prueba."
+   "aqui_cuenta": "Aquí cuenta lo que hay en la casa del dueño; lo digital del negocio es la prueba.",
+   "intro": {
+    "texto": "Esta pestaña une dos encuestas del DANE de 2025 que entrevistan a las mismas personas. Los dueños que responde la EMICRON salen de los hogares de la GEIH, la gran encuesta de empleo, así que comparten el mismo código de hogar y de persona; la EMICRON se hace al mes siguiente. Con ese código se cruzaron 48.771 de los 53.624 micronegocios (los de enero no, porque salen de la GEIH de diciembre de 2024).",
+    "trae": [
+     "De la GEIH: qué productos financieros hay en la casa del dueño (cuenta, billetera, tarjeta, créditos, CDT)",
+     "De la GEIH: a qué se dedica el negocio, con la clasificación CIIU del DANE",
+     "De la EMICRON: todo lo del negocio, incluido qué tan digital es",
+     "Los grupos se arman con los productos de la casa; lo digital del negocio es la prueba"
+    ]
+   }
   }
  },
  "segmentos": {
