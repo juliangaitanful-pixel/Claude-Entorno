@@ -1,0 +1,32 @@
+name: Robot Quimbaya (Territorio Panaca)
+
+# Corre solo cuando se sube algo a esta rama, para no tocar main.
+on:
+  push:
+    branches: [datos-quimbaya]
+    paths:
+      - "investigacion/territorio-panaca/scripts/**"
+      - ".github/workflows/robot-quimbaya.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.49.1 && playwright install --with-deps chromium
+      - run: python investigacion/territorio-panaca/scripts/robot_quimbaya.py
+      - name: Guardar resultados en la rama
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add investigacion/territorio-panaca/datos
+          git commit -m "Documentos de Quimbaya y registro (automático)" || echo "Sin cambios"
+          git push
