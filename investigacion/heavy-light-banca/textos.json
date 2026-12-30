@@ -4,7 +4,7 @@
   "bajada": "Con encuestas públicas se puede ordenar a personas y negocios desde quien usa poco los servicios financieros (light) hasta quien los usa para casi todo (heavy). Hay tres miradas: personas con cuenta en el banco, micronegocios según qué tan digital es el negocio, y esos mismos micronegocios con lo que hay en la casa del dueño. Cada una mira algo distinto, por eso se muestran por separado.",
   "como_leer": "Elija una pestaña. La barra va del grupo más light (izquierda) al más heavy (derecha), y el ancho de cada tramo dice qué tan grande es el grupo. Quien no usa nada aparece aparte, en gris. Haga clic en un tramo para ver quién es: primero una descripción en pocas frases, luego en qué se diferencia de los demás y al final el detalle por temas. Las descripciones son nuestra lectura de las cifras de cada encuesta. Al pasar el cursor por una barra, se indica cuántos son y qué parte es del total de la barra (todos los que entran en esa pestaña, no solo el grupo). Los números son estimaciones: la encuesta entrevista a una muestra y se expande al total.",
   "que_es_light_heavy": "Light es quien usa poco los servicios financieros: los tiene, pero casi no los aprovecha. Heavy es quien los usa para casi todo en su día a día. Quien no tiene nada queda por fuera de la barra y se muestra aparte, en gris.",
-  "como_leer_distingue": "Cada fila compara a este grupo con el promedio de todos los de la barra. El punto es este grupo y la raya es el promedio: a la derecha de la raya, el grupo lo tiene o lo hace más que el promedio; a la izquierda, menos. Las cifras se escriben así: 95 de cada 100 o más es «casi todos»; entre 10 y 94 de cada 100 se redondea a «N de cada 10», salvo cuando se comparan dos cifras y una de ellas es menor de 10 de cada 100: ahí las dos se escriben «de cada 100» para que se puedan comparar; entre 1 y 9 se dice «N de cada 100»; menos de 1 es «casi nadie». Si el grupo y el promedio se escriben igual, decimos «parecido». «Mucho más» quiere decir el doble o más que el promedio; «mucho menos», la mitad o menos.",
+  "como_leer_distingue": "Cada fila compara a este grupo con el promedio de todos los de la barra. El punto es este grupo y la raya es el promedio: a la derecha de la raya, el grupo lo tiene o lo hace más que el promedio; a la izquierda, menos. Las cifras son porcentajes, con un decimal. Si el grupo y el promedio se escriben casi igual, decimos «parecido». «Mucho más» quiere decir el doble o más que el promedio; «mucho menos», la mitad o menos.",
   "glosario": {
    "Mediana": "El valor del medio: la mitad está por encima y la mitad por debajo. Aquí lo llamamos «lo típico».",
    "Régimen contributivo (salud)": "La salud que se paga con aportes propios o del empleador, a diferencia de la subsidiada por el Estado.",
@@ -20,7 +20,7 @@
    "Estudios superiores (terciaria)": "Técnica, tecnológica o universitaria.",
    "Fuerza laboral": "Quien trabaja o está buscando trabajo.",
    "Gota a gota": "Préstamo informal que se paga a diario, por fuera de los bancos.",
-   "Hogares de ingresos bajos, medios y altos": "Bajos: los 4 de cada 10 hogares más pobres del país; medios: los 4 siguientes; altos: los 2 de cada 10 más ricos.",
+   "Hogares de ingresos bajos, medios y altos": "Bajos: el 40 % de hogares más pobres del país; medios: los 4 siguientes; altos: el 20 % más rico.",
    "Usa aplicaciones": "El negocio usa aplicaciones por internet. La encuesta no dice cuáles: pueden ser de mensajería, pagos, ventas u otras."
   },
   "pie_fuentes": "Fuentes: Banco Mundial, Global Findex 2025 (https://microdata.worldbank.org/catalog/7885); DANE, Encuesta de Micronegocios EMICRON 2025 (https://microdatos.dane.gov.co/index.php/catalog/914); DANE, Gran Encuesta Integrada de Hogares GEIH 2025, para el cruce con la EMICRON (https://microdatos.dane.gov.co/index.php/catalog/853). Cálculos propios con los microdatos."
@@ -29,9 +29,9 @@
   "titulo": "Tres miradas: se ven lado a lado, no se suman",
   "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. «Productos y uso digital» mira esos mismos micronegocios, con los mismos grupos, y les suma lo que hay en la casa del dueño según la GEIH. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre miradas. En las tres, la barra solo incluye a quien usa o tiene algo: el light es quien usa poco, no quien no usa nada.",
   "por_fuente": {
-   "findex": "4 de cada 10 adultos tienen cuenta en el banco y entran en la barra; los otros 6 de cada 10 quedan por fuera. La barra reparte solo a quienes tienen cuenta: el light son unos 8,2 millones (51 de cada 100 de quienes tienen cuenta) y el heavy, unos 3,6 millones (23 de cada 100 de quienes tienen cuenta).",
-   "emicron": "De 2,4 millones de micronegocios, 1,8 millones usan algo digital y entran en la barra; unos 622.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,4 millones (80 de cada 100) y el heavy, unos 69.000 (4 de cada 100).",
-   "micro_cruce": "De 2,4 millones de micronegocios, unos 1,8 millones usan algún servicio financiero digital y entran en la barra; unos 614.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,5 millones (80 de cada 100) y el heavy, unos 68.000 (4 de cada 100)."
+   "findex": "38,6 % de los adultos tienen cuenta en el banco y entran en la barra; el otro 61,4 % quedan por fuera. La barra reparte solo a quienes tienen cuenta: el light son unos 8,2 millones (51,1 % de quienes tienen cuenta) y el heavy, unos 3,6 millones (22,7 % de quienes tienen cuenta).",
+   "emicron": "De 2,4 millones de micronegocios, 1,8 millones usan algo digital y entran en la barra; unos 622.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,4 millones (79,7 %) y el heavy, unos 69.000 (3,8 %).",
+   "micro_cruce": "De 2,4 millones de micronegocios, unos 1,8 millones usan algún servicio financiero digital y entran en la barra; unos 614.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,5 millones (79,8 %) y el heavy, unos 68.000 (3,7 %)."
   },
   "calidad": {
    "filas": [
@@ -48,7 +48,7 @@
      "Cuánto usa cada persona su cuenta: cada cuánto mueve plata y qué hace desde el celular.",
      "2025, todo el país, campo y ciudad",
      "Sí: si saca o envía plata cada semana. Es la única de las tres.",
-     "Adultos de todo el país, de campo y ciudad, pero solo los que tienen cuenta en el banco (4 de cada 10).",
+     "Adultos de todo el país, de campo y ciudad, pero solo los que tienen cuenta en el banco (38,6 %).",
      "Media (194 entrevistas en el light y 75 en el heavy)",
      "Quién es la persona que usa a fondo su cuenta y quién la tiene quieta: edad, ingresos, qué hace con su plata.",
      "Cifras finas o grupos pequeños (el más chico tiene 37 entrevistas). Quien solo tiene Nequi o Daviplata, sin cuenta de banco, queda fuera."
@@ -106,7 +106,7 @@
    "titulo": "Global Findex 2025: quién usa su cuenta, y cada cuánto",
    "pregunta_que_responde": "Entre los adultos que tienen cuenta en una entidad financiera, ¿quién la mueve cada semana, quién la usa para varias cosas desde el celular o con tarjeta, y cómo es cada grupo?",
    "que_es": "Encuesta del Banco Mundial sobre cómo los adultos ahorran, se endeudan, pagan y enfrentan emergencias. En Colombia son 1.000 entrevistas a personas de 15 años o más. Microdatos: https://microdata.worldbank.org/catalog/7885",
-   "a_quien_mide": "A los adultos con cuenta en una entidad financiera: 4 de cada 10 adultos, unos 16 millones de personas (366 entrevistas). Los otros 6 de cada 10, unos 25,5 millones, no tienen esa cuenta y no responden las preguntas de frecuencia, así que no entran en la barra.",
+   "a_quien_mide": "A los adultos con cuenta en una entidad financiera: 38,6 % de los adultos, unos 16 millones de personas (366 entrevistas). El otro 61,4 %, unos 25,5 millones, no tienen esa cuenta y no responden las preguntas de frecuencia, así que no entran en la barra.",
    "como_se_ordena": "Con dos ejes. Frecuencia: si saca o envía plata de su cuenta cada semana o no. Amplitud: cuántas de seis funciones digitales usa (consultar el saldo, pagar facturas, comprar en línea, pagar en tienda con celular o tarjeta, pedir un crédito por el celular, enviar o recibir remesas digitales); amplia es tres o más. Light: ni semanal ni amplia. Frecuente de rutina: semanal pero no amplia. Ocasional resolutivo: amplia pero no semanal. Heavy: semanal y amplia. Es la única de las tres encuestas que mide uso y frecuencia de la persona.",
    "limites": [
     "Muestra pequeña: 37 entrevistas en Frecuente de rutina, 60 en Ocasional resolutivo y 75 en Heavy. Las cifras de esos grupos son aproximadas y las diferencias de pocos puntos no son concluyentes.",
@@ -115,14 +115,14 @@
     "La zona rural es la que define el Findex, que no coincide con la del DANE.",
     "El número de personas se calcula con la población de 15 años o más que trae la base (2023, Indicadores del Desarrollo Mundial), no con la de 2025."
    ],
-   "titular_hallazgo": "9 de cada 100 adultos del país son heavy: usan su cuenta cada semana y hacen de todo desde el celular. Son unos 3,6 millones de personas.",
+   "titular_hallazgo": "8,8 % de los adultos del país son heavy: usan su cuenta cada semana y hacen de todo desde el celular. Son unos 3,6 millones de personas.",
    "descripcion": {
     "que_es": "El Global Findex es la encuesta del Banco Mundial sobre cómo la gente de muchos países ahorra, pide prestado, hace pagos y enfrenta emergencias. En la versión 2025 se entrevistó en Colombia a 1.000 personas de 15 años o más, con una muestra pensada para representar a todos los adultos del país. Los microdatos son públicos: https://microdata.worldbank.org/catalog/7885",
     "que_mide": "Mide lo que cada persona dice que hace con su plata: si tiene cuenta en una entidad financiera o billetera, cada cuánto saca o envía plata, qué hace desde el celular o con tarjeta, dónde ahorra, a quién le pide prestado y qué tanto aguantaría una emergencia. Es la única de las tres encuestas que mide cada cuánto usa la persona sus servicios financieros.",
-    "como_lo_mide": "Los segmentos salen de dos preguntas. La primera: si saca o envía plata de su cuenta cada semana o con menos frecuencia. La segunda: cuántas de estas seis cosas hace: consultar el saldo por celular o internet, pagar facturas por celular o computador, comprar en línea, pagar en una tienda con el celular o con tarjeta, pedir un crédito por el celular y enviar o recibir remesas digitales (tres o más cuenta como uso amplio). La pregunta de frecuencia solo se le hizo a quien tiene cuenta en una entidad financiera: 366 entrevistas, que representan a unos 16 millones de adultos (4 de cada 10).",
+    "como_lo_mide": "Los segmentos salen de dos preguntas. La primera: si saca o envía plata de su cuenta cada semana o con menos frecuencia. La segunda: cuántas de estas seis cosas hace: consultar el saldo por celular o internet, pagar facturas por celular o computador, comprar en línea, pagar en una tienda con el celular o con tarjeta, pedir un crédito por el celular y enviar o recibir remesas digitales (tres o más cuenta como uso amplio). La pregunta de frecuencia solo se le hizo a quien tiene cuenta en una entidad financiera: 366 entrevistas, que representan a unos 16 millones de adultos (38,6 %).",
     "por_que_confiar": "Es la referencia internacional sobre inclusión financiera: usa las mismas preguntas en todos los países y su muestra representa a los adultos de Colombia. Su límite es el tamaño: los segmentos tienen entre 37 y 194 entrevistas, así que sus cifras son aproximadas y las diferencias de pocos puntos no son concluyentes. Además, es lo que la persona declara, no un registro de su app, y no pregunta cada cuánto usa billeteras como Nequi o Daviplata."
    },
-   "fuera": "Quedan por fuera unos 25,5 millones de adultos (6 de cada 10) que no tienen cuenta en una entidad financiera: la encuesta no les pregunta cada cuánto la usan.",
+   "fuera": "Quedan por fuera unos 25,5 millones de adultos (61,4 % de los adultos) que no tienen cuenta en una entidad financiera: la encuesta no les pregunta cada cuánto la usan.",
    "nombre_corto": "Personas con cuenta",
    "en_una_frase": {
     "light": "Tiene cuenta en el banco pero casi no la usa: no mueve plata cada semana y hace poco o nada desde el celular.",
@@ -146,22 +146,22 @@
    "titulo": "EMICRON 2025: los micronegocios urbanos y sus usos financieros digitales",
    "pregunta_que_responde": "¿En qué se diferencian los micronegocios que usan uno o dos servicios financieros digitales de los que usan cuatro o más?",
    "que_es": "Encuesta de Micronegocios del DANE, 2025: negocios de hasta 9 personas ocupadas y sus dueños. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/914",
-   "a_quien_mide": "A 2,4 millones de micronegocios de las 24 ciudades principales y sus áreas metropolitanas. La barra incluye a los 1,8 millones (7 de cada 10; 33.042 encuestas) que tienen al menos un uso financiero digital. Describe el negocio y a su dueño(a).",
+   "a_quien_mide": "A 2,4 millones de micronegocios de las 24 ciudades principales y sus áreas metropolitanas. La barra incluye a los 1,8 millones (74,5 % de todos; 33.042 encuestas) que tienen al menos un uso financiero digital. Describe el negocio y a su dueño(a).",
    "como_se_ordena": "Solo entran los negocios con al menos uno de seis usos financieros digitales: acepta transferencias o pagos por internet, acepta tarjeta débito o crédito, usa banca por internet, ahorró en una entidad financiera, pidió crédito a un banco o cooperativa y vende por internet. El light es Digital básico (uno o dos usos), en medio está Digital intermedio (tres) y el heavy es Digital amplio (cuatro o más). Los que no tienen ninguno, solo efectivo, quedan por fuera.",
    "limites": [
     "Cuenta usos del negocio, no frecuencia ni montos: aceptar transferencias no dice qué parte de las ventas entra así.",
     "Solo ciudades: no hay micronegocios rurales.",
     "La base pública no trae el nivel educativo del dueño(a).",
-    "Digital básico reúne a 8 de cada 10 negocios digitales, por eso su perfil se parece mucho al promedio y sus rasgos distintivos pesan poco."
+    "Digital básico reúne a 79,7 % de los negocios digitales, por eso su perfil se parece mucho al promedio y sus rasgos distintivos pesan poco."
    ],
-   "titular_hallazgo": "La mayoría de los micronegocios digitales se queda en lo básico, recibir transferencias; apenas 4 de cada 100 usan casi todo.",
+   "titular_hallazgo": "La mayoría de los micronegocios digitales se queda en lo básico, recibir transferencias; apenas 3,8 % usan casi todo.",
    "descripcion": {
     "que_es": "La Encuesta de Micronegocios (EMICRON) es la encuesta del DANE sobre los negocios de hasta 9 personas ocupadas: tiendas, talleres, peluquerías, vendedores en la calle, transportadores y oficios similares. La versión 2025 cubre las 24 ciudades principales y sus áreas metropolitanas, con 53.624 encuestas que, con los factores de expansión, representan a 2,4 millones de micronegocios. Microdatos: https://microdatos.dane.gov.co/index.php/catalog/914",
     "que_mide": "Mide cómo funciona el negocio: dónde opera, en qué sector, cuánto vende y cuánto le deja, si está registrado, si usa celular, computador e internet, cómo le pagan los clientes y si ahorró o pidió prestado para el negocio. Del dueño(a) trae sexo y edad.",
     "como_lo_mide": "Se cuentan seis usos financieros digitales del negocio: aceptar transferencias o pagos por internet, aceptar tarjeta débito o crédito, usar banca por internet, haber ahorrado en una entidad financiera, haber pedido crédito a un banco o cooperativa y vender por internet. Los que no tienen ninguno (solo efectivo) quedan por fuera. Los demás van de light a heavy: Digital básico (uno o dos usos), Digital intermedio (tres) y Digital amplio (cuatro o más).",
     "por_que_confiar": "Es la fuente oficial sobre micronegocios y tiene una muestra muy grande: hasta el segmento más pequeño, Digital amplio, tiene 1.154 encuestas. Sus límites: solo cubre ciudades, no el campo; dice si el negocio usa cada canal, no cuánto ni cada cuánto; y la base pública no trae el nivel educativo del dueño(a)."
    },
-   "fuera": "Quedan por fuera unos 622.000 micronegocios (3 de cada 10) que no tienen ninguno de los seis usos financieros digitales: cobran solo en efectivo, no usan banca por internet y no ahorran ni se endeudan con un banco.",
+   "fuera": "Quedan por fuera unos 622.000 micronegocios (25,5 % de todos) que no tienen ninguno de los seis usos financieros digitales: cobran solo en efectivo, no usan banca por internet y no ahorran ni se endeudan con un banco.",
    "nombre_corto": "Negocios digitales",
    "en_una_frase": {
     "light": "Recibe pagos por transferencia y revisa su plata en la banca por internet, pero no recibe tarjeta ni ahorra o pide préstamos en el banco.",
@@ -186,9 +186,9 @@
    "nombre_corto": "Productos y uso digital",
    "pregunta_que_responde": "¿Los micronegocios más digitales tienen dueños con más productos financieros en su casa?",
    "que_es": "Los mismos grupos de «Negocios digitales» (la EMICRON, https://microdatos.dane.gov.co/index.php/catalog/914), a los que se les suma lo que dice la GEIH, la encuesta de empleo del DANE (https://microdatos.dane.gov.co/index.php/catalog/853), sobre el hogar y el dueño: qué productos financieros usa alguien de su casa.",
-   "a_quien_mide": "A los micronegocios (hasta 9 personas) de las 24 ciudades principales y sus áreas metropolitanas cuyo dueño se encontró en las dos encuestas. La barra incluye a unos 1,8 millones, 3 de cada 4, que usan algún servicio financiero digital en el negocio (30.166 encuestas).",
+   "a_quien_mide": "A los micronegocios (hasta 9 personas) de las 24 ciudades principales y sus áreas metropolitanas cuyo dueño se encontró en las dos encuestas. La barra incluye a unos 1,8 millones, 74,8 % de todos, que usan algún servicio financiero digital en el negocio (30.166 encuestas).",
    "como_se_ordena": "Por lo que hace el negocio, igual que en Negocios digitales. Light: Digital básico (1 o 2 de los 6 usos financieros digitales). En el medio: Digital intermedio (3 usos). Heavy: Digital amplio (4 o más usos). Lo que hay en la casa del dueño no define los grupos: es la capa que se suma para ver si el negocio más digital también tiene un hogar con más productos.",
-   "titular_hallazgo": "Con algún crédito o tarjeta de crédito en la casa del dueño: 2 de cada 10 en el Digital básico, 4 de cada 10 en el intermedio y 5 de cada 10 en el Digital amplio. Con solo billetera: 2 de cada 10 en el básico y 8 de cada 100 en el amplio.",
+   "titular_hallazgo": "Con algún crédito o tarjeta de crédito en la casa del dueño: 20,2 % en el Digital básico, 35,6 % en el intermedio y 46,1 % en el Digital amplio. Con solo billetera: 23,6 % en el básico y 8,0 % en el amplio.",
    "limites": [
     "Los productos son de la casa del dueño, no necesariamente del negocio: la pregunta de la GEIH es «¿cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?». No separa las cuentas del hogar de las del negocio.",
     "Muestra que más productos en la casa y más uso digital en el negocio van juntos, no que uno cause el otro.",
@@ -204,10 +204,10 @@
    },
    "en_una_frase": {
     "light": "Un micronegocio que solo recibe transferencias y usa la banca por internet; en su casa hay en promedio entre 1 y 2 productos, sobre todo cuenta de ahorros y billetera.",
-    "heavy": "Un micronegocio formal que usa casi todo lo digital; en su casa hay más productos que en cualquier otro grupo: la mitad tiene algún crédito o tarjeta de crédito.",
-    "por_que_ese_orden": "Se ordena por lo que hace el negocio, de menos a más usos financieros digitales. El orden se cumple en la casa: de light a heavy sube el promedio de productos (de 1,6 a 2,2 de 8) y sube el crédito (de 2 a 5 de cada 10), mientras baja tener solo billetera (de 2 de cada 10 a 8 de cada 100). Por qué pasa es una hipótesis: quien tiene más productos tiene más razones para usar lo digital en su negocio, o quien ya usa más lo digital consigue más productos."
+    "heavy": "Un micronegocio formal que usa casi todo lo digital; en su casa hay más productos que en cualquier otro grupo: 46,1 % tiene algún crédito o tarjeta de crédito.",
+    "por_que_ese_orden": "Se ordena por lo que hace el negocio, de menos a más usos financieros digitales. El orden se cumple en la casa: de light a heavy sube el promedio de productos (de 1,6 a 2,2 de 8) y sube el crédito (de 20,2 % a 46,1 %), mientras baja tener solo billetera (de 23,6 % a 8,0 %). Por qué pasa es una hipótesis: quien tiene más productos tiene más razones para usar lo digital en su negocio, o quien ya usa más lo digital consigue más productos."
    },
-   "fuera": "Quedan por fuera unos 614.000 micronegocios (1 de cada 4) que no usan ningún servicio financiero digital: solo efectivo.",
+   "fuera": "Quedan por fuera unos 614.000 micronegocios (25,2 % de todos) que no usan ningún servicio financiero digital: solo efectivo.",
    "aqui_cuenta": "Aquí cuenta lo que hace el negocio; lo que hay en la casa del dueño es la capa que se suma.",
    "intro": {
     "texto": "Esta pestaña parte de los mismos grupos de «Negocios digitales» y les suma la GEIH, la gran encuesta de empleo del DANE. Los dueños que responde la EMICRON salen de los hogares de la GEIH, así que comparten el mismo código de hogar y de persona; la EMICRON se hace al mes siguiente. Con ese código se cruzaron 48.771 de los 53.624 micronegocios (los de enero no, porque salen de la GEIH de diciembre de 2024).",
@@ -225,17 +225,17 @@
    "Light": {
     "retrato": "Son unos 8,2 millones de personas que tienen cuenta en el banco pero casi no la usan: no mueven plata cada semana y, como mucho, revisan el saldo de vez en cuando. Viven más en el campo que el resto y a más de ellos les costaría conseguir plata en una emergencia. A diferencia de los demás, casi no ahorran, ni en el banco ni en billetera, y casi nunca pagan con el celular en la tienda.",
     "claves": [],
-    "dato_destacado": "A diferencia de los demás, a casi nadie le consignan plata cada semana: 4 de cada 100, frente a 17 de cada 100 en el Global Findex.",
+    "dato_destacado": "A diferencia de los demás, a 0,0 % le consignan plata cada semana: 3,5 %, frente a 16,5 % en el Global Findex.",
     "resumen_categorias": {
-     "quien": "6 de cada 10 son hombres y, como en el promedio, la mayoría estudió hasta el bachillerato (7 de cada 10). Más que el resto, estudiaron primaria o menos (2 de cada 10).",
-     "donde": "4 de cada 10 viven en el campo; en el promedio, 3 de cada 10.",
-     "vida": "7 de cada 10 trabajan o buscan trabajo, menos que el promedio (8 de cada 10). 4 de cada 10 recibieron un sueldo en el último año.",
-     "conexion": "8 de cada 10 tienen celular inteligente y lo usan sobre todo para redes sociales; 5 de cada 10 leen noticias por internet.",
-     "productos": "6 de cada 10 tienen tarjeta débito, pero solo 4 de cada 10 tienen billetera y 2 de cada 10, tarjeta de crédito.",
-     "plata": "No mueve plata cada semana (así se define el grupo). Lo que más hace desde el celular es revisar el saldo, y lo hacen 3 de cada 10.",
-     "ahorro": "Ahorra poco: 1 de cada 10 ahorraron en billetera y 1 de cada 10 en el banco. Cuando pide prestado, acude más a familia o amigos (19 de cada 100) que al banco (9 de cada 100).",
-     "golpe": "Como la mayoría, en una emergencia acudiría a familia o amigos (4 de cada 10); pero a 4 de cada 10 les sería muy difícil conseguir la plata, más que en el promedio. Le preocupa la vejez más que al resto.",
-     "confianza": "6 de cada 10 protegen el celular con clave, menos que el promedio (7 de cada 10); 2 de cada 10 han recibido intentos de estafa."
+     "quien": "55,6 % son hombres y, como en el promedio, la mayoría estudió hasta el bachillerato (71,2 %). Más que el resto, estudiaron primaria o menos (19,7 %).",
+     "donde": "41,2 % viven en el campo; en el promedio, 34,0 %.",
+     "vida": "67,9 % trabajan o buscan trabajo, menos que el promedio (78,7 %). 39,5 % recibieron un sueldo en el último año.",
+     "conexion": "75,3 % tienen celular inteligente y lo usan sobre todo para redes sociales; 46,3 % leen noticias por internet.",
+     "productos": "59,4 % tienen tarjeta débito, pero solo 36,8 % tienen billetera y 16,5 %, tarjeta de crédito.",
+     "plata": "No mueve plata cada semana (así se define el grupo). Lo que más hace desde el celular es revisar el saldo, y lo hacen 30,3 %.",
+     "ahorro": "Ahorra poco: 12,1 % ahorraron en billetera y 12,1 % en el banco. Cuando pide prestado, acude más a familia o amigos (18,6 %) que al banco (9,4 %).",
+     "golpe": "Como la mayoría, en una emergencia acudiría a familia o amigos (42,7 %); pero a 35,1 % les sería muy difícil conseguir la plata, más que en el promedio. Le preocupa la vejez más que al resto.",
+     "confianza": "60,5 % protegen el celular con clave, menos que el promedio (70,8 %); 24,0 % han recibido intentos de estafa."
     },
     "apodo": "La cuenta quieta",
     "explica_distingue": "Se destaca porque vive más en el campo, porque a más personas les costaría conseguir plata en una emergencia, porque más estudiaron primaria o menos y porque le preocupa más la vejez.",
@@ -248,17 +248,17 @@
    "Frecuente de rutina": {
     "retrato": "Son unos 1,6 millones de personas que mueven su cuenta cada semana, pero para poco más que sacar, mandar o recibir plata: hacen pocas cosas desde el celular. Es el grupo más joven (la edad típica es 28 años), vive menos en el campo que el resto y tiene tarjeta débito más que el promedio.",
     "claves": [],
-    "dato_destacado": "En una emergencia, más que el resto sacaría la plata trabajando: 3 de cada 10, frente a 2 de cada 10 en el Global Findex.",
+    "dato_destacado": "En una emergencia, más que el resto sacaría la plata trabajando: 28,6 %, frente a 22,5 % en el Global Findex.",
     "resumen_categorias": {
-     "quien": "7 de cada 10 son hombres y es el grupo más joven: 4 de cada 10 tienen entre 15 y 24 años. La mayoría estudió hasta el bachillerato (8 de cada 10).",
-     "donde": "Vive sobre todo en ciudad: 2 de cada 10 están en el campo; en el promedio, 3 de cada 10.",
-     "vida": "9 de cada 10 trabajan o buscan trabajo y 5 de cada 10 recibieron un sueldo en el último año.",
-     "conexion": "90 de cada 100 tienen celular inteligente y 83 de cada 100 se conectan a diario, pero muy pocos hacen trámites del gobierno por internet (2 de cada 100, frente a 20 de cada 100 en el Global Findex).",
-     "productos": "8 de cada 10 tienen tarjeta débito y 6 de cada 10 billetera; solo 1 de cada 10 tienen tarjeta de crédito.",
-     "plata": "Saca o manda plata cada semana (así se define el grupo) y a 3 de cada 10 les consignan cada semana. Fuera de eso usa poco el celular para su plata: lo más común es revisar el saldo, y lo hacen 4 de cada 10.",
-     "ahorro": "4 de cada 10 ahorraron en el banco y 3 de cada 10 en billetera. Pide poco prestado, ni al banco ni a conocidos.",
-     "golpe": "En una emergencia, más que el resto la sacaría trabajando (3 de cada 10); acude menos a familia o amigos. Le preocupa la salud más que al promedio.",
-     "confianza": "7 de cada 10 protegen el celular con clave y 2 de cada 10 han recibido intentos de estafa."
+     "quien": "66,3 % son hombres y es el grupo más joven: 42,3 % tienen entre 15 y 24 años. La mayoría estudió hasta el bachillerato (76,7 %).",
+     "donde": "Vive sobre todo en ciudad: 17,6 % están en el campo; en el promedio, 33,7 %.",
+     "vida": "90,8 % trabajan o buscan trabajo y 50,7 % recibieron un sueldo en el último año.",
+     "conexion": "90,3 % tienen celular inteligente y 83,3 % se conectan a diario, pero muy pocos hacen trámites del gobierno por internet (2,2 %, frente a 20,2 % en el Global Findex).",
+     "productos": "79,3 % tienen tarjeta débito y 60,0 % billetera; solo 9,7 % tienen tarjeta de crédito.",
+     "plata": "Saca o manda plata cada semana (así se define el grupo) y a 31,4 % les consignan cada semana. Fuera de eso usa poco el celular para su plata: lo más común es revisar el saldo, y lo hacen 39,8 %.",
+     "ahorro": "36,3 % ahorraron en el banco y 25,6 % en billetera. Pide poco prestado, ni al banco ni a conocidos.",
+     "golpe": "En una emergencia, más que el resto la sacaría trabajando (28,6 %); acude menos a familia o amigos. Le preocupa la salud más que al promedio.",
+     "confianza": "66,5 % protegen el celular con clave y 20,5 % han recibido intentos de estafa."
     },
     "apodo": "Mueve la cuenta, pero casi solo para sacar plata",
     "explica_distingue": "Se destaca por ser más joven, porque le consignan más cada semana, porque trabaja o busca trabajo y tiene tarjeta débito más que el resto, y porque le preocupa más la salud.",
@@ -271,17 +271,17 @@
    "Ocasional resolutivo": {
     "retrato": "Son unos 2,6 millones de personas que hacen casi todo desde el celular (pagan recibos, revisan el saldo, pagan en la tienda, compran por internet), pero no mueven plata de su cuenta todas las semanas. Son adultos jóvenes (la edad típica es 32 años) y, más que el resto, asalariados: reciben sueldo y se lo pagan en una cuenta. Usan internet para resolver cosas prácticas, como buscar trabajo o hacer trámites, más que los demás.",
     "claves": [],
-    "dato_destacado": "Es el que más pide prestado a billeteras: 15 de cada 100, frente a 6 de cada 100 en el Global Findex (más del doble).",
+    "dato_destacado": "Es el que más pide prestado a billeteras: 15,0 %, frente a 5,7 % en el Global Findex (más del doble).",
     "resumen_categorias": {
-     "quien": "6 de cada 10 son hombres, en su mayoría de 25 a 54 años; muy pocos pasan de 55 (7 de cada 100). 8 de cada 10 estudiaron hasta el bachillerato.",
-     "donde": "3 de cada 10 viven en el campo, parecido al promedio.",
-     "vida": "Es el grupo más asalariado: 7 de cada 10 recibieron un sueldo en el último año y a 6 de cada 10 se lo consignan en una cuenta.",
-     "conexion": "9 de cada 10 se conectan a diario. Es el que más busca trabajo por internet (4 de cada 10) y de los que más hacen trámites del gobierno en línea (4 de cada 10).",
-     "productos": "9 de cada 10 tienen billetera y 7 de cada 10 tarjeta débito; es el grupo que más paga un seguro (2 de cada 10).",
-     "plata": "No mueve plata cada semana, pero usa casi todo desde el celular: 9 de cada 10 pagan recibos y revisan el saldo, y 8 de cada 10 compran por internet.",
-     "ahorro": "6 de cada 10 ahorraron en billetera y 5 de cada 10 en el banco. Es el que más pide prestado a billeteras (2 de cada 10).",
-     "golpe": "2 de cada 10 aguantarían menos de dos semanas sin su ingreso, más que en cualquier otro grupo; en una emergencia, 2 de cada 10 pedirían un préstamo.",
-     "confianza": "9 de cada 10 protegen el celular con clave, pero 4 de cada 10 han recibido intentos de estafa, más que el promedio."
+     "quien": "64,4 % son hombres, en su mayoría de 25 a 54 años; muy pocos pasan de 55 (6,5 %). 83,9 % estudiaron hasta el bachillerato.",
+     "donde": "31,4 % viven en el campo, parecido al promedio.",
+     "vida": "Es el grupo más asalariado: 69,9 % recibieron un sueldo en el último año y a 62,4 % se lo consignan en una cuenta.",
+     "conexion": "90,6 % se conectan a diario. Es el que más busca trabajo por internet (38,0 %) y de los que más hacen trámites del gobierno en línea (38,0 %).",
+     "productos": "86,8 % tienen billetera y 71,3 % tarjeta débito; es el grupo que más paga un seguro (19,4 %).",
+     "plata": "No mueve plata cada semana, pero usa casi todo desde el celular: 90,3 % pagan recibos y revisan el saldo, y 75,0 % compran por internet.",
+     "ahorro": "62,5 % ahorraron en billetera y 50,5 % en el banco. Es el que más pide prestado a billeteras (15,0 %).",
+     "golpe": "20,4 % aguantarían menos de dos semanas sin su ingreso, más que en cualquier otro grupo; en una emergencia, 18,4 % pedirían un préstamo.",
+     "confianza": "90,1 % protegen el celular con clave, pero 36,1 % han recibido intentos de estafa, más que el promedio."
     },
     "apodo": "Paga y compra con el celular, pero no cada semana",
     "explica_distingue": "Se destaca por tener y ahorrar más en billetera, por ser más asalariado (le pagan el sueldo en una cuenta) y, sobre todo, por buscar trabajo por internet mucho más que el resto.",
@@ -294,17 +294,17 @@
    "Heavy": {
     "retrato": "Son unos 3,6 millones de personas que mueven su cuenta todas las semanas y la usan para casi todo: pagan en la tienda con el celular o la tarjeta, pagan recibos, compran por internet y ahorran, en billetera y en el banco. Son más hombres que en el resto, viven menos en el campo, en hogares de más ingresos, y tienen más estudios técnicos o universitarios. A diferencia de los demás, a muy pocos les costaría conseguir plata en una emergencia.",
     "claves": [],
-    "dato_destacado": "Es el que más gana plata por internet: 18 de cada 100, frente a 9 de cada 100 en el Global Findex (el doble).",
+    "dato_destacado": "Es el que más gana plata por internet: 17,9 %, frente a 9,2 % en el Global Findex (el doble).",
     "resumen_categorias": {
-     "quien": "7 de cada 10 son hombres, en su mayoría de 25 a 54 años. Tienen más estudios técnicos o universitarios que el resto (3 de cada 10) y 5 de cada 10 viven en hogares de ingresos altos.",
-     "donde": "Vive sobre todo en ciudad: 2 de cada 10 están en el campo; en el promedio, 3 de cada 10.",
-     "vida": "9 de cada 10 trabajan o buscan trabajo, y 1 de cada 10 trabajan para el gobierno, más que en cualquier otro grupo.",
-     "conexion": "Casi todos tienen celular inteligente y se conectan a diario. Es el que más gana plata por internet (2 de cada 10).",
-     "productos": "9 de cada 10 tienen billetera, 8 de cada 10 tarjeta débito y 4 de cada 10 tarjeta de crédito, más que en cualquier otro grupo.",
-     "plata": "Mueve la cuenta cada semana y hace casi todo desde el celular: 9 de cada 10 pagan recibos y revisan el saldo, y 9 de cada 10 pagan en la tienda con el celular o la tarjeta.",
-     "ahorro": "7 de cada 10 ahorraron en billetera y otros tantos en el banco. 3 de cada 10 pidieron prestado al banco.",
-     "golpe": "Es el más resistente: solo a 1 de cada 10 les costaría mucho conseguir plata en una emergencia. Más que el resto, la sacaría trabajando (3 de cada 10).",
-     "confianza": "8 de cada 10 protegen el celular con clave; 4 de cada 10 han recibido intentos de estafa."
+     "quien": "67,0 % son hombres, en su mayoría de 25 a 54 años. Tienen más estudios técnicos o universitarios que el resto (28,5 %) y 46,1 % viven en hogares de ingresos altos.",
+     "donde": "Vive sobre todo en ciudad: 17,7 % están en el campo; en el promedio, 33,0 %.",
+     "vida": "91,7 % trabajan o buscan trabajo, y 12,2 % trabajan para el gobierno, más que en cualquier otro grupo.",
+     "conexion": "Casi todos tienen celular inteligente y se conectan a diario. Es el que más gana plata por internet (17,9 %).",
+     "productos": "92,3 % tienen billetera, 78,3 % tarjeta débito y 37,0 % tarjeta de crédito, más que en cualquier otro grupo.",
+     "plata": "Mueve la cuenta cada semana y hace casi todo desde el celular: 93,7 % pagan recibos y revisan el saldo, y 93,7 % pagan en la tienda con el celular o la tarjeta.",
+     "ahorro": "68,7 % ahorraron en billetera y otros tantos en el banco. 25,3 % pidieron prestado al banco.",
+     "golpe": "Es el más resistente: solo a 11,0 % les costaría mucho conseguir plata en una emergencia. Más que el resto, la sacaría trabajando (30,6 %).",
+     "confianza": "82,3 % protegen el celular con clave; 35,9 % han recibido intentos de estafa."
     },
     "apodo": "El que paga con el celular cada semana",
     "explica_distingue": "Se destaca porque ahorra más en billetera y mucho más en el banco, paga mucho más cada semana con el celular o la tarjeta en la tienda, le consignan mucho más y tiene más billetera.",
@@ -319,15 +319,15 @@
    "Digital básico": {
     "retrato": "Son unos 1,4 millones de micronegocios, la gran mayoría de los que usan algo digital. Este light ya es bastante digital: recibe pagos por transferencia y revisa su plata en la banca por internet; lo que no hace es recibir tarjeta, ahorrar en el banco ni pedir préstamos (así se define el grupo). Por lo demás se parece al promedio: como la mayoría de micronegocios, es de una sola persona, de servicios, y muchas veces trabaja sin local.",
     "claves": [],
-    "dato_destacado": "Lo único algo más común que en el resto: vender puerta a puerta, 3 de cada 10 frente a 2 de cada 10.",
+    "dato_destacado": "Lo único algo más común que en el resto: vender puerta a puerta, 26,3 % frente a 24,6 %.",
     "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Como la mayoría de micronegocios, muchos trabajan sin local: desde la casa, puerta a puerta (3 de cada 10, algo más que el promedio) o en un vehículo; 2 de cada 10 tienen local, tienda u oficina.",
-     "negocio": "9 de cada 10 trabajan solos y la mayoría en servicios. 3 de cada 10 tienen RUT y 1 de cada 10 están en Cámara de Comercio.",
-     "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 3 de cada 10 lo hicieron porque no tenían otra opción. La mayoría empezó con sus ahorros.",
-     "conexion": "9 de cada 10 usan celular inteligente en el negocio y 9 de cada 10 chat con clientes; 2 de cada 10 usan computador.",
-     "pago": "Casi todos reciben transferencias y efectivo; casi nadie recibe tarjeta.",
-     "ahorro": "Casi no ahorra ni pide préstamos en el banco (1 de cada 100 y 2 de cada 100). 9 de cada 100 guardan plata en la casa y 5 de cada 100 acudieron al gota a gota."
+     "quien": "63,2 % dueños son hombres; 46,6 % tienen entre 35 y 54 años.",
+     "donde": "Como la mayoría de micronegocios, muchos trabajan sin local: desde la casa, puerta a puerta (26,3 %, algo más que el promedio) o en un vehículo; 15,8 % tienen local, tienda u oficina.",
+     "negocio": "88,2 % trabajan solos y la mayoría en servicios. 31,4 % tienen RUT y 10,9 % están en Cámara de Comercio.",
+     "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 27,1 % lo hicieron porque no tenían otra opción. La mayoría empezó con sus ahorros.",
+     "conexion": "94,8 % usan celular inteligente en el negocio y 94,8 % chat con clientes; 15,0 % usan computador.",
+     "pago": "Casi todos reciben transferencias y efectivo; 0,1 % recibe tarjeta.",
+     "ahorro": "Casi no ahorra ni pide préstamos en el banco (1,2 % y 2,3 %). 9,3 % guardan plata en la casa y 4,5 % acudieron al gota a gota."
     },
     "apodo": "El negocio del chat y la transferencia",
     "explica_distingue": "No se destaca en nada: como reúne a la gran mayoría de los negocios digitales, se parece al promedio.",
@@ -340,15 +340,15 @@
    "Digital intermedio": {
     "retrato": "Son unos 298.000 micronegocios que, además de recibir transferencias y usar la banca por internet, ya ahorran en el banco o tienen un préstamo con él. Son negocios que se están formalizando: tienen más RUT y registro que el resto y usan más computador. Funcionan más que el resto en un local, tienda u oficina, y sus dueños los montaron más por oportunidad. Lo típico es que vendan unos 3,6 millones de pesos al mes.",
     "claves": [],
-    "dato_destacado": "Más que el resto, sus dueños empezaron con un préstamo del banco: 15 de cada 100, frente a 9 de cada 100 en la EMICRON (casi el doble).",
+    "dato_destacado": "Más que el resto, sus dueños empezaron con un préstamo del banco: 15,0 %, frente a 8,5 % en la EMICRON (casi el doble).",
     "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Funciona en la casa (3 de cada 10) o en un local, tienda u oficina (3 de cada 10); 3 de cada 10 pagan arriendo por el sitio.",
-     "negocio": "Se está formalizando: 7 de cada 10 tienen RUT y 3 de cada 10 están en Cámara de Comercio. Tiene algún ayudante más a menudo que el promedio.",
-     "origen": "5 de cada 10 lo montaron porque vieron una oportunidad; solo 1 de cada 10 por necesidad. 2 de cada 10 empezaron con un préstamo del banco.",
-     "conexion": "Casi todos usan internet; 5 de cada 10 usan computador y 4 de cada 10 tienen redes sociales del negocio.",
-     "pago": "Casi todos reciben transferencias; 9 de cada 100 reciben tarjeta.",
-     "ahorro": "5 de cada 10 ahorraron en el banco y 3 de cada 10 pidieron un préstamo al banco o a una cooperativa."
+     "quien": "60,7 % dueños son hombres; 49,9 % tienen entre 35 y 54 años.",
+     "donde": "Funciona en la casa (31,0 %) o en un local, tienda u oficina (31,0 %); 34,8 % pagan arriendo por el sitio.",
+     "negocio": "Se está formalizando: 66,0 % tienen RUT y 30,7 % están en Cámara de Comercio. Tiene algún ayudante más a menudo que el promedio.",
+     "origen": "45,7 % lo montaron porque vieron una oportunidad; solo 12,5 % por necesidad. 15,0 % empezaron con un préstamo del banco.",
+     "conexion": "Casi todos usan internet; 48,5 % usan computador y 41,3 % tienen redes sociales del negocio.",
+     "pago": "Casi todos reciben transferencias; 9,3 % reciben tarjeta.",
+     "ahorro": "51,8 % ahorraron en el banco y 25,4 % pidieron un préstamo al banco o a una cooperativa."
     },
     "apodo": "El negocio que se está formalizando",
     "explica_distingue": "Se destaca por estar más formalizado (más RUT, más registro en la Cámara de Comercio y más dueños que pagan salud o pensión) y por usar mucho más computador y más redes sociales.",
@@ -361,15 +361,15 @@
    "Digital amplio": {
     "retrato": "Son unos 69.000 micronegocios, muy pocos, que usan casi todo: reciben transferencias y tarjeta, ahorran y tienen crédito en el banco, y muchos venden por internet. Son pequeños negocios formales, con local, RUT, registro y nombre comercial, y a diferencia de los demás muchos tienen ayudantes. Están más en Bogotá y Cali que el resto. Lo típico es que vendan unos 6 millones de pesos al mes.",
     "claves": [],
-    "dato_destacado": "Más que el resto, vende con factura a 15, 30 o más días: 19 de cada 100, frente a 3 de cada 100 en la EMICRON (unas seis veces más).",
+    "dato_destacado": "Más que el resto, vende con factura a 15, 30 o más días: 18,7 %, frente a 3,1 % en la EMICRON (unas seis veces más).",
     "resumen_categorias": {
-     "quien": "7 de cada 10 dueños son hombres; 6 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Está más en Bogotá y Cali que el resto. 6 de cada 10 funcionan en un local, tienda u oficina y 5 de cada 10 pagan arriendo por él.",
-     "negocio": "Es formal: 9 de cada 10 tienen RUT, 6 de cada 10 están en Cámara de Comercio y 6 de cada 10 tienen nombre comercial. Solo 5 de cada 10 trabajan sin ayudantes.",
-     "origen": "5 de cada 10 lo montaron porque vieron una oportunidad. 3 de cada 10 empezaron con un préstamo del banco, más que en cualquier otro grupo.",
-     "conexion": "Casi todos usan internet; 7 de cada 10 usan computador, 7 de cada 10 tienen redes sociales del negocio y 2 de cada 10 tienen página web.",
-     "pago": "Casi todos reciben transferencias y 6 de cada 10 reciben tarjeta débito o crédito.",
-     "ahorro": "8 de cada 10 ahorraron en el banco y 5 de cada 10 pidieron un préstamo al banco o a una cooperativa. Casi nadie acudió al gota a gota."
+     "quien": "66,5 % dueños son hombres; 55,1 % tienen entre 35 y 54 años.",
+     "donde": "Está más en Bogotá y Cali que el resto. 57,2 % funcionan en un local, tienda u oficina y 54,8 % pagan arriendo por él.",
+     "negocio": "Es formal: 86,7 % tienen RUT, 60,5 % están en Cámara de Comercio y 60,5 % tienen nombre comercial. Solo 52,8 % trabajan sin ayudantes.",
+     "origen": "53,3 % lo montaron porque vieron una oportunidad. 26,7 % empezaron con un préstamo del banco, más que en cualquier otro grupo.",
+     "conexion": "Casi todos usan internet; 71,7 % usan computador, 66,4 % tienen redes sociales del negocio y 20,6 % tienen página web.",
+     "pago": "Casi todos reciben transferencias y 56,5 % reciben tarjeta débito o crédito.",
+     "ahorro": "78,5 % ahorraron en el banco y 45,2 % pidieron un préstamo al banco o a una cooperativa. Casi nadie acudió al gota a gota."
     },
     "apodo": "El micronegocio formal y conectado",
     "explica_distingue": "Se destaca en todo lo formal y lo conectado: usa mucho más computador y tiene mucho más RUT, registro, nombre comercial y redes sociales que el resto.",
@@ -384,16 +384,16 @@
    "Digital básico": {
     "retrato": "Son unos 1,5 millones de micronegocios, la gran mayoría de los que usan algo digital. Este light ya es bastante digital: recibe pagos por transferencia y revisa su plata en la banca por internet; lo que no hace es recibir tarjeta, ahorrar en el banco ni pedir préstamos (así se define el grupo). Por lo demás se parece al promedio: como la mayoría de micronegocios, es de una sola persona, de servicios, y muchas veces trabaja sin local.",
     "claves": [],
-    "dato_destacado": "Más que el resto, trabaja solo, sin ayudantes: 9 de cada 10, frente a 8 de cada 10 en el cruce GEIH–EMICRON.",
+    "dato_destacado": "Más que el resto, trabaja solo, sin ayudantes: 88,0 %, frente a 84,1 % en el cruce GEIH–EMICRON.",
     "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Como la mayoría de micronegocios, muchos trabajan sin local: desde la casa, puerta a puerta (3 de cada 10, algo más que el promedio) o en un vehículo; 2 de cada 10 tienen local, tienda u oficina.",
-     "negocio": "9 de cada 10 trabajan solos y la mayoría en servicios. 3 de cada 10 tienen RUT y 1 de cada 10 están en Cámara de Comercio.",
-     "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 3 de cada 10 lo hicieron porque no tenían otra opción. La mayoría empezó con sus ahorros.",
-     "conexion": "9 de cada 10 usan celular inteligente en el negocio y 9 de cada 10 chat con clientes; 1 de cada 10 usa computador.",
-     "pago": "Casi todos reciben transferencias y efectivo; casi nadie recibe tarjeta.",
-     "ahorro": "Casi no ahorra ni pide préstamos en el banco (1 de cada 100 y 2 de cada 100). 9 de cada 100 guardan plata en la casa y 5 de cada 100 acudieron al gota a gota.",
-     "productos": "En la casa del dueño, 7 de cada 10 tienen cuenta de ahorros y 6 de cada 10 billetera (Nequi, Daviplata u otra). 2 de cada 10 tienen solo billetera y 2 de cada 10 algún crédito o tarjeta de crédito; casi nadie tiene CDT. Es el grupo con menos productos en la casa."
+     "quien": "63,4 % dueños son hombres; 46,6 % tienen entre 35 y 54 años.",
+     "donde": "Como la mayoría de micronegocios, muchos trabajan sin local: desde la casa, puerta a puerta (26,0 %, algo más que el promedio) o en un vehículo; 16,0 % tienen local, tienda u oficina.",
+     "negocio": "88,0 % trabajan solos y la mayoría en servicios. 31,2 % tienen RUT y 11,1 % están en Cámara de Comercio.",
+     "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 27,6 % lo hicieron porque no tenían otra opción. La mayoría empezó con sus ahorros.",
+     "conexion": "94,9 % usan celular inteligente en el negocio y 94,9 % chat con clientes; 14,4 % usa computador.",
+     "pago": "Casi todos reciben transferencias y efectivo; 0,1 % recibe tarjeta.",
+     "ahorro": "Casi no ahorra ni pide préstamos en el banco (1,1 % y 2,3 %). 9,3 % guardan plata en la casa y 4,5 % acudieron al gota a gota.",
+     "productos": "En la casa del dueño, 68,0 % tienen cuenta de ahorros y 62,7 % billetera (Nequi, Daviplata u otra). 23,6 % tienen solo billetera y 20,2 % algún crédito o tarjeta de crédito; 1,1 % tienen CDT. Es el grupo con menos productos en la casa."
     },
     "apodo": "El negocio del chat y la transferencia",
     "explica_distingue": "No se destaca en nada: como reúne a la gran mayoría de los negocios digitales, se parece al promedio.",
@@ -405,16 +405,16 @@
    "Digital intermedio": {
     "retrato": "Son unos 298.000 micronegocios que, además de recibir transferencias y usar la banca por internet, ya ahorran en el banco o tienen un préstamo con él. Son negocios que se están formalizando: tienen más RUT y registro que el resto y usan más computador. Funcionan más que el resto en un local, tienda u oficina, y sus dueños los montaron más por oportunidad. Lo típico es que vendan unos 3,8 millones de pesos al mes.",
     "claves": [],
-    "dato_destacado": "Más que el resto, sus dueños empezaron con un préstamo del banco: 15 de cada 100, frente a 9 de cada 100 en el cruce GEIH–EMICRON (casi el doble).",
+    "dato_destacado": "Más que el resto, sus dueños empezaron con un préstamo del banco: 15,3 %, frente a 8,5 % en el cruce GEIH–EMICRON (casi el doble).",
     "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Funciona en la casa (3 de cada 10) o en un local, tienda u oficina (3 de cada 10); 4 de cada 10 pagan arriendo por el sitio.",
-     "negocio": "Se está formalizando: 7 de cada 10 tienen RUT y 3 de cada 10 están en Cámara de Comercio. Tiene algún ayudante más a menudo que el promedio.",
-     "origen": "5 de cada 10 lo montaron porque vieron una oportunidad; solo 1 de cada 10 por necesidad. 2 de cada 10 empezaron con un préstamo del banco.",
-     "conexion": "Casi todos usan internet; 5 de cada 10 usan computador y 4 de cada 10 tienen redes sociales del negocio.",
-     "pago": "Casi todos reciben transferencias; 9 de cada 100 reciben tarjeta.",
-     "ahorro": "5 de cada 10 ahorraron en el banco y 3 de cada 10 pidieron un préstamo al banco o a una cooperativa.",
-     "productos": "En la casa del dueño, 8 de cada 10 tienen cuenta de ahorros y 6 de cada 10 billetera. Solo 1 de cada 10 tiene únicamente billetera, y 4 de cada 10 tienen algún crédito o tarjeta de crédito: el doble que en el Digital básico."
+     "quien": "60,7 % dueños son hombres; 50,1 % tienen entre 35 y 54 años.",
+     "donde": "Funciona en la casa (30,9 %) o en un local, tienda u oficina (30,9 %); 35,1 % pagan arriendo por el sitio.",
+     "negocio": "Se está formalizando: 66,4 % tienen RUT y 31,4 % están en Cámara de Comercio. Tiene algún ayudante más a menudo que el promedio.",
+     "origen": "46,0 % lo montaron porque vieron una oportunidad; solo 13,2 % por necesidad. 15,3 % empezaron con un préstamo del banco.",
+     "conexion": "Casi todos usan internet; 48,2 % usan computador y 40,6 % tienen redes sociales del negocio.",
+     "pago": "Casi todos reciben transferencias; 9,3 % reciben tarjeta.",
+     "ahorro": "51,3 % ahorraron en el banco y 25,5 % pidieron un préstamo al banco o a una cooperativa.",
+     "productos": "En la casa del dueño, 83,0 % tienen cuenta de ahorros y 58,2 % billetera. Solo 12,1 % tienen únicamente billetera, y 35,6 % tienen algún crédito o tarjeta de crédito: casi el doble que en el Digital básico."
     },
     "apodo": "El negocio que se está formalizando",
     "explica_distingue": "Se destaca por estar más formalizado (más RUT, más registro en la Cámara de Comercio y más dueños que pagan salud o pensión) y por usar mucho más computador y más redes sociales.",
@@ -426,16 +426,16 @@
    "Digital amplio": {
     "retrato": "Son unos 69.000 micronegocios, muy pocos, que usan casi todo: reciben transferencias y tarjeta, ahorran y tienen crédito en el banco, y muchos venden por internet. Son pequeños negocios formales, con local, RUT, registro y nombre comercial, y a diferencia de los demás muchos tienen ayudantes. Están más en Bogotá y Cali que el resto. Lo típico es que vendan unos 6 millones de pesos al mes.",
     "claves": [],
-    "dato_destacado": "Más que el resto, vende con factura a 15, 30 o más días: 18 de cada 100, frente a 3 de cada 100 en el cruce GEIH–EMICRON (unas seis veces más).",
+    "dato_destacado": "Más que el resto, vende con factura a 15, 30 o más días: 18,4 %, frente a 3,1 % en el cruce GEIH–EMICRON (unas seis veces más).",
     "resumen_categorias": {
-     "quien": "7 de cada 10 dueños son hombres; 6 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Está más en Bogotá y Cali que el resto. 6 de cada 10 funcionan en un local, tienda u oficina y 6 de cada 10 pagan arriendo por él.",
-     "negocio": "Es formal: 9 de cada 10 tienen RUT, 6 de cada 10 están en Cámara de Comercio y 6 de cada 10 tienen nombre comercial. Solo 5 de cada 10 trabajan sin ayudantes.",
-     "origen": "5 de cada 10 lo montaron porque vieron una oportunidad. 3 de cada 10 empezaron con un préstamo del banco, más que en cualquier otro grupo.",
-     "conexion": "Casi todos usan internet; 7 de cada 10 usan computador, 6 de cada 10 tienen redes sociales del negocio y 2 de cada 10 tienen página web.",
-     "pago": "Casi todos reciben transferencias y 6 de cada 10 reciben tarjeta débito o crédito.",
-     "ahorro": "8 de cada 10 ahorraron en el banco y 4 de cada 10 pidieron un préstamo al banco o a una cooperativa. Casi nadie acudió al gota a gota.",
-     "productos": "En la casa del dueño, 9 de cada 10 tienen cuenta de ahorros y 5 de cada 10 billetera. Solo 8 de cada 100 tienen únicamente billetera, y 5 de cada 10 tienen algún crédito o tarjeta de crédito: es el grupo con más productos en la casa, también más créditos de vivienda y de vehículo."
+     "quien": "66,2 % dueños son hombres; 55,5 % tienen entre 35 y 54 años.",
+     "donde": "Está más en Bogotá y Cali que el resto. 58,2 % funcionan en un local, tienda u oficina y 58,2 % pagan arriendo por él.",
+     "negocio": "Es formal: 87,1 % tienen RUT, 62,3 % están en Cámara de Comercio y 62,3 % tienen nombre comercial. Solo 50,9 % trabajan sin ayudantes.",
+     "origen": "53,7 % lo montaron porque vieron una oportunidad. 26,5 % empezaron con un préstamo del banco, más que en cualquier otro grupo.",
+     "conexion": "Casi todos usan internet; 71,1 % usan computador, 64,9 % tienen redes sociales del negocio y 19,2 % tienen página web.",
+     "pago": "Casi todos reciben transferencias y 55,9 % reciben tarjeta débito o crédito.",
+     "ahorro": "80,0 % ahorraron en el banco y 44,9 % pidieron un préstamo al banco o a una cooperativa. Casi nadie acudió al gota a gota.",
+     "productos": "En la casa del dueño, 88,1 % tienen cuenta de ahorros y 53,9 % billetera. Solo 8,0 % tienen únicamente billetera, y 46,1 % tienen algún crédito o tarjeta de crédito: es el grupo con más productos en la casa, también más créditos de vivienda (11,0 %) y de vehículo (8,3 %)."
     },
     "apodo": "El micronegocio formal y conectado",
     "explica_distingue": "Se destaca en todo lo formal y lo conectado: usa mucho más computador y tiene mucho más RUT, registro, nombre comercial y redes sociales que el resto.",

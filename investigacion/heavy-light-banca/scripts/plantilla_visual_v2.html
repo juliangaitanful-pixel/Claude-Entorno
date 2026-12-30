@@ -632,24 +632,20 @@ function etqDistingue(F,s,d){
 function confianza(n){ return n<50?['baja','Basado en '+n+' encuestas: tómelo como una pista, no como un dato firme.']:n<200?['media','Basado en '+n+' encuestas: sirve para ver tendencias; las diferencias pequeñas no son concluyentes.']:['alta','Basado en '+n.toLocaleString('es-CO')+' encuestas: cifras sólidas para este grupo.']; }
 /* REGLA ÚNICA DE CIFRAS (regla_cifras.md): toda cifra de porcentaje visible pasa por aquí. */
 const redondear = x => Math.floor(x + 0.5 + 1e-9); // 0,5 sube
-function cifra(v){
-  if(v==null || isNaN(v)) return '';
-  if(v>=95) return 'casi todos';
-  if(v>=9.5) return redondear(v/10)+' de cada 10';
-  if(v>=1) return Math.max(1,redondear(v))+' de cada 100';
-  return 'casi nadie';
+function pcF(x){ // porcentaje directo: con un decimal si es menor de 10
+  if(x==null||isNaN(x)) return '';
+  if(x<0.5) return 'menos de 1\u00a0%';
+  return dec(x,1)+'\u00a0%';
 }
+function cifra(v){ return pcF(v); }
 function valorEscrito(v){ // el número que el lector ve, de 0 a 100
   if(v>=95) return 100; if(v>=9.5) return redondear(v/10)*10; if(v>=1) return Math.max(1,redondear(v)); return 0;
 }
-function tamano(pct){ // tamaño de un tramo de la barra: siempre de cada 100, para no empatar grupos
-  if(pct>=99.5) return 'casi todos'; if(pct<0.5) return 'menos de 1 de cada 100';
-  return redondear(pct)+' de cada 100';
-}
+function tamano(pct){ return pcF(pct); }
 let CUR_S=null;
-const pct0 = x => x==null?'':x<0.5?'menos de 1 %':Math.round(x)+'\u00a0%';
+const pct0 = x => pcF(x);
 function nExacto(F,n){ return n==null?'':miles(n)+' '+(n===1?F.unidad1:F.unidad); }
-function pctU(F,n){ const u=F.data().universo.abs; if(n==null||!u) return ''; const x=100*n/u; return (x<0.1?'menos de 0,1':x<10?dec(x,1):Math.round(x))+'\u00a0%'; }
+function pctU(F,n){ const u=F.data().universo.abs; if(n==null||!u) return ''; const x=100*n/u; return dec(x,1)+'\u00a0%'; }
 // el porcentaje es sobre todo el universo de la barra, no sobre el grupo
 function tipN(F,n){ return `${pctU(F,n)} · ${nExacto(F,n)}`; }
 function valDe(s,t){ return s&&(s.valores||[]).find(v=>v.t===t); }
@@ -658,7 +654,7 @@ function par(v,ref){ // dos cifras que se comparan van con la misma base
   if((medio(v)&&medio(ref)) || v==null || ref==null) return [cifra(v),cifra(ref)];
   return [c100(v),c100(ref)];
 }
-const c100 = x => x==null?'':x>=99.5?'casi todos':x<0.5?'casi nadie':Math.max(1,redondear(x))+' de cada 100';
+const c100 = x => pcF(x);
 function veces(v,ref){ // cuántas veces más, en palabras, solo si la diferencia es grande
   if(!(ref>0) || !(v>0)) return '';
   const r=v/ref;
@@ -675,7 +671,8 @@ function calificar(v,ref){ // misma regla para texto y gráfico
   return (r<=0.5 && rw<=0.5) ? 'mucho menos' : 'menos';
 }
 const esParecido = (v,ref) => calificar(v,ref)==='parecido al promedio';
-const REGLA_TXT = 'Cómo se escriben las cifras: 95 % o más es «casi todos»; de 9,5 % a 94 %, «N de cada 10»; de 1 % a 9,4 %, «N de cada 100»; menos de 1 %, «casi nadie». El tamaño de cada grupo se escribe «N de cada 100», para no empatar grupos distintos. Cuando se comparan dos cifras y una es menor de 10 de cada 100, las dos se escriben «de cada 100», y si la diferencia es grande se dice cuántas veces más (el doble, el triple). Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos». «Mucho» solo se usa si también se ve en las cifras escritas.';
+const REGLA_TXT = 'Las cifras se escriben como porcentaje, con un decimal. Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos».';
+const REGLA_TXT_VIEJA = 'Cómo se escriben las cifras: 95 % o más es «casi todos»; de 9,5 % a 94 %, «N de cada 10»; de 1 % a 9,4 %, «N de cada 100»; menos de 1 %, «casi nadie». El tamaño de cada grupo se escribe «N de cada 100», para no empatar grupos distintos. Cuando se comparan dos cifras y una es menor de 10 de cada 100, las dos se escriben «de cada 100», y si la diferencia es grande se dice cuántas veces más (el doble, el triple). Si el grupo y el promedio se escriben igual, es «parecido al promedio». Si el grupo tiene el doble o más que el promedio, es «mucho más»; si tiene la mitad o menos, «mucho menos»; en los demás casos, «más» o «menos». «Mucho» solo se usa si también se ve en las cifras escritas.';
 const LLANO = {'Salud por régimen contributivo':'Paga su salud','Cotiza a pensión':'Ahorra para su pensión','Terciaria':'Universidad o técnica','Educación terciaria':'Universidad o técnica',
   'Está en la fuerza laboral':'Trabaja o busca trabajo','Vive en zona rural (resto)':'Vive en zona rural',
   'Edad mediana':'Edad típica','Ganancia mensual mediana':'Lo que gana en un mes típico','Horas de trabajo a la semana (mediana)':'Horas de trabajo en una semana típica',
@@ -842,7 +839,7 @@ function pintarFuente(F){
     const TF = typeof T.fuera==='string' ? T.fuera : (T.fuera && (T.fuera.texto||T.fuera.frase||T.fuera.franja));
     const frase = TF ? glosa(esc(TF)) : `<b>${cuantos(D.fuera.abs,F.totLargo)} (${cifra(fu)})</b>: ${esc(D.fuera.nombre.replace(/\s*\(no se mid\w+\)\s*$/,''))}. No se miden aquí.`;
     const n10 = Math.round(cu/10);
-    h += `<div class="ctx"><p class="ctx-t"><b>De cada 10 ${esc(totCorto)}, ${n10} ${esc(F.dentroTxt)}.</b> La barra de colores de abajo reparte solo a esos ${n10}.${totAbs?` <span class="tot">(Total: ${cuantos(totAbs,totCorto)}.)</span>`:''}</p>
+    h += `<div class="ctx"><p class="ctx-t"><b>${pcF(cu)} de los ${esc(totCorto)} ${esc(F.dentroTxt)}.</b> La barra de colores de abajo reparte solo a ese ${pcF(cu)}.${totAbs?` <span class="tot">(Total: ${cuantos(totAbs,totCorto)}.)</span>`:''}</p>
       <div class="ctx-bar" aria-hidden="true"><div class="ctx-out" style="width:${fu}%" data-tip="${esc(`<b>${esc(D.fuera.nombre)}</b><br>${miles(D.fuera.abs)} ${totCorto} · ${cifra(fu)} ${F.totTxt}`)}"></div><div class="ctx-in" style="width:${cu}%;background:${cols[cols.length-1]}" data-tip="${esc(`<b>${esc(F.uniLargo)}</b><br>${miles(U.abs)} · ${pc(cu)} ${F.totTxt}<br><span class=tl>Son los que se reparten en la barra de abajo</span>`)}"></div></div>
       <p class="ctx-lab"><span class="ctx-sw"></span><span>${frase}</span></p></div>`;
   }
@@ -948,7 +945,7 @@ function pintarFicha(F){
     </section>`;
   { const A=(D.actividades||{})[s.nombre];
     if(A && A.top && A.top.length){ const mx=Math.max(...A.top.map(a=>a.pct));
-      const pc100=v=>`${Math.max(1,Math.round(v))} de cada 100`;
+      const pc100=v=>pcF(v);
       h += `<section class="actividades" aria-labelledby="act-${F.id}">
       <h4 class="h4" id="act-${F.id}">A qué se dedican</h4>
       <p class="explica">Las cinco actividades más comunes de este grupo y cuánto pesan dentro de él.</p>
@@ -1054,7 +1051,7 @@ function dist(F,g,vv){
     <ul class="leg">${vv.map((v,j)=>`<li><i style="background:${cs[j]}"></i><span class="lt">${esc(etqVal(v))}</span><span class="lv">${par(v.v,v.ref)[0]}<small>prom. ${par(v.v,v.ref)[1]}</small></span></li>`).join('')}${(restoV||restoR)?`<li class="rest-l"><i class="rest" style="background:repeating-linear-gradient(135deg,var(--rule-2) 0 2px,transparent 2px 4px)"></i><span class="lt">Otras respuestas o sin dato</span><span></span></li>`:''}</ul>${g==='Ingreso del hogar (quintiles del país)'?`<p class="nota-q">${esc(NOTA_QUINT)}</p>`:''}</div>`;
 }
 function inds(F,vv,sinColor){
-  return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio ${enF(F)}</span><span>De cada 10 en este grupo</span></div>${vv.map(v=>{
+  return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio ${enF(F)}</span><span>% de todos los de la barra</span></div>${vv.map(v=>{
     const cal = calificar(v.v,v.ref);
     let cls = v.def ? 'def' : (!sinColor && cal!=='parecido al promedio' ? (v.v>v.ref?'hi-up':'hi-down') : '');
     const tip = v.def ? `<b>${esc(v.t)}</b><br>${tipN(F,v.a)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>${tipN(F,v.a)}`;
