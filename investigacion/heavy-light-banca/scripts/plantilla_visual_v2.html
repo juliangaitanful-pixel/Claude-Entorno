@@ -647,10 +647,12 @@ function tamano(pct){ // tamaño de un tramo de la barra: siempre de cada 100, p
   return redondear(pct)+' de cada 100';
 }
 let CUR_S=null;
-function cuantosDe(F,pct,esRef){ // cuántos son en números absolutos: la cifra aplicada al tamaño del grupo (o del universo, para el promedio)
-  const base = esRef ? F.data().universo.abs : (CUR_S&&CUR_S.abs); if(!base||pct==null) return '';
-  const n = Math.round(pct/100*base); return n<1000 ? 'unos '+miles(n)+' '+F.unidad : 'unos '+cuantos(n,F.unidad);
-}
+const pct0 = x => x==null?'':x<0.5?'menos de 1 %':Math.round(x)+'\u00a0%';
+function nExacto(F,n){ return n==null?'':miles(n)+' '+(n===1?F.unidad1:F.unidad); }
+function pctU(F,n){ const u=F.data().universo.abs; if(n==null||!u) return ''; const x=100*n/u; return (x<0.1?'menos de 0,1':x<10?dec(x,1):Math.round(x))+'\u00a0%'; }
+// el porcentaje es sobre todo el universo de la barra, no sobre el grupo
+function tipN(F,n){ return `${pctU(F,n)} · ${nExacto(F,n)}`; }
+function valDe(s,t){ return s&&(s.valores||[]).find(v=>v.t===t); }
 function par(v,ref){ // dos cifras que se comparan van con la misma base
   const medio = x => x>=9.5 && x<95;
   if((medio(v)&&medio(ref)) || v==null || ref==null) return [cifra(v),cifra(ref)];
@@ -884,7 +886,7 @@ function usosDigitales(F){
   const iguales = []; for(let i=1;i<segs.length;i++) if(cifra(vals[i])===cifra(vals[i-1])) iguales.push(`${rol(F,segs[i-1])} y ${rol(F,segs[i])}`);
   return `<div class="usos" role="group" aria-label="Negocios con 3 o más usos financieros digitales, por grupo">
     <p class="usos-t"><b>La prueba: negocios con 3 o más usos digitales.</b> De 6 posibles: aceptar transferencias, aceptar tarjeta, banca por internet, ahorro en banco, crédito en banco y vender por internet. ${enFC(F)}: ${c100(prom)}.</p>
-    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${c100(v)}${(CUR_S=s,'')} · ${cuantosDe(F,v)}`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${c100(v)}</span></div>`; }).join('')}</div>
+    <div class="usos-g">${segs.map((s,i)=>{ const v=vals[i]; return `<div class="usos-r" data-tip="${esc(`<b>${esc(rol(F,s))}</b> · ${esc(apodo(F,s))}<br>Con 3 o más usos digitales: ${pct0(v)}`)}"><span class="usos-l">${esc(rol(F,s))}<small>${esc(apodo(F,s))}</small></span><span class="usos-b"><span style="width:${v}%;background:${cols[i]}"></span><i style="left:${prom}%"></i></span><span class="usos-v">${c100(v)}</span></div>`; }).join('')}</div>
     <p class="usos-k">La raya negra es el promedio ${enF(F)}; la barra completa es el 100 %.${iguales.length?` <b>${esc(iguales.join('; '))} quedan iguales:</b> el orden se cumple en las puntas, no en el medio.`:''}</p></div>`;
 }
 
@@ -998,7 +1000,7 @@ function dgRow(F,s,d,catN,sinColor){
   const lo=Math.min(d.v,d.ref), hi=Math.max(d.v,d.ref);
   const cual = calificar(d.v,d.ref);
   const etq = etqDistingue(F,s,d);
-  const tip = `<b>${esc(etq)}</b><br>${cifra(d.v)} · ${cuantosDe(F,d.v)}`;
+  const tip = `<b>${esc(etq)}</b><br>${tipN(F,(valDe(s,d.t)||{}).a)}`;
   return `<div class="dg${par?' dg-par':''}" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${etq}: ${deCada10(d.v)}; promedio, ${deCada10(d.ref)}; ${cual}`)}">
     <div class="dg-t"><span class="dg-l">${glosa(esc(etq))}</span><span class="dg-n"><b>${deCada10(d.v)}</b> <span class="pr">· promedio ${deCada10(d.ref)}</span> · <span class="d ${(sinColor||par)?'':dir}">${cual}</span></span></div>
     <div class="plot" aria-hidden="true"><span class="ax"></span>${[0,50,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
@@ -1044,7 +1046,7 @@ function dist(F,g,vv){
   const cs = coloresGrupo(g,vv.length);
   const sumV = vv.reduce((a,v)=>a+v.v,0), sumR = vv.reduce((a,v)=>a+v.ref,0);
   const restoV = sumV<99.5, restoR = sumR<99.5;
-  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${key==='ref'?'Promedio · ':''}${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>${c100(w)} · ${cuantosDe(F,w,key==='ref')}`;
+  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${key==='ref'?'Promedio · ':''}${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>${tipN(F,key==='ref'?v.ref_a:v.a)}`;
       return `<span style="flex:${w} 1 0;background:${cs[j]};color:${tintaSobre(cs[j])}" data-tip="${esc(tip)}"></span>`; }).join('')}${(key==='v'?restoV:restoR)?`<span class="rest" style="flex:${100-(key==='v'?sumV:sumR)} 1 0" data-tip="${esc('Otras respuestas o sin dato')}"></span>`:''}</div>`;
   return `<div class="dist" role="group" aria-label="${esc(etqGrupo(g))}"><p class="dist-h">${esc(etqGrupo(g))}</p>
     <div class="stk-row"><span class="rl">Este grupo</span>${bar('v','seg-b')}</div>
@@ -1055,7 +1057,7 @@ function inds(F,vv,sinColor){
   return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio ${enF(F)}</span><span>De cada 10 en este grupo</span></div>${vv.map(v=>{
     const cal = calificar(v.v,v.ref);
     let cls = v.def ? 'def' : (!sinColor && cal!=='parecido al promedio' ? (v.v>v.ref?'hi-up':'hi-down') : '');
-    const tip = v.def ? `<b>${esc(v.t)}</b><br>${cifra(v.v)} · ${cuantosDe(F,v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>${cifra(v.v)} · ${cuantosDe(F,v.v)}`;
+    const tip = v.def ? `<b>${esc(v.t)}</b><br>${tipN(F,v.a)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>${tipN(F,v.a)}`;
     return `<div class="ind ${cls}" data-tip="${esc(tip)}"><span class="it">${glosa(esc(llano(v.t)))}${v.def?`<span class="deftag">${LOCK.replace('width="14" height="14"','width="9" height="9"')} define el grupo</span>`:''}</span>
       <span class="trk" aria-hidden="true"><span class="bg"></span><span class="fl" style="width:${v.v}%"></span>${v.def?'':`<span class="rf" style="left:${v.ref}%"></span>`}</span>
       <span class="iv">${v.def?cifra(v.v):par(v.v,v.ref)[0]}${v.def?'':`<small>prom. ${par(v.v,v.ref)[1]}</small>`}</span></div>`; }).join('')}</div>`;

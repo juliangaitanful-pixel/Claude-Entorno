@@ -94,6 +94,7 @@ def armar(df, w, seg_col, orden, cats, items, medianas, abs_fn, n_min=30):
             m = it["f"](d).fillna(False).astype(bool)
             v = 100 * d[w][m].sum() / sw if sw else 0
             vals.append({"cat": it["cat"], "t": it["t"], "v": round(v, 1), "ref": round(ref[it["t"]], 1),
+                         "a": abs_fn(d[w][m].sum()), "ref_a": abs_fn(df[w][it["f"](df).fillna(False).astype(bool)].sum()),
                          "grupo": it.get("grupo"), "def": bool(it.get("def", False))})
         # Solo rasgos en los que el grupo está POR ENCIMA del promedio (lo que lo caracteriza),
         # con al menos 1 de cada 10 del grupo y 5 puntos por encima; lo que hace "menos" no se presenta como rasgo.
