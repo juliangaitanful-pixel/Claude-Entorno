@@ -1,15 +1,15 @@
 {
  "pagina": {
   "titulo": "Del light al heavy: quién usa servicios financieros digitales en Colombia",
-  "bajada": "Con encuestas públicas se puede ordenar a personas y negocios desde quien usa poco los servicios financieros (light) hasta quien los usa para casi todo (heavy). Hay tres miradas: personas con cuenta en el banco, micronegocios según qué tan digital es el negocio, y micronegocios según los productos financieros que hay en la casa del dueño. Cada una mira algo distinto, por eso se muestran por separado.",
+  "bajada": "Con encuestas públicas se puede ordenar a personas y negocios desde quien usa poco los servicios financieros (light) hasta quien los usa para casi todo (heavy). Hay tres miradas: personas con cuenta en el banco, micronegocios según qué tan digital es el negocio, y esos mismos micronegocios con lo que hay en la casa del dueño. Cada una mira algo distinto, por eso se muestran por separado.",
   "como_leer": "Elija una pestaña. La barra va del grupo más light (izquierda) al más heavy (derecha), y el ancho de cada tramo dice qué tan grande es el grupo. Quien no usa nada aparece aparte, en gris. Haga clic en un tramo para ver quién es: primero una descripción en pocas frases, luego en qué se diferencia de los demás y al final el detalle por temas. Las descripciones son nuestra lectura de las cifras de cada encuesta.",
-  "que_es_light_heavy": "Light es quien usa poco los servicios financieros: los tiene, pero casi no los aprovecha. Heavy es quien los usa para casi todo en su día a día. Quien no tiene nada queda por fuera de la barra y se muestra aparte, en gris. Ojo en la pestaña de productos y uso digital: allí el light se define por lo que hay en la casa del dueño (una billetera), así que su negocio puede cobrar solo en efectivo.",
+  "que_es_light_heavy": "Light es quien usa poco los servicios financieros: los tiene, pero casi no los aprovecha. Heavy es quien los usa para casi todo en su día a día. Quien no tiene nada queda por fuera de la barra y se muestra aparte, en gris.",
   "como_leer_distingue": "Cada fila compara a este grupo con el promedio de todos los de la barra. El punto es este grupo y la raya es el promedio: a la derecha de la raya, el grupo lo tiene o lo hace más que el promedio; a la izquierda, menos. Las cifras se escriben así: 95 de cada 100 o más es «casi todos»; entre 10 y 94 de cada 100 se redondea a «N de cada 10», salvo cuando se comparan dos cifras y una de ellas es menor de 10 de cada 100: ahí las dos se escriben «de cada 100» para que se puedan comparar; entre 1 y 9 se dice «N de cada 100»; menos de 1 es «casi nadie». Si el grupo y el promedio se escriben igual, decimos «parecido». «Mucho más» quiere decir el doble o más que el promedio; «mucho menos», la mitad o menos.",
   "glosario": {
    "Mediana": "El valor del medio: la mitad está por encima y la mitad por debajo. Aquí lo llamamos «lo típico».",
    "Régimen contributivo (salud)": "La salud que se paga con aportes propios o del empleador, a diferencia de la subsidiada por el Estado.",
    "Cotiza a pensión": "Aporta para su jubilación.",
-   "CDT": "Ahorro a plazo fijo en un banco. En la pestaña de productos y uso digital cuenta junto al crédito, porque también exige más confianza del banco.",
+   "CDT": "Ahorro a plazo fijo en un banco. En la pestaña de productos y uso digital se cuenta como crédito: la GEIH no lo separa, y el CDT también exige más confianza del banco.",
    "Crédito de libre inversión": "Préstamo personal del banco, para lo que la persona quiera.",
    "RUT": "Registro ante la DIAN para pagar impuestos.",
    "Cámara de Comercio": "Donde se registran oficialmente los negocios.",
@@ -27,11 +27,11 @@
  },
  "comparativo": {
   "titulo": "Tres miradas: se ven lado a lado, no se suman",
-  "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. «Productos y uso digital» mira esos mismos micronegocios, pero los ordena por los productos financieros que hay en la casa del dueño, y usa lo digital del negocio como prueba. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre miradas. En las tres, la barra solo incluye a quien usa o tiene algo: el light es quien usa poco, no quien no usa nada.",
+  "texto": "Cada mirada cuenta a gente distinta y la ordena con una regla distinta. El Findex mira a las personas con cuenta en el banco y cuánto la usan. La EMICRON mira micronegocios de las grandes ciudades según cuántos servicios financieros digitales usan. «Productos y uso digital» mira esos mismos micronegocios, con los mismos grupos, y les suma lo que hay en la casa del dueño según la GEIH. Por eso el heavy de una no es el heavy de otra, y las cifras no se suman entre miradas. En las tres, la barra solo incluye a quien usa o tiene algo: el light es quien usa poco, no quien no usa nada.",
   "por_fuente": {
    "findex": "4 de cada 10 adultos tienen cuenta en el banco y entran en la barra; los otros 6 de cada 10 quedan por fuera. La barra reparte solo a quienes tienen cuenta: el light son unos 8,2 millones (51 de cada 100 de quienes tienen cuenta) y el heavy, unos 3,6 millones (23 de cada 100 de quienes tienen cuenta).",
    "emicron": "De 2,4 millones de micronegocios, 1,8 millones usan algo digital y entran en la barra; unos 622.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,4 millones (80 de cada 100) y el heavy, unos 69.000 (4 de cada 100).",
-   "micro_cruce": "De 2,4 millones de micronegocios, unos 2,2 millones tienen un dueño con algún producto financiero en su casa y entran en la barra; unos 241.000 quedan por fuera. La barra reparte solo a los que tienen algún producto: el light son unos 578.000 (26 de cada 100) y el heavy, unos 486.000 (22 de cada 100)."
+   "micro_cruce": "De 2,4 millones de micronegocios, unos 1,8 millones usan algún servicio financiero digital y entran en la barra; unos 614.000 quedan por fuera. La barra reparte solo a los que usan algo digital: el light son unos 1,5 millones (80 de cada 100) y el heavy, unos 68.000 (4 de cada 100)."
   },
   "calidad": {
    "filas": [
@@ -63,16 +63,16 @@
      "Saber cuánto se usa cada canal o hablar del campo. No trae la educación del dueño."
     ],
     "micro_cruce": [
-     "Qué productos financieros hay en la casa del dueño (GEIH) y qué tan digital es su negocio (EMICRON).",
+     "Qué tan digital es el negocio (EMICRON) y qué productos financieros hay en la casa del dueño (GEIH).",
      "2025, 24 ciudades principales y sus áreas metropolitanas (GEIH 2025 + EMICRON 2025)",
      "No: mide lo que hay en el hogar y lo que usa el negocio, no la frecuencia.",
      "Micronegocios de las 24 ciudades principales cuyo dueño aparece en las dos encuestas (48.771 de 53.624).",
-     "Alta (13.811 encuestas en el light y 6.926 en el heavy)",
-     "Ver qué productos acompañan a un negocio más digital: tener crédito o CDT es la señal más clara.",
-     "Decir que el crédito causa lo digital, ni atribuir los productos al dueño o al negocio: son de la casa."
+     "Alta (24.095 encuestas en el light y 1.061 en el heavy)",
+     "Ver qué productos hay en la casa de los negocios más digitales: más crédito y menos solo billetera.",
+     "Decir que los productos causan lo digital, ni atribuirlos al negocio: son de la casa."
     ]
    },
-   "lectura": "Para entender a la persona y cuánto usa su cuenta, use «Personas con cuenta», sabiendo que sus grupos son pequeños. Para decidir sobre micronegocios, use «Micronegocios» para ver qué tan digital es el negocio y «Productos y uso digital» para saber qué productos financieros acompañan a los más digitales."
+   "lectura": "Para entender a la persona y cuánto usa su cuenta, use «Personas con cuenta», sabiendo que sus grupos son pequeños. Para decidir sobre micronegocios, use «Micronegocios» para ver qué tan digital es el negocio y «Productos y uso digital» para saber qué productos financieros hay en la casa de cada grupo."
   },
   "guia": [
    {
@@ -88,7 +88,7 @@
     "fuente": "Use «Micronegocios» (EMICRON)."
    },
    {
-    "pregunta": "¿Quiero saber qué producto financiero acompaña a los micronegocios más digitales?",
+    "pregunta": "¿Quiero saber qué productos financieros hay en la casa de los micronegocios más digitales?",
     "fuente": "Use «Productos y uso digital» (GEIH + EMICRON)."
    },
    {
@@ -182,41 +182,40 @@
    }
   },
   "micro_cruce": {
-   "titulo": "Micronegocios: los productos financieros de la casa del dueño y lo digital del negocio",
+   "titulo": "Negocios digitales y el hogar del dueño: los productos financieros de la casa",
    "nombre_corto": "Productos y uso digital",
-   "pregunta_que_responde": "¿Los micronegocios cuyo dueño tiene más productos financieros en su casa usan más lo digital en el negocio?",
-   "que_es": "Un cruce de dos encuestas del DANE de 2025 que entrevistan a las mismas personas: la GEIH, la encuesta de empleo, que pregunta qué productos financieros hay en el hogar (https://microdatos.dane.gov.co/index.php/catalog/853), y la EMICRON, la de micronegocios, que pregunta cómo funciona el negocio (https://microdatos.dane.gov.co/index.php/catalog/914).",
-   "a_quien_mide": "A los micronegocios (hasta 9 personas) de las 24 ciudades principales y sus áreas metropolitanas cuyo dueño se encontró en las dos encuestas. La barra incluye a unos 2,2 millones, 9 de cada 10, cuyo dueño tiene algún producto financiero en su casa (42.091 encuestas).",
-   "como_se_ordena": "Por los productos financieros que hay en la casa del dueño. Light: solo billetera (Nequi, Daviplata u otra). En el medio: solo cuenta de banco, y banco más billetera. Heavy: con crédito o CDT (tarjeta de crédito, préstamo o ahorro a plazo fijo), tenga o no billetera. Lo que hace el negocio (cómo cobra, si ahorra, si usa internet) no define los grupos: es la prueba para ver si el orden tiene sentido. Por eso aquí el light puede incluir negocios que cobran solo en efectivo.",
-   "titular_hallazgo": "Tener 3 o más usos digitales en el negocio: 7 de cada 100 en el light frente a 29 de cada 100 en el heavy (con crédito o CDT), unas cuatro veces más; entre los dos grupos del medio no hay diferencia (2 de cada 10 en cada uno).",
+   "pregunta_que_responde": "¿Los micronegocios más digitales tienen dueños con más productos financieros en su casa?",
+   "que_es": "Los mismos grupos de «Negocios digitales» (la EMICRON, https://microdatos.dane.gov.co/index.php/catalog/914), a los que se les suma lo que dice la GEIH, la encuesta de empleo del DANE (https://microdatos.dane.gov.co/index.php/catalog/853), sobre el hogar y el dueño: qué productos financieros usa alguien de su casa.",
+   "a_quien_mide": "A los micronegocios (hasta 9 personas) de las 24 ciudades principales y sus áreas metropolitanas cuyo dueño se encontró en las dos encuestas. La barra incluye a unos 1,8 millones, 3 de cada 4, que usan algún servicio financiero digital en el negocio (30.166 encuestas).",
+   "como_se_ordena": "Por lo que hace el negocio, igual que en Negocios digitales. Light: Digital básico (1 o 2 de los 6 usos financieros digitales). En el medio: Digital intermedio (3 usos). Heavy: Digital amplio (4 o más usos). Lo que hay en la casa del dueño no define los grupos: es la capa que se suma para ver si el negocio más digital también tiene un hogar con más productos.",
+   "titular_hallazgo": "Con algún crédito o tarjeta de crédito en la casa del dueño: 2 de cada 10 en el Digital básico, 4 de cada 10 en el intermedio y 5 de cada 10 en el Digital amplio. Con solo billetera: 2 de cada 10 en el básico y 8 de cada 100 en el amplio.",
    "limites": [
-    "Los productos son de la casa del dueño, no necesariamente suyos ni del negocio: el crédito puede ser de otro miembro del hogar o de uso personal.",
-    "Muestra que crédito y uso digital van juntos, no que uno cause el otro.",
-    "Las diferencias entre grupos son moderadas: aun en el heavy, 6 de cada 10 negocios tienen solo uno o dos usos digitales.",
-    "Los dos grupos del medio se parecen mucho entre sí; lo que más los separa es la ciudad (Medellín pesa mucho en Solo banco tradicional).",
-    "Solo ciudades, sin campo; no trae la educación del dueño, y dice si el negocio usa cada canal, no cuánto.",
+    "Los productos son de la casa del dueño, no necesariamente del negocio: la pregunta de la GEIH es «¿cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?». No separa las cuentas del hogar de las del negocio.",
+    "Muestra que más productos en la casa y más uso digital en el negocio van juntos, no que uno cause el otro.",
+    "El Digital amplio es pequeño (1.061 encuestas): sus cifras son menos finas.",
+    "Solo ciudades, sin campo; la EMICRON pública no trae la educación del dueño.",
     "No todos los micronegocios se pudieron cruzar: entran 48.771 de 53.624, y los de enero quedan fuera."
    ],
    "descripcion": {
-    "que_es": "Es un cruce hecho por nosotros con dos encuestas públicas del DANE de 2025. La EMICRON entrevista a dueños de micronegocios que antes respondieron la GEIH, la gran encuesta de empleo. Por eso se puede unir, para la misma persona, lo que dijo de su casa en la GEIH y lo que dijo de su negocio en la EMICRON.",
-    "que_mide": "De la GEIH toma qué productos financieros hay en la casa del dueño: billetera, cuenta de banco, tarjeta de crédito, préstamos o CDT. De la EMICRON toma cómo funciona el negocio: dónde opera, si está registrado, cómo le pagan, si usa internet, computador o aplicaciones, y cuántos de seis usos financieros digitales tiene (recibir transferencias, recibir tarjeta, usar banca por internet, ahorrar en el banco, pedir crédito al banco y vender por internet).",
-    "como_lo_mide": "Se unen las dos encuestas por hogar y persona. De 53.624 micronegocios de la EMICRON se pudieron cruzar 48.771; no entran los de enero, porque su GEIH es de diciembre de 2024. Para que los resultados representen a todos los micronegocios, los pesos de la encuesta se ajustan al total de la EMICRON (unos 2,4 millones). Luego se agrupan por los productos de la casa del dueño y se compara qué tan digital es el negocio en cada grupo.",
-    "por_que_confiar": "Las dos son encuestas oficiales del DANE y el cruce es grande: cada grupo tiene entre 6.926 y 13.811 negocios, así que las cifras son firmes. Lo que no puede decir es por qué pasa lo que muestra: que quien tiene crédito o CDT usa más lo digital es un hecho del cruce; la razón es una hipótesis."
+    "que_es": "Es un cruce hecho por nosotros con dos encuestas públicas del DANE de 2025. La EMICRON entrevista a dueños de micronegocios que antes respondieron la GEIH, la gran encuesta de empleo. Por eso se puede unir, para la misma persona, lo que dijo de su negocio y lo que dijo de su casa.",
+    "que_mide": "De la EMICRON toma todo lo del negocio y arma los grupos según cuántos de seis usos financieros digitales tiene (recibir transferencias, recibir tarjeta, usar banca por internet, ahorrar en el banco, pedir crédito al banco y vender por internet). De la GEIH suma qué productos financieros usa alguien de la casa del dueño: cuenta de ahorros o corriente, billetera, tarjeta de crédito, préstamos o CDT.",
+    "como_lo_mide": "Se unen las dos encuestas por hogar y persona. De 53.624 micronegocios de la EMICRON se pudieron cruzar 48.771; no entran los de enero, porque su GEIH es de diciembre de 2024. Para que los resultados representen a todos los micronegocios, los pesos de la encuesta se ajustan al total de la EMICRON (unos 2,4 millones). Los grupos son los de Negocios digitales; después se mira qué hay en la casa de cada grupo.",
+    "por_que_confiar": "Las dos son encuestas oficiales del DANE y el cruce es grande: el grupo más chico tiene 1.061 negocios y los otros dos tienen miles. Lo que no puede decir es por qué pasa lo que muestra: que el negocio más digital tenga una casa con más productos es un hecho del cruce; la razón es una hipótesis."
    },
    "en_una_frase": {
-    "light": "Un micronegocio cuyo dueño solo tiene en su casa una billetera como Nequi o Daviplata; el negocio usa poco lo digital y 3 de cada 10 cobran solo en efectivo.",
-    "heavy": "Un micronegocio cuyo dueño tiene en su casa un crédito o un CDT, sobre todo tarjeta de crédito; es el negocio más formal y el que más usa lo digital.",
-    "por_que_ese_orden": "Se ordena por los productos financieros de la casa del dueño, de menos a más vínculo con el sistema financiero: billetera, cuenta de banco, las dos, y por último un producto que exige más confianza del banco, un crédito o un CDT. El orden se cumple en las puntas: el heavy es el que usa más funciones digitales en su negocio, y tener crédito o CDT es la señal que más lo acompaña; en el medio, los dos grupos son iguales. Ojo: aquí el light puede incluir negocios que cobran solo en efectivo, porque lo que lo hace light es lo que hay en la casa del dueño, no lo que usa el negocio. Por qué pasa es una hipótesis: puede ser que quien tiene crédito lo maneje desde el celular y eso lo acerque a lo digital, o que quien ya es más digital consiga crédito más fácil."
+    "light": "Un micronegocio que solo recibe transferencias y usa la banca por internet; en su casa hay en promedio entre 1 y 2 productos, sobre todo cuenta de ahorros y billetera.",
+    "heavy": "Un micronegocio formal que usa casi todo lo digital; en su casa hay más productos que en cualquier otro grupo: la mitad tiene algún crédito o tarjeta de crédito.",
+    "por_que_ese_orden": "Se ordena por lo que hace el negocio, de menos a más usos financieros digitales. El orden se cumple en la casa: de light a heavy sube el promedio de productos (de 1,6 a 2,2 de 8) y sube el crédito (de 2 a 5 de cada 10), mientras baja tener solo billetera (de 2 de cada 10 a 8 de cada 100). Por qué pasa es una hipótesis: quien tiene más productos tiene más razones para usar lo digital en su negocio, o quien ya usa más lo digital consigue más productos."
    },
-   "fuera": "Quedan por fuera unos 241.000 micronegocios (1 de cada 10) cuyo dueño no tiene ningún producto financiero en su casa.",
-   "aqui_cuenta": "Aquí cuenta lo que hay en la casa del dueño; lo digital del negocio es la prueba.",
+   "fuera": "Quedan por fuera unos 614.000 micronegocios (1 de cada 4) que no usan ningún servicio financiero digital: solo efectivo.",
+   "aqui_cuenta": "Aquí cuenta lo que hace el negocio; lo que hay en la casa del dueño es la capa que se suma.",
    "intro": {
-    "texto": "Esta pestaña une dos encuestas del DANE de 2025 que entrevistan a las mismas personas. Los dueños que responde la EMICRON salen de los hogares de la GEIH, la gran encuesta de empleo, así que comparten el mismo código de hogar y de persona; la EMICRON se hace al mes siguiente. Con ese código se cruzaron 48.771 de los 53.624 micronegocios (los de enero no, porque salen de la GEIH de diciembre de 2024).",
+    "texto": "Esta pestaña parte de los mismos grupos de «Negocios digitales» y les suma la GEIH, la gran encuesta de empleo del DANE. Los dueños que responde la EMICRON salen de los hogares de la GEIH, así que comparten el mismo código de hogar y de persona; la EMICRON se hace al mes siguiente. Con ese código se cruzaron 48.771 de los 53.624 micronegocios (los de enero no, porque salen de la GEIH de diciembre de 2024).",
     "trae": [
-     "De la GEIH: qué productos financieros hay en la casa del dueño (cuenta, billetera, tarjeta, créditos, CDT)",
+     "De la EMICRON: todo lo del negocio, incluido cuántos usos financieros digitales tiene (con eso se arman los grupos)",
+     "De la GEIH: qué productos financieros usa alguien de la casa del dueño (cuenta, billetera, tarjeta, créditos, CDT)",
      "De la GEIH: a qué se dedica el negocio, con la clasificación CIIU del DANE",
-     "De la EMICRON: todo lo del negocio, incluido qué tan digital es",
-     "Los grupos se arman con los productos de la casa; lo digital del negocio es la prueba"
+     "Los grupos se arman con el negocio; lo del hogar es la capa que se suma"
     ]
    }
   }
@@ -382,97 +381,68 @@
    }
   },
   "micro_cruce": {
-   "Solo billetera": {
-    "apodo": "El rebusque con Nequi",
-    "retrato": "Unos 578.000 micronegocios cuyo dueño tiene en su casa una billetera como Nequi o Daviplata y ningún otro producto financiero. Más que el resto, trabaja en la calle, está fuera de las cinco ciudades grandes o en Barranquilla, y lo montó porque no tenía otra opción. Aunque en la casa hay billetera, más negocios que en el promedio cobran solo en efectivo. A diferencia de los demás, pocos tienen RUT, casi no usan computador y muy pocos dueños pagan salud o pensión. Ojo: lo de la casa (los productos financieros) viene de la GEIH y lo del negocio (cómo cobra, si usa banca por internet) de la EMICRON, preguntados en meses distintos; por eso algunos de estos negocios usan banca por internet aunque en la casa no se haya reportado cuenta de banco.",
+   "Digital básico": {
+    "retrato": "Son unos 1,5 millones de micronegocios, la gran mayoría de los que usan algo digital. Este light ya es bastante digital: recibe pagos por transferencia y revisa su plata en la banca por internet; lo que no hace es recibir tarjeta, ahorrar en el banco ni pedir préstamos (así se define el grupo). Por lo demás se parece al promedio: como la mayoría de micronegocios, es de una sola persona, de servicios, y muchas veces trabaja sin local.",
     "claves": [],
-    "dato_destacado": "Más que el resto, pidió plata al gota a gota: 9 de cada 100, frente a 4 de cada 100 en el cruce GEIH–EMICRON.",
-    "explica_distingue": "Se destaca, más que el resto, porque cobra solo en efectivo, se montó por necesidad, trabaja en la calle y está fuera de las cinco ciudades grandes o en Barranquilla.",
-    "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años, parecido al promedio.",
-     "donde": "4 de cada 10 están fuera de las cinco ciudades principales y 2 de cada 10 en Barranquilla, más que el promedio. Pocos tienen local (1 de cada 10): trabajan desde la casa, puerta a puerta, en un vehículo o en la calle.",
-     "negocio": "9 de cada 10 trabajan solos, sobre todo en servicios. Es el menos formal: 15 de cada 100 tienen RUT y 6 de cada 100 están en Cámara de Comercio.",
-     "origen": "4 de cada 10 lo montaron porque no tenían otra opción de ingresos, más que en cualquier otro grupo. La mayoría empezó con sus ahorros.",
-     "conexion": "81 de cada 100 usan celular en el negocio, pero 50 de cada 100 usan aplicaciones y 5 de cada 100 computador.",
-     "pago": "Casi todos reciben efectivo y 6 de cada 10 transferencias; casi nadie recibe tarjeta.",
-     "ahorro": "Casi no ahorra en el banco (4 de cada 100); 11 de cada 100 guardan plata en la casa y 9 de cada 100 acudieron al gota a gota, más que el promedio.",
-     "productos": "En la casa del dueño solo hay billetera (Nequi, Daviplata u otra): ni cuenta de banco ni crédito. Así se define el grupo.",
-     "digital": "Un negocio típico de este grupo usa poco más de 1 de los 6 usos digitales (es un promedio: unos usan más y otros menos), lo más bajo. 34 de cada 100 no tienen ninguno (solo efectivo) y 7 de cada 100 tienen tres o más."
-    },
-    "confianza": {
-     "nivel": "alta",
-     "texto": "Basado en 13.811 encuestas: las cifras son firmes."
-    },
-    "explica_falta": "Frente a los demás, muchos menos tienen RUT, usan computador o pagan salud o pensión, y está mucho menos en Medellín."
-   },
-   "Solo banco tradicional": {
-    "apodo": "El que tiene cuenta de ahorros (sobre todo en Medellín)",
-    "retrato": "Unos 539.000 micronegocios cuyo dueño tiene en su casa cuenta de ahorros en un banco, pero ni billetera ni crédito. Su rasgo más claro es el lugar: 4 de cada 10 están en Medellín y su área metropolitana. Por lo demás se parece al promedio: como la mayoría, es un dueño que trabaja solo, en servicios o comercio, y su negocio recibe transferencias y usa la banca por internet.",
-    "claves": [],
-    "dato_destacado": "Más que el resto, tiene RUT: 4 de cada 10, frente a 3 de cada 10 en el cruce GEIH–EMICRON.",
-    "explica_distingue": "Solo se destaca por la ciudad: está mucho más en Medellín y su área metropolitana.",
-    "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; la edad se parece al promedio.",
-     "donde": "4 de cada 10 están en Medellín y su área metropolitana, mucho más que el promedio (2 de cada 10); 3 de cada 100 en Barranquilla.",
-     "negocio": "9 de cada 10 trabajan solos, sobre todo en servicios. 4 de cada 10 tienen RUT, más que el promedio.",
-     "origen": "4 de cada 10 lo montaron porque vieron una oportunidad y 2 de cada 10 porque no tenían otra opción, menos que el promedio.",
-     "conexion": "8 de cada 10 usan celular e internet en el negocio; 5 de cada 10 usan aplicaciones, menos que el promedio.",
-     "pago": "Casi todos reciben efectivo y 8 de cada 10 transferencias, parecido al promedio; 3 de cada 100 reciben tarjeta.",
-     "ahorro": "1 de cada 10 ahorraron en el banco; 2 de cada 100 acudieron al gota a gota.",
-     "productos": "En la casa del dueño hay cuenta de ahorros, pero ni billetera ni crédito. Así se define el grupo.",
-     "digital": "Un negocio típico de este grupo usa casi 2 de los 6 usos digitales (es un promedio: unos usan más y otros menos), igual que el promedio. 6 de cada 10 tienen uno o dos, y 2 de cada 10 tres o más."
-    },
-    "confianza": {
-     "nivel": "alta",
-     "texto": "Basado en 9.887 encuestas: las cifras son firmes."
-    },
-    "explica_falta": "Frente a los demás, está menos en Bogotá y mucho menos en Barranquilla."
-   },
-   "Banco + billetera": {
-    "apodo": "El que mezcla banco y Nequi",
-    "retrato": "Unos 591.000 micronegocios cuyo dueño combina en su casa cuenta de banco y billetera, sin crédito. Es el micronegocio más parecido al promedio: como la mayoría, es de una sola persona, de servicios, recibe transferencias y usa la banca por internet. Lo típico es que venda unos 2,2 millones de pesos al mes.",
-    "claves": [],
-    "dato_destacado": "Más que el resto, tiene uno o dos usos digitales: 7 de cada 10, frente a 6 de cada 10 en el cruce GEIH–EMICRON.",
-    "explica_distingue": "No se destaca en nada: se parece al promedio de los micronegocios.",
+    "dato_destacado": "Más que el resto, trabaja solo, sin ayudantes: 9 de cada 10, frente a 8 de cada 10 en el cruce GEIH–EMICRON.",
     "resumen_categorias": {
      "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años.",
-     "donde": "Está repartido: 3 de cada 10 en Bogotá, 1 de cada 10 en Barranquilla y 3 de cada 10 en las otras 19 ciudades. Trabajan desde la casa, puerta a puerta o en un vehículo.",
-     "negocio": "9 de cada 10 trabajan solos, sobre todo en servicios; 3 de cada 10 tienen RUT.",
-     "origen": "4 de cada 10 lo montaron por una oportunidad y 3 de cada 10 porque no tenían otra opción.",
-     "conexion": "9 de cada 10 usan celular en el negocio, 8 de cada 10 internet y 6 de cada 10 aplicaciones, parecido al promedio.",
-     "pago": "Casi todos reciben efectivo y 8 de cada 10 transferencias; 2 de cada 100 reciben tarjeta.",
-     "ahorro": "9 de cada 100 ahorraron en el banco y 10 de cada 100 en la casa; 5 de cada 100 acudieron al gota a gota.",
-     "productos": "En la casa del dueño hay cuenta de banco y billetera, pero no crédito. Así se define el grupo.",
-     "digital": "Un negocio típico de este grupo usa casi 2 de los 6 usos digitales (es un promedio: unos usan más y otros menos), igual que el promedio. 7 de cada 10 tienen uno o dos, y 2 de cada 10 tres o más."
+     "donde": "Como la mayoría de micronegocios, muchos trabajan sin local: desde la casa, puerta a puerta (3 de cada 10, algo más que el promedio) o en un vehículo; 2 de cada 10 tienen local, tienda u oficina.",
+     "negocio": "9 de cada 10 trabajan solos y la mayoría en servicios. 3 de cada 10 tienen RUT y 1 de cada 10 están en Cámara de Comercio.",
+     "origen": "La mayoría lo montó por una oportunidad o para ejercer su oficio, aunque 3 de cada 10 lo hicieron porque no tenían otra opción. La mayoría empezó con sus ahorros.",
+     "conexion": "9 de cada 10 usan celular inteligente en el negocio y 9 de cada 10 chat con clientes; 1 de cada 10 usa computador.",
+     "pago": "Casi todos reciben transferencias y efectivo; casi nadie recibe tarjeta.",
+     "ahorro": "Casi no ahorra ni pide préstamos en el banco (1 de cada 100 y 2 de cada 100). 9 de cada 100 guardan plata en la casa y 5 de cada 100 acudieron al gota a gota.",
+     "productos": "En la casa del dueño, 7 de cada 10 tienen cuenta de ahorros y 6 de cada 10 billetera (Nequi, Daviplata u otra). 2 de cada 10 tienen solo billetera y 2 de cada 10 algún crédito o tarjeta de crédito; casi nadie tiene CDT. Es el grupo con menos productos en la casa."
     },
+    "apodo": "El negocio del chat y la transferencia",
+    "explica_distingue": "No se destaca en nada: como reúne a la gran mayoría de los negocios digitales, se parece al promedio.",
     "confianza": {
      "nivel": "alta",
-     "texto": "Basado en 11.467 encuestas: las cifras son firmes."
-    },
-    "explica_falta": "Frente a los demás, está menos en Medellín."
+     "texto": "Basado en 24.095 encuestas: las cifras son firmes."
+    }
    },
-   "Con crédito o CDT": {
-    "apodo": "El formal, con tarjeta de crédito",
-    "retrato": "Unos 486.000 micronegocios cuyo dueño tiene en su casa un crédito o un CDT, sobre todo tarjeta de crédito, por lo general junto a una cuenta de banco. Es el que más usa lo digital en el negocio y el más formal: tiene más RUT y usa mucho más computador que el resto. Lo típico es que venda unos 3 millones de pesos al mes.",
+   "Digital intermedio": {
+    "retrato": "Son unos 298.000 micronegocios que, además de recibir transferencias y usar la banca por internet, ya ahorran en el banco o tienen un préstamo con él. Son negocios que se están formalizando: tienen más RUT y registro que el resto y usan más computador. Funcionan más que el resto en un local, tienda u oficina, y sus dueños los montaron más por oportunidad. Lo típico es que vendan unos 3,8 millones de pesos al mes.",
     "claves": [],
-    "dato_destacado": "Más que el resto, ahorró en el banco: 2 de cada 10, frente a 1 de cada 10 en el cruce GEIH–EMICRON.",
-    "explica_distingue": "Se destaca por ser más formal y más digital: más RUT, mucho más computador, más dueños que pagan salud o pensión, más uso de aplicaciones y más presencia en Bogotá.",
+    "dato_destacado": "Más que el resto, sus dueños empezaron con un préstamo del banco: 15 de cada 100, frente a 9 de cada 100 en el cruce GEIH–EMICRON (casi el doble).",
     "resumen_categorias": {
-     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años y hay menos jóvenes que en el promedio.",
-     "donde": "5 de cada 10 están en Bogotá, más que el promedio (3 de cada 10). Muy pocos trabajan en la calle (4 de cada 100).",
-     "negocio": "Es el más formal: 5 de cada 10 tienen RUT, 3 de cada 10 están en Cámara de Comercio y en 3 de cada 10 el dueño paga salud o pensión. 8 de cada 10 trabajan sin ayudantes.",
-     "origen": "4 de cada 10 lo montaron por una oportunidad y 3 de cada 10 para ejercer un oficio o profesión; solo 2 de cada 10 por falta de otra opción.",
-     "conexion": "9 de cada 10 usan celular inteligente y 9 de cada 10 internet en el negocio; 7 de cada 10 usan aplicaciones y 4 de cada 10 computador, más que el promedio.",
-     "pago": "9 de cada 10 reciben transferencias, más que el promedio; 7 de cada 100 reciben tarjeta.",
-     "ahorro": "2 de cada 10 ahorraron en el banco, más que el promedio (1 de cada 10); casi nadie acudió al gota a gota.",
-     "productos": "En la casa del dueño hay un crédito o un CDT: 7 de cada 10 tienen tarjeta de crédito y 4 de cada 10 un préstamo personal. 9 de cada 10 tienen también cuenta de ahorros y 6 de cada 10 billetera. El CDT es un ahorro a plazo fijo; aquí cuenta junto al crédito porque también exige más confianza del banco.",
-     "digital": "Un negocio típico de este grupo usa unos 2 de los 6 usos digitales (es un promedio: unos usan más y otros menos), lo más alto. 3 de cada 10 tienen tres o más; en el promedio, 2 de cada 10."
+     "quien": "6 de cada 10 dueños son hombres; 5 de cada 10 tienen entre 35 y 54 años.",
+     "donde": "Funciona en la casa (3 de cada 10) o en un local, tienda u oficina (3 de cada 10); 4 de cada 10 pagan arriendo por el sitio.",
+     "negocio": "Se está formalizando: 7 de cada 10 tienen RUT y 3 de cada 10 están en Cámara de Comercio. Tiene algún ayudante más a menudo que el promedio.",
+     "origen": "5 de cada 10 lo montaron porque vieron una oportunidad; solo 1 de cada 10 por necesidad. 2 de cada 10 empezaron con un préstamo del banco.",
+     "conexion": "Casi todos usan internet; 5 de cada 10 usan computador y 4 de cada 10 tienen redes sociales del negocio.",
+     "pago": "Casi todos reciben transferencias; 9 de cada 100 reciben tarjeta.",
+     "ahorro": "5 de cada 10 ahorraron en el banco y 3 de cada 10 pidieron un préstamo al banco o a una cooperativa.",
+     "productos": "En la casa del dueño, 8 de cada 10 tienen cuenta de ahorros y 6 de cada 10 billetera. Solo 1 de cada 10 tiene únicamente billetera, y 4 de cada 10 tienen algún crédito o tarjeta de crédito: el doble que en el Digital básico."
     },
+    "apodo": "El negocio que se está formalizando",
+    "explica_distingue": "Se destaca por estar más formalizado (más RUT, más registro en la Cámara de Comercio y más dueños que pagan salud o pensión) y por usar mucho más computador y más redes sociales.",
     "confianza": {
      "nivel": "alta",
-     "texto": "Basado en 6.926 encuestas: las cifras son firmes."
+     "texto": "Basado en 5.010 encuestas: las cifras son firmes."
+    }
+   },
+   "Digital amplio": {
+    "retrato": "Son unos 69.000 micronegocios, muy pocos, que usan casi todo: reciben transferencias y tarjeta, ahorran y tienen crédito en el banco, y muchos venden por internet. Son pequeños negocios formales, con local, RUT, registro y nombre comercial, y a diferencia de los demás muchos tienen ayudantes. Están más en Bogotá y Cali que el resto. Lo típico es que vendan unos 6 millones de pesos al mes.",
+    "claves": [],
+    "dato_destacado": "Más que el resto, vende con factura a 15, 30 o más días: 18 de cada 100, frente a 3 de cada 100 en el cruce GEIH–EMICRON (unas seis veces más).",
+    "resumen_categorias": {
+     "quien": "7 de cada 10 dueños son hombres; 6 de cada 10 tienen entre 35 y 54 años.",
+     "donde": "Está más en Bogotá y Cali que el resto. 6 de cada 10 funcionan en un local, tienda u oficina y 6 de cada 10 pagan arriendo por él.",
+     "negocio": "Es formal: 9 de cada 10 tienen RUT, 6 de cada 10 están en Cámara de Comercio y 6 de cada 10 tienen nombre comercial. Solo 5 de cada 10 trabajan sin ayudantes.",
+     "origen": "5 de cada 10 lo montaron porque vieron una oportunidad. 3 de cada 10 empezaron con un préstamo del banco, más que en cualquier otro grupo.",
+     "conexion": "Casi todos usan internet; 7 de cada 10 usan computador, 6 de cada 10 tienen redes sociales del negocio y 2 de cada 10 tienen página web.",
+     "pago": "Casi todos reciben transferencias y 6 de cada 10 reciben tarjeta débito o crédito.",
+     "ahorro": "8 de cada 10 ahorraron en el banco y 4 de cada 10 pidieron un préstamo al banco o a una cooperativa. Casi nadie acudió al gota a gota.",
+     "productos": "En la casa del dueño, 9 de cada 10 tienen cuenta de ahorros y 5 de cada 10 billetera. Solo 8 de cada 100 tienen únicamente billetera, y 5 de cada 10 tienen algún crédito o tarjeta de crédito: es el grupo con más productos en la casa, también más créditos de vivienda y de vehículo."
     },
-    "explica_falta": "Frente a los demás, muchos menos cobran solo en efectivo, menos lo montaron por necesidad y está menos fuera de las cinco ciudades grandes y en Barranquilla."
+    "apodo": "El micronegocio formal y conectado",
+    "explica_distingue": "Se destaca en todo lo formal y lo conectado: usa mucho más computador y tiene mucho más RUT, registro, nombre comercial y redes sociales que el resto.",
+    "confianza": {
+     "nivel": "alta",
+     "texto": "Basado en 1.061 encuestas: las cifras son firmes. Es el grupo más pequeño: tómelo con más cuidado."
+    }
    }
   }
  },
@@ -505,8 +475,7 @@
    "conexion": "Celular, computador, internet y redes en el negocio.",
    "pago": "Cómo le pueden pagar sus clientes.",
    "ahorro": "Dónde ahorró y a quién le pidió prestado para el negocio.",
-   "productos": "Productos financieros que hay en la casa del dueño; con ellos se arman los grupos.",
-   "digital": "Cuántos de seis usos financieros digitales tiene el negocio: la prueba de si el orden tiene sentido."
+   "productos": "Productos financieros que usa el dueño o alguien de su casa, según la GEIH. No separa los del negocio."
   }
  }
 }
