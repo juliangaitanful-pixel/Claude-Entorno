@@ -34,11 +34,18 @@ sel["usa_aplicaciones"] = (sel.P1006_8 == 1).astype(int); sel["usa_computador"] 
 sel["acepta_transferencias"] = sel.f_transfer.astype(int); sel["acepta_tarjeta"] = sel.f_tarjeta.astype(int)
 sel["usa_banca_internet"] = sel.f_banca.astype(int); sel["vende_por_internet"] = sel.f_online.astype(int)
 sel["ahorro_en_banco"] = sel.f_ahorro.astype(int); sel["credito_banco_cooperativa"] = sel.f_credito.astype(int)
+c = pd.read_excel(B / "datos" / "geih_2025_cruce" / "CIIU_Rev4AC_2022_estructura.xlsx", header=None, dtype=str)
+cl = c[c[2].notna() & c[2].str.fullmatch(r"\d{4}")]; dv = c[c[0].notna() & c[0].str.fullmatch(r"\d{2}")]
+nom4 = {int(a): b.strip() for a, b in zip(cl[2], cl[3])}; nom2 = {int(a): b.strip() for a, b in zip(dv[0], dv[3])}
+sel["ciiu_clase_4d"] = pd.to_numeric(sel.RAMA4D_R4, errors="coerce").astype("Int64")
+sel["ciiu_clase_descripcion"] = sel.ciiu_clase_4d.map(nom4)
+sel["ciiu_division_2d"] = (sel.ciiu_clase_4d // 100).astype("Int64")
+sel["ciiu_division_descripcion"] = sel.ciiu_division_2d.map(nom2)
 sel["sector"] = sel.GRUPOS4.map({1: "Agro", 2: "Industria", 3: "Comercio", 4: "Servicios"})
 sel["tiene_RUT"] = (sel.P1633 == 1).astype(int); sel["registrado_camara_comercio"] = (sel.P1055 == 1).astype(int)
 sel["personas_que_trabajan"] = sel.P3091
 cols = {"DIRECTORIO": "DIRECTORIO", "SECUENCIA_P": "SECUENCIA_P", "SECUENCIA_ENCUESTA": "SECUENCIA_ENCUESTA", "F_EXP": "factor_expansion_emicron", "F_EXP_cruce": "factor_expansion_cruce",
-        "seg": "grupo_digital_emicron", "indice": "usos_digitales_de_6", "ciudad": "ciudad", "sexo_dueno": "sexo_dueno", "edad_dueno": "edad_dueno", "sector": "sector",
+        "seg": "grupo_digital_emicron", "indice": "usos_digitales_de_6", "ciudad": "ciudad", "sexo_dueno": "sexo_dueno", "edad_dueno": "edad_dueno", "sector": "sector", "ciiu_clase_4d": "ciiu_rev4ac_clase_4_digitos", "ciiu_clase_descripcion": "ciiu_clase_descripcion",
         "personas_que_trabajan": "personas_que_trabajan_codigo_P3091", "tiene_RUT": "tiene_RUT", "registrado_camara_comercio": "registrado_camara_comercio",
         "usa_smartphone": "usa_smartphone", "usa_internet": "usa_internet", "usa_aplicaciones": "usa_aplicaciones", "usa_computador": "usa_computador",
         "acepta_transferencias": "acepta_transferencias", "acepta_tarjeta": "acepta_tarjeta", "usa_banca_internet": "usa_banca_internet", "vende_por_internet": "vende_por_internet",
@@ -57,6 +64,7 @@ nota = pd.DataFrame({"Nota": [
  "P5222 es una pregunta del HOGAR («¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?»): no separa los productos del negocio.",
  "Incluye todos los grupos digitales de la EMICRON, también «Solo efectivo». Para replicar la visual, filtre grupo_digital_emicron distinto de «Solo efectivo».",
  "Para estimar totales use factor_expansion_cruce (EMICRON reescalada al universo cruzado). Los datos son estimaciones de encuesta.",
+ "CIIU Rev. 4 A.C. 2022 (DANE, https://www.dane.gov.co/index.php/servicios-al-ciudadano/servicios-informacion/nomenclaturas-y-clasificaciones/clasificaciones/clasificacion-industrial-internacional-uniforme-de-todas-las-actividades-economicas-ciiu): viene de la GEIH (rama de la ocupación principal del dueño, RAMA4D_R4), no de la EMICRON. Incluye el código de clase a 4 dígitos con su descripción.",
  "Llaves para cruzar con otras bases del DANE: DIRECTORIO, SECUENCIA_P, SECUENCIA_ENCUESTA (= ORDEN en la GEIH)."]})
 ruta = B / "resultados" / "micronegocios_hogar_sin_productos_con_celular.xlsx"
 with pd.ExcelWriter(ruta, engine="openpyxl") as x:
