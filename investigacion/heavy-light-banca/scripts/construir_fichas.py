@@ -368,10 +368,9 @@ def emicron(cruce=False):
         d["F_EXP"] = d.F_EXP * total / d.F_EXP.sum()  # se reescala al total de micronegocios de la EMICRON
         Pp = {"corriente": 1, "ahorros": 2, "cdt": 3, "cred_viv": 4, "cred_veh": 5, "libre": 6, "tc": 7, "movil": 11}
         for k, v in Pp.items(): d["h_" + k] = d[f"P5222S{v}"] == 1
-        cuenta = d.h_corriente | d.h_ahorros
-        credito = d.h_cred_viv | d.h_cred_veh | d.h_libre | d.h_tc | d.h_cdt
-        d["seg"] = np.select([~(cuenta | credito | d.h_movil), d.h_movil & ~cuenta & ~credito, cuenta & ~d.h_movil & ~credito, cuenta & d.h_movil & ~credito],
-                             ["Sin productos", "Solo billetera", "Solo banco tradicional", "Banco + billetera"], "Con crédito o CDT")
+        # Los grupos siguen siendo los del negocio (EMICRON); la GEIH solo agrega la capa del hogar.
+        d["h_n"] = d[["h_" + k for k in Pp]].sum(axis=1)
+        d["h_credito"] = d.h_cred_viv | d.h_cred_veh | d.h_libre | d.h_tc
     area = pd.to_numeric(d.AREA, errors="coerce")
     ciudad = {11: "Bogotá", 5: "Medellín y área metropolitana", 76: "Cali y área metropolitana", 8: "Barranquilla y área metropolitana", 68: "Bucaramanga y área metropolitana"}
     d["ciudad"] = area.map(ciudad).fillna("Otras 19 ciudades")
@@ -426,17 +425,17 @@ def emicron(cruce=False):
           {"cat": "ahorro", "t": "Pidió prestado a familia o amigos", "f": lambda x: x.P1569 == 6}]
     W = "F_EXP"
     if cruce:
-        for it in I: it["def"] = False
-        cats = cats + [{"id": "productos", "nombre": "Qué productos financieros hay en su hogar", "cuenta": "Productos que usa alguien del hogar del dueño, según la GEIH. Con esto se arman los grupos."},
-                       {"id": "digital", "nombre": "Cuánto usa lo digital en el negocio", "cuenta": "Cuántos de seis usos financieros digitales tiene el negocio, según la EMICRON."}]
-        I += [{"cat": "productos", "t": t, "f": (lambda x, k=k: x["h_" + k]), "def": True} for t, k in [("Cuenta de ahorros", "ahorros"), ("Cuenta corriente", "corriente"), ("Billetera (Nequi, Daviplata, etc.)", "movil"), ("Tarjeta de crédito", "tc"), ("Crédito de libre inversión", "libre"), ("Crédito de vivienda", "cred_viv"), ("Crédito de vehículo", "cred_veh"), ("CDT", "cdt")]]
-        I += dist("digital", "Usos financieros digitales del negocio (de 6)", None, [("Ninguno: solo efectivo", lambda x: x.indice == 0), ("1 o 2", lambda x: x.indice.between(1, 2)), ("3", lambda x: x.indice == 3), ("4 o más", lambda x: x.indice >= 4)])
+        cats = cats + [{"id": "productos", "nombre": "Qué productos financieros usa su hogar", "cuenta": "Productos que usa el dueño o alguien de su hogar, según la GEIH (pregunta P5222: «¿Cuáles de los siguientes productos financieros utiliza usted o algún miembro del hogar actualmente?»). No separa los del negocio."}]
+        I += dist("productos", "Cuántos productos financieros usa el hogar", None, [("Ninguno", lambda x: x.h_n == 0), ("1", lambda x: x.h_n == 1), ("2", lambda x: x.h_n == 2), ("3 o más", lambda x: x.h_n >= 3)])
+        I += [{"cat": "productos", "t": "Solo billetera, ningún otro producto", "f": lambda x: x.h_movil & (x.h_n == 1)},
+              {"cat": "productos", "t": "Algún crédito o tarjeta de crédito", "f": lambda x: x.h_credito}]
+        I += [{"cat": "productos", "t": t, "f": (lambda x, k=k: x["h_" + k])} for t, k in [("Cuenta de ahorros", "ahorros"), ("Cuenta corriente", "corriente"), ("Billetera (Nequi, Daviplata, etc.)", "movil"), ("Tarjeta de crédito", "tc"), ("Crédito de libre inversión", "libre"), ("Crédito de vivienda", "cred_viv"), ("Crédito de vehículo", "cred_veh"), ("CDT", "cdt")]]
         med = [("Edad mediana del dueño(a)", lambda x: wmed(x.P241, x[W])), ("Ventas al mes (mediana)", lambda x: wmed(x.VENTAS_MES_ANTERIOR, x[W])),
                ("Lo que le deja el negocio al mes (mediana)", lambda x: wmed(x.P3072, x[W])),
-               ("Usos financieros digitales del negocio (promedio, de 6)", lambda x: round(float((x.indice * x[W]).sum() / x[W].sum()), 1))]
-        res = con_fuera(d, W, "seg", "Sin productos", ["Sin productos", "Solo billetera", "Solo banco tradicional", "Banco + billetera", "Con crédito o CDT"], cats, I, med,
-                        "Sin productos financieros en el hogar (no se miden)")
-        res["actividades"] = actividades(d[d.seg != "Sin productos"], W, "seg", [x["nombre"] for x in res["segmentos"]], {**{x["nombre"]: x["abs"] for x in res["segmentos"]}, "__todos__": res["universo"]["abs"]})
+               ("Productos financieros que usa el hogar (promedio, de 8)", lambda x: round(float((x.h_n * x[W]).sum() / x[W].sum()), 1))]
+        res = con_fuera(d, W, "seg", "Solo efectivo", ["Solo efectivo", "Digital básico", "Digital intermedio", "Digital amplio"], cats, I, med,
+                        "Solo efectivo: ningún uso financiero digital (no se miden)")
+        res["actividades"] = actividades(d[d.seg != "Solo efectivo"], W, "seg", [x["nombre"] for x in res["segmentos"]], {**{x["nombre"]: x["abs"] for x in res["segmentos"]}, "__todos__": res["universo"]["abs"]})
         res["cruce"] = {"n_cruzados": int(len(d)), "n_emicron": 53624, "nota": "Se cruzan los micronegocios de la EMICRON 2025 con la GEIH 2025 (mismo hogar y persona; la EMICRON se refiere al mes siguiente a la entrevista de la GEIH). No se cruzan los de enero, que vienen de la GEIH de diciembre de 2024. Los factores de expansión se reescalan al total de micronegocios de la EMICRON."}
         return res
     med = [("Edad mediana del dueño(a)", lambda x: wmed(x.P241, x[W])), ("Ventas al mes (mediana)", lambda x: wmed(x.VENTAS_MES_ANTERIOR, x[W])),

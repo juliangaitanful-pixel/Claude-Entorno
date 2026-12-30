@@ -646,6 +646,11 @@ function tamano(pct){ // tamaño de un tramo de la barra: siempre de cada 100, p
   if(pct>=99.5) return 'casi todos'; if(pct<0.5) return 'menos de 1 de cada 100';
   return redondear(pct)+' de cada 100';
 }
+let CUR_S=null;
+function cuantosDe(F,pct,esRef){ // cuántos son en números absolutos: la cifra aplicada al tamaño del grupo (o del universo, para el promedio)
+  const base = esRef ? F.data().universo.abs : (CUR_S&&CUR_S.abs); if(!base||pct==null) return '';
+  const n = Math.round(pct/100*base); return n<1000 ? 'unos '+miles(n)+' '+F.unidad : 'unos '+cuantos(n,F.unidad);
+}
 function par(v,ref){ // dos cifras que se comparan van con la misma base
   const medio = x => x>=9.5 && x<95;
   if((medio(v)&&medio(ref)) || v==null || ref==null) return [cifra(v),cifra(ref)];
@@ -755,23 +760,22 @@ const FUENTES = [
           'Digital amplio':'tiene 4 o más de los 6 usos financieros digitales.'},
    fam:'aqua' },
  { id:'micro_cruce', tab:'Productos y uso digital', sub:'EMICRON + GEIH 2025', corto:'EMICRON + GEIH', data:()=>FICHAS.micro_cruce,
-   unidad:'micronegocios', unidad1:'micronegocio', muestra:'encuestas', mide:'Productos del hogar del dueño', verbo:'tiene',
-   uniTxt:'de los que tienen algún producto en el hogar', uniLargo:'micronegocios cuyo dueño tiene algún producto financiero en el hogar', cuentaTxt:'Aquí cuenta lo que hay en la casa del dueño; lo digital del negocio es la prueba', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con algún producto financiero en el hogar del dueño',
-   rec:'Cruce de dos encuestas del DANE: el negocio (EMICRON) y los productos del hogar del dueño (GEIH).',
+   unidad:'micronegocios', unidad1:'micronegocio', muestra:'encuestas', mide:'Usos del negocio y productos del hogar', verbo:'acepta o usa',
+   uniTxt:'de los que usan algún servicio digital', uniLargo:'micronegocios de 24 ciudades con al menos un uso financiero digital', cuentaTxt:'Aquí cuenta lo que hace el negocio; lo del hogar del dueño es la capa que se suma', totTxt:'de todos los micronegocios', totLargo:'micronegocios de 24 ciudades', dentroTxt:'con al menos un uso digital',
+   rec:'Cruce de dos encuestas del DANE: el negocio (EMICRON) y los productos del hogar del dueño (GEIH). Solo las 24 ciudades principales.',
    link:'https://microdatos.dane.gov.co/index.php/catalog/914', cita:'DANE, EMICRON 2025 cruzada con GEIH 2025',
-   orden:[['digital'],['negocio'],['quien'],['donde'],['origen'],['conexion'],['pago'],['ahorro'],['productos']],
+   orden:[['negocio'],['quien'],['donde'],['origen'],['conexion'],['pago'],['ahorro'],['productos']],
    omitir:['Ahorró en cooperativa o fondo de empleados','Pidió crédito a proveedores','Pidió crédito a una ONG de microcrédito','Acepta efectivo'],
-   arq:{},
-   regla:{'Solo billetera':'alguien del hogar del dueño usa billetera (Nequi, Daviplata, etc.); nadie tiene cuenta de ahorros o corriente, crédito formal ni CDT.',
-          'Solo banco tradicional':'alguien del hogar del dueño tiene cuenta de ahorros o corriente; nadie usa billetera ni tiene crédito formal o CDT.',
-          'Banco + billetera':'el hogar del dueño tiene cuenta de ahorros o corriente y billetera; nadie tiene crédito formal ni CDT.',
-          'Con crédito o CDT':'alguien del hogar del dueño tiene tarjeta de crédito o crédito de libre inversión, de vivienda o de vehículo, o un CDT (el CDT es ahorro, pero aquí cuenta como «crédito»), tenga o no billetera o cuenta.'},
+   arq:{'Digital básico':'El negocio del chat y la transferencia','Digital intermedio':'El negocio que se está formalizando','Digital amplio':'El micronegocio formal y conectado'},
+   regla:{'Digital básico':'tiene 1 o 2 de los 6 usos financieros digitales.',
+          'Digital intermedio':'tiene 3 de los 6 usos financieros digitales.',
+          'Digital amplio':'tiene 4 o más de los 6 usos financieros digitales.'},
    fam:'blue' }
 ];
 const NOMBRES_FUSION = {'donde+vivienda':'Dónde y cómo vive','quien+donde':'Quién es y dónde vive'};
 
 /* ---------- Estado ---------- */
-const estado = { tab:'findex', seg:{findex:0,emicron:0,micro_cruce:0}, tabla:false, abiertos:new Set(['micro_cruce:digital']) };
+const estado = { tab:'findex', seg:{findex:0,emicron:0,micro_cruce:0}, tabla:false, abiertos:new Set(['micro_cruce:productos']) };
 function resumenCat(F,s,ids){
   const RC = (((TEXTOS.segmentos[F.id]||{})[s.nombre])||{}).resumen_categorias || {};
   if(RC[ids.join('+')]) return RC[ids.join('+')];
@@ -987,13 +991,14 @@ function fraseDestaca(d,F){
   return `${cuerpo} <span class="pr">— ${enF(F)}, ${cr}${vz?` (${vz})`:''}</span>`;
 }
 function dgRow(F,s,d,catN,sinColor){
+  CUR_S=s;
   const dir = d.dif>=0?'up':'down';
   const par = esParecido(d.v,d.ref);
   const c = (sinColor||par)?'var(--muted)':`var(--${dir})`;
   const lo=Math.min(d.v,d.ref), hi=Math.max(d.v,d.ref);
   const cual = calificar(d.v,d.ref);
   const etq = etqDistingue(F,s,d);
-  const tip = `<b>${esc(etq)}</b><br>Este grupo: ${par(d.v,d.ref)[0]}<br>Promedio ${enF(F)}: ${par(d.v,d.ref)[1]}<br>${cual}${veces(d.v,d.ref)?' ('+veces(d.v,d.ref)+')':''}<br><span class=tl>Tema: ${esc(catN)}</span>`;
+  const tip = `<b>${esc(etq)}</b><br>${cifra(d.v)} · ${cuantosDe(F,d.v)}`;
   return `<div class="dg${par?' dg-par':''}" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(`${etq}: ${deCada10(d.v)}; promedio, ${deCada10(d.ref)}; ${cual}`)}">
     <div class="dg-t"><span class="dg-l">${glosa(esc(etq))}</span><span class="dg-n"><b>${deCada10(d.v)}</b> <span class="pr">· promedio ${deCada10(d.ref)}</span> · <span class="d ${(sinColor||par)?'':dir}">${cual}</span></span></div>
     <div class="plot" aria-hidden="true"><span class="ax"></span>${[0,50,100].map(t=>`<span class="tk" style="left:${t}%"></span>`).join('')}
@@ -1002,6 +1007,7 @@ function dgRow(F,s,d,catN,sinColor){
   </div>`;
 }
 function bloque(F,D,s,ids,sinColor){
+  CUR_S=s;
   const {nombre,cuenta} = catInfo(F,D,ids);
   const vals = s.valores.filter(v=>ids.includes(v.cat) && !F.omitir.includes(v.t));
   // Orden: dentro de cada categoría, distribuciones primero y luego indicadores, respetando el orden de ids
@@ -1038,7 +1044,7 @@ function dist(F,g,vv){
   const cs = coloresGrupo(g,vv.length);
   const sumV = vv.reduce((a,v)=>a+v.v,0), sumR = vv.reduce((a,v)=>a+v.ref,0);
   const restoV = sumV<99.5, restoR = sumR<99.5;
-  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>Este grupo: ${par(v.v,v.ref)[0]}<br>Promedio: ${par(v.v,v.ref)[1]}`;
+  const bar = (key,cls)=> `<div class="stk ${cls}">${vv.map((v,j)=>{ const w=v[key]; const tip=`<b>${key==='ref'?'Promedio · ':''}${esc(etqGrupo(g))}: ${esc(etqVal(v))}</b><br>${c100(w)} · ${cuantosDe(F,w,key==='ref')}`;
       return `<span style="flex:${w} 1 0;background:${cs[j]};color:${tintaSobre(cs[j])}" data-tip="${esc(tip)}"></span>`; }).join('')}${(key==='v'?restoV:restoR)?`<span class="rest" style="flex:${100-(key==='v'?sumV:sumR)} 1 0" data-tip="${esc('Otras respuestas o sin dato')}"></span>`:''}</div>`;
   return `<div class="dist" role="group" aria-label="${esc(etqGrupo(g))}"><p class="dist-h">${esc(etqGrupo(g))}</p>
     <div class="stk-row"><span class="rl">Este grupo</span>${bar('v','seg-b')}</div>
@@ -1049,7 +1055,7 @@ function inds(F,vv,sinColor){
   return `<div class="inds"><div class="inds-head" aria-hidden="true"><span>Lo que hacen o tienen</span><span>La raya es el promedio ${enF(F)}</span><span>De cada 10 en este grupo</span></div>${vv.map(v=>{
     const cal = calificar(v.v,v.ref);
     let cls = v.def ? 'def' : (!sinColor && cal!=='parecido al promedio' ? (v.v>v.ref?'hi-up':'hi-down') : '');
-    const tip = v.def ? `<b>${esc(v.t)}</b><br>Este grupo: ${cifra(v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>Este grupo: ${par(v.v,v.ref)[0]}<br>Promedio: ${par(v.v,v.ref)[1]}<br>${cal}`;
+    const tip = v.def ? `<b>${esc(v.t)}</b><br>${cifra(v.v)} · ${cuantosDe(F,v.v)}<br><span class=tl>Define el grupo: no es un hallazgo</span>` : `<b>${esc(llano(v.t))}</b><br>${cifra(v.v)} · ${cuantosDe(F,v.v)}`;
     return `<div class="ind ${cls}" data-tip="${esc(tip)}"><span class="it">${glosa(esc(llano(v.t)))}${v.def?`<span class="deftag">${LOCK.replace('width="14" height="14"','width="9" height="9"')} define el grupo</span>`:''}</span>
       <span class="trk" aria-hidden="true"><span class="bg"></span><span class="fl" style="width:${v.v}%"></span>${v.def?'':`<span class="rf" style="left:${v.ref}%"></span>`}</span>
       <span class="iv">${v.def?cifra(v.v):par(v.v,v.ref)[0]}${v.def?'':`<small>prom. ${par(v.v,v.ref)[1]}</small>`}</span></div>`; }).join('')}</div>`;
@@ -1069,12 +1075,12 @@ function tabla(F,D,s){
 
 /* ---------- Comparativo ---------- */
 const REPITE = [
-  {t:'Más formalidad hacia la punta heavy', nota:'En general sube; en el cruce, los grupos del medio no van parejos.', items:[
+  {t:'Más formalidad hacia la punta heavy', nota:'Sube de light a heavy en las dos miradas de micronegocios; las dos usan los mismos grupos y casi la misma cifra.', items:[
     {f:'findex',na:'El Findex no pregunta por el registro del negocio.'},{f:'emicron',v:'Tiene RUT',l:'Tiene RUT'},{f:'micro_cruce',v:'Tiene RUT',l:'Tiene RUT'}]},
   {t:'Más computador en el negocio hacia la punta heavy', items:[
     {f:'findex',na:'El Findex habla de personas, no de negocios.'},{f:'emicron',v:'Usa computador en el negocio',l:'Usa computador en el negocio'},{f:'micro_cruce',v:'Usa computador en el negocio',l:'Usa computador en el negocio'}]},
-  {t:'Más ahorro en el banco hacia la punta heavy', nota:'En los micronegocios con productos en el hogar, los dos grupos del medio están casi igual.', items:[
-    {f:'findex',v:'Ahorró en banco o entidad financiera',l:'Ahorró en banco o entidad financiera'},{f:'emicron',na:'En esta encuesta, ahorrar en el banco es parte de la regla que arma los grupos: no es un hallazgo.'},{f:'micro_cruce',v:'Ahorró en banco o entidad financiera',l:'Ahorró en el banco para el negocio'}]}
+  {t:'Más ahorro en el banco hacia la punta heavy', items:[
+    {f:'findex',v:'Ahorró en banco o entidad financiera',l:'Ahorró en banco o entidad financiera'},{f:'emicron',na:'En esta encuesta, ahorrar en el banco es parte de la regla que arma los grupos: no es un hallazgo.'},{f:'micro_cruce',na:'Igual que en «Negocios digitales»: ahorrar en el banco es parte de la regla que arma los grupos.'}]}
 ];
 function pintarComparativo(){
   const C = TEXTOS.comparativo;
