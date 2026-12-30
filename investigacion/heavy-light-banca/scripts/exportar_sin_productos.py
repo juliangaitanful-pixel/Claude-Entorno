@@ -46,12 +46,16 @@ sel["ciiu_division_descripcion"] = sel.ciiu_division_2d.map(nom2)
 sel["sector"] = sel.GRUPOS4.map({1: "Agro", 2: "Industria", 3: "Comercio", 4: "Servicios"})
 sel["tiene_RUT"] = (sel.P1633 == 1).astype(int); sel["registrado_camara_comercio"] = (sel.P1055 == 1).astype(int)
 sel["personas_que_trabajan"] = sel.P3091
+sel["P3053_donde_funciona"] = sel.P3053; sel["P3055_codigo"] = sel.P3055; sel["P469_codigo"] = sel.P469
+sel["donde_funciona_texto"] = sel.P3053.map({1: "En la vivienda", 2: "Local, tienda u oficina", 3: "Puerta a puerta", 4: "Ambulante o en la calle", 5: "En un vehículo", 6: "Obra, finca u otro (código 6)", 7: "Obra, finca u otro (código 7)", 8: "Obra, finca u otro (código 8)"})
+for i in range(1, 14): sel[f"P1006_{i}"] = sel[f"P1006_{i}"]
 cols = {"DIRECTORIO": "DIRECTORIO", "SECUENCIA_P": "SECUENCIA_P", "SECUENCIA_ENCUESTA": "SECUENCIA_ENCUESTA", "F_EXP": "factor_expansion_emicron", "F_EXP_cruce": "factor_expansion_cruce",
         "seg": "grupo_digital_emicron", "indice": "usos_digitales_de_6", "ciudad": "ciudad", "sexo_dueno": "sexo_dueno", "edad_dueno": "edad_dueno", "sector": "sector", "ciiu_clase_4d": "ciiu_rev4ac_clase_4_digitos", "ciiu_clase_descripcion": "ciiu_clase_descripcion",
         "personas_que_trabajan": "personas_que_trabajan_codigo_P3091", "tiene_RUT": "tiene_RUT", "registrado_camara_comercio": "registrado_camara_comercio",
         "usa_smartphone": "usa_smartphone", "usa_internet": "usa_internet", "usa_aplicaciones": "usa_aplicaciones", "usa_computador": "usa_computador",
         "acepta_transferencias": "acepta_transferencias", "acepta_tarjeta": "acepta_tarjeta", "usa_banca_internet": "usa_banca_internet", "vende_por_internet": "vende_por_internet",
-        "ahorro_en_banco": "ahorro_en_banco", "credito_banco_cooperativa": "credito_banco_cooperativa", "VENTAS_MES_ANTERIOR": "ventas_mes_anterior", "hogar_n_productos": "hogar_n_productos", "hogar_respuesta_P5222": "hogar_respuesta_P5222"}
+        "ahorro_en_banco": "ahorro_en_banco", "credito_banco_cooperativa": "credito_banco_cooperativa", "VENTAS_MES_ANTERIOR": "ventas_mes_anterior", "hogar_n_productos": "hogar_n_productos", "hogar_respuesta_P5222": "hogar_respuesta_P5222",
+        "P3053_donde_funciona": "P3053_donde_funciona_codigo_1_a_8", "donde_funciona_texto": "donde_funciona_texto", "P3055_codigo": "P3055_codigo", "P469_codigo": "P469_codigo", **{f"P1006_{i}": f"P1006_{i}" for i in range(1, 14)}}
 out = sel[list(cols)].rename(columns=cols)
 w = sel.F_EXP_cruce
 def res(mask_name, m):
@@ -67,6 +71,7 @@ nota = pd.DataFrame({"Nota": [
  "Incluye todos los grupos digitales de la EMICRON, también «Solo efectivo». Para replicar la visual, filtre grupo_digital_emicron distinto de «Solo efectivo».",
  "Para estimar totales use factor_expansion_cruce (EMICRON reescalada al universo cruzado). Los datos son estimaciones de encuesta.",
  "CIIU Rev. 4 A.C. 2022 (DANE, https://www.dane.gov.co/index.php/servicios-al-ciudadano/servicios-informacion/nomenclaturas-y-clasificaciones/clasificaciones/clasificacion-industrial-internacional-uniforme-de-todas-las-actividades-economicas-ciiu): viene de la GEIH (rama de la ocupación principal del dueño, RAMA4D_R4), no de la EMICRON. Incluye el código de clase a 4 dígitos con su descripción.",
+ "Códigos originales de la EMICRON incluidos tal cual vienen: P3053 (dónde funciona el negocio, códigos 1 a 8; el texto de 1 a 5 es el de la visual, 6 a 8 se agruparon allí como «obra, finca u otro»), P3055 (código 3 = paga arriendo por el sitio, como en la visual), P469 (código 1 = el negocio es visible al público) y P1006_1 a P1006_13 (para qué usa el negocio internet o tecnología; 1 = sí; la 13 es chat o mensajería con clientes o proveedores). El DANE no trae etiquetas dentro del archivo: consulte el diccionario del módulo en el catálogo 914.",
  "Llaves para cruzar con otras bases del DANE: DIRECTORIO, SECUENCIA_P, SECUENCIA_ENCUESTA (= ORDEN en la GEIH)."]})
 ruta = B / "resultados" / "micronegocios_hogar_sin_productos_con_celular.xlsx"
 with pd.ExcelWriter(ruta, engine="openpyxl") as x:
